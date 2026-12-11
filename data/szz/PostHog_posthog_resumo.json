@@ -1,0 +1,16 @@
+{
+ "repo": "PostHog/posthog",
+ "sha_T": "3a578fa3f4d83cbc4695723290fa7d2aa98f019b",
+ "sha_fim": "d17348aa105c402285e29864289c83bd0f24ba1d",
+ "commits_na_janela": 42803,
+ "assunto_com_termo": 18837,
+ "excluidos_cosmeticos": 389,
+ "fix_commits": 3608,
+ "ghost": 787,
+ "taxa_ghost": 0.2181,
+ "pares": 8475,
+ "arquivos_T": 922,
+ "buggy": 516,
+ "pct_buggy": 0.5597,
+ "segundos": 1308.5
+}

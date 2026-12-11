@@ -1,0 +1,4 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+63549b2471b6e0b560e27400dffc47dac500f951,1748649949,fix weserv blocking,2,7,3,0
+6764783aa72d62b9ce4622cbf9326b0433ab906c,1744886023,Fix deluge torrent upload,1,20,7,0
+68a495127e7e30b9fa0519854cb980f7b9118c2f,1744428381,Potential fix for #3355,1,2,1,0

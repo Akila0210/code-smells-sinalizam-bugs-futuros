@@ -1,0 +1,16 @@
+{
+ "repo": "streamlink/streamlink",
+ "sha_T": "c6a9cd62f8239486b2f27e649d522443ebd6654c",
+ "sha_fim": "bda206b088bceadd40bd1c327f2f7b26d21f67ea",
+ "commits_na_janela": 834,
+ "assunto_com_termo": 230,
+ "excluidos_cosmeticos": 83,
+ "fix_commits": 115,
+ "ghost": 10,
+ "taxa_ghost": 0.087,
+ "pares": 375,
+ "arquivos_T": 240,
+ "buggy": 84,
+ "pct_buggy": 0.35,
+ "segundos": 6.2
+}

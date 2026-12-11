@@ -1,0 +1,16 @@
+{
+ "repo": "aws/aws-sam-cli",
+ "sha_T": "4a7a900f1fdce6524c3a7db6df75d441a260ce7d",
+ "sha_fim": "5b20d0ec502e167ba37d2f1e8c6aa92c843ede5d",
+ "commits_na_janela": 988,
+ "assunto_com_termo": 99,
+ "excluidos_cosmeticos": 9,
+ "fix_commits": 38,
+ "ghost": 1,
+ "taxa_ghost": 0.0263,
+ "pares": 112,
+ "arquivos_T": 532,
+ "buggy": 56,
+ "pct_buggy": 0.1053,
+ "segundos": 7.3
+}

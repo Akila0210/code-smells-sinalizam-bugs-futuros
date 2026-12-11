@@ -1,0 +1,111 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+2a18e89d3e12c7549db9c60ec5be817fddde6ba6,1789152173,fix(exec): make shell_quote/auto_escape safe on Windows,2,3,2,0
+c0c8c09210210d9aa37ff95c87f30e541b56d8b1,1789147748,fix(exec): make auto_escape actually escape shell metacharacters,2,8,6,0
+55c8aefba8ae316203a8b13e3e0dcef692bd5359,1788913842,fix(scheduler): don't let a dead task queue wedge the daemon permanently,3,8,4,0
+b2e9728b26b8a22119c069fa3b53c3755ba23851,1788913649,fix(waf): stop the AWS WAF solver from wedging the daemon for hours,1,0,0,1
+38fa748461e20befee942f5c79d8a098edea5c1f,1787567578,fix(archives): keep extracted archive entries within destination,2,2,2,0
+8c61f43cff33c0cad7c8d693e586558790ca9505,1787296807,"fix(series): treat ""quality+"" as its floor value in next_series_episodes search",1,3,1,0
+e67f5335d7ac0078bdb33ebab8eccac19ab83e70,1786486901,fix(api): Handle _- characters correctly,1,1,1,0
+c053306d80e9dd1cfdcf814f296a63d584fc8387,1784268113,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,2,2,0
+2c3571a452bc397fb28ee47d5ec66916dae30888,1783364942,fix failed checks,1,1,1,0
+2053d717670f2e22167736ec609afa8d855d12be,1780349368,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+7ce7c0008924f9af12d59e32d74db434d851ef24,1778669973,fix(plugins): fix authentication failure with qbittorrent 5.2.0,1,1,1,0
+62f4595767a371ed75146fd551c0c4728f717dc9,1778445990,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+a86e8c19db1aea4aa3c212cbf8804b13a218c4f6,1778445837,fix(imdb): bypass AWS WAF JS challenge with optional Playwright,1,0,0,1
+640ce9d8b9352cb1012bf4ecc426b9722e1863fa,1776708986,Fix exists_series matching non-video files (#4942),1,0,0,1
+673448e793fe5311209e1cb8207ae781f8f2e243,1776636026,fix: add recursive option to exists_series for nested season folders,1,1,1,0
+1cb0a6762f40ae58993ebdceccf290343342f3c8,1775064415,Fix double ansi escapes from daemon's parse_args,1,1,1,0
+9ec1a8d591b72bffb24f33727217b0caed1702e2,1773985815,fix: imdb data scraping,1,1,1,0
+7738ba2ef4b1895f9b6bad0effc96e5f79020a8c,1773452765,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,2,1,0
+d09f934f2ce3a80b04e6b264bd91b202f3aa3c5c,1773275824,fix: movie-list TMDB fallback lookup compatibility,2,5,2,0
+ad53f0d1feb65a43e1dde0bd1c63d2df0d365d88,1772486662,fix(plugins): fix pyLoad plugin to support recent API changes,1,77,17,0
+779daa0dcfef811e5891009dc7e249aa0fa995e6,1770742146,Apply manual fixes,6,6,6,0
+19283a6dd50d3cd662f2381fb299a635a9309d13,1770660604,[pre-commit.ci] auto fixes from pre-commit.com hooks,6,7,7,0
+88090fc66cfbaa12c4e8ebe3983c4452ec9f6805,1770033501,Added error handling in case imdb parsing encounters bot protection.,1,2,1,0
+0e3340e5a19944ae94eea97811a2db0d84efa70d,1768502668,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+e14ae4ef2b9c357fb2b9b9bfeac97fabdbbe0e9c,1766339220,[pre-commit.ci] auto fixes from pre-commit.com hooks,56,129,10,0
+e0ec73c7a61e534b4076493a297088593d364aeb,1765573324,Fix quality_property to robustly handle unknown or None values,1,1,1,0
+ac28a4a2b63760c97e13ddc551d88df83ccc0d01,1764640409,fix: anilist plugin no longer crashes when API returns None,2,2,1,0
+ac627a2ae5506891b5b54ade45ec6e64a5cd8ab3,1764507374,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,4,2,0
+cfe8ee3b94835672dbe60e8d9406d2b8fd57b4d2,1764507291,"lostfilm: fix parsing new redirect page, fix #4708",1,11,3,0
+334d3bce458713156666b9e2b1ef4f06244d1da2,1762962733,fix: imdb_watchlist raising error on successful status_code,1,3,3,0
+ee0df174094c9b9fe95ce3cb46ea478847ceee33,1762399427,fix(plugin): resolve path issue in `ftp_download`,1,10,1,0
+149dcd77af87748facf7b82d239f2249e0748df7,1761314750,fix eztv.py to skip entries with no url,1,2,1,0
+4f2bf7fbc4619bd67f8a505ce8afbcb3e72390fe,1759690803,[pre-commit.ci] auto fixes from pre-commit.com hooks,3,3,3,0
+b847252c4fa6f0de4af738fc764dd9f487ae0489,1758026145,"fix(rss): fix warning ""UnknownTimezoneWarning: tzname EDT identified but not understood.""",1,4,2,0
+19676b088aea21bbb411be72fb77016f5a267de3,1757535007,Review fixes,1,1,1,0
+abb69315f8ae44a815ff95c8a788b114083d6c21,1756662133,fix: scheduler doesn't run even though the daemon is active,1,3,2,0
+7bd42f16d5ad52902b32f52a4f1dbc1397b4e35c,1755931105,fix: imdb ratings are now parsed correctly,1,7,3,0
+02a60ebd69f35b7466f61890cf27bb554f4e951f,1755924181,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,29,1,0
+1811ef3efacf9e6cc1469f4120e74714dfac2124,1755861843,fix: Flexget not send notifications with new versions of Matrix,1,28,3,0
+30532c8d65039d5297cc1b11161d7610fc3dc412,1754922341,"test: fix warning ""unclosed file <_io.TextIOWrapper name=...""",1,5,2,0
+3a7157134f4abaa743bb1c12ef3ee2f595ac3c64,1754904497,"test: fix warning ""Implicitly cleaning up <addinfourl at...""",1,0,0,1
+1f0cf98bdea819adf0f48337dc32e75086d87e83,1754870619,Restore logic to using naive datetimes for tvdb. fix #4541,1,6,1,0
+b83a0ca1724bf78629530afe2c413c1cf4b2e3f0,1754592842,test: treat warnings as errors,3,8,3,0
+46d7e04b41b11c1b5765587c21d837919845d858,1751069337,refactor: Fix a minor flaw in the path validator code,1,2,2,0
+0cc38a2fdf9b3e9d4956558177d936aacc09b080,1750621992,Fix color space order evaluation,1,3,3,0
+496345dde575436e40d985229ddda829c16d4445,1750276564,fix: Correctly append file extension instead of replacing it,1,1,1,0
+e5f2df233765c193c5984de743ef54572231d14d,1748258682,Fix unhandled error in plugin filesystem: 'timestamp',1,1,1,0
+8040231d39808227c8e398b7fc5e4730a6f748d1,1747540103,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+751a17d594ef451cf2d5073437cea9af17c27874,1747538192,Make missing paths a schema validator warning rather than a fatal error,1,2,2,0
+b5f4760be65d1aa09bbcf7c1b22e12f6c44fda15,1747102738,[fix] Fix jinja filters regarding path,1,11,1,0
+564801f5b89fef1c8d1512f363cd565cb700cc69,1745259092,[fix] Fix the `nzb_size` plugin,1,2,2,0
+be06cc50d0582dc3230a0b330e103cbe23910658,1745147638,fix,13,20,14,0
+a973d079b92237538de0a973aa0de2ef203f155b,1745147428,[pre-commit.ci] auto fixes from pre-commit.com hooks,4,7,5,0
+1579cadc07ba13918c3e1f36f942c99e1e202b76,1744801987,fix,83,759,149,0
+f9f1d8d8a366313196682b1cdc0478acb2b2d3f7,1744740512,[fix] Fix jinja filters regarding path,21,101,46,0
+2b1fb8d45b7adc9d1b701151a292e2b872b9df3c,1744639602,fix,2,50,13,0
+7bb85946f28905e412fdd74e6f6bee6e2f1be227,1744639541,fix,1,8,4,0
+8b9d7ef966189133e91adb93f1bfb0d0b9aa1078,1742320410,fix,159,1043,233,0
+24f32351402f8b173f0bfd6c60a4d19a807ec8ef,1742145387,fix,21,169,57,0
+a990be3b693cf9349a889d63edf06fab82780740,1741889728,Fix #4302,1,1,1,0
+e45fc792e8107cdc5fb24ead6bf2d76a2b50fed9,1741620581,fix,28,130,24,0
+4d834bbfc72ec591b32291c4f84c90cd30742a01,1741019228,fix,5,10,6,0
+d4d8e4ec9057e029117d6bade739f92a03b0dce2,1740428397,Fix releaseYear being`None` when unavailable,1,1,1,0
+eee3c3a9cad386cc717703eba52cd5f2f9ca019a,1740255609,fix,285,152,85,0
+ababf212a63058553d58f7cd2a3b4228253133a4,1740030074,"[fix] Python run-time won't complain about `-> (int, int)`, but it is not correct type annotation according to PEP 484. https://stackoverflow.com/a/43443331/12340650",1,2,1,0
+3f0b6dbedc4d1a066047183762df3f11995c2899,1739542944,fix,276,793,367,0
+d117a69e6fb80eaa8aa8bd4058e8bb32d19fca96,1739535619,fix,29,89,49,0
+508b4f1bd51e03c2ca3948f6edc24327af50c2ec,1739458221,fix,6,7,6,0
+edb0b6fef6e82cc4068b40a63968f94844243412,1739409838,fix,7,27,16,0
+31549350d2daaa996eb5262542bfb7165e561eaf,1739405052,fix,12,68,12,0
+0d302d794104f22c6fa05966b07c5ef2d95af3cf,1739379977,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+7c280528a39cfec81e9e2eb54c44258a51e0d0ae,1739379017,Fix year being nested in releaseYear,1,1,1,0
+4d346818eab3c7da25585faea13408f749f492d9,1739375377,[fix] These are actually class methods,1,2,1,0
+96d607c780e638e7e75600fd4b2d1f8afe66e962,1739373813,[fix] These are actually class methods,1,4,1,0
+5cef33d7ff93c6e81aead9ed12e8669ac2dae260,1739337233,fix,22,71,32,0
+770b56f6f224b296c5f3337a5d0a1cc64fa316d0,1739322666,[fix] series: Strip all instances of quality from the title before attempting parsing to reduce bad matches of qualities as episode ids.,1,5,2,0
+a74bf8b2274784900a5765794d1edd378d1f31f0,1739305259,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,3,2,0
+8e789444ccea3552ac053c1a67fed3a6aebebbd6,1739305000,Fix default value for list kind in imdb_watchlist,1,1,1,0
+1d4704eeefad06ac5d3c150d8d9e6911be5ae51d,1739272913,fix,34,119,34,0
+294a20685ed78bd6da5812148ae2239a53a0cf2d,1739257121,fix,13,1,1,0
+c4e1fb49f7faba204a66db81c1ef571c0782cd2f,1739197964,Fix inconsistent naming,1,4,1,0
+629d0bb0c8258fedb7e452df6508b6eb3ebcea94,1739196869,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,8,2,0
+b66c6f8c0617b4fb9cdb28809a9d786beb40478c,1739195727,"Fix imdb_watchlist, use dumped JSON instead of HTML parsing",1,110,14,0
+fe1c1bb2eefb735a76ac74db7829fac19573f1fb,1739103796,fix,13,21,14,0
+cf85e332a6172c336069488b7824bacf3cc33dde,1739036731,fix,42,270,85,0
+b1e9834223489521cc874a2317ca399679e162d0,1739034139,fix,26,95,40,0
+e7c4c75de52acea2c71d9285046ebbf119614815,1738987092,fix,3,8,6,0
+02806499ee2e5e7318a57c81b3c8cda770f02ad4,1738980419,fix,4,6,4,0
+83e989f241395912df9433dcfc2f808262130e0b,1738944481,fix,10,29,14,0
+e25881b05e709c097ec1cbf34504741eee81310e,1738615206,Fix schema inlining links to $defs rather than definitions,1,2,1,0
+09a8007a05b6969c0e54bde8dad32bfda1d9a983,1738614382,Fix possible infinite recursion with yaml dumping,1,6,1,0
+b45c43eeba6c0f02042effa435da1783313c3a8e,1738296259,Fix timeframe test?,1,1,1,0
+4f59d48dc1c013c495bd50122b552e7626ada88e,1738293858,"Actually, allow target without a timeframe still. Target then functions just like `quality`, which doesn't need to be a config error.",1,5,1,0
+cb49b6916d5769864238f44178fd33e38fe3749e,1738293359,[change] Error out if series timeframe is set without a target. refs #4201,2,3,2,0
+34bd6950d12979722aa0174523b2adf9a38a0df1,1737731564,fix,25,44,26,0
+068147a1f1d066a0de4939d8b62f38072c2edfac,1737399199,fix,69,100,45,0
+623ce259799b585ad48fae615da70684d832dc0a,1737387446,[fix] Make sure cached_input doesn't crash if an input plugin returns None. fix #4167,1,1,1,0
+a61a0a438c9ab8a3c97201cb7809b059abacf0d5,1737387285,[fix] Make sure imdb_watchlist always input always returns a list. fix #4167,1,4,3,0
+aa0a90f02320c667f4ae25e999c4af1441443438,1737378972,fix,99,602,193,0
+2e96d9e5342a5b0410ae81b8550fc48cb447da59,1737110264,fix,1,0,0,1
+a9d708061ecbb47942c908b403c251cef1a9fe6c,1736720149,fix,94,767,212,0
+177163762022f11ae7d2c6656446e6f8b95ef64c,1736460642,[pre-commit.ci] auto fixes from pre-commit.com hooks,9,20,10,0
+91476f99a0c1e277a0d848c1833b520d50c9335f,1734093999,Fix for people who don't use telegram,1,16,5,0
+0cc38dd9a29462901e0abfbaa559368339898a4f,1731099116,[fix] Make sure CoercingDateTimes don't crash when compared against unlike types. fix #4024,1,0,0,1
+f57d60e6a0c601d045f8160f1bf8635bd5aa2e33,1731033446,[fix] Prevent error from redirect_url plugin when a redirect points to a magnet. fix #3944,1,3,2,0
+3e741a4761ecd0557afe4fdbfc649c9699a4e63a,1730951243,Remove remaining use of deprecated cgi module. Actually fix #3939,4,12,5,0
+ef8a1a623ec0616f70f47f20abbb3133dd7ab89f,1730946857,"Refactor free_space to use new stdlib utils. [change] free_space: Allow specifying space with a unit, e.g. '10 GiB' [change] free_space: Allow home dir (~) in path. fix #4002",1,11,5,0
+2331d2ea4ec2870cda56f4f45acc8f949eefb152,1730056829,Remove deprecated use of cgi module. fix #3939,1,4,2,0
+95bce77ea44b240b6fb54b9bd9655adde2abed39,1729411001,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+597a476a40cf12cf77c7c3b2ec7e792ee1a94171,1725084077,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0

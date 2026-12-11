@@ -1,0 +1,16 @@
+{
+ "repo": "leo-editor/leo-editor",
+ "sha_T": "83347590892cb26ec71066a7a26f26b28abbe807",
+ "sha_fim": "cbceadff30771a4f7f03b662653f9feb7f91ebcd",
+ "commits_na_janela": 3913,
+ "assunto_com_termo": 542,
+ "excluidos_cosmeticos": 90,
+ "fix_commits": 361,
+ "ghost": 29,
+ "taxa_ghost": 0.0803,
+ "pares": 1338,
+ "arquivos_T": 563,
+ "buggy": 144,
+ "pct_buggy": 0.2558,
+ "segundos": 152.3
+}

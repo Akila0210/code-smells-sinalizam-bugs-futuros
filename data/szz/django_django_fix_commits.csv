@@ -1,0 +1,645 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+8cbdd4a814397f81adf0129288f32b615bd1f94f,1789552747,Fixed #37286 -- Preserved unique constraints when removing db_index.,1,1,1,0
+64edef37e7b419dd584307d84650a192fb47dc4c,1789548658,Fixed #36947 -- Avoided altering column type when only db_comment changes.,4,0,0,1
+97c38590a2396c8bb123d0782dbe96ddfd760a9a,1789482379,Fixed false positive in func_supports_parameter() for non-keyword args.,1,1,1,0
+850e026cbfbe65944a5e0dc50e47c7ac64143708,1789399332,Fixed #36809 -- Allowed customizing EmailValidator per-part validation.,1,7,2,0
+fc4eaaabf419508ea39d750ca5ca801d933e0b16,1788885954,Fixed #37289 -- Avoided deleting network rasters.,1,4,3,0
+be6a149de8f85fb8f858680f721dbaadd182f1d8,1788793342,Fixed #37145 -- Made ModelFormSet respect custom Form.add_prefix().,1,1,1,0
+b3f4d83aad7f589f165a6d8b020b7acba4936f35,1788557066,Fixed #37013 -- Deprecated Trunc/Extract in migrations with USE_TZ=True and no tzinfo.,1,0,0,1
+0398417c503e9f32674b36865abc54e575e8bcd7,1788551031,Fixed #36523 -- Added django.utils.module_loading.qualname() helper.,3,3,2,0
+cc933385e75172cabacb49cfb9fe3571845cb216,1788545954,Fixed #37271 -- Added calendar version support to django.utils.version.,2,13,5,0
+52abe52bec23df6523aff492364f4f1b049c9572,1788456729,Fixed #37293 -- Renamed RemovedInDjango71Warning to RemovedInDjango2029Warning.,3,8,6,0
+00dca6f097f443de7a24c04bc133f98c83c632aa,1788364176,Fixed #37222 -- Fixed QuerySet.distinct() crash on duplicated selections.,1,2,1,0
+f14e293cd7444e064b9c9ba471fd5aa7e6132ea6,1788362595,"Fixed #37312, Refs #36605 -- Fixed annotation preservation and key selection in in_bulk().",1,4,1,0
+0751d5fed159fd9ff7edba522ece13c8c9d2a0d0,1788351343,Fixed #37311 -- Prevented consumption of rhs iterators in annotation lookups.,1,3,2,0
+8d1c673466bcabff500edc6c7724e5a20f6df3de,1788293741,Fixed #37309 -- Used _is_pk_set() in Model.__eq__.,1,3,2,0
+5babd2e21ac0877d66c5452da17b97608b337fba,1788208847,Fixed #37237 -- Improved RelatedIn lookup preparation performance.,1,0,0,1
+60a17fccf4f2fa31b823b0f938005897f2f3ef16,1788208488,Fixed #37300 -- Preserved parent instance hints on custom Prefetch querysets.,1,0,0,1
+fe81969e83d03b61e587a28ddebb92b9fca2b441,1788191879,Fixed #37263 -- Fixed changelist __exact search crashes and over-matching.,1,4,2,0
+73cc09f14f13fedddc14d6ba5b287cb33c24e4a4,1788025961,Fixed #36945 -- Made .values() and .order_by() resolve FilteredRelation aliases correctly.,2,3,3,0
+fdfbb711e3dd52683ae633f568761efe2735d5f0,1787844567,Fixed #37296 -- Included the invalid view type in path()/re_path() error.,1,1,1,0
+d992705f9eb56199dc474b77af16474e5ce3d2ab,1787076400,Fixed #37259 -- Restored support for old-signature Model.from_db() overrides.,1,8,4,0
+464a5e184443af937977ebe0ec5150fbfd6ee854,1787063818,"Fixed #37154, #37149 -- Switched from Selenium to Playwright for integration testing.",2,394,43,0
+be6cf832293779d8aeaeddca8c47a37ba1530898,1786987314,Fixed #37274 -- Allowed transforms in order_by() after alias().,2,2,1,0
+c72f5fb4793f2cac66d76e3cbd590499ad85b89e,1786971659,Fixed #37279 -- Rejected null characters in URLValidator.,1,1,1,0
+f7610bda78afb13ee395dfee2445805d8c7ad0f6,1786964372,Fixed #37250 -- Allowed nesting GEOS GeometryCollection objects.,1,0,0,1
+a3e6e7d3aa6e2aa793ba1d122a76cb007727197c,1786957596,"Fixed #37275, Refs #24920 -- Fixed SQLite DecimalField conversion without precision.",1,1,1,0
+1a001208b0b9d79b15b27ca04d94f31f3d55d5ea,1786809332,Fixed #37278 -- Made QuerySet.totally_ordered understand aliases to pure Col/ColPairs.,1,12,1,0
+07d4f69c94a0e32c583b3aee5daf48fd81b4cd69,1786742263,Fixed #37260 -- Made alterations between Python on_delete options noops.,1,0,0,1
+febefb175e03352e5aeb2ed827024bacab96cf16,1786729083,Fixed #37248 -- Skipped unique validation of a dynamic DatabaseDefault expression.,2,4,2,0
+812c08bd4e9da7b74ab9ee0db83da58a6da48d19,1786720431,Fixed #37273 -- Allowed F() expressions on the RHS of CompositePK lookups.,1,1,1,0
+99d56e5cf15839995f62f24294584f1e2976b1ea,1786715727,Fixed #37262 -- Restored rendering of html-safe strings in form media.,1,2,1,0
+c6be0bf3bb744d234947cefd6def9f31d9655800,1786600832,Fixed #37254 -- Added fields.E323 for models referenced by ManyToManyFields.,1,0,0,1
+082b3df4067c3899dd4d57e8c2eca5baea9d07bb,1786527333,Fixed #37270 -- Fixed incorrect values for second-degree relations in ModelAdmin.list_display.,1,3,2,0
+616e8c52ded7f4c7b00cae5a95f5a5d12a6a39b9,1786482972,Fixed #37264 -- Handled further malformed _source_model values in admin popups.,1,2,1,0
+b5388a3a80cafcce2e34196d8e81cf5b48eb33bb,1786369323,"Fixed #37257, Refs #35738 -- Prevented double-dot deprecation warnings for template literals.",1,1,1,0
+89e82866dc2746383c336c7b10e050b9da3ae1ef,1786005715,Fixed #29969 -- Omitted inlines without add permission on save-as-new.,1,0,0,1
+cef2346abf8d6e9e61a5a3599fbcf72163e6a6e5,1785869876,Fixed #37239 -- Cleared stale db_default when pk comes from related object.,1,2,2,0
+47511a21026cdd721d8fbf8571cc079bc38bb46d,1785844199,Fixed CVE-2026-15920 -- Made display_for_field() validate URLs before rendering admin links.,1,2,2,0
+d2e59b77fe18de318a8272c2a7bbc798d84d1d0d,1785844199,Fixed CVE-2026-15830 -- Mitigated potential DoS via nested geometry collections.,12,29,13,0
+27137e655e442e81095f1f8f77ff3870d9fdf169,1785844199,Fixed CVE-2026-15337 -- Mitigated potential DoS in check_for_language().,2,6,5,0
+f1949c1f9758947ade984c895ff16bef46f56520,1785844199,Fixed CVE-2026-15307 -- Blocked raster strings and dicts in spatial lookups.,2,14,6,0
+2cace96be6d64b7dde7eb66d3ffc2c7f08ef644f,1785707441,Fixed #37242 -- Fixed reading null time fields in LayerMapping.,1,1,1,0
+60121939f6b225c7a719dd561e372e1d8e5e2c4a,1785530862,Fixed #36626 -- Preserved milliseconds in DataSource time fields.,2,6,3,0
+ea303dee45f4b703b31f73ceb235f11742d3c518,1785510354,Fixed #37236 -- Allowed altering spatial indexes on RasterField.,1,3,1,0
+06463d3c11b3ce132075283d5f9368a269d66343,1785507107,Fixed #27734 -- Made parallel test workers reuse database clones of exited workers.,1,11,3,0
+9465349120ef8a0b0689e12bcbfd05f3d173ebdf,1785484355,Fixed #37238 -- Prevented fallback to python default for a pk with a db_default.,1,1,1,0
+8c83e9c0ea39099b213478a893cbebe9faa837ba,1785484088,Fixed #37235 -- Added compatibility for sqlparse 0.5.5.,1,1,1,0
+ca14173f968cf36115f22d6c6785f738de4391ed,1785483426,Fixed #37240 -- Fixed simplify_regex() with multiple unnamed groups.,1,3,1,0
+c9ff757a55392b1f50968eb89fe775f6155168d8,1785358962,Fixed #37234 -- Fixed bulk_create() for late-saved related primary keys.,1,1,1,0
+2936a0a99719e3c3777039a0d6968deecb55c752,1785334286,Fixed #27752 -- Fixed ordering by Model.__str__ in the admin.,2,2,2,0
+92e1d9e3619ae5274a64b38f26177064486892f2,1785326652,Fixed #37233 -- Prevented sort controls for unordered __str__ admin columns.,1,1,1,0
+92470ad3742524902b29769d2c822dbe791630db,1785262177,Fixed #37230 -- Fixed a crash for second-degree relations in ModelAdmin.list_display.,2,3,2,0
+c2517faff335f683e1cbe55d9844910b3fb40670,1785160816,Fixed #37198 -- Fixed content_disposition_header() quoting of filenames ending with newlines.,1,1,1,0
+4ea38d54c10e0f44e189605c217a55cdfe9fdde8,1784909431,Fixed #37160 -- Made admin views raise PermissionDenied consistently.,2,5,5,0
+e0d64a5adaaad1cec22a0f909602ea4127c04ad3,1784900217,Fixed subject/verb agreement in DecimalValidator messages.,1,3,2,0
+6fc8150005256db2052b01812d65dff737563a1b,1784817258,Fixed #36027 -- Made error response rendering thread-sensitive.,2,2,1,0
+2a5da9d00555beef8e5f6307cfcbfc029d45491e,1784811310,Fixed #37203 -- Used normalized field names for composite pks in inspectdb.,1,4,2,0
+d8cedcab5241725003eef059dd76c533f24c5430,1784811310,Refs #37203 -- Escaped introspection error comments in inspectdb.,1,2,2,0
+76e1bca1311ae7073a1fa4add6f9d19d709f0f09,1784568728,Fixed #36694 -- Restored missing Index options in PostGISSchemaEditor._create_spatial_index_sql().,1,7,1,0
+537c6df3e641ebc21e9da76c86aea4d36e6a32e2,1784229087,Fixed #32915 -- Suppressed fewer ImportErrors in management commands.,7,9,6,0
+a486b48d4ea0d34babe58cae215b2123748aacbd,1784046568,Fixed #37210 -- Logged cached_db session cache delete failures.,1,2,2,0
+2e48636c54910e435eb31e1b7d8a8089c84233ad,1783975688,"Fixed #37187, #37190 -- Pointed ModelAdmin warnings to the deprecated code.",1,6,3,0
+5f90dc2468bc52373efe4b231c4eb383b3f1edd2,1783969276,Fixed #37178 -- Moved MiddlewareMixin out of utils.deprecation.,17,63,15,0
+bdbda29c3e126754c3ae04ceb5c5d35d49aae01c,1783934277,Fixed #29303 -- Avoided mutating original view in non_atomic_requests().,1,3,2,0
+65a9f14196c338d70889bd54753370606b3fb4eb,1783720917,Fixed #36864 -- Supported modules and submodules in import_string().,3,21,8,0
+7ab2d803533dd3ffe310055414ad584cfbbf0bea,1783490163,Fixed #17631 -- Handled fields and files with the same name in encode_multipart().,1,1,1,0
+3a720d0d8bf2529253b98968f10ca73daf6d693c,1783395048,Fixed CVE-2026-53878 -- Prevented newlines from being accepted in DomainNameValidator.,1,14,2,0
+6ca2bbe2efce21010eff48f1f36a3f621d698ed8,1783395044,Fixed CVE-2026-53877 -- Prevented heap buffer over-read when creating GDALRaster from bytes.,1,2,1,0
+6e365f8d01f2ba0bbd90968d76a42600fb8bc4b1,1783395036,Fixed CVE-2026-48588 -- Prevented caching of responses that set cookies and vary on Cookie.,1,5,1,0
+e26cdc556eabd8ea443401c38e8b2f9c7f7f046c,1783329615,Fixed #37122 -- Updated JSONField has_changed method to check for disabled status.,1,0,0,1
+356e5b0f5ddb473eec3ed96d8ad9a37f3f8585eb,1782496747,Fixed #37184 -- Allowed non-UTF-8 bytes passwords in the PBKDF2 and MD5 password hashers.,1,5,3,0
+d058058976496cedf3f36fa303a0327af38cdeaa,1782494890,Fixed #37191 -- Prevented ValueError in FileBasedCache.touch() for expired keys.,1,1,1,0
+67c407585ccdc01b76d78e33c082f23d46346747,1782319440,Fixed #37183 -- Prevented writing control characters into XML attributes.,2,7,3,0
+8acd000725838f73c5e6781114f11866f6674c46,1782309618,Fixed #37174 -- Used netstring delimiter between vary on arguments for cached template fragments.,1,2,2,0
+65acb3cc2e76c238f5aee38d22626d92171a2f7c,1782309618,Fixed #37101 -- Used netstring delimiter between vary on headers for cached pages.,1,2,2,0
+56050acb96abc7ac2079d83ffdd232056732bb47,1782243375,Fixed #37170 -- Applied the no-argument form of sensitive_post_parameters to MultiValueDict.,1,21,6,0
+99a14b6be85793f3371779cd9bf6fb9d9247f475,1782154597,"Fixed #37161 -- Warned via system check on missing ""default"" entry in MAILERS setting.",2,0,0,1
+189c2d2ce58482db5c09d8b1e1464d1456dc9bab,1781810716,Fixed #37164 -- Supported subclasses’ _get_lines() in jsonl Deserializer.,1,1,1,0
+77d0c9d549a8d95156c833eceb6275d9b7317d4e,1781809245,Fixed #37168 -- Made admin display database defaults as empty values.,1,2,2,0
+ca5746b8680a5e7e14014d365c0610f825df1dae,1781793642,Fixed #37143 -- Added missing chunk_size=None check to QuerySet.aiterator().,1,4,2,0
+14988f14d94f9ce617f967d26b8ed2946172a140,1781708681,Fixed #37176 -- Made Action importable from django.contrib.admin.,1,0,0,1
+09434486302078c3649e034dfa74cf3f102db20b,1781650580,Fixed #37152 -- Raised ValueError when Bcc is used in EmailMessage headers.,1,1,1,0
+f89101088a149d8c9eca4e4796723a3f0de5b129,1781624902,Fixed #37163 -- Optimized @user_passes_test async checking.,1,8,2,0
+cd385e6b8c16b51f68c1f220ff09a4cfd679af0c,1781559616,Fixed #31317 -- Avoided crash in CreateModel with unique_together and AlterUniqueTogether.,1,1,1,0
+f1440a752ec034277ccdad914995c3f164308e41,1781209592,"Fixed #36969, #35371 -- Reduced false positives in strings during collectstatic.",1,22,5,0
+14c66825e0088b7e08fe5d108fa293bd31722c39,1781200426,Fixed #37141 -- Added --using option to sendtestemail command.,1,3,2,0
+e1df3950b2a3a852dfa9eb70738b7bac28cb0a0e,1781190156,Fixed #36979 -- Made GenericInlineModelAdmin.get_formset() use get_exclude().,1,6,2,0
+dc4e5461faa390991e6a0f6d3ca47690e8f5c4e1,1781187047,Fixed #36837 -- Skipped backends not implementing (a)get_user() in (a)force_login().,1,1,1,0
+c6f81b383251dc9fd0918b4ba040c993444b931e,1781186822,Fixed #33185 -- Fixed sqlmigrate crash for RenameModel with a self-referential foreign key.,1,1,1,0
+e8cff2921ba169d806a15de18304f431f12700f4,1781133258,Fixed #37102 -- Used **kwargs instead of *kwargs in CountsDict.__init__().,1,1,1,0
+a2f8a4a6f9ac094edde937e56a3ecbd112ee448c,1781126159,Fixed #36104 -- Returned NotImplemented in Media.__add__ for non-Media RHS.,1,0,0,1
+f970a98e464320c09dde8d45009eadfb4d038a57,1781101054,Fixed #37142 -- Moved django_file_prefixes() to django.utils.warnings.,14,24,16,0
+867c7c0451f2e67e715da5b55b5bf6696747fdc3,1781031210,Fixed #37130 -- Skipped DB cache deletion when culling offset is zero.,1,2,1,0
+46c5e76f0bcc76bfce19ad7ba07f716fc653a822,1781020329,Fixed #36900 -- Used safe_join() on downloaded template archive.,1,1,1,0
+71af23d1f4678c4bf052e051d72e8928e1697de3,1781003549,Fixed #37147 -- Fixed rendering empty values for models with db_default on primary key.,1,1,1,0
+a7a57a21a8cf42ecc767c204f7939ad4419ae25f,1780925415,Fixed #32785 -- Optimized cull frequency for DBCache.,1,4,3,0
+57c8c8b107248a3358dd26276ac497c577454011,1780693804,Fixed #36984 -- Made inline formset error messages respect delete_confirmation_max_display.,2,19,3,0
+a2348c85fc6c20087935c74cd99340dd4ef2dcdc,1780654210,Fixed #37139 -- Fixed inlines crash on parent models with db_default on primary key.,1,2,1,0
+8c2d3dca633629effad17ccc98730234f740d03f,1780600333,Fixed #37110 -- Fixed time zone validation when missing zone directory.,1,4,2,0
+4bbc27c8686f10f9556cef02dbfa9f5157fbcf56,1780520238,Fixed #36492 -- Restored exact boolean lookup against literals on SQLite.,6,40,12,0
+a2faa8e895926ac5d63f72879b5ccf671b5b4ba9,1780486646,Fixed CVE-2026-35193 -- Varied on Authorization when caching non-public responses.,1,0,0,1
+d618d7ae4fec727d5b582bd24f803c28d17bf7cd,1780486646,Fixed CVE-2026-8404 -- Used Cache-Control directives case-insensitively in UpdateCacheMiddleware.,1,2,1,0
+df887f50198593a0e5b4638bfddbbd43a30fd276,1780486646,Fixed CVE-2026-7666 -- Delayed setting SMTP connection until fully configured.,1,15,7,0
+70d36515b9cc71700105a14b275583070d48b689,1780486646,Fixed CVE-2026-6873 -- Prevented signed cookie salt namespace collisions.,4,3,2,0
+ba70e1bcdd8dc879c7d5fc7a3d12b5831eb08540,1780391188,Fixed #37103 -- Made HttpRequest.body handle malformed CONTENT_LENGTH.,1,1,1,0
+9383fae0d55a553be3bda620db87fa9ee8a81478,1780341889,Fixed #28800 -- Added a listurls management command.,1,0,0,1
+5890d443e6e1ea454f1e76cc7c9239c0b5ccb5be,1780340040,Fixed #36436 -- Made CookieStorage.signer attribute private.,1,3,3,0
+ea9742c6d02edf64fc0969f21506f2048c976051,1780302878,Fixed #37108 -- Made DjangoJSONEncoder consistently omit .000 microseconds.,1,6,1,0
+2c8c0ca0a0b73b167c29db506f810c318f915587,1779993115,Fixed #36225 -- Coped with lack of get_by_natural_key() in createsuperuser.,1,1,1,0
+8f84f269353e242e72eea55aa58df92d87df0453,1779896604,Fixed #37019 -- Updated login() and logout() to set request.auser.,1,22,5,0
+6e15ac8066312328de279e3e072667416c205bfc,1779896508,Fixed #36905 -- Deprecated the safe parameter of JSONResponse.,1,1,1,0
+a53e02af6d7a07d0367b534f7107a0e2a37e3d34,1779489584,Fixed #37117 -- Used ModelAdmin.get_queryset() for change form actions.,1,1,1,0
+53645750412efa1e9013004040db328bd515e0f1,1779461859,Fixed #37100 -- Prevented control characters in HttpResponse reason_phrase.,1,1,1,0
+bc9bed573ce39c3b739a4a3b7848816d464b6bdc,1779385973,Fixed #37088 -- Included attributes in media object equality.,1,15,6,0
+403c9f7f086bbf02a21ea2b85af2174b77f7e0ab,1779300021,Fixed #37091 -- Confirmed support for GDAL 3.13.,1,0,0,1
+20960df455fffd73d556a5ed92cdf6832c23e65f,1779293790,Fixed #37045 -- Renamed savepoint() to savepoint_create().,1,0,0,1
+7c125f6a6660a70a0568448b2e40db273a456479,1779278684,Fixed #37105 -- Disallowed admin change form actions on different objects.,1,0,0,1
+3e4e0db66961a48a080ff3ff91f6c0d954261366,1779165487,Fixed #36825 -- Extended admin templates so CSP nonce is included if available.,2,1,1,0
+0e1d950fbb44878f6972a0e5730f69f98caf468e,1779138374,Fixed #37097 -- Made Query.clear_ordering() clear ordering on combined queries also.,1,0,0,1
+da6567da7ea0e844c9a880e02c7b34e1a184edf8,1778831137,Fixed #37062 -- Added preserve_request support to RedirectView.,1,2,1,0
+ed5486376989c08b34cc62e7c8ba4a07bd60047d,1778714539,"Fixed #37092, Refs #35870 -- Added missing deprecation warnings for USE_BLANK_CHOICE_DASH.",1,4,1,0
+0f581cd29d42d1b5ed1dafb67794c2f3ce6705c9,1778706056,Fixed #35514 -- Implemented dictionary-based MAILERS.,12,94,25,0
+f30acb184f75fd9260cfd6ddc48a3bbbd49f9c1d,1778686288,Fixed #12090 -- Added admin actions to the admin change form.,5,31,12,0
+335c6d0129400eda792f3bec5c71bb28af5e5d37,1778615933,Fixed #37095 -- Checked maximum redirect lengths against percent-encoded URLs.,1,3,2,0
+9c655e98006dec4f4fd47a84c254f36404d631e4,1778525440,Fixed #36938 -- Removed unnecessary ordering from compound queries.,2,2,1,0
+f386d8ec7cbf42b350f5958b552cd3492a493d5b,1778517150,Fixed #36593 -- Deprecated QuerySet.select_related() with no arguments.,1,1,1,0
+4ca85546a52227b9ef33d5ab328a2f00625a8483,1778240507,Refs #35514 -- Fixed settings deprecation warning helper.,1,11,2,0
+62fa9b8976b9fd74440e9f97c0744feaf3165dc9,1778181997,Fixed #37084 -- Added CSP nonce context processor system check.,1,0,0,1
+8096b5251090bf7539c59956e398b027c7525529,1778165352,Fixed #37085 -- Added support for object-based form media stylesheet assets.,1,6,3,0
+21c51c2623a966ba1ad8fd10e36bc8bbec93b70e,1778155371,Fixed #37060 -- Propagated AlterField through attname-based to_field references.,2,12,5,0
+f25ad7c086eb694372a8ef08cb713556bcb366a2,1778117956,Refs #35514 -- Added error for missing EMAIL_FILE_PATH setting.,1,0,0,1
+5686ce41958b21f0ae5bfa290e8d4420a6349c1b,1778111017,Fixed #36784 -- Added csp_nonce_attr template tag for CSP nonce inclusion.,3,18,7,0
+1085e5e17b7403b15c4eff397f3c98c15660f46d,1778078535,Fixed #36300 -- Restored the semantic where RemoteUserMiddleware.header corresponds to request.META under ASGI.,1,1,1,0
+57b23d15259c32dba80bb093645242f1b3b25365,1778026420,Fixed #37053 -- Added validate=True to base64.b64decode() calls.,4,5,4,0
+c79bdfc1351ef2a2ad95df36241a74c736ef20a1,1777984461,Fixed CVE-2026-6907 -- Prevented caching of requests when Vary header contains an asterisk.,1,0,0,1
+7f6e9b55130d5158804c0acbc0b24ccb7422ed82,1777984440,Fixed CVE-2026-35192 -- Ensured Vary header is sent when setting session cookie with SESSION_SAVE_EVERY_REQUEST=True.,1,3,2,0
+5a89e341bfc77dd67b7fd57b7091b6430558e1f4,1777984407,Fixed CVE-2026-5766 -- Enforced DATA_UPLOAD_MAX_MEMORY_SIZE in MemoryFileUploadHandler on ASGI.,1,2,2,0
+d75d57c2c06934a65feabd206129b9d1a230a1da,1777928960,Fixed #36767 -- Allowed max redirect URL length to be set on HttpResponseRedirect.,2,4,2,0
+c9b65e278103efb49c5bde65662b7f9849e1e0e7,1777917530,Fixed #35971 -- Added RemoteUserMiddleware.get_username() helper.,1,3,1,0
+0147222691db284f87c8c2a64ac6b1eded034c49,1777917530,Fixed #37079 -- Fixed specialization of header lookups in RemoteUserMiddleware.,1,2,2,0
+0f4fff79d33b7cc84822e66bd1fc16caf8222e3a,1777916716,Fixed #37078 -- Deprecated SHA-1 default for salted_hmac() and base64_hmac() algorithm.,2,2,1,0
+12dcba45cb0d3bcf735621c3b2175fdee08308d8,1777666731,Refs #689 -- Made RemoteUserMiddleware ImproperlyConfigured error message handle subclasses.,1,2,2,0
+9f790ef1a0f356cf6342b5d57bbaeac35aed0d9f,1777593131,"Fixed #37075 -- Allowed overriding the PostgreSQL pool's ""check"" callable.",1,1,1,0
+3f912ee4189602b4df121c0dc0428673fda5c253,1777488745,Fixed #16429 -- Extracted set_choices() method from FilePathField.__init__().,1,3,2,0
+60a9c70496e5d7b971928ce3da5b47c8836a4def,1777484869,Fixed #37067 -- Added trailing slash in django_file_prefixes().,1,1,1,0
+5b3cfce51770f46c6dc100e9be7f199a37176762,1777398244,Refs #15759 -- Fixed ModelAdmin.list_editable form submission for non-editable instances.,1,3,2,0
+5d911f2d2fecc703be91b2b9b28acc59d34b35f3,1777396031,Fixed #35738 -- Deprecated double-dot variable lookups.,1,1,1,0
+fb292a549371a7c011c25b1a10fe5d25c579814a,1777372969,Fixed #36912 -- Added connector validation to Q.create().,1,3,1,0
+c63591d4da533944af31ccb46a77eb221dbdba0a,1777299724,Fixed #36901 -- Centralized auth timing attack mitigations.,3,17,6,0
+526b548cfb9c8a02ea2b7ae064ef3b795305d51a,1777054755,Fixed #36542 -- Marked authenticate() with @sensitive_variables() decorator.,1,0,0,1
+fa2a3de6ede10b005fc2c1d23f4cffb53eaec425,1776910975,Fixed #10919 -- Added delete_confirmation_max_display to ModelAdmin.,4,1,1,0
+61a62be313e395ce1265132bfc99f51476fb3c95,1776893315,Fixed #37057 -- Adjusted UniqueConstraint handling of UNKNOWN condition.,2,7,4,0
+63c56cda133a85a158502891c40465bc0331d3d9,1776891989,Fixed #35870 -- Made blank choice label in forms more accessible.,8,7,5,0
+dc467fdc3b5744cec71fab876c23a14013e2510b,1776882308,Fixed #36991 -- Raised BadRequest for invalid encodings in Content-Type headers.,2,4,3,0
+84db026228413dda4cd195464554d51c0b208e32,1776867238,Fixed #15759 -- Excluded fields by per-object permissions for ModelAdmin.list_editable.,1,2,2,0
+a284a49153f005f2a7af087025e5112ba06cbd5f,1776585791,Fixed #37047 -- Fixed crash in Query.orderby_issubset_groupby for descending and random order_by strings.,1,8,1,0
+179aa21b6dfeb9a0560a8c2bbfcf056301fc619f,1776578662,Fixed #37024 -- Made SITE_ID system check validation use Site._meta.pk.,1,7,3,0
+820c7d3248af6afbdf3390c97b29e41ba126a421,1776519590,Fixed #37036 -- Added missing flat=True arg in DeferredAttribute.fetch_many().,1,1,1,0
+ed79c5959add54b6e8ea589ec601e0d2e801517e,1776495201,"Fixed #37028 -- Added BitAnd(), BitOr(), and BitXor() aggregates.",6,10,4,0
+3157285e27a426530ef571855e0e29c317e210df,1776166328,Fixed #27150 -- Made base File objects truthy by default.,3,4,4,0
+e2abe321a6f1370e05c1a89a742125c9eafcac8c,1775590715,Fixed #37021 -- Added Permission.user_perm_str property.,1,0,0,1
+953c238058c0ce387a1a41cb491bfc1875d73ad0,1775560347,Fixed CVE-2026-33034 -- Enforced DATA_UPLOAD_MAX_MEMORY_SIZE on body size in ASGI requests.,1,8,1,0
+7e9885f99cee771b51692fadc5592bdbf19641aa,1775560343,Fixed CVE-2026-33033 -- Mitigated potential DoS in MultiPartParser.,1,6,1,0
+6afe7ce93964f56e33a29d477c269436f9b60cbf,1775560340,Fixed CVE-2026-4292 -- Disallowed instance creation via ModelAdmin.list_editable.,1,0,0,1
+ef8b25dcc06d158683a5623ce406d561638f4073,1775560336,Fixed CVE-2026-4277 -- Checked add permissions in GenericInlineModelAdmin.,1,0,0,1
+caf90a971f09323775ed0cacf94eadaf39d040e0,1775560329,Fixed CVE-2026-3902 -- Ignored headers with underscores in ASGIRequest.,2,1,1,0
+33bfc66add643f49d466c5a646989ad91677753d,1775495073,Fixed #37023 -- Made XML serializer put each ManyToManyField object on its own line.,1,0,0,1
+3b161e60964aff99eddcd2627a486d81c1836b3a,1775223452,Fixed #37016 -- Avoided propagating invalid arguments from When() to Q().,3,3,3,0
+fcf916884d25ed430bd7cedaea2b10035c2aa3b6,1775159663,Fixed #36973 -- Made fields.E348 check detect further clashes between managers and related_names.,1,20,1,0
+cec10f992be8eed5ed90506375ae5794cbb7069e,1775143466,Fixed #20024 -- Fixed handling of __in lookups with None in exclude().,1,2,2,0
+253f552c5809fa096116b601bd842ca4f3504860,1775142577,Fixed #36949 -- Improved RelatedFieldWidgetWrapper <label>s.,1,1,1,0
+a32c7075cf634aee1f4f3deecd27f194097ec0c2,1775134855,Fixed #37017 -- Fixed setting or clearing of request.user after alogin/alogout().,1,4,1,0
+856c915326768962806705ca7733e4abbb8f794f,1775065897,Fixed #37004 -- Used QuerySet.totally_ordered in BaseModelFormSet.get_queryset() for stable ordering.,1,2,1,0
+8b7ea2bcdd7297941ca6beb72d93b9568e187349,1774552860,Refs #36913 -- Maintained error message determinism in MultipleChoiceField.validate().,1,1,1,0
+26f8929f16c514bd9967cd78d8dcd7760b82cc92,1774444990,Fixed #36913 -- Optimized MultipleChoiceField.validate().,1,1,1,0
+b38cddf8f9d9dfe7a80e8d05c2295c69bdee68f0,1774356996,Fixed #36985 -- Skipped CreateExtension backwards operation on non-PostgreSQL databases.,1,1,1,0
+994fa7780d73f6d618dc3a03339e96b5353b4e71,1774038685,Fixed #36960 -- Enabled the use of psycopg 3's optimized timestamp loader.,1,5,1,0
+2d7f899deb2e3e58438a0703d6c3be4227641239,1773938194,Fixed #36958 -- Reloaded logging config when logging settings are changed in tests.,1,0,0,1
+f05fac88c4699c6d04a8f1ac3328cf6c7bd39228,1773937457,Fixed #36795 -- Enforced quoting of all database object names.,4,44,8,0
+4b2b4bf0ac2707dc9c4d51cabfa72168eaea95fe,1773836612,Fixed #36926 -- Made admin use boolean icons for related BooleanFields in list_display.,1,1,1,0
+2e33abe57c37dce6ce5eff9e6cbaf47cdddcf1e3,1773836549,Fixed #36987 -- Observed prepared argument in UUIDField.get_db_prep_value().,1,1,1,0
+ba4751e0ca558dd8f0d9e6153bec4280289ca2f4,1773781698,Fixed #36939 -- Avoided weakref.finalize in Signal.connect().,1,4,3,0
+0ed8d4e7d1029e1283b04f70d51d2af96ad85d6a,1773693880,Fixed #36859 -- Made assertContains and assertNotContains idempotent for streaming responses.,1,0,0,1
+2333d56696141303000986a16553205ece993c67,1773679918,Fixed #36894 -- Added TypeError for conflicting arguments in mail APIs.,3,1,1,0
+d7bf84324fb4b0789302bd0624697ba973dd7140,1773676405,Fixed #36906 -- Handled coalescing JSON-primitive strings and JSON values on Oracle.,1,1,1,0
+e779bc7d78cbcadd395d48e5b6b00acea07ce503,1773433750,Fixed #36927 -- Optimized Field.deconstruct().,1,55,11,0
+6c95af5c9d294a20d09f080d7c144e3b7362d65f,1773424009,Fixed #36966 -- Fixed ValueError when `query_params` and `follow` are used on test client.,1,0,0,1
+1a8fd5cf75bf855852f6bc2f75c3da9f7b145669,1773360062,Fixed #36727 -- Deprecated Field.get_placeholder in favor of get_placeholder_sql.,12,67,15,0
+3483bfc0920b0ef0b28563aabe8ff546699b6ece,1773156759,Fixed #36943 -- Preserved any exception from URLconf module in autoreloader.,1,4,3,0
+12bb16da8fbadac34e2de318cc79d7d765f35a96,1773060060,Fixed #36293 -- Avoided buffering streaming responses in GZipMiddleware.,1,0,0,1
+a5c49174b96302f39682cce48f82da67b3b08351,1772963096,Fixed #12529 -- Fixed migrate --run-syncdb crash for existing model with truncated db_table names.,1,1,1,0
+b33c31d992591bc8e8d20ac156809e4ae5b45375,1772836352,Fixed #36940 -- Fixed script name edge case in ASGIRequest.path_info.,1,2,2,0
+864850b20f7ef89ed2f6bd8baf1a45acc9245a6c,1772834067,Fixed #36968 -- Improved error message when collectstatic can't find a referenced file.,2,7,3,0
+07c38764db1ba6a39ff0b3b224288e13c304f1c9,1772832316,Fixed #36679 -- Fixed Basque date formats to use parenthetical declension suffixes.,1,3,1,0
+36be97b99d4de786746a8d80bbcd41de03752df9,1772658948,Fixed #21080 -- Ignored urls inside comments during collectstatic.,1,2,2,0
+019e44f67a8dace67b786e2818938c8691132988,1772539772,Fixed CVE-2026-25674 -- Prevented potentially incorrect permissions on file system object creation.,3,14,7,0
+951ffb3832cd83ba672c1e3deae2bda128eb9cca,1772539726,Fixed CVE-2026-25673 -- Simplified URLField scheme detection.,1,16,8,0
+c1d8646ec219b8b90ebdd463f40e5767876658a0,1772478491,Fixed #36961 -- Fixed TypeError in deprecation warnings if Django is imported by namespace.,1,3,1,0
+b415cef5d21cd5beac212a833f9f0b7727899f64,1772230327,Fixed #36946 -- Respected test database name when running tests in parallel on SQLite.,1,1,1,0
+a040f555069971192220122555f187530d679d53,1772196321,Fixed #27489 -- Renamed permissions upon model renaming in migrations.,2,3,2,0
+187a789f99ecbc708de517c6b54d480b68ba59fe,1772196225,Fixed #34643 -- Moved inputs beneath labels and errors in admin forms.,1,1,1,0
+e6108b7388775f4996a5906e0525fbdd40d2df51,1772109995,Fixed #36750 -- Made ordering of M2M objects deterministic in serializers.,2,2,1,0
+bbc6818bc12f14c1764a7eb68556018195f56b59,1772035732,Fixed #36944 -- Removed MAX_LENGTH_HTML and related 5M chars limit references from HTML truncation docs.,1,3,1,0
+169152f8f5ac586e19779faf9943086fe0f416e9,1772032978,Fixed #36839 -- Warned when model renames encounter conflicts from stale ContentTypes.,1,0,0,1
+e84dc8715e91d51364ba6bda2b2fb07e7a8b750e,1771958682,Fixed #36931 -- Handled LookupError in multipart parser for invalid RFC 2231 encoding.,1,1,1,0
+158fd81ef5a5647d27eb3065063284f9ee0a3ca4,1771685869,Fixed #36899 -- Implemented SessionBase.__bool__.,1,0,0,1
+f45bfa5e2801545c1c8787f59bee3867c9928871,1771684666,Fixed #36935 -- Added fallback in ContentType.app_labeled_name when model_class() is None.,1,1,1,0
+08b4dfc5734f5d2fce685eabcd65385a6656db2f,1771019916,Fixed #36857 -- Added QuerySet.totally_ordered property.,2,49,5,0
+055d7a682f4923fc5a50d7c1a12fd7f52675f7e8,1770928031,Improved error message in SQLite `DatabaseOperations.check_expression_support()`.,1,3,1,0
+380d77cccefbe185ddb3f9368d8fdeb7b7cf7108,1770851260,Fixed #36921 -- Fixed KeyError in inline form for model not registered with admin.,1,11,1,0
+7732f942a98a709750fc1fed2c69741183844a3c,1770764342,Fixed #36841 -- Made multipart parser class pluggable on HttpRequest.,1,1,1,0
+56ed37e17e5b1a509aa68a0c797dcff34fcc1366,1770760315,Fixed #36903 -- Fixed further NameErrors when inspecting functions with deferred annotations.,7,20,10,0
+3282d9f4edbe5d341a0fa2a8c62b435b3885ab64,1770760064,Fixed #36890 -- Supported StringAgg(distinct=True) on SQLite with the default delimiter.,1,0,0,1
+977345f70df64a1d524e185e05b956e57c612110,1770759944,Fixed #36854 -- Updated GEOS init and finish bindings.,2,4,3,0
+7c54fee7760b1c61fd7f9cb7cc6a2965f4236137,1770412789,Fixed #36246 -- Caught GDALException in BaseGeometryWidget.deserialize.,2,6,2,0
+6380e3f01e10f815de8c0223e3fd4bacb69f3808,1770410745,Fixed #36644 -- Enabled empty order_by() to avoid pk ordering by first()/last().,1,2,1,0
+69065ca869b0970dff8fdd8fafb390bf8b3bf222,1770123333,Fixed CVE-2026-1312 -- Protected order_by() from SQL injection via aliases with periods.,1,1,1,0
+e891a84c7ef9962bfcc3b4685690219542f86a22,1770123304,Fixed CVE-2026-1287 -- Protected against SQL injection in column aliases via control characters.,1,2,1,0
+a33540b3e20b5d759aa8b2e4b9ca0e8edd285344,1770123256,Fixed CVE-2026-1285 -- Mitigated potential DoS in django.utils.text.Truncator for HTML input.,1,4,1,0
+81aa5292967cd09319c45fe2c1a525ce7b6684d8,1770123230,Fixed CVE-2026-1207 -- Prevented SQL injections in RasterField lookups via band index.,1,0,0,1
+eb22e1d6d643360e952609ef562c139a100ea4eb,1770123192,Fixed CVE-2025-14550 -- Optimized repeated header parsing in ASGI requests.,1,5,3,0
+3eb814e02a4c336866d4189fa0c24fd1875863ed,1770123145,Fixed CVE-2025-13473 -- Standardized timing of check_password() in mod_wsgi auth handler.,1,7,3,0
+72ae25a9c2bb1a9e369e52e696a8b7d1a8df245e,1770118829,Fixed #36879 -- Identified Django client in Redis client metadata.,1,1,1,0
+4cecf3039586ea738afafb9a28c946bff42c37c1,1769791539,Fixed #36865 -- Removed casting from exact lookups in admin searches.,1,25,6,0
+fe189dc43ab3eddbbceefb6834893b73ca60d5ed,1769692293,Fixed #36847 -- Ensured auto_now_add fields are set on pre_save().,1,1,1,0
+2831eaed797627e6e6410b06f74dadeb63316e09,1769637879,Fixed #36233 -- Avoided quantizing integers stored in DecimalField on SQLite.,1,3,2,0
+2e83eb5e78e8036141ae5b810fba4fd9e800f51f,1769442340,Fixed #36776 -- Clarified dev server runs in WSGI mode.,1,1,1,0
+c3c9f1908e62eea528377e3788e78594a8361189,1769329183,Fixed #36812 -- Dropped support for MariaDB < 10.11.,1,5,3,0
+b1ffa9a9d78b0c2c5ad6ed5a1d84e380d5cfd010,1769134343,Fixed #13883 -- Rendered named choice groups with <optgroup> in FilteredSelectMultiple.,3,7,2,0
+e083c62f51f408aaacbf55684daf83c78d0d1bc1,1768923748,Fixed #36030 -- Fixed precision loss in division of Decimal literals on SQLite.,1,1,1,0
+0239e86f387127dace7273208c300b33a065e021,1768577294,Fixed #36352 -- Improved error message for fields excluded by prior values()/values_list() calls.,1,4,1,0
+a77e541d1d8766b0e7d2c4143076ef07973f5bd9,1768573077,Fixed #36801 -- Avoided unnecessary calculation in construct_change_message().,1,7,3,0
+211b63142786ea77953de4f2850961e259c5b335,1768572953,Fixed #36822 -- Added parameter limit for PostgreSQL with server-side binding.,1,0,0,1
+4ce4ed72a4ddc7d101df0fd31f1d0e449d8af501,1768415475,Fixed #36821 -- Treated empty strings as NULL for iexact lookups on Oracle.,1,1,1,0
+6a596373d464d1d8e9014d952286ab5f6d2a9983,1768397137,Fixed #35402 -- Fixed crash in DatabaseFeatures.django_test_skips when running a subset of tests.,1,13,3,0
+040bb3eba72eb45020dd025d3f83094a0fcaf22f,1768328294,Fixed #35442 -- Prevented N+1 queries in RelatedManager with only().,1,10,4,0
+2b192bff26cf956c168790fce6a637cbd814250b,1768244704,Fixed #36858 -- Optimized `Field._get_default()` for `db_default` case.,1,3,1,0
+21ceaf2fd75bb994b7a0e3b691171d6b34ffc913,1768242854,Fixed #36708 -- Initialized formset to None in ChangeList.__init__().,2,9,2,0
+eeea8d2cba41229b10226d8b9be184f0b015e95c,1768225582,Fixed #36804 -- Fixed admin system check crash for missing models.,1,1,1,0
+d61838761f17d7c934c7be288fadfa14f471b598,1768029125,Fixed #36827 -- Added support for exclusion constraints using Hash indexes on PostgreSQL.,1,2,1,0
+9247410b4ba3b1f855567b8d84422d36345c690a,1767985408,Fixed #36815 -- Optimized insertion of db_default fields in bulk_create().,1,3,2,0
+459a3d17b973df23fc45328d4e976a270f0edd7f,1767890032,Fixed #36852 -- Ignored index_type case in ExclusionConstraint equality check.,1,1,1,0
+c68e4adea0703354508d51895b091771b1f6ac45,1767730556,Fixed #29257 -- Caught DatabaseError when attempting to close a possibly already-closed cursor.,1,2,2,0
+030c63d329c4814da221528e823a4aaaaa40e4f1,1767645927,"Fixed #36843, #36793 -- Reverted ""Fixed #27489 -- Renamed permissions upon model renaming in migrations.""",2,71,2,0
+79ab0993d0f2253e10ea638bcefc98ec2d890a47,1767194040,Fixed #36829 -- Reverted value of ClearableFileInput.use_fieldset to True.,2,1,1,0
+cc0f6c4f74cc278fdab79b269401127f2d869334,1767019691,Fixed #36714 -- Fixed context sharing among async signal handlers.,1,17,2,0
+da19b3897dc7c2e99b120d40322b36b4f1a09fe8,1766782750,Fixed #36112 -- Added fallback in last_executed_query() on Oracle and PostgreSQL.,2,4,4,0
+7bf3ac3ee255bcfe329e3203c7a2555b1275d506,1766751898,Fixed #36796 -- Handled lazy routes correctly in RoutePattern.match().,1,2,1,0
+8e4b531111ddd3256c45eee601947e475651e8e7,1766598401,Fixed #36810 -- Avoided infinite recursion in SimpleLazyObject.__repr__().,1,1,1,0
+84bae9c22a8ae7663c56cce5e0c611ea7c17fce1,1766453593,Fixed #36818 -- Ensured SQLite connection before accessing max_query_params.,1,0,0,1
+163d92c1d66e2437a676da4ac8b11291dea3290b,1766431545,Fixed #36787 -- Fixed crash in In lookups with mixed expressions and strings.,1,1,1,0
+95394443bff2cd6c5cb47c752422fe1f391bb43d,1766431261,Fixed #36786 -- Fixed XML serialization of None values in natural keys.,1,9,4,0
+6ee8e9d56c17eb0014e73189950a9e8de2a8ec0e,1766431207,Fixed #36508 -- Interpreted __iexact=None on KeyTransforms as __exact=None.,1,1,1,0
+d0d85cd165e54582cce98cf685252e771460a9d4,1766430141,Fixed #36376 -- Fixed --no-color for command help in Python 3.14+.,1,2,1,0
+6025eab3c509b4de922117e16866bbfe0ee99aa6,1766414501,Fixed #36806 -- Added system check for null kwarg in GeneratedField.,1,0,0,1
+e49e14fd9032feb7a8cf254658ac4e74a4ffb712,1766175012,Fixed #36618 -- Corrected error message in BaseForm.add_error().,1,1,1,0
+948f1bf5a1c1c93ee9c6f4baa2fd990e31361f81,1766167342,Fixed #36590 -- Made async cache methods use specialized sync versions if available.,1,1,1,0
+7a2f35b1b755b20a1e4d290a88bf059e6897f798,1766167109,Fixed #36487 -- Fixed logger error message with partial callbacks.,2,13,1,0
+b172cbdf33c3eaea6a5c4a53da2ed0e46306a625,1766155695,Fixed #36808 -- Required name argument in UniqueConstraint signature.,1,1,1,0
+73c987eb3b6a96300f7238dff32caf53cafe2098,1766098404,Fixed #36701 -- Fixed memory leak in ModelState.,1,0,0,1
+4702b36120ea4c736d3f6b5595496f96e0021e46,1765993038,"Fixed #27380 -- Added ""raw"" argument to m2m_changed signals.",2,10,4,0
+4774adfaa18391854bb5449b4bcb0e9ab5e66b73,1765991718,Fixed #32568 -- Replaced mark_safe() with SafeString for literal values.,2,5,4,0
+6cc1231285a20b11058143f8cb0a6b4b3999b23a,1765925134,Fixed #36800 -- Restored ManyToManyField renaming in BaseDatabaseSchemaEditor.alter_field().,1,2,2,0
+d1a4979fa55071581411b7d62eb1ee20f2380ae3,1765915570,Fixed #36594 -- Improved UniqueConstraint's nulls_distinct system check message.,1,2,1,0
+922c4cf972e04b1ce7ecee592231106724dcfd09,1765835921,Fixed #36783 -- Ensured proper handling of multi-value QueryDicts in querystring template tag.,1,2,2,0
+2ce5cb0f7a4618dfdc5f5c10e53e2e9b9543d298,1765830231,Fixed #26434 -- Removed faulty clearing of ordering field when missing from explicit grouping.,1,1,1,0
+0174a85770356fd12e4c8daa42a4f1c752ae00e6,1765640284,Fixed #36765 -- Added support for stored GeneratedFields on Oracle 23ai/26ai (23.7+).,4,2,1,0
+accceec9493d08e19d59fa1a59f69c0fdf23bb13,1765556228,Fixed #36735 -- Added UUID4 and UUID7 database functions.,7,0,0,1
+dae08cf55b83caef5e8ee39b16417692e8565278,1765474684,Fixed #36769 -- Avoided visiting deeply nested nodes in XML deserializer.,1,15,3,0
+66fed37ecb78daf0a50e95151a752b5760293514,1765406751,Fixed #36689 -- Fixed top-level JSONField __in lookup failures on MySQL and Oracle.,1,54,11,0
+3ccef1d669de942b9f3280a35ad4d4422b0b46d2,1765316713,Fixed #36768 -- Optimized string concatenation in File.__iter__().,1,11,2,0
+0ac548635eee801d5de49bec482b7b8e1e97ef59,1764947208,Fixed #36728 -- Validated template tag arguments at definition time.,4,32,4,0
+55888655a269f41025405b9a1bff14117ae58e2a,1764945315,Fixed #36722 -- Moved AutoFieldMixin validate_autopk_value() check to get_db_prep_save.,1,4,1,0
+16252e690720edace3e0e220b99d9141fe091fb4,1764945222,Fixed #36367 -- Added a label to the date_hierarchy in admin changelist.,1,0,0,1
+93540b34d4ef46f68df2c8bfe90447d0f649a852,1764792292,Fixed #35729 -- Enabled natural key serialization opt-out for subclasses.,3,26,8,0
+50efb718b31333051bc2dcb06911b8fa1358c98c,1764678067,Fixed CVE-2025-64460 -- Corrected quadratic inner text accumulation in XML serializer.,1,6,3,0
+34186e731ca20a2344b1f88fd543a854d6b13a00,1764640134,Fixed #36712 -- Evaluated type annotations lazily in template tag registration.,4,31,3,0
+a8cf8c292cfee98fe6cc873ca5221935f1d02271,1764188266,Fixed #36743 -- Increased URL max length enforced in HttpResponseRedirectBase.,2,3,1,0
+70e93bc17bc00c4d1ade9ba600ffe180a6973d66,1764066073,Fixed #36756 -- Dropped support for GDAL 3.1 and 3.2.,2,21,3,0
+d86802f13fd821f006371b95d888d294297874fd,1764061806,Fixed #35783 -- Added NumDimensions GIS database function and __num_dimensions lookup.,6,0,0,1
+fab1f25d4ee159e256823ad427ec7074b83f0027,1764018145,Fixed #36738 -- Confirmed support for GDAL 3.12.,1,0,0,1
+2a6e0bd72d4a69725b957d6748a4b834f21b12b5,1763982878,Fixed #36751 -- Fixed empty filtered aggregation crash over annotated queryset.,1,1,1,0
+7e4c4f43f51e829e6378a0305bfda81479a368ab,1763720412,Fixed #36718 -- Added JSONField support for negative array indexing on Oracle 21c+.,2,1,1,0
+b1a65eac7c09250d36e12464fc8fff2a401246b6,1763671207,Fixed #36321 -- Defaulted suggest_on_error=True in management commands.,2,0,0,1
+07419875685997a30cd281396e0dc867e98aefe3,1763649359,Fixed #36737 -- Escaped further control characters in escapejs.,1,1,1,0
+97acd4d2f92eef8c285bac070d437bf0fd52e071,1763536964,Fixed #26609 -- Extended fields.E004 system check for unordered iterables.,1,3,2,0
+e05f2a75695b5f5faa7682d4053db4776d4d6f93,1763504130,Fixed #36733 -- Escaped attributes in Stylesheet.__str__().,1,6,1,0
+1ce6e78dd4beed702f15fa0be798dd17a15d4ba8,1763383427,Fixed #24920 -- Added support for DecimalField with no precision.,10,63,6,0
+0eec2a163a4b2ea4e82c53ae1d7b71bf43ac911d,1763050964,"Fixed #36724 -- Removed invalid ""for"" attribute on <legend> tags.",1,1,1,0
+3aba1fced8254435b947467739721ec6b4fb865c,1763030278,Fixed #36663 -- Defaulted to running checks against all databases.,1,0,0,1
+abfa4619fb818ff694c22e962a280673e085239e,1763021806,Fixed #36730 -- Fixed constraint validation crash for excluded FK attnames.,1,2,1,0
+5401b125abca53200eacb62c8a10e602359b76d4,1762987344,Fixed #36717 -- Redirect authenticated users on admin login view to next URL.,2,15,5,0
+fffa64abc3870989d62659453cb302857c539956,1762803948,Fixed #36715 -- Handled non-finite Decimals in intcomma filter.,1,0,0,1
+c4e07f94ebc1f9eaa3dae7b3dc6a2b9832182a10,1762551717,Fixed #36420 -- Used actual SQLite limits in last_executed_query() quoting.,1,4,1,0
+1c7db70e79dce82f50d5958da64ab8e2807a31df,1762542402,Fixed #36705 -- Avoided string concatenation in utils.,4,22,7,0
+27687475265f88bc0a0bcbfe2ba26da306bbfc20,1762539445,Fixed #36315 -- Used TaskGroup instead of asyncio.gather().,1,10,1,0
+6d4d99b3cef4a6d931de02f89a493fb345dc438e,1762448281,Fixed #36702 -- Made bulk_create() return pk values set by an expression.,1,2,1,0
+125b63ca745bace1e098ed3c7362d59136f68a8b,1762380354,Fixed #36710 -- Fixed a regression in urlize for multipart domain names.,1,0,0,1
+dfcc662cf8fd7f897ddcdfeaf5cb4ae6c963ebf8,1762379775,Fixed #36709 -- Included static methods in system check for UserModel.is_anonymous/is_authenticated methods.,1,3,1,0
+98e642c69181c942d60a10ca0085d48c6b3068bb,1762345257,Fixed CVE-2025-64459 -- Prevented SQL injections in Q/QuerySet via the _connector kwarg.,1,0,0,1
+c880530ddd4fabd5939bab0e148bebe36699432a,1762345257,Fixed CVE-2025-64458 -- Mitigated potential DoS in HttpResponseRedirect/HttpResponsePermanentRedirect on Windows.,1,2,2,0
+74564946c3b42a2ef7d087047e49873847a7e1d9,1762275561,Fixed #36704 -- Fixed system check error for proxy model with a composite pk.,1,1,1,0
+05ba1a9228128614fb3c475f1c4bdf0160f44dba,1761917607,Fixed #36661 -- Added introspection of database-level delete options.,7,27,12,0
+601914722956cc41f1f2c53972d669ddee6ffc04,1761914677,Fixed #36696 -- Fixed NameError when inspecting functions with deferred annotations.,1,1,1,0
+adc25a9a6696f7e2ab6181aabce3a23e027d6703,1761764452,Fixed #35381 -- Added JSONNull() expression.,2,2,2,0
+1aa69a7491ce7f7f1f164a26a3dfaaa1aeeab217,1761739891,Fixed #36678 -- Limited retries in ParallelTestRunner.,1,2,2,0
+9ba3f74a46d15f9f2f45ad4ef8cdd245a888e58e,1761663349,Fixed #36596 -- Made parallel test runner respect django_test_skips and django_test_expected_failures.,2,2,1,0
+ea3a71c2d09f8281d8a50ed20e40e1fb13db5cd9,1761592279,Fixed #26434 -- Removed faulty clearing of ordering field when missing from explicit grouping.,1,1,1,0
+c87daabbf32779f5421a846dd33a7dd46cc27d54,1761573923,Fixed #36624 -- Dropped support for MySQL < 8.4.,6,86,19,0
+4744e9939b65d168c531e5e23d1ac8a4445ac7f9,1761409287,Fixed #36683 -- Added error message on QuerySet.update() following distinct(*fields).,1,0,0,1
+3ff32c50d143d8a498f9a5dfef1a31b16a7456fe,1761335499,Fixed #36674 -- Fixed memory leak in select_related().,1,8,2,0
+b6c9246d0a3ef5f9a40b15cc289b495351eae109,1761101660,Fixed #36677 -- Fixed scheduling of system checks in ParallelTestSuite workers.,1,3,1,0
+a0323a0c44135c28134672e6e633e5f4a7a68d5d,1761057912,Fixed #36656 -- Avoided truncating async streaming responses in GZipMiddleware.,2,9,3,0
+9bb83925d6c231e964f8b54efbc982fb1333da27,1760988092,Fixed #36470 -- Prevented log injection in runserver when handling NOT FOUND.,2,40,6,0
+d506e4a52847ed4fb80754175d76b6b83ff90929,1760814251,Fixed #36671 -- Dropped support for SQLite < 3.37.,3,15,6,0
+0c487aa3a7b2417481bf48c1e5355c855873e210,1760792630,Fixed #21961 -- Added support for database-level delete options for ForeignKey.,17,35,15,0
+e097e8a12f21a4e92594830f1ad1942b31916d0f,1760640742,Fixed #28586 -- Added model field fetch modes.,7,19,9,0
+6862d46dd96d71d80d6d2fa9873a93d811b39562,1760563508,Fixed 36622 -- Prevented LazyObject FileField storages from evaluating at boot time.,1,1,1,0
+02eed4f37879b2077496f86bb1378a076b981233,1760471309,"Fixed #36648, Refs #33772 -- Accounted for composite pks in first()/last() when aggregating.",1,2,1,0
+5b51e6f759f2ba993219347435149173c756c478,1760378019,"Fixed #36611, Refs #36580 -- Added system check for multicolumn ForeignObject in Meta.indexes/constraints/unique_together.",1,0,0,1
+edde2891c355103ba455f3fea95cff962e40962c,1760362943,Fixed #36660 -- Fixed a regression in descending Index local field checks.,1,1,1,0
+315dbe675df338ae66c8fa43274a76ecbed7ef67,1760195728,Fixed #36646 -- Added compatibility for oracledb 3.4.0.,3,4,3,0
+5bd775703c361d05458f1d81684500705d0f51ea,1759525977,Fixed #36623 -- Dropped support for PostgreSQL 14 and PostGIS 3.1.,2,8,2,0
+2514857e3fae831106832cca8823237801cf2cad,1759518997,"Fixed #36636, Refs #15902 -- Removed session-based storage reference from set_language() docs.",1,3,1,0
+924a0c092e65fa2d0953fd1855d2dc8786d94de2,1759320727,Fixed CVE-2025-59682 -- Fixed potential partial directory-traversal via archive.extract().,1,1,1,0
+41b43c74bda19753c757036673ea9db74acf494a,1759320705,"Fixed CVE-2025-59681 -- Protected QuerySet.annotate(), alias(), aggregate(), and extra() against SQL injection in column aliases on MySQL/MariaDB.",1,3,1,0
+8b241f84e25f679c459393dab2947c8354eb01a9,1759214788,Fixed #36614 -- Deprecated QuerySet.values_list(flat=True) without a field.,1,0,0,1
+e8190b370e508648b0f0ee9b86876f97d3997e14,1759136067,Fixed #36277 -- Fixed DatabaseFeatures.supports_virtual_generated_columns on PostgreSQL 18+.,1,1,1,0
+be581ff473e8ade6365975db2df602f295a4cb4b,1758898530,Fixed #36491 -- Fixed crash in ParallelTestRunner with --buffer.,1,0,0,1
+1cb76b90e844308ae21d24115311bc354efe56e6,1758898066,Fixed #36142 -- Made Http404 messages in *_or_404() shortcuts translatable.,1,4,2,0
+1820d35b17f0a95f4ce888971b9ca0c7a3697c83,1758804703,Fixed #36605 -- Added support for QuerySet.in_bulk() after .values() or .values_list().,1,7,5,0
+68aae8878ff90dd787db55ecc44ee712525ccdc6,1758793108,Fixed #36434 -- Preserved unbuffered stdio (-u) in autoreloader child.,1,0,0,1
+1acb00b26da13165e967bf2354fc917e38c382e4,1758645409,Fixed #36616 -- Added DatabaseOperations.adapt_durationfield_value().,4,6,3,0
+b67a36ec6f5895f3fa6147264bae55cb014fa2a7,1758639167,Fixed #36543 -- Fixed time formats for fr_CA.,1,3,1,0
+748551fea0b4e37231203a063356572a47e09efb,1758638457,Fixed #36264 -- Excluded proxy neighbors of parents from deletion collection when keep_parents=True.,1,1,1,0
+9af8225117bbc845a41ca27332c0ee1946322b90,1758607453,Fixed #36609 -- Added Haitian Creole (ht) language.,2,0,0,1
+f9a44cc0fac653f8e0c2ab1cdfb12b2cc5c63fc2,1758549142,Fixed #35453 -- Made ManyToManyField.concrete False.,5,10,6,0
+dce1b9c2de00a3385c029c02dca325f44e7697a4,1758544553,Fixed #36480 -- Made values() resolving error mention unselected aliases.,1,0,0,1
+af84cfba5970fda8306860b650937701c7c03c6f,1758524424,Fixed #36612 -- Fixed a KeyTextTransform crash on MySQL against annotations.,1,1,1,0
+a36df6890d8995480f2e95ba556b77cef975d4f6,1758524048,Fixed #36488 -- Fixed merging of query strings in RedirectView.,1,1,1,0
+5ee651f2555f3258b136f6e8be90f018fd8ffbf0,1758308225,Fixed #36369 -- Cleared additional cached properties in apps.clear_cache().,1,0,0,1
+23b659402663dace32a04a0bf15dd13e5bfadc7e,1758302141,"Fixed #36584, Refs #36149 -- Allowed subquery values against tuple in lookup via ForeignObject.",1,6,2,0
+606fc352799e372928fa2c978ab99f0fb6d6017c,1758074242,Fixed #36083 -- Ran system checks in ParallelTestSuite workers.,1,1,1,0
+2063c88c34566f46ad120c5b37c9926ffd3f10a6,1758070720,Fixed #36606 -- Optimized QuerySet.values_list(flat=True) without fields.,1,5,3,0
+4289966d1b8e848e5e460b7c782dac009d746b20,1758054512,Fixed #35859 -- Added background Tasks framework interface.,2,0,0,1
+218f69f05eb51da1ea17d62a914a67ceff5bfd55,1758049751,Fixed #28041 -- Added Lexeme expression to contrib.postgres.search.,1,0,0,1
+e08fa42fa6d0e9f2a74e8fcdc5a47f5c3b825877,1758046463,Fixed #36426 -- Added support for further iterables in prefetch_related_objects().,1,3,2,0
+8c621e96422e037c3997c8c9515bc050620852f6,1758032716,Fixed #36580 -- Fixed constraint validation crash when condition uses a ForeignObject.,1,2,1,0
+424e0d86973d88b402b55f20884938715aad740b,1757985290,"Fixed #36520 -- Reverted ""Fixed #35440 -- Simplified parse_header_parameters by leveraging stdlid's Message.""",1,15,2,0
+0e0b4214c350da9b627a67987b13ec334e1de033,1757969113,Fixed #36589 -- Made assertTemplateUsed/NotUsed track full path for PartialTemplate.,1,5,1,0
+94680437a45a71c70ca8bd2e68b72aa1e2eff337,1757802470,Fixed #27222 -- Refreshed model field values assigned expressions on save().,1,2,2,0
+41bc48ac1ed1d515977ebe965993b1ef83eafd02,1757581793,Fixed #36603 -- Optimized check order in LoginRequiredMiddleware.,1,2,1,0
+2a636118dacdcda074c99ebd50311d64a8cca367,1757083390,Fixed #36564 -- Changed DEFAULT_AUTO_FIELD from AutoField to BigAutoField.,3,31,3,0
+bad03eb108b029dad70cbd997f1fef221da3e415,1757002545,Fixed #36481 -- Fixed QuerySet.update concrete fields check.,1,4,2,0
+d82f25d3f0f4eb7be721a72d0e79a8d13d394d32,1756911598,Fixed #36559 -- Respected verbatim and comment blocks in PartialTemplate.source.,2,20,1,0
+51711717098d3f469f795dfa6bc3758b24f69ef7,1756897858,Fixed CVE-2025-57833 -- Protected FilteredRelation against SQL injection in column aliases.,1,0,0,1
+bb7a7701b1a0e8fffe14dcebf5d5bac7f176c02a,1756496024,Fixed #36431 -- Returned tuples for multi-column ForeignObject in values()/values_list().,1,2,2,0
+0be1c4575b03b9f7ac91ec9aabe0bedb542d20bc,1756449492,"Fixed #34624 -- Removed change, delete, and view buttons for non-Select widgets in RelatedFieldWidgetWrapper.",1,4,3,0
+550822bceea227b07445d1852c4376b663c09ea4,1756412628,Fixed #36532 -- Added Content Security Policy view decorators to override or disable policies.,1,0,0,1
+a9fe98d5bd4212d069afe8316101984aadecfbb2,1756364096,Fixed #35533 -- Prevented urlize creating broken links given a markdown link input.,1,2,2,0
+d8426f64a75356832655c457be3c9761102d9cf1,1756311388,Fixed #36577 -- Removed obsolete try-except for GIS layermapping imports.,1,6,3,0
+d0e4dd5cdd743a5c43c4ccc2c8fa29d3982eaa71,1756284650,"Fixed #36572 -- Revert ""Fixed #36546 -- Deprecated django.utils.crypto.constant_time_compare() in favor of hmac.compare_digest().""",6,30,1,0
+0246f478882c26bc1fe293224653074cd46a90d0,1756125916,Fixed #36546 -- Deprecated django.utils.crypto.constant_time_compare() in favor of hmac.compare_digest().,6,24,14,0
+3ba24c18e70dd242ae237fd955fb8be30f99bc4d,1756109145,Fixed #36251 -- Avoided mutating form Meta.fields in BaseInlineFormSet.,1,2,1,0
+f2a6c0477fd95518ffb4fcea8e655a9062874bd2,1755787734,Fixed #36399 -- Added support for multiple Cookie headers in HTTP/2 for ASGIRequest.,1,1,1,0
+ed7c1a56400d64f109f30df3ce697984cdad7c75,1755787716,Fixed #36560 -- Prevented UpdateCacheMiddleware from caching responses with Cache-Control 'no-cache' or 'no-store'.,1,1,1,0
+a2ce4900a63f91f0cc685ac157762610c199c391,1755787661,Fixed #36430 -- Removed artificially low limit on single field bulk operations on SQLite.,1,5,2,0
+fb0d463b1f88a38f3e7cd8d66ed6c69309f97901,1755787601,Fixed #36382 -- Confirmed support for GDAL 3.11.,3,4,3,0
+cd7554e5517992d5ca2594ffc936cb193daab26c,1755674090,Fixed #36561 -- Used request.auser() in contrib.auth.aupdate_session_auth_hash().,1,1,1,0
+f02b49d2f3bf84f5225de920ca510149f1f9f1da,1755614212,Fixed #27489 -- Renamed permissions upon model renaming in migrations.,2,3,2,0
+4187da258fe212d494cb578a0bc2b52c4979ab95,1755614156,Fixed #35892 -- Supported Widget.use_fieldset in admin forms.,3,2,1,0
+e1671278e88265e64811657b8b939b5d786295cb,1755247502,Fixed #36490 -- Avoided unnecessary transaction in bulk_create.,1,17,6,0
+5e06b970956af4854e970e74990cb971ba31c96b,1755219194,Fixed #36410 -- Added support for Template Partials to the Django Template Language.,6,2,2,0
+2c99fbcf95f07eaff0bf9673af7c82d07353df8f,1754984836,Fixed #36368 -- Prevented duplicate locale paths and write_po_file calls in makemessages.,1,5,2,0
+c1aa4a7a79a56fa46793d128bcf42795e2149595,1754639536,Fixed #36525 -- Silenced individual deleted file messages in collectstatic --clear's default verbosity.,1,3,2,0
+31a43c571f4d036827d4fd7a5f615591637dc1be,1754639463,Fixed #36540 -- Updated request.auser() in contrib.auth.alogin() and contrib.auth.alogout().,1,4,1,0
+fd569dd45bf0746378faf7f65172497f21ed27f0,1754569724,"Fixed #36210, Refs #36181 -- Allowed Subquery usage in further lookups against composite pks.",5,1,1,0
+6142e3f347c6f9415165d385d3eba4211a052d96,1754404663,Fixed #26583 -- Silenced individual clashing name warnings in collectstatic's default verbosity.,1,2,2,0
+2013092b693be0ebdf36f41dc61615a2de1bbe31,1754393680,Fixed #36530 -- Extended fields.E347 to check for ManyToManyField involving CompositePrimaryKey on either side.,1,15,1,0
+9cec8d9f55d90fbc162fde23d6ea7a34e322fcae,1754355145,Fixed #36535 -- Ensured compatibility with docutils 0.19 through 0.22.,1,1,1,0
+8914f4703cf03e2a01683c4ba00f5ae7d3fa449d,1754295241,Fixed #35972 -- Fixed lookup crashes after subquery annotations.,6,18,13,0
+079d31e698fa08dd92e2bc4f3fe9b4817a214419,1754292173,"Fixed #34871, #36518 -- Implemented unresolved lookups expression replacement.",1,1,1,0
+748ca0a146175c4868ece87f5e845a75416c30e3,1753953170,Fixed #36439 -- Optimized acheck_password by using sync_to_async on verify_password.,1,1,1,0
+65ab92f6a83644bbb555d0eff3a02d8d9301aba4,1753836616,Fixed writer_name deprecation warning in docutils 0.22+.,1,1,1,0
+d55979334dcefdb11626220000bec97ade09df07,1753809082,Fixed #36531 -- Added forkserver support to parallel test runner.,2,8,1,0
+d4dd3e503c88db92f254769a64b2fcd4c572c7dc,1753731666,Fixed #36519 -- Made center template filter consistent for even/odd padding.,1,1,1,0
+0a4999b422702c64e21f5a10a4d60300b7074401,1753731568,Fixed #36522 -- Added support for filtering composite pks using a tuple of expressions.,1,2,1,0
+9ab1991689000821a4d86b8617e1c1455a327482,1753444202,Fixed #35581 -- Updated django.core.mail to Python's modern email API.,3,94,23,0
+78298b51629e14c0e472898b635bc819d47b7f27,1753312675,Refs #36500 -- Corrected rewrapped long lines fixed via a script.,12,13,1,0
+78fac1b0473ed8960ecd2a30aca4fa8420d150b8,1753179310,Fixed #36226 -- Accepted str or bytes for password and salt in password hashers.,1,7,3,0
+e709301000edddc48ebfe9535e2e2177d3bcedb1,1753179260,Fixed #36282 -- Used prefetched values in ForwardManyToOneDescriptor from indirect ancestors.,1,18,5,0
+5488530a272b863794484ee2b027294ff2ec86d2,1753164295,Fixed #36377 -- Added hints support to CreateExtension and subclasses.,1,19,10,0
+14fc2e97036fc9d7acb55ada4f16f1aa3bdc5ec7,1753147409,Improved consistency of GEOS error messages.,3,5,4,0
+a5b0a618c3ff16f9f52a9abdc89c05899ef112b4,1753003118,Fixed #28696 -- Added GeometryType GIS database function and __geom_type lookup.,4,17,6,0
+6aa05fd23205fce523924e307f78ce8d614af7f1,1752852552,Triggered window resize to fix layout issues.,1,0,0,1
+be8c9b19baeb4daf6bf2e603673714c7536b657c,1752826702,Fixed #36456 -- Improved content type negotiation in technical 500 error response.,1,2,2,0
+449b9f9aeeaa3a1529d2c29a9a43e87350177559,1752826619,Fixed #35728 -- Computed error messages in assertions only on test failures.,1,50,7,0
+fc793fc303a3d516ab51bb21aa317031caabe7b4,1752771676,Fixed #36163 -- Deprecated most positional arguments in django.core.mail.,2,11,4,0
+a5cd84ad2002f9a43363ab9fd9d9f6e9dfa48c60,1752749503,Fixed #35680 -- Added automatic imports of common utilies to shell management command.,1,4,1,0
+f42b89f1bf49a5b89ed852b60f79342320a81c5e,1752666543,"Fixed #36477, Refs #36163 -- Added @deprecate_posargs decorator to simplify deprecation of positional arguments.",1,0,0,1
+7feafd79a481216cdd85b4828e749fc5efacb8db,1751394274,Fixed #35846 -- Ensured consistent path ordering in ManifestStaticFilesStorage manifest files.,1,2,1,0
+192bc7a7be92e20cc250907fb4083df689715679,1751325325,"Fixed #36464 -- Fixed ""__in"" tuple lookup on backends lacking native support.",1,3,2,0
+d63241ebc7067fdebbaf704989b34fcd8f26bbe9,1751050622,Fixed #15727 -- Added Content Security Policy (CSP) support.,3,0,0,1
+3f59711581bd22ebd0f13fb040b15b69c0eee21f,1751040196,Fixed #36366 -- Improved accessibility of pagination in the admin.,1,3,3,0
+23529b662793cdf4725d5f8ff58f0df94b343365,1750920841,Fixed #36478 -- Fixed inconsistent mail attachment handling.,1,0,0,1
+7091801e046dc85dba2238ed4eaf0b3f62bcfc7f,1750834702,"Fixed #36471 -- Added support for __coveredby GIS lookup and Collect, GeoHash, IsValid on MariaDB 12.0.1+.",1,3,3,0
+8ede411a81b40ca53362e6788601193c7e56a0cf,1750400722,"Fixed #36152 -- Deprecated use of ""%"" in column aliases.",1,0,0,1
+22506b2c162b34c4c45f748cf11ede75824a40cd,1750248279,"Fixed #36465, Refs #35816 -- Disallowed '+' and '-' characters in template variable names.",1,0,0,1
+db4d65f8be1627223707185edac7181584425149,1750238714,Fixed #36467 -- Removed leading whitespaces from Set-Cookie header values in WSGIHandler.,2,3,2,0
+74b31cd26b9ad4ad85f131850a734f02aae988bb,1750228609,Fixed #32770 -- Added system check to ensure django.contrib.postgres is installed when using its features.,7,9,8,0
+104cbfd44b9eff010daf0ef0e1ce434385855b13,1750063229,Fixed #36453 -- Made When.condition resolve with for_save=False.,1,0,0,1
+12c1557060fc94fe5e1fbddc4578a4e29d38f77c,1750058725,Fixed #36447 -- Selected preferred media type based on quality.,1,2,1,0
+830e69a868fa7713b6b690fa2e71e8a98f4639d8,1749797425,Fixed #36433 -- Fixed constraint validation crash when condition uses a ForeignKey attname.,1,0,0,1
+f2f6046c0f92ff1faed057da0711ac478eef439c,1749760514,Fixed #25706 -- Refactored geometry widgets to remove inline JavaScript.,1,23,6,0
+bd65e82831304ede92af6e9f0807daa3a874efc0,1749710214,Fixed #36442 -- Cloned FilteredRelation before rename_prefix_from_q.,1,0,0,1
+cf5f36bf903a2854f5e395149cee707115b83744,1749501460,"Fixed #36446 -- Restored ""q"" in internal MediaType.params property.",1,9,1,0
+c1fa3fdd040718356e5a3b9a0fe699d73f47a940,1749224435,Fixed #36419 -- Ensured for_save was propagated when resolving expressions.,1,1,1,0
+f0a87895ffaf6532a22143b5e2e304c59b7958ae,1749124179,Fixed #36435 -- Made CaptureQueriesContext restore reset_queries conditionally.,1,2,1,0
+68c9f7e0b79168007e6ba0139fd315d7c44ca8c9,1749109976,Fixed #36407 -- Ensured default value is cast in Case expressions used in ORDER BY clause.,1,4,3,0
+08187c94ed02c45ad40a32244dedeaa7ac71ca87,1749026809,Fixed #36432 -- Fixed a prefetch_related crash on related target subclass queryset.,1,1,1,0
+c075508b4de8edf9db553b409f8a8ed2f26ecead,1748977841,Fixed #36411 -- Made HttpRequest.get_preferred_type() consider media type parameters.,1,17,4,0
+26313bc21932d0d3af278ab387549d63b1f64575,1748965515,Fixed #36416 -- Made QuerySet.in_bulk() account for composite pks in id_list.,1,1,1,0
+953095d1e603fe0f8f01175b1409ca23818dcff9,1748960853,Fixed #36060 -- Prevented IntegrityError in bulk_create() with order_with_respect_to.,2,2,2,0
+c2615a050036eda0bca090c707191076220cee9f,1748009759,Fixed #36405 -- Fixed Aggregate.order_by using OuterRef.,1,5,1,0
+b8e5a8a9a2a767f584cbe89a878a42363706f939,1748006240,Fixed #36404 -- Fixed Aggregate.filter using OuterRef.,1,6,3,0
+1704c49a9b149b66b6a0e67abc8c95293bc35649,1747988556,Fixed #36390 -- Deprecated RemoteUserMiddleware subclasses missing aprocess_request().,1,8,2,0
+ddb85294159185c5bd5cae34c9ef735ff8409bfe,1747728102,"Fixed #34262 -- Added support for AnyValue for SQLite, MySQL, Oracle, and Postgresql 16+.",7,10,1,0
+802baf5da5b8d8b44990a8214a43b951e7ab8b39,1747643654,Fixed #36388 -- Made QuerySet.union() return self when called with no arguments.,1,0,0,1
+1ba5fe19ca221663e6a1e9391dbe726bb2baaf8a,1747403777,Fixed #36348 -- Fixed handling multiple nested url()s in ManifestStaticFilesStorage.,1,1,1,0
+994dc6d8a1bae717baa236b65e11cf91ce181c53,1747376378,Fixed #36392 -- Raised ValueError when subquery referencing composite pk selects too many columns.,1,1,1,0
+e03e5c751c56db5f4cb99e142c92d7d8db3a5463,1747376037,Fixed #33312 -- Raised explicit exception when copying deferred model instances.,2,2,2,0
+8638d8bf74c1a58302c97d4436ad2eb08438145b,1747231253,Fixed #36273 -- Moved Index system checks from Model to Index.check().,2,79,7,0
+8620a3b0c79e4e8098b88f1176ed26fad0bf6c5c,1747221678,Fixed #36085 -- Added JSONField support for negative array indexing on SQLite.,5,1,1,0
+f920937c8a63df6bea220e4386f59cdb45b2e355,1747134358,Fixed #35518 -- Optimized RoutePattern by using string operations for converter-less routes.,1,10,1,0
+8be0c0d6901669661fca578f474cd51cd284d35a,1747049587,Fixed #36373 -- Fixed select_related() crash on foreign object for a composite pk.,1,1,1,0
+69ab6e5896ff1a6d9e7ab8a28e75c28d3d7d65f4,1746792064,Fixed #36207 -- Cleared cached ForeignObject relations via refresh_from_db().,1,2,1,0
+84e91262d6b94d35b381d0a46ff5402eaac7c996,1746716828,"Fixed #36295, Refs #24305 -- Allowed overriding GenericForeignKey fields on abstract models.",1,1,1,0
+384cdf0f7a2c8d1793b120d82a1584776c064f44,1746700693,Fixed #36363 -- Added field names to admin duplicated fields error hint.,1,5,4,0
+358fd21c47cdf7bda520ce73c5cfd82bba57827b,1746700631,Fixed #36143 -- Made max_query_params respect SQLITE_LIMIT_VARIABLE_NUMBER.,2,3,2,0
+9f3419b519799d69f2aba70b9d25abe2e70d03e0,1746580902,Fixed CVE-2025-32873 -- Mitigated potential DoS in strip_tags().,1,0,0,1
+1fb3f57e81239a75eb8f873b392e11534c041fdc,1746363188,Fixed #36281 -- Used async-safe write in ASGIHandler.read_body().,1,1,1,0
+66f9eb0ff1e7147406318c5ba609729678e4e6f6,1746024925,Fixed #36357 -- Skipped unique_together in inspectdb output for composite primary keys.,1,1,1,0
+07100db6f46255ec6ef70b860495f977473684d6,1746021108,Fixed #36358 -- Corrected introspection of composite primary keys on SQLite.,1,2,2,0
+8ef4e0bd423ac3764004c73c3d1098e7a51a2945,1746005899,Fixed #36360 -- Fixed QuerySet.update() crash when referring annotations through values().,1,1,1,0
+bc21bc4282d854053c1218e8fb3ea39387ccca72,1745761287,Fixed #18296 -- Created missing custom target directory for startproject and startapp.,1,5,1,0
+045110ff3089aefd9c3e65c707df465bacfed986,1745665928,Refs #36326 -- Fixed QuerySet.raw() crash on models with CompositePrimaryKey on Oracle.,1,5,4,0
+0596263c3136bc26cffa670e5322bd0aa56c4d34,1745500276,Fixed #36309 -- Made email alternatives and attachments pickleable.,1,2,2,0
+1e9db35836d42a3c72f3d1015c2f302eb6fee046,1745435643,Fixed #36341 -- Preserved whitespaces in wordwrap template filter.,1,2,1,0
+760121dcb1837fdee6ac7f4e2412c0d539fbff7a,1745410186,Fixed #35801 -- Prevented collision of senders with non-overlapping lifetimes.,1,19,6,0
+1831f7733d3ef03d1ca7fac3e8d9f4c5e3e3375e,1744903386,Fixed #36326 -- Added CompositePrimaryKey support in QuerySet.raw().,1,1,1,0
+d755a98b8438c10f3cff61303ceb1fe16d414e9b,1744902020,Fixed #35959 -- Displayed password reset button in admin only when user has sufficient permissions.,3,6,2,0
+d469db978ea6a705549b9519313d9adc198e4232,1744885820,Fixed #36314 -- Fixed MinimumLengthValidator error message translation.,1,7,2,0
+4a293eff6fb10a04de7c65ed705ca3c6a362a587,1744873013,Fixed #28050 -- Added template name to TemplateSyntaxError.,2,1,1,0
+21f8be76d43aa1ee5ae41c1e0a428cfea1f231c1,1744355089,Fixed #36288 -- Addressed improper handling of duplicates in values_list().,1,10,3,0
+522dd021b2738d15723448808606491063ff2e70,1744184954,Fixed #35986 -- Fixed test classes with @translation.override decorator.,1,2,1,0
+71a19a0e475165dbc14c1fe02f552013ee670e4c,1744059400,Fixed #36301 -- Fixed select_for_update(of) crash when using values()/values_list().,1,11,4,0
+8ad3e80e88201f4c557f6fa79fcfc0f8a0961830,1744035096,Fixed #36298 -- Truncated the overwritten file content in file_move_safe().,1,0,0,1
+12b771a1ec4bbfe82405176f5601e6441855a303,1743878630,Fixed #36299 -- Prevented field selection on QuerySet.alias() after values().,1,1,1,0
+f7f38f3a0b44d8c6d14344dae66b6ce52cd77b55,1743705643,Fixed #36290 -- Made TupleIn() lookup discard tuples containing None.,1,0,0,1
+543e17c4405dfdac4f18759fc78b190406d14239,1743695486,Fixed #36292 -- Fixed crash when aggregating over a group mixing transforms and references.,1,0,0,1
+39e2297210d9d2938c75fc911d45f0e863dc4821,1743582093,Fixed CVE-2025-27556 -- Mitigated potential DoS in url_has_allowed_host_and_scheme() on Windows.,3,4,4,0
+00c68f03b5dc6c14618026347ee0da4d466c88e3,1743579193,Fixed #36267 -- Fixed contenttypes shortcut() view crash with an invalid object_id for a UUIDField pk.,1,2,2,0
+6888375c53476011754f778deabc6cdbfa327011,1743452443,Fixed #22977 -- Added system check for clashing managers and reverse related fields.,1,0,0,1
+c1a4fccf53437e480c42648f67277fb7e63ed4ab,1743161877,Fixed #36239 -- Fixed a crash in ManyToManyField.through_fields check when to model is invalid.,1,1,1,0
+849f8307a5bb33465252d0891a9b2c47dde65889,1743078453,Fixed #34917 -- Underlined links in the main content area of the admin.,1,1,1,0
+9aabe7eae3eeb3e64c5a0f3687118cd806158550,1743076623,Fixed #35440 -- Simplified parse_header_parameters by leveraging stdlid's Message.,1,33,4,0
+d5c19f9b327fccc1f707e10de648fe9d4cdacb9b,1742979338,Fixed #34819 -- Made GenericForeignKey prefetching use matching pk representations.,1,5,2,0
+77b4ecbd53635b94d3685d16af9e8b2f96cf952c,1742979309,Fixed #36260 -- Made bulk_create() work with DB-generated primary keys.,1,2,2,0
+a39c28706aa7a8c3effd0980ae6d59ae67299d85,1742916221,Fixed #35529 -- Added support for positional arguments in querystring template tag.,1,17,5,0
+9608678704a5f89b4c946eea93e90a0f6eb8e3ef,1742903424,Fixed #36262 -- Made GeneratedField.db_persist a required key-word argument.,1,1,1,0
+334677ad576400a3b74da3f89ac70314235c1876,1742900653,Fixed #35452 -- Deprecated orphans being more than or equal to page_size in pagination.,1,0,0,1
+fecca298a2c6de22b054eaffeb4368b1167c7fd5,1742900534,Fixed #36276 -- Omitted size=None from ArrayField.deconstruct().,1,6,1,0
+7164f080474ef0213d1d6e625db647c45c36a5fb,1742832358,Fixed #36271 -- Raised TemplateSyntaxError when using a relative template path with an unknown origin.,1,0,0,1
+0b4f2d8d397dacb555b327435d1c815da59feda5,1742828022,Fixed #36268 -- Added leading `?` in every querystring template tag result.,1,3,2,0
+5adadf6e8c74ab14d432e9d682ca1914789386de,1742548776,Fixed #36266 -- Renamed HIDE_PRODUCTION_WARNING environment variable to DJANGO_RUNSERVER_HIDE_WARNING.,1,1,1,0
+e295033144e3085abaf9277d1bb0a6436ce73e01,1742548677,Fixed #36138 -- Changed ADMINS and MANAGERS settings to lists of strings.,1,3,1,0
+ec7044c706f48f5ab3d9e4c35e4078b9f9dcaaf2,1742390922,Fixed #36000 -- Deprecated HTTP as the default protocol in urlize and urlizetrunc.,2,1,1,0
+6a9db1e626952ffb37633586e6647319ea53467d,1742246900,Fixed #34865 -- Released memory earlier than garbage collection on database wrapping layers.,7,0,0,1
+e804a07d76fc85468f27f7130ae1442fabcd650d,1742239768,Fixed #36252 -- Handled duplicate automatic imports in the shell command.,1,1,1,0
+1823a8011346afc280e0efaf8cb7c086b148f881,1742222708,Fixed #33537 -- Made test database cloning on MySQL reraise unexpected errors.,1,6,2,0
+27b68bcadf1ab2e9f7fd223aed42db352ccdc62d,1741807528,Fixed #36234 -- Restored single_object argument to LogEntry.objects.log_actions().,2,2,2,0
+2ae3044d9d4dfb8371055513e440e0384f211963,1741767764,Fixed #35945 -- Added async interface to Paginator.,1,49,10,0
+0ebea6e5c07485a36862e9b6e2be18d1694ad2c5,1741767375,Fixed #35676 -- Made BaseModelForm validate constraints that reference an InlineForeignKeyField.,1,1,1,0
+5183f7c287a9a5d61ca1103b55166cda52d9c647,1741676547,Fixed #35816 -- Handled parsing of scientific notation in DTL. (#19213),1,4,3,0
+8df5ce80d26824ce72af41edc03275d435de9432,1741676466,Fixed #36177 -- Added a trailing newline to JSON serializer. (#19232),1,2,1,0
+ab148c02cedbac492f29930dcd5346e1af052635,1741637355,Fixed #33579 -- Specialized exception raised on forced update failures.,2,2,2,0
+c1257350ca118868bdfc867926dffad38b215162,1741633861,Fixed #36222 -- Fixed ExclusionConstraint validation crash on excluded fields in condition.,1,0,0,1
+f480d5d3ed8234aea876f7eaf8a9154e5bf09d16,1741608062,Fixed #36201 -- Caught ValidationError in ModelChoiceField/ModelMultipleChoiceField.clean().,1,2,1,0
+2a5aca38bbb37f6e7590ac6e68912bfbefb17dae,1741517417,Fixed #35487 -- Removed CASCADE from RemoveField() on PostgreSQL.,4,4,4,0
+de1117ea8eabe0ee0aa048e5a4e249eab7c4245e,1741358096,Fixed #36224 -- Fixed shell imports when settings not configured.,1,3,2,0
+55d89e25f4115c5674cdd9b9bcba2bb2bb6d820b,1741250320,Fixed CVE-2025-26699 -- Mitigated potential DoS in wordwrap template filter.,1,17,3,0
+c09bceef68e5abb79accedd12dade16aa6577a09,1741080855,Fixed #36217 -- Restored pre_save/post_save signal emission via LogEntry.save() for single-object deletion in the admin.,2,6,1,0
+4b977a5d7283e7ca51288cc0ed0860e0004653ca,1740998220,Fixed #35444 -- Added generic support for Aggregate.order_by.,10,96,23,0
+fc303551077c3e023fe4f9d01fc1b3026c816fa4,1740855473,Fixed #36198 -- Implemented unresolved transform expression replacement.,1,1,1,0
+240421c7c4c81fe5df26274b807266bd4ca73d7f,1740410753,Fixed #36186 -- Added forloop.length variable within a template for loop.,1,1,1,0
+51cab4ad51616f8fdb050631be5c710b93685ec3,1740324057,Fixed #35705 -- Added Rotate GIS database function to rotate geometries.,5,1,1,0
+f7017db92cee1536c014710f475a613792c1e4b5,1740244477,Fixed #35839 -- Fixed crash when adding GeneratedField with db_comment on MySQL.,1,2,1,0
+65c46d6932c0956d2988d13ec3d9ab3ef9d96d61,1739993250,"Fixed #35358, Refs #35234 -- Renamed _check() methods to check() for constraints.",3,5,2,0
+0bf412111be686b6b23e00863f5d449d63557dbf,1739896104,Fixed #35167 -- Delegated to super() in JSONField.get_db_prep_save().,1,7,3,0
+c3a23aa02faa1cf1d32e43d66858e793cd9ecac4,1739875407,Fixed #36197 -- Fixed improper many-to-many count() and exists() for non-pk to_field.,1,1,1,0
+727731d76d9dfd5304d536478d862778f6dd6d9b,1739865529,Fixed #36179 -- Unhexed entries and removed duplicates in auth/common-passwords.txt.gz.,1,1,1,0
+0d1dd6bba0c18b7feb6caa5cbd8df80fbac54afd,1739797260,Fixed #36191 -- Truncated the overwritten file content in FileSystemStorage.,1,1,1,0
+dc69a63f844b2ef3bc3371edde91644cf0bef0ee,1739689095,Fixed #35967 -- Deferred test suite fixtures serialization after all dbs setup.,2,4,2,0
+df2c4952df6d93c575fb8a3c853dc9d4c2449f36,1739630819,Fixed #36173 -- Stabilized identity of Concat with an explicit output_field.,1,7,2,0
+6fcd0440aaa7601aa258d1c956eecfaedf72fbf4,1739542961,Fixed #36102 -- Moved i18n comments directly above the translatable string.,1,4,1,0
+56e23b2319cc29e6f8518f8f21f95a530dddb930,1739458873,Fixed #36158 -- Refactored shell command to improve auto-imported objects reporting.,1,29,3,0
+05002c153c5018e4429a326a6699c7c45e5ea957,1739458165,"Fixed #36182 -- Returned ""?"" if all parameters are removed in querystring template tag.",1,7,1,0
+8561100425876bde3be4b2a22324655f74ff9609,1739435364,Fixed #36181 -- Allowed Subquery usage in __in lookups against composite pks.,1,2,2,0
+41239fe34d64e801212dccaa4585e4802d0fac68,1739261315,Fixed #36149 -- Allowed subquery values against tuple exact and in lookups.,6,39,9,0
+0597e8ad1e55b565292ead732916aa0e39bdf37b,1739239106,Refs #35515 -- Fixed shell command verbose output when auto-importing 0 or 1 object.,1,5,1,0
+4a3ad9eebbc16ce80b348644b557c84ecc741be7,1739119516,Fixed #36148 -- Enabled native tuple comparison lookups on SQLite 3.37+ and Oracle 23.4+.,3,2,1,0
+17160819f3d98a6355bfd608fe756a43cba33343,1739102260,Fixed #36105 -- Dropped support for MariaDB 10.5.,2,33,11,0
+089deb82b9ac2d002af36fd36f288368cdac4b53,1738857464,Fixed #36025 -- Fixed re-aliasing of iterable (in/range) lookups rhs.,1,2,2,0
+b13b8684a04d0bc1081104c5973c62c27dc673b0,1738851972,Fixed #36061 -- Added migration support for ManyToManyField.through_fields.,1,0,0,1
+2598b371a93e21d84b7a2a99b2329535c8c0c138,1738848471,Fixed #35677 -- Avoided non-sticky filtering of prefetched many-to-many.,2,4,3,0
+1f33f21fca60c3839bcfc756900fb78bcfd15cc3,1738797339,"Fixed #36165 -- Made PostgreSQL's SchemaEditor._delete_index_sql() respect the ""sql"" argument.",1,1,1,0
+8ff1399f0656b4ff8181fe7872e426c331d1b1ee,1738654802,Fixed #36058 -- Refactored SpatialRefSysMixin.srs to use cached_property.,1,18,3,0
+198b30168d4e94af42e0dc7967bd3259b5c5790b,1738575554,Fixed #36135 -- Fixed reverse GenericRelation prefetching.,2,1,1,0
+d15454a6e84a595ffc8dc1b926282f484f782a8f,1738460947,Fixed #36140 -- Allowed BaseUserCreationForm to define non required password fields.,1,16,3,0
+4608d34b346c28d5d227363c881d3279378f40b3,1738431790,Fixed #36088 -- Avoided unnecessary DEFAULT usage on bulk_create().,2,18,6,0
+89e28e13ecbf9fbcf235e16d453c08bbf2271244,1738324452,Fixed #36119 -- Fixed UnicodeEncodeError when attaching a file with 8bit Content-Transfer-Encoding.,1,3,3,0
+cbb0812683cf3236e4a4003bf7f74b119d3cde0c,1738241325,Fixed #35235 -- Removed caching of BaseExpression._output_field_or_none.,1,7,3,0
+12b9ef38b3ff7f5b8b24a5f42e8923fdb6db44bb,1738235945,Fixed #36121 -- Allowed customizing the admin site password change form.,1,1,1,0
+c6ace896a2da73356f7c9a655bbe32a0e3ce0435,1738235837,Fixed #36155 -- Improved error handling when annotate arguments require an alias.,1,1,1,0
+5a2c1bc07d126ce32efaa157e712a8f3a7457b74,1738141914,Fixed #36118 -- Accounted for multiple primary keys in bulk_update max_batch_size.,4,7,5,0
+efec74b90868c2e611f863bf4301d92ce08067e8,1738065953,Fixed #36122 -- Raised FieldError when updating with composite reference value.,1,0,0,1
+72ff18d41cfb004ae180bdf87fd8bad93041c691,1738059583,Fixed #36120 -- Raised FieldError when targeting a composite primary key field with QuerySet.update().,1,0,0,1
+8eca4077f60fa0705ecfd9437c9ceaeef7a3808b,1737970339,Fixed #36109 -- Fixed RecursionError when stacking FilteredRelation joins.,1,0,0,1
+330d89d4fe7832355535580383523f1749a3ee45,1737824771,Fixed #36111 -- Fixed test --debug-sql crash on Oracle when no prior query has executed.,1,1,1,0
+2c47207b3c8412d16e61e388f176b47b41b40794,1737628603,Fixed #36010 -- Avoided touching mo files while checking writability.,1,4,3,0
+29ba75e6e57414f0e6f9528d08a520b8b931fb28,1737625095,Fixed #36013 -- Removed use of IDNA-2003 in django.utils.html.,1,9,4,0
+64b1ac7292c72d3551b2ad70b2a78c8fe4af3249,1737539790,Fixed #24529 -- Allowed double squashing of migrations.,1,15,7,0
+00c690efbc0b10f67924687f24a7b30397bf47d9,1737532578,Fixed #36117 -- Raised ValueError when providing composite expressions to case / when.,1,26,2,0
+626d77e52a3f247358514bcf51c761283968099c,1737446983,Fixed #36116 -- Optimized multi-column ForwardManyToOne prefetching.,1,9,3,0
+f5772de69679efb54129ac1cbca3579b512778af,1737378448,Fixed #36005 -- Dropped support for Python 3.10 and 3.11.,5,74,11,0
+61dae11df52fae71fc3050974ac459f362c9dfd7,1737363029,Fixed #36017 -- Used EmailValidator in urlize to detect emails.,1,9,4,0
+c28f821c9067050ba0d099349a4dfea2b29faf99,1737202150,Fixed broken link in django/core/handlers/asgi.py comment.,1,0,0,1
+6a7ee02f5994c65bbefe92a3da74f22326970cf9,1736971466,"Fixed #35521 -- Allowed overriding BoundField class on fields, forms and renderers.",3,1,1,0
+b3c5830769d8a5dbf2f974da7116fe503c9454d9,1736959566,Fixed #36098 -- Fixed validate_ipv6_address()/validate_ipv46_address() crash for non-string values.,1,4,3,0
+1602666b79ab438930b74b576f2fa1b6bcf0377b,1736958226,Fixed #36100 -- Checked if composite pk is set in get_next/get_previous.,1,1,1,0
+b721f127603516c75ebda6912046ff5f0694e150,1736873972,Fixed #35998 -- Added caching to django.utils.html.urlize().,1,6,2,0
+d206d4c200d71c0847e7f6720d88c587e7b46843,1736869627,Fixed #36051 -- Declared arity on aggregate functions.,1,0,0,1
+4bfec242b488b174f7d386ab5bbd3363751cdb93,1736868079,Fixed #36093 -- Adjusted unique checks to account for inherited primary keys.,1,1,1,0
+ca2be7724e1244a4cb723de40a070f873c6e94bf,1736854944,Fixed CVE-2024-56374 -- Mitigated potential DoS in IPv6 validation.,3,8,6,0
+23c6effac0c39669e17904165c9762f24b010cc5,1736779881,Fixed #36087 -- Supported password reset on a custom user model with a composite primary key.,2,2,2,0
+d83fb782d33aa7aaa1b2c995c648a59eddb46047,1736774501,Fixed #36092 -- Disallowed non-local fields in composite primary keys.,1,0,0,1
+76a0b6aa3aa7bd62c2a9ba11306c906047ee7ada,1736763241,Refs #36050 -- Fixed OuterRef support for CompositePrimaryKey on Oracle.,1,0,0,1
+9e552015556661d183a999078a9e846200ef6765,1736763209,Fixed #36086 -- Fixed crash when using GeneratedField with non-AutoField pk.,1,4,4,0
+8bee7fa45cd7bfe70b68784314e994e2d193fd70,1736516289,Fixed #36050 -- Added OuterRef support to CompositePrimaryKey.,1,8,3,0
+97ee8b82c2c99bf352df5359bb24a42ea78585b8,1736510273,Fixed #36032 -- Rendered URLField values as links in the admin.,1,0,0,1
+585160586336f3bcd7b694f53cf10db73c56981c,1736505818,Fixed #36064 -- Skipped an UPDATE when adding a model instance with a composite primary key with default values.,1,1,1,0
+0fb51ec5a0ab445aa178761f80f7415ac8098998,1736493819,Fixed #36068 -- Raised ValueError when providing a composite PK field to bulk_create() update_fields.,1,1,1,0
+af6336f2c82fd6e5a0e42a7650a3a132c3362a0f,1736440722,Fixed #36074 -- Excluded composite primary key fields on save() updates.,1,1,1,0
+fc28550fe4e0582952993976edc62971bd5345a8,1736438429,Fixed #35515 -- Added automatic model imports to shell management command.,1,5,5,0
+8c118c0e00846091c261b97dbed9a5b89ceb79bf,1736407109,Fixed #35940 -- Disabled SelectFilter add/remove buttons when appropriate.,1,9,4,0
+a9c79b462923ce366101db1b5a3fff3d1dad870c,1736350360,Fixed #36063 -- Made a FileField navigate to the object admin change page when in list_display_links.,2,4,3,0
+6a1a9c0eade674780060cf8af5f5b3375156cdd5,1736344379,Fixed #36062 -- Handled serialization of CompositePrimaryKeys.,1,1,1,0
+42e8f264ce55710056b0033682ec6fd662a25b29,1736328048,Fixed #36065 -- Fixed ordering by expression referencing composite primary key.,2,2,1,0
+c068f000be7c486abb8b17fc565383679d7d4f82,1736328011,Fixed #36014 -- Supported international domains in EmailValidator.,1,11,6,0
+6eec703667505d87d1354323548943c8d546c5a2,1736246526,Fixed #36042 -- Raised ValueError when using CompositePrimaryKey as rhs.,2,1,1,0
+8914b571eb5f93722b9741b1da9eb69347271b11,1736238129,Fixed #36023 -- Handled controls chars in content_disposition_header.,1,1,1,0
+40d5516385448a73426aad396778f369a363eda9,1736154512,Fixed #35718 -- Add JSONArray to django.db.models.functions.,1,1,1,0
+46b3e7dd8cc1792a40bb8b4d0c267f3d1ceef68c,1736152407,Fixed #36048 -- Preferred ValueError to NotSupportedError for composite pk sanity checks.,2,4,2,0
+51df0dff3c4f28016185a9e876ee5b3420712f99,1735961440,Fixed #36057 -- Enabled test runner to debug chained exceptions with `--pdb` on Python 3.13+.,1,2,2,0
+ec0e784f91b551c654f0962431cc31091926792d,1735961393,Fixed #36056 -- Made OutputWrapper a virtual subclass of TextIOBase.,1,1,1,0
+a8e4fd11efc65832e7d9f5582d3868c5c8bd8d88,1735918101,Fixed #36052 -- Supported CompositePrimaryKey in inspectdb.,1,7,1,0
+ddefc3fed1cf1f0d3fab455babbbc009b76e4196,1735913222,Fixed #35918 -- Added support for execute_sql to directly return row counts.,4,34,9,0
+083e6239538cbc34ae9781c2e70a8a8dbfcf2817,1735890094,Fixed #35414 -- Used default headers in AsyncRequestFactory.,1,0,0,1
+c3a681659c4a982101ffee0d3ef205ac5b310e17,1735890013,Fixed #36029 -- Handled implicit exact lookups in condition depth checks for FilteredRelation.,1,6,2,0
+987854ba44b497b195536199f8f6d1dc440a43ca,1735832439,Fixed #32819 -- Added aria-describedby to fields with errors.,1,0,0,1
+989329344aabe8ef7a5e55bebfde53f0e00f42e2,1735819693,Fixed #35886 -- Added support for object-based form media script assets.,1,1,1,0
+b322319f9d779b8726436421daae2862a380061d,1735819607,Fixed #36034 -- Added system check for ForeignKey/ForeignObject/ManyToManyField to CompositePrimaryKeys.,1,0,0,1
+8d9901c961bf9d5cfa6bddddbbcebfbf487a5125,1735312864,Fixed #35891 -- Confirmed support for GDAL 3.10.,1,0,0,1
+3ee4c6a27ad520d4ecc3cded260d47cbccafb144,1734523694,Refs #26007 -- Improved the ImproperlyConfigured error message for SingleObjectTemplateResponseMixin.get_template_names().,1,1,1,0
+0fc6d5362bfed3e2222fa3476139126ee08a4ff9,1734523694,Fixed #26007 -- Clarified SingleObjectTemplateResponseMixin.get_template_names() docs.,1,1,1,0
+20f9f6180531279785ceabed6ab2f29ab634d8dc,1734514760,Fixed #35996 -- Fixed database serialization crash when serializing a many-to-many field that had a prefetch.,2,14,3,0
+a8b70aeffd41d082d4bd8f99c777f37b6a58da66,1734512850,Fixed #36002 -- Referred to request.Meta key in Persistent/RemoteUserMiddleware comments.,1,8,2,0
+27375ad50ea3306844aab8122de13e9b3e0d1189,1734431245,Fixed #35969 -- Disallowed specifying a USING clause for altered generated field.,1,0,0,1
+0d9872fc9a70ef6966930c68c68febea7eb60ede,1734431192,Fixed #7732 -- Added support for connection pools on Oracle.,3,6,1,0
+2249370c8611d97f8bdb6003fb7b4d8fd3646202,1734427720,"Fixed #35992, Fixed #35997 -- Added system check for CompositePrimaryKeys in Meta.indexes/constraints/unique_together.",2,1,1,0
+322e49ba3071022dde96f6aae71a578a1588db33,1734427128,Fixed #36012 -- Made mailto punctuation percent-encoded in Urlizer.,1,0,0,1
+47eafd139bf5ffafd41cdde40e6645165c92e297,1734348867,Refs #35842 -- Fixed test_lookups_special_chars_double_quotes on SQLite 3.47+.,1,2,1,0
+54059125956789ad4c19b77eb7f5cde76eec0643,1734102634,Fixed #36007 -- Removed dead code from URLValidator.,1,25,12,0
+f30b527f170fd4ec9bf10b5012e1ef79776a8f8e,1733946028,Fixed #25582 -- Added support for query and fragment to django.urls.reverse().,1,3,3,0
+2ce4545de1791d6ed2405cb0657401e179bc5357,1733934347,Fixed #35920 -- Observed requires_system_checks in migrate and runserver.,3,19,6,0
+a16eedcf9c69d8a11d94cac1811018c5b996d491,1733921778,Fixed #35936 -- Used unnest for bulk inserts on Postgres when possible.,1,0,0,1
+918e7a2c766e67144f1e2bfcc029abe16ce28f54,1733910347,Fixed #35989 -- Removed crs from GeoJSON serializer.,1,5,3,0
+4806c42efac790dd65bc890b85904df7bdeb1309,1733829292,Fixed #35987 -- Made ErrorList.copy() copy the renderer attribute.,1,0,0,1
+02628c051c18d000256424daffe996c22bed5ae3,1733829223,Fixed #35988 -- Made BaseForm.full_clean() pass renderer to ErrorDict.,1,1,1,0
+1860a1afc9ac20750f932e8e0a94b32d096f2848,1733733966,Fixed #35982 -- Made DecimalField.get_db_prep_value() call DatabaseOperations.adapt_decimalfield_value().,1,3,2,0
+08feaae5885f5719b8a7471b19f0d7e720b2137e,1733729531,Fixed #35973 -- Improved makemessages locale validation to handle numeric region codes.,1,1,1,0
+d345e5b5f88af64b1c3d95582cdaea4beb773120,1733729485,Fixed #35935 -- Colorized system checks when running sqlmigrate.,1,1,1,0
+55855bc6d0d2a270eb34952c578ee352389367ad,1733478250,Fixed #35493 -- Allowed template self-inclusion with relative paths.,1,3,2,0
+ded485464214a3f69b64402b7d82221279f80008,1733409110,Fixed #35944 -- Handled serialization of Unicode values in ArrayField and HStoreField.,2,2,2,0
+8f8dc5a1fca7d076e749f307f6573af3512e7e99,1733316193,Fixed CVE-2024-53908 -- Prevented SQL injections in direct HasKeyLookup usage on Oracle.,1,16,4,0
+49ff1042aa66bb25eda87e9a8ef82f3b0ad4eeba,1733316193,Fixed CVE-2024-53907 -- Mitigated potential DoS in strip_tags().,1,0,0,1
+b28438f379049e5ee1a89067e9cc14b7d0da07cf,1733221195,Refs #35842 -- Fixed handling of quotes in JSONField key lookups on Oracle.,2,3,2,0
+2f6b096b83c55317c7ceef2d8d5dc3bee33293dc,1733151697,Fixed #35950 -- Restored refreshing of relations when fields deferred.,1,9,5,0
+58cc91275a68bb42780cf0e663dad9ecf49039de,1732881888,Fixed #35308 -- Handled OSError when launching code formatters.,5,10,4,0
+978aae4334fa71ba78a3e94408f0f3aebde8d07c,1732875784,Fixed #373 -- Added CompositePrimaryKey.,16,28,18,0
+ceecd518b19044181a3598c55ebed7c2545963cc,1732812226,Fixed #35530 -- Deprecated request.user fallback in auth.login and auth.alogin.,1,0,0,1
+b82f80906a563741e34aecac537b53c19945a44f,1732812052,Fixed #35038 -- Created AlterConstraint operation.,1,0,0,1
+1722f2db5808708de6fc6e0f48af2d518be1e348,1732805611,Fixed #35897 -- Removed unnecessary escaping in template's get_exception_info().,1,5,1,0
+c635decb00ac957daf81c08541cdc9cf46f6d86d,1732652100,Fixed #35942 -- Fixed createsuperuser crash on Python 3.13+ when username is unavailable.,1,1,1,0
+f60d5e46e131b94d6ecc92b6891689ccc94bd1c9,1732098993,Fixed #35913 -- Prevented formset name suffix 'FormFormSet'.,1,1,1,0
+4c452cc377f6f43acd90c6e54826ebd2e6219b0d,1732037702,Fixed #35535 -- Added template tag decorator simple_block_tag().,1,0,0,1
+8d7b1423f89bcc3df57333fc79fa5aead17b0cbc,1731942337,Refs #35844 -- Fixed copying BaseContext and its subclasses on Python 3.14+.,1,1,1,0
+9609b48b9149aa0b96208588b99ce6161be6a287,1731938433,"Fixed #18392 -- Changed default mysql encoding to ""utf8mb4"".",2,18,4,0
+91c879eda595c12477bbfa6f51115e88b75ddf88,1731610429,Fixed #35784 -- Added support for preserving the HTTP request method in HttpResponseRedirectBase.,2,5,4,0
+b9aa3239ab1328c915684d89b87a49459cabd30b,1731414194,Refs #21286 -- Fixed YAML serialization of TimeField primary key.,1,6,3,0
+c12bc980e5b2bb25e447cd8dee550cad767f1ad2,1731340563,Fixed #17905 -- Restricted access to model pages in admindocs.,1,2,2,0
+ef8ae06c2acd7b3673fee15b379213169153c7b0,1731340411,"Fixed #35903 -- Made admin's ""view on site"" URL accept non-integer ContentType pks.",1,1,1,0
+c4614b53d355561d426b0fed903e96c3c198e10d,1731337505,Fixed #35815 -- Made system check accept db_default literals when DatabaseFeatures.supports_expression_defaults = False.,1,1,1,0
+661dfdd59809f4abd5077f7a2529735d07b98ba4,1730909681,Fixed #35849 -- Made ParallelTestSuite report correct error location.,1,3,2,0
+78c9a2703151432f8e35cb63fca5a566fee5f8ed,1730897299,Fixed #35778 -- Used JSON_OBJECT database function on PostgreSQL 16+ with server-side bindings.,1,17,5,0
+968397228fe03968bb855856532569586c8a8a1c,1730713386,"Fixed #35867, Refs #2411 -- Allowed links in admindocs view details summary.",2,3,2,0
+f223729f8f8380901473b244c0fc7c7dc397e3f1,1730709587,Fixed #26001 -- Fixed non-string field exact lookups in ModelAdmin.search_fields.,1,3,1,0
+cd4497254e8b52e7d28dda764b6a2567253059f4,1730708657,Fixed #35883 -- Confirmed support for GDAL 3.9.,1,0,0,1
+611bf6c2e2a1b4ab93273980c45150c099ab146d,1730457829,Fixed #35837 -- Added missing alters_data=True to QuerySet and UserManager methods.,2,0,0,1
+0eaaadd47fa00baabe12be3ed736aa016b6d327e,1730353034,Fixed #35180 -- Recreated PostgreSQL _like indexes when changing between TextField and CharField field types.,1,7,1,0
+3a8f52fbc6fe2ff646a2da4165497d82117e4a92,1730300088,Fixed #35856 -- Added QuerySet.explain() support for MEMORY/SERIALIZE option on PostgreSQL 17+.,2,0,0,1
+cf9da6fadd44cc7654681026d202387022b30d8d,1730194221,Fixed #35868 -- Removed unneeded AttributeError catching in collectstatic's delete_file().,1,2,1,0
+4c3897bb154a3d3a94e5f7e146d0b8bf41e27d81,1729855811,Refs #35844 -- Corrected expected error messages in commands tests on Python 3.14+.,1,0,0,1
+c77573716a58af32ffcfc4fe87ff9e5c97909bd2,1729835755,"Fixed #35803 -- Added support for Collect, GeoHash, and IsValid on MariaDB 11.7+.",1,2,2,0
+3fad712a91a8a8f6f6f904aff3d895e3b06b24c7,1729212053,Fixed #35841 -- Restored support for DB-IP databases in GeoIP2.,1,4,1,0
+99dcc59237f384d7ade98acfd1cae8d90e6d60ab,1729176344,Fixed #35845 -- Updated DomainNameValidator to require entire string to be a valid domain name.,1,3,1,0
+4a685bc0dca5298a7d5a4e162120a90cac7fd1a4,1729072342,Fixed #35727 -- Added HttpResponse.text property.,1,0,0,1
+ec7d69035a408b357f1803ca05a7c991cc358cfa,1729005819,Fixed #35782 -- Allowed overriding password validation error messages.,1,14,5,0
+06bf06a911695c5c84f746742f764c040e237ece,1729003152,Fixed #35656 -- Added an autodetector attribute to the makemigrations and migrate commands.,4,3,3,0
+53ea4cce2fd08e84b9cdb6363267ccb9525f7060,1728948108,Fixed #35744 -- Relabelled external aliases of combined queries.,1,0,0,1
+cee95e6172f2ea3dbf8cfd4214562cfc92f95392,1728559126,Fixed #35717 -- Reduced Create/RemoveCollation operations when optimizing migrations.,1,0,0,1
+68cee15a8fd65bd6ee2329d80331f87cadd97ff5,1728555662,Fixed #35789 -- Improved the error message raised when the tag must be first in the template.,1,1,1,0
+e970bb7ca71c00594b42a024a15a8ac007cc2c7a,1728544837,Fixed #35103 -- Used provided error code and message when fields is set without a condition on UniqueConstraint.,1,2,2,0
+d4e4520efb553d2bfcc68ac8cf007c0c402d4845,1728483272,Fixed #35792 -- Simplified ModelBackend._get_group_permissions().,1,3,2,0
+a417c0efb4b37fe9f59d7b982b2ecf276bf2e306,1728308217,Fixed #35449 -- Fixed validation of array items in SplitArrayField when remove_trailing_nulls=True.,1,1,1,0
+50f89ae850f6b4e35819fe725a08c7e579bfd099,1728303581,Fixed #35303 -- Implemented async auth backends and utils.,6,35,13,0
+d876be794f59fd37c8edc33ecde4577d820a9c75,1728292630,Fixed #35807 -- Mentioned async case for internal get/set urlconf helpers.,1,4,1,0
+f22ff4561ada77be98ca4db3ce117caca897696e,1727360374,Fixed #35734 -- Used JSONB_BUILD_OBJECT database function on PostgreSQL when using server-side bindings.,1,1,1,0
+1857b6663b664847a426e8c79b8aec42994660ba,1726759590,Fixed #35776 -- Dropped support for GDAL 3.0.,1,2,1,0
+f8cc9285e14c491d8b8d51313c763808b7d1b115,1726726331,"Fixed #35074 -- Fixed adding/removing indexes when spatial_index is changed on MySQL, PostgreSQL, and Oracle.",3,0,0,1
+ae1ee24178ecd53ac5ef3fc2055e4be8b9602ac9,1726670753,Fixed #35766 -- Handled slices in BaseChoiceIterator.,1,1,1,0
+ee5147cfd7de2add74a285537a8968ec074e70cd,1726563649,Fixed #29522 -- Refactored the Deserializer functions to classes.,4,82,25,0
+a060a22ee2dde7aa29a5a29120087c4864887325,1726559626,Fixed #35660 -- Made serialized_rollback and fixture data available in TransactionTestCase.setUpClass().,1,2,2,0
+d2c97981fb40e0b324b064cd3561de8f5f1887b2,1726559564,Fixed #35735 -- Enabled template access to methods and properties of classes with __class_get_item__.,1,0,0,1
+8b9a2bf34e132ccf0ab0a074440dc55f90c76598,1726556204,Fixed #35762 -- Avoided unneeded quote_name() calls in SQLite introspection.,1,4,2,0

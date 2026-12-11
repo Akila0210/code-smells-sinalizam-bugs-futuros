@@ -1,0 +1,229 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+f6cb2d35a556c8a8841c2a37e539d2a2322bcf64,1788608320,settings: Fix comment naming a nonexistent ZULIP_SERVICES setting.,1,0,0,1
+45f98143be706567f03b9e229d5ef8d43a2940f4,1788499195,users: Fix pipe-digit validation bypass in check_full_name.,1,1,1,0
+db0e39f5f2f909d355cf50e19fc949eb8cd5f089,1788456619,create_user: Fix workplace users count in USER_CREATED entries.,1,23,7,0
+2b63b2b30f5f24b680549618a17fabeae8fad1d1,1788456619,users: Fix workplace users count in USER_ROLE_CHANGED entries.,1,7,4,0
+b527cb4c812055794c7578ac3879d968578cbd17,1788340090,mattermost: Fix channel.name collision resolution.,1,5,1,0
+a02fd83cdeee3701715ddba600921736c4fa5108,1787848729,api-docs: Document PATCH and DELETE /realm/profile_fields/{field_id}.,2,3,2,0
+dbe8beb1e2839847102b65d77016697f26de7800,1787549767,migrations: Fix NULLS ordering in Message indexes.,1,4,1,0
+fd03546730d5fc90c01e87db80b026bd6e81e462,1787309846,decorator: Fix grammar in server administrator error string.,1,1,1,0
+9da15267b9b8ccd18fdf93c9a14547c791b828e6,1786621322,message_edit: Improve propagate_mode error message.,1,1,1,0
+31773c77c501391ede0fa8ec727f39508664e0ae,1786382281,render_message: Fix missing content length limit.,1,2,1,0
+472ca78bc26f959b73fa4e64daa7444c68be8402,1786343594,notifications: Fix AssertionError on moving messages with bot mentions.,2,3,2,0
+d74973f03dd307d504859ba00b5815c78731bf85,1785855237,tornado: Report errors as JSON instead of rendering portico pages.,1,1,1,0
+2a5953c4ae9b5bdf994378b2261249d067ccbd6d,1785342506,slack_importer: Fix how thread topic link syntax is computed.,1,5,1,0
+9fb884f867b8b2848f5760ba326c21785165846e,1785172977,slack_importer: Fix converting cross-chunk thread messages.,1,20,2,0
+3403cd74250298ed4a46b9f7a87ecda7988e3a7c,1784889552,openapi: Fix details about include_deactivated_groups.,1,0,0,1
+f1f3405f241769253ad7d71108d17f90bcdde8ab,1782982725,corporate: Fix inaccurate comment in communities_view.,1,0,0,1
+037efd79c5ae8e03a33b991d6e652b2c330b696d,1782574140,digest: Fix digest email context generation timing out.,1,3,1,0
+86eddecabcd84d5c642446747281c8163144968e,1782403684,errors: Recommend Helm-specific knob on proxy-misconfiguration page.,2,0,0,1
+a63cba58cdff9851990e10fd7d6a7d95ceb0b92f,1782320529,auth: Log the error when OIDC config is missing a required key.,1,2,2,0
+9730340ff74c0d5290a1c22e28115da0408532fc,1782234123,user_topics: Fix case-insensitive prefetched visibility-policy lookup.,1,1,1,0
+1853682e24fb849bd2933983ca89329b8d2d5d03,1781772983,upload: Resolve avatar upload content type in the callers.,4,11,6,0
+65320a5130e3291d3fc5084cec95567870dada32,1781771838,models: Fix analogical->analogous in a comment.,1,0,0,1
+28dbab93ebe714aabb5333dd1b785f86e88dc23a,1781604151,auth: Fix AzureADAuthBackend failing id_token validation.,1,5,2,0
+9f09b5e564024d165743fbc4a1e6b574b650d8d9,1780909619,slack: Raise a token-free error from check_slack_token_access.,2,9,6,0
+cfe589e725b174609433420f0ea3492217b0b250,1780375000,stripe: Error on missing invoice for invoice-billed free trial.,1,1,1,0
+09d0e3b8fd24932a5540482a4c4a96b3f3f57b58,1779868653,import_realm: Fix third-party messages' has_image and has_link.,1,6,6,0
+89b5a9a9092c7d60c7c3ed1bc6c789c536862898,1779718374,"message-move: Improve time limit error for ""change_all"" moves.",1,0,0,1
+21f6a37cb8bca1b509ed9d87e910ea6483d1614e,1778771496,stripe: Void Stripe invoice when deleting a fixed-price plan offer.,1,0,0,1
+1742047790d735f0921e643ce9cf2e35839880af,1778771496,stripe: Reset current plan status if deleting fixed-price plan renewal.,1,0,0,1
+c9210eb58740e8f200245109e4f8f089f1924a39,1777069969,api-docs: Fix having multiple curl auth line notes in examples.,1,11,4,0
+2a90b29f2fc4b03ad88121b5ef69e15b31d6dcd8,1777069649,narrow: Fix mentions operator to query target user's UserMessage.,1,2,1,0
+83562f865ed535d8e8d5a0822063c2e0e92465a8,1776924960,webhooks/jira: Use get_user_mention for assignee in created issue event.,1,3,1,0
+53896e9298907e9b5fd7bd912dc159d22e6ef4bf,1776564488,markdown: Fix autolinking of URLs preceded by multibyte characters.,1,1,1,0
+55c5e4670710d0131364cc3643e430bc0c082da0,1776195696,rocketchat: Fix multi-chunk attachment reassembly order.,1,2,2,0
+8d99e506bb8092a1733bfc05e0d60ea9454d6d55,1775964159,email_backends: Don't retry SMTP protocol errors in connection backoff.,1,0,0,1
+49271a29005788c96579f2ec87f91190d49a9e38,1775964159,send_email: Fix connection lifecycle for non-persistent backends.,2,14,6,0
+3ec6cc7716f6f5cd8f2dd4fc1898590c57c323c2,1775596322,portico: Fix sidebar heading semantics for API pages.,1,3,1,0
+b449c139e70093f685fa19cf151ec089167d866d,1775500197,user-groups: Fix missing EVERYONE_ON_INTERNET in permission check.,1,0,0,1
+6384bb6171411aa5bdadde44e1383f34191e80e8,1775447910,send_email: Chain the EmailNotDeliveredError from the original error.,1,2,1,0
+b9faefa7e5682a06dd4a82cf862b58d1450a3b29,1775424177,message_flags: Fix mark-as-unread failing with `with` operator.,1,2,1,0
+84470b90b86c553d8e700182ec741bf91c17c753,1775188366,stripe: Fix `user_id` not converted to string in metadata.,1,1,1,0
+3cae2a7cbb2e4c3fef1577cce1466c2ed6c848b6,1775182389,stripe_event_handler: Fix on_free_trial parsing.,1,1,1,0
+2eb0f8c2dea004522e154d7632d2ddbc5edf765a,1774982068,rocketchat: Fix path traversal bug via emoji names.,1,1,1,0
+503b77d5b6e8ae7736d1d0a612961e13f3801cfb,1774982068,mattermost: Fix path traversal bugs in the data converter.,1,8,2,0
+48757ac5cb4e9633e44c39e8339041706a5e112c,1774981553,import_realm: Fix NamedUserGroup.creator data corruption.,1,2,1,0
+dc787feda586c9a3218bd005b6231b7a001f94e3,1774567070,populate_db: Fix -o flag not spreading messages across days.,1,1,1,0
+35f6102969422767e3fb69abe98bb68d7645d4c7,1774553649,remote-billing: Update error for user without has_billing_access.,1,3,2,0
+ad3404e3bfb76babff69435a311c11e84dca6849,1774460401,send_email: Fix connection lifetime for long-lived connections.,1,1,1,0
+e961504363a1e2b5daeb498aa2e80f62566c2854,1774380881,avatar: Fix missing variable interpolation in log message.,1,1,1,0
+ba5f1cd157dbfcddfb56e8dae87f69c565019bd6,1773763527,video-calls: Create shared error templates for translated strings.,1,27,5,0
+44dcc267f12e551d4e5309fcba8b3bbe59bb9680,1773763472,gitlab: Fix crash on group-level webhooks with custom topics.,1,2,1,0
+52b5d7f27e37df606bc5a9d8976e19e7f5e05f50,1773444848,realm_export: Fix discarded QuerySet filter for public exports.,1,1,1,0
+685a62508a3ffb7ce096e6e2405a5fbbe5478e76,1773444810,push_notifications: Fix register_push_device missing queue sharding.,1,2,1,0
+39a0d7a6582822fdbd1cc533a7aa9049684cf222,1773355860,mattermost_importer: Fix guest users not subscribed to any channels.,1,0,0,1
+a6d4ab18c1403df66973a144107877342e6a6164,1773338536,api docs: Document PATCH /users/me/subscriptions/{stream_id}.,1,0,0,1
+fe47eef6018a18faea497439543e85851e35601e,1773337860,users: Fix check_full_name using admin profile during creation.,1,2,2,0
+62c2acbde85de42e3443c37904288d09cb767808,1773275979,backend: Make display_icon be lazily resolved.,1,12,7,0
+ac7f98aea495e65b2373796e787065766aaf90f0,1773162092,typed_endpoint: Add error templates for list length errors.,1,0,0,1
+31c533354369695966f028d2cab7df09eefdc9a2,1773161755,webhooks/sentry: Add support for error events.,1,3,2,0
+d7b0ab33c9d8b762ced4408aaf1f53f6173117d7,1773117822,github: Fix quoting fences to work with arbitrary bodies.,3,12,8,0
+4aeb2a533d8611dd419ac5ff9b257f4b1e0e4c91,1773101022,streams: Fix sending notice for topics policy for archived channels.,1,0,0,1
+672dcb48ad2e80644b621377b934109b77ebc051,1773073944,slack import: Log invalid token at info level instead of error.,1,1,1,0
+522340d85748b5cb8eaff1f605fa449999d77b01,1772493340,do_change_user_role: Fix clunky select_for_update+refresh_from_db code.,1,2,1,0
+25a61f52cccbb5717814c062eee17e69bd6801ac,1772144328,import: Fix import/export of RealmExport table.,2,0,0,1
+55e27e2a28b6eb25b12c71af428d73663e47f1e7,1772119853,upgrade: Fix incorrect check for upgrade access.,4,26,10,0
+294f5fc448150efb5ffcd173e2c698ef11ff953f,1771694970,"zilencer: Better errors on non-200, non-JSON, or weird-JSON transfers.",1,10,2,0
+d184faf98c58165e1420864cffb98b8dcb17d6f2,1771355754,streams: Fix checking metadata access for web-public streams.,1,1,1,0
+4f40d9646ef2d804f17d4ef341b5367cbb1a7c76,1771263646,i18n: Fix \xa0 character in a string for translation.,1,2,1,0
+2c4c8b1fe61bea996429fa51e7e6ba6242f16a8f,1771132474,realm: Fix event sent when updating description.,3,5,1,0
+46b1708ee17422486477220690dcc267a32aa374,1771122236,fenced_code: Fixes fallback to plain code when Pygments fails.,1,1,1,0
+244b771096e9f7e3905a787bdd3aa65a16f2570c,1771120665,stripe: Combine fixed-price offer checks in process_initial_upgrade.,1,8,2,0
+65b46ae85c9c48d3e0d4a159a7b66cbf5865ade0,1770916079,narrow: Fix message history blocked for archived channels.,1,0,0,1
+77103cede13ae0ce52c378c8cc262d935d63dd9d,1770854313,video-calls: Use shared CreateVideoCallFailedError for error message.,1,4,2,0
+6f1f930f1cd20f48d0f24b91717cfe28e9b5ffad,1770407651,export: Fix potential set precedence confusion.,1,1,1,0
+947ef252d453403a994cb0c189c7207ffaf3f8ba,1770079255,"rate_limiting: Improve ""Try again in ..."" rate limit error pages.",7,17,10,0
+de1420af49ea4dcee9caf66a03951cdba7ffde46,1769831991,api: Fix permissions querying channel/group membership of bots.,2,3,3,0
+8e56d952478e959f45c0e14b52a529bc608c5cda,1769728071,portico: Fix built-in emoji rendering in organization descriptions.,1,1,1,0
+624558ffb226c101fbbfbad5b7cf6b346452d2c2,1769628364,import: Fix missing avatar thumbnails.,1,2,2,0
+822e312c5c632c41882343ec03c297b6957fba80,1769038491,missedmessage_email: Fix single recipient assertion.,1,5,3,0
+8556c5fcb033f902822f7149de59404d7d42ae25,1769038491,missedmessage_email: Fix missing '-group' decoration tag.,1,0,0,1
+df642dc05421beec5bd6f8ef69f4d224110829f9,1768957769,register_device_to_bouncer: Fix runtime error when retry limit exceeds.,1,4,1,0
+9e01f07a1eea1410a75a2dfe008f439ca4ce0d9d,1767744317,error pages: Fix exceptions from missing request_language parameter.,2,0,0,1
+00f7522fa8e68efbc6e106a9fdc78d75923b7376,1766283827,digest_email: Fix error on including archived channel messages.,1,3,2,0
+98e14a644f3e73b1d178a2ed1edd95a88a9ad858,1765995523,markdown: Fix linkification of URLs starting with query params.,1,2,2,0
+24fc91dc5a3cca7c8878ed5fb026e77ff6ec21ae,1765917193,import_util: Fix a variable name in `get_attachment_path_and_content`.,1,3,2,0
+5bf9f263a3a0f68b55021378a7f623381a44de4e,1765327620,openapi: Fix add-reaction curl example to use dynamic message ID.,1,3,3,0
+896ec5b07d0b74f5bdb3a6c167a7a937c9a63c54,1765215666,digest: Fix CSS inlining in developer preview.,1,2,2,0
+c7f4538090a6044ca8d8abd66c502c89191e7062,1764706837,webhooks/newrelic: Remove datetime error handling.,2,17,4,0
+365ecd2bc756bc8700d239f77430492987677e4f,1764133307,realm_export: Fix error message for large exports.,1,1,1,0
+dec9fd3908bb57f234cb0f8e114b747a74b22b4d,1764114500,api: Fix sending fake users when fetching inaccessible users via API.,1,1,1,0
+5bd538b8d6e8948321ea117018dc231960c25a28,1763762262,realm: Fix extra data for entries when changing max_invites.,1,2,1,0
+ece7867602193074b92462c64b075d0e34c82693,1763762259,realm: Fix extra_data for REALM_PLAN_TYPE_CHANGED audit log entries.,1,1,1,0
+a5bb330a35215c892e5de1c7827a8a1defea2d27,1763762216,realm: Fix extra_data for ORG_TYPE_CHANGED audit log entries.,1,1,1,0
+4dbc9bd281da5958e236596391fed1fbc59880c4,1763761994,realm: Fix extra_data for REALM_SUBDOMAIN_CHANGED audit log entries.,1,1,1,0
+6219e518188ce246111f420a8ab7f6afc432e4f4,1763496724,"middleware: If there are no realms yet, show proxy errors to end-user.",1,2,1,0
+dadc072cb5ce32b055400cff5a26e334a0706190,1763496724,nginx: Also error on serving over HTTP without proxy headers.,1,0,0,1
+3e3d09b9c77c67ffdae0ccf1fdd187e8f5b4728c,1763073975,slack_import: Fix unable check import progress from confirmation link.,1,0,0,1
+eefb88f0eaa8089b0959e6340e349d8c23557a1d,1762288779,push_notification: Fix invalid `data` arg to firebase_messaging.Message.,1,0,0,1
+048b4a6ddf32488aeeb02985f4608fddb97ed502,1762186518,push_notifications: Fix error while sending legacy notification.,1,5,1,0
+a473d05840aabb09abb8aed1c85e2ba6cd1ec0f9,1760114975,slack: Fix formation of bot email addresses with non-ascii chars.,1,0,0,1
+33b8eabd9f69af0eae2db10306d305546286e79e,1759276074,message_flags: Fix type error.,1,1,1,0
+b4c63b73dc61a14225088a0d2e4d41458720f830,1759261811,prod-template: Fix link for LDAP email sync unique ID.,1,0,0,1
+eaa2ece4e177f67fa4dca14bbf5feb8975fba3ab,1758047753,slack: Fix bugs during import of thread messages.,1,6,1,0
+203da5008a0ea7e7b84e7a96818632c007856abe,1757367534,stripe: Fix licenses not updated to latest seat count after trial ends.,1,0,0,1
+271aba001c09294ad4394a74f3dcc78bea82f3d9,1757095265,api_docs: Fix 500 error on `/api/register-remote-push-device`.,2,2,2,0
+257cfad6670787a1dea96053efec82844020e455,1757093701,outgoing_webhook: Lump chunked-encoding errors with connection errors.,1,1,1,0
+1caff10df7a18d56ec95338651e03ac24a64a798,1756320873,corporate: Send fixed-price stale audit log internal billing email.,1,0,0,1
+208f1b30dbbb694bb605d232a90d6d669a4ef2c2,1756320873,corporate: Invoice self-hosted fixed-price plans with stale data.,1,0,0,1
+b771f92ea144800feaaffe5f64dbb2104bbafc5d,1756310935,stripe: Return 400 error instead of 500 on invalid tier.,1,1,1,0
+22b231ab6f8675627f44e4dcd4cd7627c602e9e2,1754523280,channel-folders: Add PATCH method to reorder channel folders.,2,1,1,0
+8af90294d8d8b817f44fced9d8e33ae53cc9413a,1753507791,altcha: More error-proofing around settings validation.,1,0,0,1
+fa23059f17dfe4f6a8b3005a5ff5c0832bdde052,1753421705,event_schema: Fix Enum validation in check_realm_update and friends.,1,0,0,1
+e7629ef07dc93484ec5a762273204d85d66f1885,1753383140,message_flags: Fix message flags not updating for wildcard mentions.,1,5,3,0
+1c7dd83dbe834d2d0e4c4c6ec5cb9f6074d67d0f,1753294306,register_push_device: Add an error code to push-not-configured error.,2,1,1,0
+520c58bf6bd3d010937cb632524c75700ac000e9,1752683200,narrow: Fix topic highlighting issue with apostrophes in search results.,2,11,5,0
+b1a7db36622acb7e6c2e710c927a3a5c2dcd71a7,1752589964,forms: Use monkey-patched SetPasswordForm generic.,2,7,3,0
+a43bdcd1665ec220cfdd97087a833896a45f51cd,1752531103,import: Fix is_realm_imported_from_other_zulip_server logic.,6,9,7,0
+1c5c2b79ca7fe2c7bd8c81bd88ad6de2003d7aa8,1752531103,import: Fix import of RealmAuditLogs with modified_channel_folder.,1,0,0,1
+c846302417d306e90fc8ba9e5a52b33453c322e1,1752529958,send_to_push_bouncer: Avoid repeated `code` lookup in error handling.,1,15,5,0
+5b1ec0035020b5cfce4f769a2555531526207b6b,1752274344,remove_single_newlines: Fix double-space issue.,1,1,1,0
+76811e0171e7e1a557e572d8dded623d1040e114,1752274100,event: Fix navigation view event schema validation.,1,6,1,0
+6bf6249d56507b0409ba4eb1fb8a7b5e0f4d0038,1752262486,users: Fix `check_valid_bot_config` bug.,1,1,1,0
+ae9336a904e7a55108d47ef23eecb4b37c85529d,1752262341,api_docs: Fix missing `display_recipient` object in API docs.,1,0,0,1
+c105bcc32258334b592303c93c0925fb5a3faf93,1752161444,stripe: Fix free trial pay by invoice customer billed twice.,1,0,0,1
+de1e08b9bf8af994102eaec5191224fecc5f769e,1752085074,"typed_endpoint: Handle ""dataclass_type"" pydantic errors.",1,0,0,1
+01935c5be28c39121bef373606ac8b838921413f,1750370639,message_delete: Fix flaky 'do_delete_messages' function.,1,4,2,0
+7970e1fa451354c3ab9959b9ce3ef40d4f9cb49c,1750362474,streams: Fix error while sending notice in deactivated stream.,1,4,2,0
+75da563776f06cbcee1481d27604525215921cd8,1750290931,slack_import: Fix bug when need_select_realm_owner is not set.,1,5,1,0
+4cca5652e3d85767d944ee4a99793a9d5e8088f6,1750095985,slack_import: Pipe file processing error message to the user.,3,3,3,0
+b10bf1dd208cc01dc907ddd9bf76e6708ba14ed4,1749745958,remote_billing_page: Fix redirect on serverlogin/…/confirm/ error.,1,1,1,0
+f4f8f66961e67d1b04a411a5c7be9ca3a26fde77,1749684325,user_groups: Fix get_members_and_subgroups_of_groups type.,1,1,1,0
+be5a6e88e111d15488aa0a12a6d406e828fb352a,1749163659,integrations: Fix `INVALID_SLACK_TOKEN_MESSAGE`.,1,3,1,0
+b57b783dd8091216d6111d0e854912cd3d5548bb,1748477887,slack: Don't show error code to users.,1,2,2,0
+18b0681d26bf1bd12e476ec55cf92e33bde5aafe,1748477887,slack_import: Show validation error on empty slack access token.,1,2,1,0
+68372f8e0341b79ea3e2f85ae86f147c31bf1e6f,1748477887,slack: Change invalid token error message.,1,1,1,0
+df74c54f3870926116749da8b4ddd8a0a2826de5,1747935081,find_account: Fix HTML version of email.,1,1,1,0
+201a71b57592c631054a41ab29d9afd9fec251c4,1747868910,mattermost_import: Except error when converting messages HTML.,1,1,1,0
+31ffe1287369258c13abe1080bfff55d27ef4a69,1747697984,logging_util: Error-proof against weird exc_info.,1,1,1,0
+9a043494fbfee3a09b4a2ffba39645cfda8ebc08,1747527520,sync_group: Fix incorrect reference to ldap_logger.,1,1,1,0
+ac671e2e4b753784961be7f99faac9717d64b61b,1747418157,stripe: Fix bugged tracking of invoicing status of plan.,1,1,1,0
+70e45f45c02206e287a8b680c25a4bc0039d193b,1747178601,settings: Add setting for marking resolved-topic notices as read.,8,38,13,0
+c2007ebf30eae1d7ddce919113b632847bf0da4f,1746806697,support: Fix unit for file upload usage information.,1,3,1,0
+cc39b6860b1abd128b641572bb5e79da6ce90ffb,1746555136,email_change: Use HTML error for user deactivated error.,1,1,1,0
+c018911c5bd39acf1ddd96beab7c106d0d67d2cd,1745898550,slack_regex: Fix overlapping capture groups.,1,4,2,0
+f33c5b9c1e82660ce60ad8509d4295a59ac4e3d0,1745897248,slack_regex: Fix wrong comments.,1,5,1,0
+1eecbad38112366f79199a40c85662de418ae770,1745887496,ldap: Fix the syncing of user role via AUTH_LDAP_USER_FLAGS_BY_GROUP.,2,1,1,0
+4dd1826532e3a78004cc41247a750ac01aa633f2,1745887496,ldap: Fix dev/test-specific bugs with AUTH_LDAP_USER_FLAGS_BY_GROUP.,1,2,2,0
+e8364d8edd791b4b3a917978d249bbc3d2798820,1745620440,integrations: Fix jotform integration to receive files.,1,1,1,0
+cb3dc88dcf39ddb68a7e580b7e3e987b34292757,1745259520,"corporate: Show ""Fixed"" as rate for fixed-rate plans in activity charts.",1,4,3,0
+d34bdf8af5b6190df95d837ff2cccaf39f973092,1744819365,users: Fix comment for base_bulk_get_user_queryset.,1,2,1,0
+ad31ef22f2b45a1e63ff97a4880535838af9b680,1744324017,narrow: Fix get_base_query_for_search access restrictions.,1,1,1,0
+7c470f016149039dc770944710236d11645c698c,1744141269,streams: Fix events send when archiving and unarchiving streams.,5,56,11,0
+80c969894389c532702b6883b0525336a0d47066,1743789606,registration: Fix 500 error pages rendered without context.,1,3,1,0
+0fd79e379e9dd05e2f17a87cfa8e0e5a54a7c5a3,1743209068,export: Fix public exports.,1,3,3,0
+0b5d0a348ed7f4a39d69632459528296e431a67d,1743209068,export: Fix get_consented_user_ids to also account for bots.,1,5,2,0
+ec89e5afd2524a7609d2b90932e21f6ce150d74f,1743105112,billing: Improve error handling when invoicing plans as needed.,1,25,10,0
+10a02142dc0f87f129da32f794e64062d1419915,1743105112,billing: Extract helper for sending fixed price plan renewal email.,1,16,2,0
+d5e28bcd28bd9041d4ec64d40540f580fb14fe98,1742945901,slack_import: Fix thread conversion condition.,1,1,1,0
+37b7a32eb4b515ef6081c25db305dc382de317f2,1742921092,backends: Fix exception with password lengths above 72.,1,1,1,0
+e6dd79f2413cb87afcef9f04a6f0f35e4bae655c,1742852483,registration: Fix language code missing for `find_team` emails.,2,0,0,1
+ec7252138c557fb569ccd87bfac2df4c22a8fe4a,1742446454,home: Fix compose box not visible on focus in Firefox Android.,1,0,0,1
+ce7d07a498e24332a608ae4a41ba8a1bfc4935d1,1742409491,populate_db: Fix `is_channel_message` incorrectly set to True for DMs.,1,0,0,1
+2c548d4856db0326c5b792c8db7b9a96f72720b9,1741833155,"settings: Allow ""resolve topic"" permissions to be managed independently.",4,13,4,0
+887e3faa3110e9010d32ef4bc1f3c3f91952be56,1741760287,narrow: Fix -in:home logic when nothing is muted.,1,1,1,0
+c031cf9275af056b3befcb2d2c91e87c6a14f65f,1741637276,import: Fix export/import of SavedSnippet.,2,0,0,1
+acb1731bf90310a004bee15ddf718d18c23faad5,1741637276,export: Fix export of child tables when exporting mirror dummy users.,1,1,1,0
+6dea58623c894be8fe333de4bbafe34941b6971c,1741133425,"errors: Standardize ""already in use"" error messages.",3,3,3,0
+b6f09b6dab0e027405bbbb3ce2c24efd07ba6328,1741133425,errors: Use shared class for message when email is already in use.,2,2,2,0
+6801c6de7b8559631d9f45ae57dfd20049038235,1741132554,message_edit: Fix moved msg not updated when user not sub of new stream.,1,1,1,0
+1d33214b55569ab01fcde5ae002c558a2aaacf8d,1741117041,narrow: Allow spectators to use is:resolved.,1,3,1,0
+c4e3ccafa2b4c7448f2e64cc59b51f46bc1e3da8,1740793324,stripe: Delete fixed price plan offer if customer on comp access plan.,1,13,1,0
+22de8cfea3afbee76230ac425d33440da2a1fbfd,1740784521,counts: Fix current_month_accumulated_count_for_user bounds.,1,2,1,0
+18d83534ffca982a2577ec35a36c0a813a63f4ee,1740676935,github: Include old issue number in transfer message for new repo.,1,1,1,0
+9649e0d7c06bc6b92cbf649f7d72f684b8aa725a,1740603117,presence: Fix for last active time for invisible mode.,1,4,3,0
+0338fd735700ae12e20c2bfed43fd91a1dea4579,1740512524,get_realm_with_settings: Fix unnecessary joins with channel.,2,26,8,0
+498c6c485ebf54815313f4546ab43a8cc6e88d06,1740508785,zephyr: Fix compute_mit_user_fullname for py3dns returning bytes.,1,1,1,0
+71e412ec00934cc8b70bb691fa3114082360d811,1740436062,bots: Fix email already in use error message.,1,1,1,0
+9d08063208e799fe0a29eaa6645d09cbffa40bba,1740180854,webhooks/github: Added support for issue transferred events.,1,3,1,0
+ec3d1876590424430470a41e09300ab47f859a1a,1739945083,backends: Fix type errors.,1,5,3,0
+c562503089f4a8ff0c2e510baba51a395f839780,1739393425,markdown: Fix stream description with topic permalink not rendered.,2,4,1,0
+4789de2e96ee9df9c2fc45831cc0faa699c07656,1739393425,markdown: Fix #-mention of private channel's topic made by system bots.,4,12,3,0
+a2dd84541d61ee5da474a89d328c17f7a864c216,1739393003,auth: Fix 500 error on accessing selfhosting subdomain user login page.,1,1,1,0
+25a0d97a2b40ab3602902c0c4521268d906b2551,1738786959,zulip_updates: Raise error to explicitly log deactivated channel case.,1,0,0,1
+8a64940868ecc70b94ad2fac561e868581be0319,1738695750,"message_edit: Fix ""(deleted)"" not showing for empty edited DMs.",1,7,1,0
+21412b9f792eed354815ced68ff9e7628359c1ad,1738695680,"channels: Auto-mark channel archival event messages as read. Previously, channel archival event messages were unread in archived channels, which makes the archived channel accessible from the inbox vi",1,0,0,1
+fd70e83980ebe1f7c2a1a6c19225e1144ca458b9,1738618922,streams: Fix incorrect setting value in stream creation event.,1,3,1,0
+ddcc36c3aad2605705006ce29851bae41ca3ead8,1738276356,"register_server: Improve UX with the ""hostname already in use"" error.",4,7,3,0
+b9322eeaff0c94429c89116cd76545090226cc4b,1738276356,register_server: Fix help string for --registration-transfer option.,1,1,1,0
+ce6b5cf06824918d27a361d82de85080e19bd209,1738101548,message_edit: Fix recipient of event due to 'do_update_embedded_data'.,1,1,1,0
+685e49d34d273e1b1988774ff39a8fb055d4b331,1738091450,"zilencer: Improve ""hostname already exists"" error in registration.",1,1,1,0
+4b8247731e0b0618ec933e034691e185e57d30a7,1738006986,topic: Fix comment to be in the right order.,1,0,0,1
+3b84dd3b8cb24153a0d50d6b6feac33ab5cfcedb,1737788398,stripe_event_handler: Fix UP038.,1,1,1,0
+9fdaa9de0cde4143147a73e369c38b8231b4d74d,1737502753,portico: Fix logic for scheduled upgrade context variables.,1,12,3,0
+d1cbb0dd59c1df91c6f24468a1ae13e2d97f155b,1737048608,"CVE-2024-56136: Don't leak information via ""invalid subdomain"" error.",1,1,1,0
+e963d5eaa9d73faa31b9c9e1463a2ac0a5169e7a,1736969004,billing: Fix deleting next fixed-price plan via support.,1,8,1,0
+fb91cd6f4d011e2a4ac81710599295cd42a9dbe0,1736893341,message_edit: Disallow resolving empty string topic.,1,0,0,1
+0a6579640f5a47a8109232a6ced2c650aa509a30,1735942479,message_send: Fix stream still inactive after sending message.,1,1,1,0
+0b063e73feb228b1be9cd5d7eeb96571eef5f681,1734460402,stripe: Fix error on visiting `/customer_portal` without parameters.,1,2,1,0
+4b82c3258fbaa27ea79ad9f3b5b13171bda4dd0f,1733711668,narrow: Fix unmuted and followed topics not visible in combined feed.,2,21,10,0
+118e6c36f84edc0fa66553f69708859212d88582,1733505825,message_send: Fix checking permission to send DMs.,1,1,1,0
+e731fb9eba0600bd9b35ad64ef76e6474e148239,1733191738,integrations: Fix Jotform integration by accepting form-data payloads.,2,7,5,0
+09e0ec35e117a9ecc0f330c15a02f8c310f1aa59,1733186496,narrow: Fix empty `and_` depricated warning.,1,1,1,0
+e5db6ac557c362a6f98dcb4d77f15d72c888c9eb,1733186496,filter: Fix check for is personal filter.,1,1,1,0
+d6fe41878eed78b607b12d2b23fd8336171a5e14,1732653811,integrations: Fix $ position in Beeminder message template.,1,1,1,0
+a0bbc62f2b9e97ba027ff490bafceb48ccb53ad8,1732653759,support: Add fixed-price plan configuration to Cloud support view.,4,26,4,0
+4681c6154d0a3475eeda24b5a1400b93cbee2976,1732580531,unarchive_stream: Fix logic checking for name collision.,1,1,1,0
+f197d881ca52e6ebbbc82860ca5a3e879e55fe75,1732301321,streams: Fix handling empty groups when computing setting values.,1,12,1,0
+cd55488487ff084e1f14952e41b5200b098c6e85,1732214073,billing: Link customer stripe ID for manual fixed-price plan invoices.,1,0,0,1
+f4c00ce0538a6aff976a25160a3221d6a434d88f,1732051602,streams: Fix setting values passed in never subbed dicts.,2,4,3,0
+9e9e951a4a1b92b133a2b9153e679bbae204bdb2,1731294872,corporate: Fix misuse of timezone_now() as parameter default.,3,13,6,0
+fdf90f7ad15b289494fdbef76f5df05390096eec,1730393701,create_user: Handle integrity error when importing settings.,1,2,2,0
+d448b751763e01ea6b52d943c61115a2507d17fa,1730327609,slack_incoming: Add ok=false to JSON in case of error.,1,1,1,0
+fc50736f4e0f9c948aa1462a16669ed8c6b6da82,1730306912,slack_data_import: Fix incorrect hyperlink conversion.,1,3,2,0
+481ef24b53e00e7aee974f3ede6d6cfbb079acd3,1729805731,auth: Tweak invalid credentials error message.,1,1,1,0
+af9b44ed024b71db68db5065f3ba8b3484480aed,1729783396,auth: Fix invalid credentials message in login form.,1,3,1,0
+46db52dc96f76b4ec2170fa633e23b0627f9a51f,1729205237,avatar: Use fixed avatars for system bots.,2,0,0,1
+3d65a8f78a23c88cef189389ef980eb9549420a8,1729096807,user_groups: Fix permissions for joining the group.,1,1,1,0
+b4ae76be65421d3305274f477aeaa1e059611bb3,1729024229,upload: Improve error messages when uploads limited by plan.,2,7,5,0
+a7c534b1b84014befdfef7916f0460095e9d0f28,1728585464,events: Fix updating subscribers list when deactivating user.,1,8,2,0
+a787c7ff803b66e795dd68a1cef11fc6b2a019b7,1728522775,"topic: Add a first-time explanation for ""Resolve topic"".",1,0,0,1
+ba8801b07f8c28eab3af7531cb7276eb0295112c,1728434598,import: Fix incorrect RealmEmoji query.,1,1,1,0
+c3f2615e205944a04bdb0aba53a00dbbc991d272,1728326106,"submessage: Fix recipients of ""submessage"" event.",1,3,2,0
+d6c48b7185bfe6c4ed2d70047d1c23b84588e8c7,1728326106,"delete_message: Fix recipients of ""delete_message"" event.",2,10,3,0
+b8a039ee998340b9762e98a558e4fe006d3bd756,1727801133,user_groups: Include settings and supergroups in error response.,2,25,2,0
+e6e3b1212478af42aa1f99b5f366b90f10ef08ed,1727549610,import_realm: Fix crash importing data with topic moves.,1,0,0,1
+9b6716427078b3fdd817013a0d6f48c618abc18a,1727377092,email_notifications: Fix emoji being giant in Outlook.,1,3,2,0
+fcafcb24d7c4d59e473e7cac2fba9b9367144486,1727227106,corporate: Fix decorators to pass arguments and update signatures.,1,4,4,0
+137f4fccdefc55b4c172dbd790e45c957715b59c,1726858959,billing: Highlight manual license management errors for admins.,1,0,0,1

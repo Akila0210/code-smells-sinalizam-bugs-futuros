@@ -1,0 +1,150 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+1990f5ca1441088c52d23e740fad1690c660d463,1789584293,fix: migrate missing registration records (#11288),1,0,0,1
+7e9eeea5355bc3aa374648a56e96149b83b808bf,1789584143,fix: apply materials only to a group's scheduled sessions (#11770),4,54,12,0
+c9ba7a7b470a07f24ca94c0a0f6e7ae485a1b04a,1789084088,refactor: raise SaveMaterialsError instead of returning an error message (#11739),3,69,10,0
+6da8ac61ab48864744dc413157b3f061c6e16b2a,1789068249,fix: use data-name when moving slides between sessions (#7144) (#11735),1,0,0,1
+e52df75fcd20a40f6ac85ba90352312558a67a31,1788459062,fix: set SMTP host via initializer (#11698),1,2,2,0
+79333380338a37bdd1c71dbff5d25182cc13a5b4,1788281104,fix: sanitize even more xml-unfriendly chars (#11681),1,0,0,1
+1ea0cf14e9d5800dae8d48e3460d023a0b0fd159,1787862641,fix: Point to pending interims in meetings list (#11069) (#11241),3,2,2,0
+5a88e9e7ab46be3b9e153c62ef5d3e69abb4c053,1787340657,fix: generate idnits2 rfc-status blob for 5-digit RFC numbers (#11621),1,4,3,0
+95edec0c2cad0f648a282f4c788ce3fada11521b,1786718970,"fix: accept std ""To"" addrs in announcement tool (#11524)",1,13,3,0
+9b834176ee2b6f158a20f937a1c19f69d1f1f718,1786591736,fix: Use Django Collate() when listing all ADs (#11234),6,9,6,0
+bc04115e40c93d19718434e81326e1bf34e8e7d0,1786587245,fix: prevent slide upload by participants after session (#10582) (#11258),3,3,3,0
+2f370df0fb77a0e000723129a6790871b41eee11,1786583697,fix: Use 'Working Group' or 'BOF' on session notification messages (#11028) (#11235),1,2,1,0
+cb2afddf62dbf45a90474822d56d206efe43311d,1786566652,fix: add email validation to secr announcement form (#11245),1,0,0,1
+ccdb08aeee1203bcd885a9624e7e4d5091e5010e,1786376601,fix: log exception detail instead of reflecting it in 400 responses (#11332),5,5,5,0
+ea013e42572a1bf7f82a41f1c689ec078d2a6a35,1786135847,fix: handle exception for API filter values that fail below tastypie (#11340),1,30,16,0
+8d13b68cbfe8698d4e884b9f59757bc7c0d1a66f,1784472095,"fix: on search, order then truncate in all branches (#11250)",1,0,0,1
+8d7139b0538605033a8577174ee5aefd585ad145,1783718675,fix: use RfcAuthor in bibtex (w/titlepage_name) (#10947),2,1,1,0
+e7360821d7da140b8348db42d11a8957e0cef195,1783364330,fix: 405 instead of 501 on POST to v1 detail API (#11162),2,2,1,0
+eba657a9d04aee815a14d07a6706ffbbdfa0b207,1782849699,fix: Use primary address for ballot email from for non ietf-stream docs (#11119),3,3,3,0
+ea7406f5ca64dbc6ce0fb85a3c9ca029c4a68ca6,1782849532,fix: consistent counts at proceedings and proceedings/attendees (#10935),6,130,17,0
+f158244c292d725487c7e810de8b174bd46f5765,1782849357,fix: remove unreachable old RFC-Editor sync code. Flatten redirects. (#10967),7,775,73,0
+b05e281a7f7ad15106bd06ad124ef52ee546c6f0,1782849091,fix: include URL to I-D Archive in WGLC messages (#11056),3,1,1,0
+a89f27bcf5bb7d45119ae2cad5b6b553f91888c9,1782231579,fix: Use non-four digit RFC numbers for DOI (#11080),1,1,1,0
+af603788927fc11746be350b4fbb4d6a15ca27b8,1781557318,fix: scrub control characters from object values headed towards lxml (#11040),1,7,1,0
+6b185be2961952e25a3ec226310593a4544a4a10,1781134772,fix: sort the search results document column correctly (#11015),1,1,1,0
+7e3e3cb503aa9ec2f757cabab85c944771ade8f9,1781049079,fix: tweak logging settings to avoid spurious keyerrors (#11009),1,1,1,0
+35b4048097ff21ecac84656e1adf382100bf56df,1779380241,fix: meeting_stats -> 404 for nonexistent meeting (#10896),1,7,2,0
+c6b49e78401dd6605a575a197d28ebb71c76b2e4,1779380108,fix: remove no longer needed notification to the rfc-editor (#10911),6,66,16,0
+e37a2c97c22636c0d69330c49693bb1071b7b922,1778862148,fix: stop linking to pdfized txt at the rfc editor site (#10873),2,10,5,0
+1e5f5db9c24db321097dc70849783eff2c3f8057,1778788325,fix: avoid PosixPath.endswith() in run_yang_model_checks_task (#10819),1,3,2,0
+9f6fa7d4f6f11043934d6825f2f840d008bb472b,1778615520,fix: allow empty keyword list for Document (#10848),1,0,0,1
+2d084d18843b689ac6860d464b1be8eb07b86b5e,1778603344,fix: backport CVE-2026-35192 fix from Django 5.2 (#10850),1,1,1,0
+63a69945ab11b1c3b3ec490fb260073c90eed0bc,1776461058,test: Squash some transient test error vectors (#10730),2,18,2,0
+629ffb13480201e25fc5d941cfcea9de123562f9,1776449063,fix: decode non-utf-8 blob content (#10729),2,13,3,0
+20480d6242254693b3dbcbf9b73380b5b3c838cb,1776365963,fix: force notprepped downloads (#10719),1,2,2,0
+1689b88859e7c7fc49de4c96c9ac3eec7c239e50,1776139594,"fix: Wire bcp, std, fyi index creation (#10706)",1,15,3,0
+aa847b4b8ae292e60f9d8f96bc23904c156cda47,1776107706,fix: look in target if draft name not found in anchor (#10636),1,0,0,1
+73132b34f6dc4088a5a27977f68d8a05cbc38e03,1776101922,fix: resolve procmaterials when uploaded (#10693),2,3,2,0
+abab6373f5f465bdcc052f45c5def0710f360dc7,1773979360,fix: reduce db churn and log noise for rebuilding references (#10563),2,26,8,0
+2c59afe783216285b9695e99ee64547fe4e66469,1773429278,fix: drop stale obs/updates in rfced sync (#10543),1,22,4,0
+7f28542c82e2c51210daf77ca10f9682c0ea709d,1773075777,fix: finish dropping email as RfcAuthor field (#10512),2,6,2,0
+492888b8a22113becc2cbe3900ba3294cfc6d7f6,1770910451,fix: handle doc_rev is None in Document.formats (#10401),1,1,1,0
+4a024d9d64e36714523b2f9e04bdbc3005aefc03,1770747943,fix: identify editorial drafts that should not expire (#10388),1,12,4,0
+f8be1436fb9570eb623c6408cbb755e39bb18b22,1770744819,fix: add id attr to liaisons ButtonWidget (#10389),1,1,1,0
+a174f43574c5ed4f20ddcc0d600d03e5156fb351,1769798987,fix: use current time for bofreq revisions  (#10333),2,8,2,0
+a28594eecbe5000950ccd6a12bcadd5c61018183,1769018137,feat: add option to email users about duplicate accounts. Fixes #8174. (#9850),4,10,1,0
+4f1d8000b47aa3a3deadabfa4a863cb741227281,1766155087,Merge pull request #10135 from OR13/patch-1,1,1,1,0
+4f0102d4f48e59ab65e0545959315f060a9c3a11,1765909682,fix: remove redundant options (#10117),1,2,1,0
+0dd84be354aa872e0bc2582295a97f7491dc7b21,1763486910,fix: recognize Editorial Stream in queue2.xml (#9965),1,0,0,1
+33c0a894b3c1a4122f128117c295709e6f3c83ca,1763481676,test: fix selenium selector syntax (#9963),1,1,1,0
+c43092560c50363f59914205d059fec103350720,1762703511,fix: add resolver records when importing minutes (#9907),1,0,0,1
+bc4752d8a09070680efe0f198fb4f8ac7b125233,1762544828,fix: AD order in IESG ballots (and other places) does not handle UTF-8 collation (#9836),3,4,3,0
+bd6a160508422da82ca24bdeabe08a9b7bcdb16f,1762521851,fix: add most recent ballot hint to History tab.  (#9851),3,2,2,0
+6db7d4afbe2b876192d0aa4a63a0bbe98a3806be,1761692813,fix: don't trust libmagic charset recognition (#9815),1,4,2,0
+a3a3d215ca4067e722ead94e886175adb589e235,1761239688,fix: don't limit from_contact for incoming liaison statements (#9773),1,8,1,0
+1d2d304fa5c99db6cd2a944328246ce900c73b3c,1760629144,fix: improve proceedings caching/performance (#9733),2,7,3,0
+d5660ab8e953fec25dbb20025aba73b2e58f0609,1760563818,fix: unbreak EmptyAwareJSONField (#9732),1,15,3,0
+4be83ce312dde9b434f86cff928daf5882809239,1758301129,"fix: remove deprecated iesg docs view, link from ad dashboard to ad view of working groups (#9563)",2,21,7,0
+e1c75d46161939acaf093bb50cf91af9a2cbb7ea,1758209546,fix: disable removing liaison attachments pending reimplementation (#9555),1,13,1,0
+ad5823e0c6ebaa88ae6c949e1bdefeab951cb280,1758208951,fix: properly guard state transitions (#9554),1,13,2,0
+76f56ceabf4a101c7a8f72946778b7bb5b63f570,1758208830,fix: adjust anachronystic urls - doc_ids became numeric years ago. (#9549),1,2,1,0
+6b58aa4bd47fd5fe84750a0cc66dd38b8e801c72,1758208803,fix: edit only attachments actually attached to this liaison statement (#9548),1,4,3,0
+acffceba0b8f61d6a5c972080df41f9e86743919,1758134780,fix: Rev Fix Option 2 - Htmlized url regex (#9538),1,1,1,0
+c71871855769d9c2980cad853cf92a9ec25cb50a,1758056145,fix: normalize 3gpp groups and resolve duplication (#9505),2,2,1,0
+6e62bb32771cb564f52201a376ad6e754155343c,1756482291,fix: remove iab executive director specialization from the liaison app (#9435),3,13,2,0
+b3f2756f6b5d6adf853eb7779412950291169c38,1756318008,fix: clearly show To and From groups in liaison statement email (#9432),1,0,0,1
+64884e78ad3169a0d488ae3d046c1d65acf376b4,1755799385,fix: actually call fromisoformat() (#9399),1,2,1,0
+b7da3d7a779f310f765f205119624229d9a860d7,1755782749,fix: escape linkify filter input (#9389),2,3,2,0
+37e3ffc8c41ad5e15464af4d242b2d6ee09c3775,1754955463,fix: allow RFC Editor to add comments to RFC history (#9344),1,1,1,0
+a1a19e5b6cef8ddc8b6443b2e2844ee20be988fa,1754931651,fix: tz-aware tastypie datetimes (#9330),1,0,0,1
+39165a0b5d079459da601ea82f87c9981f6508b7,1754331954,fix: serve materials w/mixed-case exts (#9273),1,2,2,0
+649de73cab6c3aed3e909280e80e02272bc362a8,1754331226,fix: validate review_requests_history params (#9281),2,14,2,0
+827f4e74a1b9a8e872634f31e9484a3dc8cd0842,1754330955,fix: escape nulls in XML api responses (#9283),1,0,0,1
+e0546b1543565c0a293d198db9b15f1dd5121600,1754330649,fix: blank=True for xml_version (#9285),1,1,1,0
+ea8377db0d4ba8bc990c3f29386fba942f55c84f,1753708693,fix: Add Reviews history page to review teams group page. (fixes #9190) (#9191),4,0,0,1
+e55162360c198765ae16f2baa8413ed1b502fa9c,1753359949,fix: Improvements to registration admin views (#9185),2,6,1,0
+328ee129588c4b096808ab4e33afedd4b2cc5833,1753355067,fix: set charset for text/plain responses (#9120),7,38,18,0
+ae5080bb8d72d5e52534caf5b64d50dfda960730,1753281517,fix: better wrap of nomcom key in session (#9233),1,2,1,0
+e043c85dc218da5802ee63adec634cba5c30cb4e,1753114310,fix: Community feed (#9184),1,84,19,0
+8c1d881ff0ce1d10d02b18984fdc869fbaca865d,1753108331,fix: workaround magic false positives (#9207),1,6,2,0
+ef99ffe11d0c92806a6fd57328b8f252cd2849a5,1753108040,fix: correct RFC count in the activity report. fixes #9140 (#9178),1,6,1,0
+aa2770372287cad937e2aacacc95aefa90d9c6b3,1752953246,fix: AD dashboard shows undead documents returned to the WG (#9183),1,0,0,1
+2c8a7cda366d34d8eb1e0ee105d2b5c7b43a8cf3,1752931977,fix: add tickets to Registration admin (#9177),1,0,0,1
+aae03d94cfb6aaeb29e033b6f1f4557217218537,1752922209,fix: fix issue cancelling unpaid registration (#9170),1,2,1,0
+6bb20be44cd64ff064c2eb4ea23905bb71a65374,1752160355,fix: next -> continue (#9121),1,2,1,0
+58bc7c9c385f88b665796ab358210282d8313aaa,1752158598,fix: improve pw validation without js (#9113),2,40,4,0
+99775c4df25e68e2e4194d033107a7406353409a,1752098610,fix: correct iCalendar text escaping (#9118),1,2,1,0
+5ede134ec5710309565cd8260204bad4b0804603,1750788177,fix: task that repairs bad docevents related to subseries removals (#9053),1,0,0,1
+ec3aec189afb872b1ffe1c00952bac20d6712897,1750786486,"fix: remove stale ""contains"" docs on rfc-index sync (#9049)",1,6,1,0
+ecc478653ad6ff09122f07c7663884eee74b80ab,1750695980,fix: handle absent <title> in XML submission (#9044),1,1,1,0
+f85c1a4913eabd59d1ed2b594218e96ab47d57d0,1750454540,fix: do not list GMT as a meeting time option (#8507) (#8681),1,1,1,0
+df6266cfb3833f23a066212635960a2b86ec4b3f,1750442018,fix: block creation of floorplan without image (#9040),1,1,1,0
+8e082b698b39c3a658f04185951a1bb3be1fb854,1750303543,fix: charset for telechat_agenda_content_view (#8967),1,1,1,0
+d5b07d1a205b0ac8ca610cc3efcab64314fb4dd4,1750269319,fix: change related_email API to return all addresses (#9013),1,1,1,0
+5afea6256aed9a2a8941563d23569d847229ccdc,1748351977,fix: paginate search results correctly (#8927),1,1,1,0
+06de5dda67610a296c3e1a70255ce4030216834a,1747333721,fix: adjust docevent text for docs moving telechat dates. (#8905),1,1,1,0
+afa57830a34db56f08105115d9dcc1d99a3eff84,1745617856,fix: restore proceedings refresh task (#8842),2,3,1,0
+35db33961d91ada14c5744af3cf8c160e02c5614,1745343067,fix: lengthen liaison response_contact field (#8823),1,1,1,0
+d5e3840d4dbeec37415fae89ab578b1b71046b6a,1744730253,fix: 500->400 for bad /api/v1/ requests (#8802),1,3,2,0
+f9ca03086493a00ca188cb4cd949ba1831fd452a,1744158240,fix: unexpected chatlog links (#8774),2,1,1,0
+48f97c68406a158a4d4bf5da58e9168d12a5f92e,1743534753,chore: fix/refactor code near unneeded global declarations (#8765),4,14,8,0
+ed2059a5813130cbf31ce77c0978a35751addc6c,1742546726,fix: add blank=true to SlideSubmission.doc (#8688),1,1,1,0
+563fcee3a80d5036c9c490a794f31a78bd7a8e90,1742284418,fix: approve slides link for all pending submissions (#8692),2,6,2,0
+8af0dc457f4dda714046b6151a722e7d20b1a55d,1742261452,fix: add doc to raw_id_fields for SlideSubmissionAdmin (#8687),1,1,1,0
+44bb285836e032acb15d38febc82f4495a6dd9e8,1742110676,fix: use correct variable to decide to show meeting notes (#8674),1,12,3,0
+cb8ef96f364c3e76d6726f12889d534ab1b49a66,1741015299,fix: more submission date feedback; refactor xml2rfc log capture (#8621),2,87,6,0
+183cd995aa289632f194bff8b4b9c9b32a042200,1740161876,fix: maintain original TZID letter case (#8577),1,0,0,1
+fb310e5ce209ca3ce1b5e557e8beb795d9b75a02,1740152956,feat: useful error when submission has inconsistent date (#8576),2,3,3,0
+2f8b9c3cfa157ed14d19b372c877eaed3beb6391,1740071563,fix: ignore exceptions from blobstore ops (#8565),1,2,1,0
+04952d58fa05f8b47884f621d9c1c510df0eb9a6,1739896413,fix: remove all staging files for submission (#8535),1,5,1,0
+ed19b54d8a39fca72a292181bdb2c12e9b63a5b6,1738866907,"fix: deal with ""GMT"" time zone in iCalendar files (#8506)",1,1,1,0
+f85878c2e8acf6643288cfdf71ce1d97e26c8a0e,1738360284,fix: avoid writing a file (#8491),1,7,1,0
+da858725fd43b42255fa867fc2aa2abbec429299,1738254075,fix: guard against KeyError (#8485),1,1,1,0
+233e23f40ab7cb863d5992c411345e4ca9c10416,1737476355,fix: correct ftp dir path (#8433),1,2,1,0
+65a96948dc8545e3b15f791c9c855fc7c64d03bf,1737388758,"fix: map ""Editorial"" -> StreamName (#8442)",1,0,0,1
+1ffd205ef065ec5cd5fd66ddea55e2a702650579,1736866135,fix: rsync to the correct dest (#8421),1,1,1,0
+7d464fcc558a0e03a535e23bb0dd01f6e7a8dabd,1736443400,fix: keep the ftp dir in sync when the datatracker creates artifacts (#8401),9,22,6,0
+d25af5e71bcb75b4b4ba61d41c3e7655b9975a57,1734652893,fix: clean ftp copy of repository when cleaning repository (#8354),1,0,0,1
+d59e102c9f57893a18d56246dc8a8e8fb5414f32,1734124621,fix: cleanup ftp copy of repository on move to archive (#8335),1,0,0,1
+c747e972017142c81af5162207155ca31df7aeba,1734112099,fix: keep draft-iesg state on expiration. Update action holders. (#8321),6,44,11,0
+3055d17eb1c8f91a2152142bfce975b6dd2e82c1,1733761983,fix: remove unreliable statistics (#8307),2,645,51,0
+64c5ef16bd96cd8f2cc960a0224cfa502663c7ac,1733410207,fix: clarify replace wording (#8244),1,1,1,0
+b39b80fe1a3f218ed0cb25dc7bdb520a89454ebf,1733409974,fix: test file existence using metadata (#8292),2,5,4,0
+f76137eaae3dee819d62e9592f9360d4241e7098,1733409069,fix: disable raw/include in RST (#8300),1,0,0,1
+ff5b2e12f390162796135c7b9cd17c80934fb55a,1732316055,chore: fix is_authenticated logging (#8266),1,1,1,0
+9681d9f9786772e3b83a27661444b0c4af0b54f0,1732303854,fix: revert POST for document search requests (#8263),4,66,6,0
+622ded5d2b4db9d4bf948af0e1d0890edaa8bb33,1732293516,fix: ensure csrf cookie for searches (#8260),1,0,0,1
+394e32e022aa99e07c93823f7ad53679815a6124,1732284833,fix: lock session requests for new meetings (#8251),1,3,2,0
+51a76c603d193f4b09b76e6d19b5bc2b64125690,1732124423,fix: removew assumption about what pks tests milestones get (#8243),1,29,4,0
+bdf503a73ba42ea1fe514ecfd8c00ad12638b120,1732050416,fix: show meetecho recordings for groups with more than one session (#8238),1,0,0,1
+952bc90ee0e3a6a4f773dd1a6125dd7da9f97979,1732025269,fix: follow replaces when building list for diff control (#8234),1,4,2,0
+8c787b54f9246663ddd1bfc7b4a2faee2fb7d459,1731001296,fix: control test meeting date to be in the past (#8177),1,1,1,0
+277f1aafeb169068295d69c974bc312971a8fa7e,1730911117,fix: search for correct ids in test (#8168),1,6,1,0
+afbe6aa429bbc1499e1d6ba54e19359fa7ccccff,1730882994,fix: queue tasks in on_commit hook (#8149),2,6,4,0
+de494790b643f1875e125c149459f7bbadf245a0,1730819001,fix: Selenium tests via scroll_and_click (#8150),3,10,5,0
+19d80ffc833ba05e351f170b22e04ebe1aa6e493,1730651393,fix: fix statistics for RFCs to show properly. (#8139),1,9,2,0
+087bf1e77c7e677e3db402737d686ab5b1c6ec75,1730644456,fix: prefer PDF in (+refactor) materials_document view (#8136),3,24,11,0
+b926178e62e030db126f7aa291ca86e921d20af1,1730218711,fix: quicker calculation of status from draft text (#8111),3,9,4,0
+3130ecd9f56f6b9b0de25b1e832e8d80c50a3c2d,1729864329,fix: add recording-name api key endpoint; appauth url fix (#8081),6,10,7,0
+9c56ba9a0a53b6b92aa1cc0ac97764e976bf1463,1729200214,"fix: drop, not bounce, uninteresting ipr emails (#8057)",3,15,4,0
+de2e66ede3396e40baf6e20caf3f85736c9d50aa,1729200193,feat: report xml2rfc errors for submissions (#8000),1,14,2,0
+a338df16f23322b43fc57c5379d0807e61e12984,1729096614,fix: 404 instead of 300 for ambiguous email_or_person (#8004),2,34,2,0
+2d2e879bd15e2cfb71dbaf9c05a29edf01883343,1728919339,fix: versioned href for slides URL (#8040),3,13,2,0
+83f5fc8d1adbad3da99bb95dbbc15110be69e166,1728667475,fix: add exception to last<->first name swap (#8043),1,1,1,0
+148fa2f9f62d04fd11d2bac74c5ec1727a13a91b,1728581005,fix: decode header fields for alert msg (#8034),1,14,6,0
+364dec3e33cc0df8804d1792584c4ac97336cba6,1727908669,fix: fix wg anchor tags (case-sensitive) (#7995),1,0,0,1
+b34bbe59ad93726872105a1ed18fec6114f89502,1727887492,fix: hide rounded pill if session has no purpose specified (#7997),1,0,0,1
+c6389ba65fdefdce72661f3ee3d21f7d708da841,1726686120,fix: only send state change notifications once (#7953),3,8,5,0
+8362b45c8e94d5bf3585f27b2e821388d9b9fb14,1726596356,fix: optimize and debug has_role and can_manage_some_groups (#7949),2,49,24,0

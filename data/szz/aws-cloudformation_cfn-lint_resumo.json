@@ -1,0 +1,16 @@
+{
+ "repo": "aws-cloudformation/cfn-lint",
+ "sha_T": "8992c812cc122a337c4f1f327691757add8f4d20",
+ "sha_fim": "07a8e778db3c7c9703ff4c6a68b5983bf6c1346e",
+ "commits_na_janela": 648,
+ "assunto_com_termo": 126,
+ "excluidos_cosmeticos": 11,
+ "fix_commits": 67,
+ "ghost": 14,
+ "taxa_ghost": 0.209,
+ "pares": 328,
+ "arquivos_T": 870,
+ "buggy": 78,
+ "pct_buggy": 0.0897,
+ "segundos": 11.0
+}

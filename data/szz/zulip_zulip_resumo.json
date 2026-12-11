@@ -1,0 +1,16 @@
+{
+ "repo": "zulip/zulip",
+ "sha_T": "ccddbba7a3074283ccaac3bde35fd32b19faf042",
+ "sha_fim": "343dec3adce686bf64bcfb74795478cd1f73a8ef",
+ "commits_na_janela": 11132,
+ "assunto_com_termo": 1538,
+ "excluidos_cosmeticos": 140,
+ "fix_commits": 228,
+ "ghost": 45,
+ "taxa_ghost": 0.1974,
+ "pares": 416,
+ "arquivos_T": 679,
+ "buggy": 106,
+ "pct_buggy": 0.1561,
+ "segundos": 72.1
+}

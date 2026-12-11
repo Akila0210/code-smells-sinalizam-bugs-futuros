@@ -1,0 +1,154 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+0131cbbcc85b42076bbcbdd16737c693007c34c2,1789391918,Fix: `CouplingMap` storing parallel edges (#16988),1,8,5,0
+ede116c587559c97247100f8150a384f90fee1b2,1788863254,Fix control-flow builder overloads for static type checkers (#16899),1,37,9,0
+3f5f34377c95949ebe1de23cb618b521ab657278,1788799317,Fix BlueprintCircuit.compose to respect inline_captures (#16538),1,1,1,0
+65bd52bbbe826e2f751d88b9d5a70db8aa7b085a,1788765521,fix(transpiler): preserve layout in OptimizeSwapBeforeMeasure (#16920),1,0,0,1
+a31be59248813ebe45a796e255fd8c8a4fe6041e,1788680048,fix template optimization bug (#10151),1,16,2,0
+255ebc1eb989be797f1449db1535cc6f96377117,1787914670,Fix split_layers description in CollectCliffords (#16837),1,2,1,0
+0cd3e52b7d54be6d82051ef5c6909db4b1eae486,1786432234,docs: fix comment in high_level_synthesis.py regarding plugin_evaluation_fn (#16733),1,1,1,0
+e8a3f1473db29cace2b8b391cb3f335e74294ead,1785238855,Make the parser error channel and custom-classical callables pyo3-free (#16571),1,1,1,0
+35da74cf04fa1852dc7b0c2220d3af312a2bc657,1784933352,Fix circuit drawing layer overlaps inside of ControlFlowOps (#16639),2,2,2,0
+712dc5ad8b71ff63f99d863b59030f1f388a56bd,1784812257,Fix transpiler error message with routing_pass when layout_trials or swap_trials is set (#16637),1,1,1,0
+9ec74158f3038241ae77422c97d083202ca8527c,1783581079,Fix deprecation documentation and warning text in qs_decomposition (#16542),1,35,4,0
+5647a61094ae99c07aaee0f4358b4a19f5a42fd8,1783426797,Fix commuting2q block parameter preservation (#16459),1,2,2,0
+2cf97b58e5a1e4e086792a4306582fea39fe562f,1783328148,fixes #11393 sampled_expectation_value returning incorrect results for complex coefficients (gave 0.0 rather than 1j) (#16443),1,4,3,0
+df30795200ddcb700474230c2f2d558abe5b2e58,1782975471,Fix `Initialize.gates_to_uncompute` for integer inputs  (#16492),1,3,1,0
+21df110bcdbe149f7c07b5dba6cd3f598d4d8c72,1781768604,Fixes #16166: Preserve global_phase in dagdependency_to_circuit (#16323),1,0,0,1
+4d4c7a6973c167ed3a73b0512da7cce6d44387ec,1781286001,Fix stack-overflow segfault in OpenQASM 2 expression parsers (#16421),1,0,0,1
+d89a84bd7450b80211d7999bc603acbd91676f07,1780995458,Fix MultiplierGate truncated result decomposition (#16394),1,1,1,0
+d208387eb226ff4eb0ce6a0e989f3a104650a310,1780661137,Fix BitArray bitcount padding handling (#16309),1,1,1,0
+3b9a64fdd4353834d83a6e393a76a2ee657800f2,1780489834,Fix determinism in `ConsolidateBlocks` (#16237),1,9,4,0
+34cb82b4524c5c9c4721778d63a45a347f921ffe,1780433083,Fix redundant unit numerator in pi_check pi fractions (#16175),1,7,5,0
+3e919ae664dba71db7ca9e8a7f1a45db1844c3a6,1780411993,Fix composing virtual permutation layouts for `ElidePermutations` and `StarPreRouting` (#13945),2,2,1,0
+04e955cc7b92688b12d163899ea068e6f78e901a,1780323583,Fix seeding transpiler from environmental variable (#16336),2,3,2,0
+8acbb04390855014183614e2a10a1907ac178d6d,1779701612,Fix import order of `circuit` and `synthesis` (#16252),5,12,6,0
+2b4c81d4a8de182376eca71195474d86af7e7b33,1779387320,Fix UnrollForLoops global phase accumulation (#16201),1,0,0,1
+a8d3aefae0a47f418bf0318dd2b30866a1a37770,1779370837,Fix Statevector.evolve modifying input state in-place (Fixes 15750) (#15905),1,1,1,0
+be4c248ef729f4ae6721a7ca44238bd0f80a4a75,1779362234,Fix Commuting2qGateRouter global phase handling (#16215),1,1,1,0
+4dbf157eb87fb7132ae091d767c93e7796f29bc0,1778156339,fix(library): clifford_6_4 template missing global_phase causes silent rejection (#15944),5,17,2,0
+f047aafb2d624461f301facf710dc7718f83cba4,1777039520,Fix QPY loading delay integers durations incorrectly (#16076),1,1,1,0
+56beeb8b473111f876b50b0c4d99ff50b9505943,1776970624,Fix forced block consolidation for incomplete basis sets (#16075),1,0,0,1
+f8e543ff611977ffecf4554626fc3e8d8d6bdccd,1775841473,Fix `TemplateOptimization` dropping the `global_phase` on substitution (#15943),2,0,0,1
+d20d3d5579a39cb6e9406519e01e59d4b5f7b761,1775830388,Improve compose() errors for circuit width mismatches (#15945),1,2,2,0
+2fb5be6f30d195bb7e4864cd524c82bceef6735d,1775750353,Fix barrier label trunctation in matplotlib circuit renders (#15973),2,0,0,1
+1aeb988c2ad946adf076a3622f95b3e08bbcc31f,1774174072,Fix: Initialize.inverse() now raises CircuitError immediately (#15782),1,0,0,1
+6d0f976c68149b187a6ff0d308db7320572da973,1773755839,Fix `PauliEvolutionGate` trace and dim calculation (#15816),1,5,1,0
+90ab6e55c618bb768d3194bbc362693df77563ff,1773341045,Fix QPY bug with user-defined register named 'ancilla' (#15623),2,2,2,0
+2df6c20d2b9c3130ec9d123000e4b8039b85540a,1771872860,Fix linear dependency on base bit count in `QuantumCircuit.compose` (#15696),2,20,3,0
+eb73b871738275144d4e373fb8569a2c3976078d,1771848045,Fix incomplete data-mapping docs in zz_feature_map and ZZFeatureMap (#15688),2,11,3,0
+245bc460a2c34093edcc92ea7c44ff81425fb321,1770835831,Fix ParameterExpression.sympify() for RPOW operations (#15642),1,1,1,0
+9043fbb762e70b29454142e2b382921f83b2ada0,1770804518,Fix MCX synthesis methods when the number of control qubits is 0 (#15672),1,28,5,0
+3f856ec786bd7cee11c69bfcd675b126a16b755d,1770799177,Fix defining and appending multi-controlled gates with 0 control qubits. (#15673),5,7,4,0
+4337b296fee85bb92dfcea557b2d58b1b8901a31,1770791328,Fixing `QuantumCircuit.repeat` with parameterized gates (#15646),1,1,1,0
+cc675b6d3eecbb435a2749939c6f97047a246e09,1770289578,Fix digit escaping in OpenQASM 3 identifier (#15305),1,3,1,0
+84179f09c239b245d8d868f8204d09edca8b019f,1769623446,Docs: Fix typings in two `QuantumCircuit` methods (#15612),1,4,4,0
+e6bd206171eb3fc6a6d0d89f68e5e68ab87c2fed,1769070426,Fix standard gate header equations (#15588),3,10,2,0
+540afe2d1871b844b1e683a65339ae252dde3339,1768298167,Resolve Python-version comments for Python 3.10 (#15527),3,7,6,0
+ee0540594b7c9339788364ad1c2946343b1599f3,1767971788,Fix plot_state_qsphere phase anchor bias due to solver noise (#15494),1,1,1,0
+1627a258dcf351963255f053868e0b21bd41d7b4,1767629085,chore: update comments to fix translation problems in documentation (#15350),4,3,2,0
+7cd554e536d254dc64a72b9c0ed08a643c4e5183,1766136931,Fix: Tidy BasicSimulator Clifford comments (#15467),1,10,1,0
+9ef5a83b209204b7ce78ebc286e4b0061e5327b6,1764975534,Fix timeline drawer for gates without unitary in target (#15421),1,6,2,0
+e5d2d4ffbee84bb0120f99e4c09eab58a8edf294,1764853004,Fix control-flow builders with uncached Python control-flow (#15413),2,15,4,0
+f5b843e0b354c081ce2b5003712ee5d24400801a,1764596801,Bug fix for Clifford+T transpilation: passing incorrect argument to `generate_unroll_3q` (#15401),1,3,1,0
+79483d771053599ff15257c66f184071b43a02c0,1764583361,Fixed U3 Gate docs (#15398),1,1,1,0
+f039a0f6829041d86c75b8b297165f88f16f31b3,1763358574,Fix test usage and list labels (#15347),1,12,2,0
+5243ecc232805ec9bd4e054b0667005c2c37e31b,1763193137,fix: preserve identity 'I' characters in PauliEvolutionGate labels (#15173),1,2,1,0
+7aece98b37ac543d7cb45cc8482e813eab08ad06,1762987692,Fix U gate to P gate in Z feature map (#15328),1,1,1,0
+76370cc06fec9806be80d12542ef531dbd19b5cf,1762761522,Fix operator @ quantumstate multiplication (#14963),1,0,0,1
+562b45a7705ce72b601464bb0694a765cfd73b29,1762629203,Fix text drawer layering for classical wires (#15262),1,16,3,0
+52af4781c708dcfdf147e680f5942db1c0f53f05,1762337781,Unitary synthesis bug fix (#15286),1,0,0,1
+4019fd9d91e2d562978ff8fe0d0dda2c7c8c2e61,1761675788,Fix reuse of `ConsolidateBlocks` instances (#15258),1,13,2,0
+c9a00aa61b0324d484a218b31535b59d91f90f2a,1761030860,Fix qpy.dump failure with gzip write streams in QPY v16 (backward seek unsupported) (#15158),1,1,1,0
+cb103d95459ee2c64edec59bc3a8b7e8577947f2,1760966154,Fix qubit mapping in `ConsolidateBlocks` control-flow blocks (#15083),1,4,1,0
+738193f2b8af92920a19114791194e849d49b9f4,1760864876,Fixing inverse methods for MCPhase and MCU1 gates (#15181),2,2,2,0
+7f641edc873829ad1ffd795765f769b215d4d5db,1760109430,Fix textdrawer for controlflow with different regs (#15155),1,1,1,0
+0496799d5ad8182fce0ee3883dcf7a27ba204040,1759421582,patch: remove identity special case in Statevector expectation (#14887),1,2,2,0
+31ed99876d86afcc3c47e9c468cdc74a6a1037fc,1759404907,Fix passmanager to preserve falsy pass outputs instead of reverting to input (#14943),1,1,1,0
+cbe1f20caf3fc424be92569a107c8133340ce817,1759339181,docs(transpiler-plugins): fix layout plugin example for v2.1.2 (#14985) (#14991),1,11,2,0
+5fbafc6499ee3b95d2910a2d028782e3a692e421,1758806650,Fix circuit classical cross-reference (#15079),1,2,1,0
+ce27a54d5af5035ac479b2bb90cad62a00025869,1758265770,Fix SparsePauliOp.is_unitary() to respect input tolerance values (#14676),1,2,1,0
+650270f3988463fb0fd061643f19567c7377885a,1758107241,Fix variable remapping of `Delay` expressions in `QuantumCircuit.compose` (#15020),1,0,0,1
+98019fe72782933d57be85eb4f1331586536a5b9,1758031308,fix: `Statevector.to_dict(decimals= 3)` does not round results and ignores the `decimals` keyword (#12113),1,1,1,0
+2d73e5d93c842d0c8fc253e6f97ca0c927474141,1757337307,Fix `VF2PostLayout` with uncoupled qubits in `strict_direction=True` (#14998),1,5,1,0
+b4094ddc404907d4301695ddd89c5a29f241aaee,1757001435,Fix calls to `VF2PostLayout` after optimization loop at O3 (#14869),3,13,2,0
+8b46e595ec23b6ec34846f5103be1aa787ceaba2,1757000500,Fix register aliasing of qubits in Rust-defined circuits (#14984),45,80,13,0
+9511477947938a87fc0e94f6be5f2fb49bfa5a82,1756130815,Fix PauliEvolutionGate.to_matrix to return exact matrix (#14934),1,0,0,1
+6fb956f1d6b8ce4b9cba75b7890987a36532b0aa,1755886547,Fix `TranspileLayout.initial_index_layout` with unordered virtuals (#14939),1,3,1,0
+2577bc182a65ffdf8c66fb1d295aed8ae863d275,1755885696,Fix VF2 layout allocation with idle qubits (#14938),3,3,3,0
+dfcc5c6ce87fa424c8fd7abf22baba9e8750fa66,1755274377,Fix composition of `final_layout` (#14919),4,9,2,0
+14df5941a5915a2b517cdf9bc014a6838e752f92,1755253924,Fix non-determinism in `CommutativeCancellation` (#14763),1,1,1,0
+1e7a3fe3535f2623eb77f0a068cfdcd11e1dd272,1755102782,Fix QASM3 export of Delay with 'ps' units. (#14895),1,1,1,0
+f65ba34ce762c40cc1124d52895190e16e9a414f,1755088449,Fix/improve ``control`` method for the gates in the MCX family (#14728),1,109,8,0
+7182d2452c18f8e3df56e38ba4393c260549142a,1753800848,"ObservablesArray fixes: stop over-identification as non-Hermitian, raise for empty observables (#14714)",1,4,3,0
+939f5394bc5a042230ec3c4b1c32eec5031699dd,1753794857,Clarify error message in `qpy.dump` (#14795),1,3,1,0
+d6e9901614203032db41d31d551e40f6efd0f618,1753100889,Fix IQFT drawing (#14767),1,1,1,0
+42f999905e937924ee28bc91207a334e819ec83a,1753057288,Fix simplify to sum duplicates before applying tolerance (#14194) (#14425),1,11,3,0
+925f1441bac88b6343f7da7c2abd109c711bbcce,1752166126,Fixed a bug where nonequal boxes were considered equal (#14716),1,0,0,1
+4b54dc97c6b7329e62aa328764defe99519a0741,1752063088,Fixing problems in `CommutativeInverseCancellation` transpiler pass (#14655),1,19,2,0
+9b5cdedf3229d7a0fe1382cb8f1db2d563dd0626,1751877522,Fix deprecation message for `ZZFeatureMap` (#14545),1,1,1,0
+835325167ee3e47ffbfe998f47868ffaefc71cba,1750939077,fixing MCXSynthesis1DirtyKG24 and MCXSynthesis2DirtyKG24 plugins (#14670),1,2,1,0
+0427d9bfcc2b63c832337357cd22ae706414b0b3,1750695560,Fix indendation of bit array docs (#14649),1,3,1,0
+4add7fd36a8929b2b0b911d9d965b891711d9c61,1750269961,Fixes for dimacs-related boolean expression code (#14636),1,8,2,0
+69d7dbd3ed06141f2e2b05f76cd7d6e06f7ce17a,1750267096,Fix sympify() for expressions with vector element .subs() (#14641),1,2,1,0
+7c3890da097c851876b86453a1da6ee7d3208048,1750082155,Raising an error when an invalid PauliEvolutionGate is constructed (#14585),1,1,1,0
+d0630fd195c4264fe0bc315a76a7c43b359e5142,1750080969,Fix `ApplyLayout` with empty layout (#14606),1,2,1,0
+ba74b5c47f4e91e621e6bfcbffa3262d8cad1c16,1749765353,Fix random number generator seed argument for quantum_volume (#14586),1,1,1,0
+29820048d0d3eacbcabd206fbdfa03ace30acac4,1749134092,Fix HLS preserve order (#14539),1,2,2,0
+be404e523ab1e646be9b2d34bcdb8b7919e51b39,1749117186,Fix more spurious complex parts in circuit functions (backport #14431) (#14455),1,1,1,0
+1dd1983ff6185eaa17dbd29251f2c21d169e2b98,1749026039,Fix parameter deserialization bugs in `QPY` (#13727),4,16,6,0
+545fe59b83eb5ebe298e71e5d6b7e1c1d911ae6e,1748997311,Reduce space inside BoxOps and fix layering issues with boxes (#14529),1,2,1,0
+985bd7a8ae5e0b28ae079441c86e909c57511c4c,1748448130,Fix Sabre rebuild with nested `Var` and `Stretch` (#14488),1,0,0,1
+c61d7973224477f6cf415a34310b4da6a2d3825b,1748160966,Fixed AND terms for OR in `quantum_or.py` (#14436),1,2,1,0
+4e9231df97921703fc39494d249ab056b0021fa1,1747837060,Fix ConsolidateBlocks pass for collecting non-CX KAK gate (#14417),1,1,1,0
+0c2ce648830f30dfa4035da0467cebf84aaff660,1747075100,Fix UnitarySynthesis to respect synth_gates (#14345),1,1,1,0
+bf828a77b4b8819983e0ba334784ec1d5136d1e9,1746727207,Fix alignment checks of `stretch` variables (#14330),1,1,1,0
+45778dd3c72dc10160e041321fb74c884bb5eaa7,1746652471,Fix incorrect error estimation in VF2 fallback (#14218),1,5,1,0
+6d4c92890f81820502fb84877c2f1e1ec625f729,1746623748,Fix caching logic in `SolovayKitaevSynthesis` plugin (#14304),1,8,1,0
+68926088b287ddfe79de1b80d9ea9e5c8cb5bcda,1746459402,Bug fixes in Solovay Kitaev Decomposition (#14217),4,24,2,0
+3e96ade548ffb2128d407d7b8e2df4e45b2e7111,1746207754,Fix display of Box End after transpile in text drawer (#14278),1,1,1,0
+2504bde2f5a57064edba34817895ded779aac181,1744043374,Fix circuit-metadata propagation in `SabreLayout` (#14186),1,1,1,0
+cca3b0384cbee2dc955de81316ae0173093ad59a,1743664751,Fix: Updated documentation for /primitives/statevector_estimator.py (#14150) (#14159),1,1,1,0
+0f7c6f64fe91ed55ee0091f9525319a4db54fc56,1743150887,Fix qpy for `MCMTGate` (#14096),1,0,0,1
+0bf91a610aafcccf13f7da363780531bdac613dc,1743079145,Minor fixes/improvements to some MCX synthesis methods (#14093),2,46,3,0
+6ce77887008c181f74306887ec494fedd2911a56,1742928252,Fix ignored errors/durations  in `generate_preset_pass_manager` if `dt` is set (#14065),2,3,1,0
+dc672d5700d9483cc258ece9cb86847f2bbd1f80,1742815496,Fixes to various graphs in the docs (#14055),5,3,2,0
+a88ed60615eeb988f404f9afaf142775478aceb9,1742578952,Fix default optimization level in comment (#14045),1,0,0,1
+1b40ad9c48932244c22801b998b501916961479a,1741942121,Fix dagger symbol in `RGate` API documentation (#14014),1,0,0,1
+149d5a671b8b2c1a5e7e7e7e20df051aaf13b5e7,1741256352,fix missing inverse definitions in `generate_basis_approximations` (#13517),1,0,0,1
+65d041b86ae0e98d216855f09f7b05970489f9e9,1741174339,minor fix to consolidate blocks with RZZ and CZ gates (#13958),1,5,3,0
+1f825d6eaab0f5f54d9456531bd65dd3a03c9cdb,1740906639,Fix performance regression in circuit_to_instruction (#13942),1,7,1,0
+a6fa6f87d4cdea40b8776c50240e5d1e28fdb741,1740874301,Fix qpy serialization of substitution of type `ParameterExpression` (#13890),1,0,0,1
+a00279bc7d6005bfc5ea783cd1fe336784160518,1740688604,Circuits with control flow now raise a proper error when `circuit_to_instruction` is called (#13921),1,0,0,1
+6842268a591b43e494e4dc8dcca5c845d70ecdfa,1739485476,Fix incorrect stop time bug #8729 (#11097),1,1,1,0
+b933179837a831223ce84b9bee8002c92cdf23e9,1739437705,Fix tracking of routing permutation in Sabre with disjoint backends (#13833),1,0,0,1
+1ef0d7957cde5d6ad7df640632b73371c118b265,1738763451,Fix barrier label position when bits are reversed (#13780),1,2,1,0
+087e393907906cb46572fe6554ded9e1ff8f7edf,1736867427,Fix an error in qasm3 exporter when operating on unitary gates (#13633),4,7,4,0
+b98e0d0cba7311caa2704a97518509f0fd75161d,1736847151,Fix `PauliEvolutionGate` (using product formulas) for all-identity Pauli terms (#13634),1,1,1,0
+2476188dcd95834b6b9ea163344c934f70f1dc51,1736501816,fix the 0 complex part (#13643),2,6,2,0
+408741ca1ae4d291f6ae12d3f419ecd841ad8b39,1736360711,"Fix phase of `pauli_list.insert(..., qubit=True)` for length-1 `pauli_list` (#13624)",1,7,1,0
+136aaff14fb53f68e31029a51e9aaddb1b4cad15,1736150461,Fix ``SparsePauliOp`` initialization with dense ``Y`` labels (#13580),1,1,1,0
+82bbcaa8281e020b30ad3bb6f8483141836378e5,1734424246,Fix behavior of n_local calling circuits for num_qubits=1 (#13523),4,11,1,0
+b9ea266a247c88dddb0f47735abf46efcf11b2a6,1734005388,Minor fixes for new adder and multiplier gates classes (#13530),3,14,1,0
+892f2fa3f69015c633ded660e9a344e693d297c1,1733914529,Fixed a doc string of an internal function (#13552),1,1,1,0
+4495c672f4311752705cac4dabaeb152947ca2c0,1733842000,Fix `.decompose` on control flow (#13545),1,3,1,0
+6025b7c65e7173e9c1b9654a6797e1b8bf8ecddc,1732658900,Fix `InverseCancellation` to run in classical blocks (#13454),1,0,0,1
+c7924262fa254b6b0f4f20dfdca47fd6e9d63dad,1732117157,Fix basis_count checking in ConsolidateBlocks (#13463),1,0,0,1
+94cea419010b0c8210ef633bf39d4a89618ade01,1731970228,Fix post-oxidization change in `ConsolidateBlocks` behavior  (#13450),1,2,2,0
+b9d5c9c6aeb4568b6e9fba8943517ebed300886d,1731602522,HLS fix to not synthesize instructions already supported (#13417),1,6,2,0
+edad499f9a9bcc7d4ae8a33624861d9d277e55a4,1731541230,Fix the calculation for identity operator's expectation value (#13345),1,1,1,0
+4fd2a4e4d92bbebea6e8ade25af375b603c78c55,1730965429,Fix a small document issue (#13403),1,1,1,0
+4c3f8c93037351ff47279c0e2b5211f6bc275e98,1730493498,Fix two latex issues in docs (#13388),1,1,1,0
+5b1a358df1f888ed2a77c52a685ae6f34aacad3e,1730483143,Fix performance regression in looped `QuantumCircuit.assign_parameters` (#13337),1,33,3,0
+09d10065b90abccbd1ae446959aeaf07d9021818,1730393773,Fix type of `basis_gates` in `BasicSimulator` configuration (#13385),1,1,1,0
+5de6a0080419e19ab32e76d21bd8c8e90bb6ebe9,1730245317,Fix CPhaseGate parameter name mismatch in API docs (#13242),3,29,4,0
+01642a8eecd50103d513241ddccc9d1e7c249642,1730215913,Fix performance regression in UnitarySynthesis (#13375),1,34,5,0
+2327fdeb9104355fb73829ab3283b203a9270cb2,1729854276,Fix compatibility issues with SciPy 1.14 (#13358),2,17,6,0
+214e0a47baba864c4296fa8f107797ad8d3da19e,1729786803,"update dag_drawe documentation to include DAGDependency on allowed types, issues #13021 (#13235)",1,1,1,0
+2e67cec950f039f6b1ab81fb8d6353ced708886c,1728727406,Fix `QuantumCircuit.decompose` for high-level objects (#13311),2,22,8,0
+492005e67c8153189352ef6ef8f9fae8b5b0c407,1728047064,fixed circuit_drawer example in qiskit/visualization/circuit/circuit_visualization.py (#13268),1,1,1,0
+e5ec41358896f2655239a4256d909a133925938c,1727906488,Fix bug in QPY symengine payload version handling (#13259),3,4,1,0
+f1b25806e97674428b8d687bd5886f23fd6cbe80,1727849591,Doc fix ZZ_feature_maps (#13231),3,30,4,0
+54139beecc1e6a91e5be57bb0f09a903fdb77597,1727786751,Fixed Incoherent notation for the RZX Gate api doc (#12754),1,4,2,0
+adf55e19193ec7798ada71fd17905229f0d0a6a8,1726761180,Bug fix in ElidePermutations (#13186),1,2,1,0
+2245a4f44bfb4abd75b35adf0c25ed213ee0755b,1726760599,Fix qft-plugins for custom 'qft' gates (#13181),1,6,1,0
+cc1f30fc3df2993abc57a1806a38d15150496295,1726672710,Fix code examples (#13178),14,31,15,0

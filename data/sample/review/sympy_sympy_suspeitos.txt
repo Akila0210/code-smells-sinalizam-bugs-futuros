@@ -1,0 +1,6 @@
+sympy/liealgebras/weyl_group.py
+sympy/parsing/autolev/_build_autolev_antlr.py
+sympy/parsing/latex/_build_latex_antlr.py
+sympy/parsing/latex/lark/transformer.py
+sympy/physics/mechanics/body_base.py
+sympy/polys/distributedmodules.py

@@ -1,0 +1,16 @@
+{
+ "repo": "falconry/falcon",
+ "sha_T": "87e04547cfb997598e64de12393ef9ffe2bbfe61",
+ "sha_fim": "966bf9c5bf6c5691f42da5b3b59c52e9952c599f",
+ "commits_na_janela": 211,
+ "assunto_com_termo": 40,
+ "excluidos_cosmeticos": 12,
+ "fix_commits": 13,
+ "ghost": 1,
+ "taxa_ghost": 0.0769,
+ "pares": 42,
+ "arquivos_T": 67,
+ "buggy": 17,
+ "pct_buggy": 0.2537,
+ "segundos": 0.5
+}

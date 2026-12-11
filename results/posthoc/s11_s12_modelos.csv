@@ -1,0 +1,17 @@
+analise,desfecho,modelo,termo,OR,IC95_inf,IC95_sup,p,n,n_buggy,singular
+"reference, no covariates",buggy,buggy ~ smelly + (1|repo),smelly,6.02321700619446,5.61833482066955,6.45727680205906,0,32462,6926,FALSE
+"reference, RQ3 main model",buggy,buggy ~ smelly + z_loc + z_churn + (1|repo),smelly,1.30047171567292,1.18246696694365,1.43025279398427,6.18736832102969e-08,32462,6926,FALSE
+"reference, RQ3 main model",buggy,buggy ~ smelly + z_loc + z_churn + (1|repo),z_loc,2.40480838348248,2.25563578508395,2.56384625545935,7.18943772270557e-159,32462,6926,FALSE
+"reference, RQ3 main model",buggy,buggy ~ smelly + z_loc + z_churn + (1|repo),z_churn,2.02836420704928,1.92766147897858,2.13432773404731,3.67426298214675e-163,32462,6926,FALSE
+S12 size only,buggy,buggy ~ smelly + z_loc + (1|repo),smelly,1.30767470424766,1.191518070494,1.43515501315078,1.58600578415748e-08,32462,6926,FALSE
+S12 size only,buggy,buggy ~ smelly + z_loc + (1|repo),z_loc,3.6722260355758,3.4662120697838,3.8904844207071,0,32462,6926,FALSE
+S12 churn only,buggy,buggy ~ smelly + z_churn + (1|repo),smelly,2.90260191401599,2.68696037283942,3.13554972987791,3.34908404326254e-161,32462,6926,FALSE
+S12 churn only,buggy,buggy ~ smelly + z_churn + (1|repo),z_churn,2.83680347196971,2.71055399464846,2.96893327137837,0,32462,6926,FALSE
+"S11 6 months, no covariates",buggy_6m,buggy_6m ~ smelly + (1|repo),smelly,6.90111763684078,6.21783998763296,7.65948058043307,1.00619866093494e-288,32462,2984,FALSE
+"S11 6 months, RQ3 main model",buggy_6m,buggy_6m ~ smelly + z_loc + z_churn + (1|repo),smelly,1.37180115370651,1.19608521669212,1.57333138061425,6.17686652308451e-06,32462,2984,FALSE
+"S11 6 months, RQ3 main model",buggy_6m,buggy_6m ~ smelly + z_loc + z_churn + (1|repo),z_loc,2.46860381981542,2.25935643536261,2.69723038110596,5.93127464172957e-89,32462,2984,FALSE
+"S11 6 months, RQ3 main model",buggy_6m,buggy_6m ~ smelly + z_loc + z_churn + (1|repo),z_churn,1.92891989718798,1.80613503523756,2.06005193253909,2.41482849192059e-85,32462,2984,FALSE
+"S11 12 months, no covariates",buggy_12m,buggy_12m ~ smelly + (1|repo),smelly,6.22488719782518,5.72287486070333,6.77093621105068,0,32462,4472,FALSE
+"S11 12 months, RQ3 main model",buggy_12m,buggy_12m ~ smelly + z_loc + z_churn + (1|repo),smelly,1.27335164853717,1.1376438942465,1.42524776780546,2.63597874584406e-05,32462,4472,FALSE
+"S11 12 months, RQ3 main model",buggy_12m,buggy_12m ~ smelly + z_loc + z_churn + (1|repo),z_loc,2.46189620279477,2.28480557678604,2.65271276248415,1.07330136710985e-123,32462,4472,FALSE
+"S11 12 months, RQ3 main model",buggy_12m,buggy_12m ~ smelly + z_loc + z_churn + (1|repo),z_churn,1.96829336489198,1.86037625139914,2.08247055796596,1.69450510909496e-122,32462,4472,FALSE

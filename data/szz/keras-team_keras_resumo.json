@@ -1,0 +1,16 @@
+{
+ "repo": "keras-team/keras",
+ "sha_T": "e94e0ba2f30aa04c50288468af2da85738f57e3f",
+ "sha_fim": "5edcf00a9e818838988c8c0cf45a79e279851803",
+ "commits_na_janela": 1779,
+ "assunto_com_termo": 653,
+ "excluidos_cosmeticos": 41,
+ "fix_commits": 312,
+ "ghost": 61,
+ "taxa_ghost": 0.1955,
+ "pares": 2050,
+ "arquivos_T": 392,
+ "buggy": 172,
+ "pct_buggy": 0.4388,
+ "segundos": 31.8
+}

@@ -1,0 +1,16 @@
+{
+ "repo": "Textualize/textual",
+ "sha_T": "00ee38d512165d87018f281c8dc4b0aa24cb782c",
+ "sha_fim": "06dbeef4bb70fb718236aa418ed658ef4667a126",
+ "commits_na_janela": 2403,
+ "assunto_com_termo": 449,
+ "excluidos_cosmeticos": 76,
+ "fix_commits": 276,
+ "ghost": 27,
+ "taxa_ghost": 0.0978,
+ "pares": 721,
+ "arquivos_T": 221,
+ "buggy": 92,
+ "pct_buggy": 0.4163,
+ "segundos": 24.1
+}

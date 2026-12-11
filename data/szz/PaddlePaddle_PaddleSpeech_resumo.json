@@ -1,0 +1,16 @@
+{
+ "repo": "PaddlePaddle/PaddleSpeech",
+ "sha_T": "f66d7d25c40987bf4262ae7f17b442b0d7d4f356",
+ "sha_fim": "6b25a400008d393f9c3af837b3c692b17f29ee1a",
+ "commits_na_janela": 149,
+ "assunto_com_termo": 55,
+ "excluidos_cosmeticos": 5,
+ "fix_commits": 28,
+ "ghost": 2,
+ "taxa_ghost": 0.0714,
+ "pares": 84,
+ "arquivos_T": 751,
+ "buggy": 36,
+ "pct_buggy": 0.0479,
+ "segundos": 2.8
+}

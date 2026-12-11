@@ -1,0 +1,156 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+8c11b13f63c8cf27f8f1f65ff4f4826e2191563c,1789549645,Fix state events missing from MSC4222 `state_after` when the `since` token falls inside a persist batch (#20171),4,10,4,0
+fa9dbbd3ecc261a4c77b2e522fef244b4a62f273,1789131555,Stabilize the `M_UNKNOWN_DEVICE` error code (#20181),1,1,1,0
+20d203a415df8c0def4a93b7ef27a4d07d698960,1788776880,Fix missing validation for `membership` field after `make_*` requests (#20189),1,0,0,1
+e35c8f0eff7d62a1dd830d54d8676d8e961cff3a,1788770133,Fix `client_secret` param validator (#20104),1,1,1,0
+470b9418956d347be399b431e271bd092a639fb1,1788770103,Fix private read receipts of other users being leaked to application services (#20114),1,8,4,0
+bd21823818279ff92b3dc1a4c97cb8c543dc9c0c,1788770070,Fix 500 error when setting a custom profile field for a user with no profile row (#20172),2,2,2,0
+a0b5a45c918a765e90a87873ac25e83b857509a1,1788510928,fix MSC3912-relation-based-redaction for room versions > 10 (#19782),2,7,1,0
+207f6560ce13d3d7d729fd26914f0be377e26ee6,1788444471,Stabilize the `M_APPSERVICE_LOGIN_UNSUPPORTED` error code (#20180),1,1,1,0
+366a020f79eaf7bca640347ec26fad29601c7092,1788433508,"Fix MSC4178 error codes on `/account/3pid/{email,msisdn}/requestToken` (#20101)",2,17,7,0
+d4de2ae1c5338f1d3c2f44aa6ef7bc6b1562f1da,1788433136,Fix `state_after` for left rooms including post-leave lazy-loaded memberships (#20169),1,6,1,0
+c40ab6e3b9d6dc1cf677e3bf3b0320aa0c6ae54e,1788360761,Fix sending duplicate `m.room.encryption` events on room creation (#20106),1,1,1,0
+b6798a13531d20eed415e5055197eb3acbac2264,1788355658,Fix `event_search` background reindex skipping `m.room.topic` events (#20119),1,3,1,0
+30355721f64c6e7654e7dd755ad2a679fd479b9c,1787952867,Fix `public_chat` preset and deepmerge when it is needed (#20050),1,9,8,0
+a92a21600cc5ecfd0ca223b168bc02dac636138e,1787921610,MSC4140: update error for exceeding delay maximum (#20156),1,0,0,1
+83193b378db01fa842e2b30f08508273bc9384e7,1787842620,Fix retrying failed event persistence (#20148),1,0,0,1
+4245bdc6f048e8682751fd8092666184bb4033fb,1787812190,Fix sending down removed custom profile fields in legacy sync (#20147),1,3,1,0
+781d08df263e640d85ca5c8b5ff514433e019c6f,1787750848,Fix the `/profile` endpoint giving 500 when the profile does not exist at all. (#20149),1,4,1,0
+d59856b9a79dbc52cd1740ae2235f0350dde6d28,1787674457,Fix sync stream not being woken up when a user updates a profile field without belonging to any rooms (#20135),1,0,0,1
+3db77e80a5a9bea0d36830906661f568314d04d0,1787572964,Fix WebP thumbnails losing their transparency (#20094),2,9,3,0
+3debaff0f86c1f34d5c5970bd5a10bea8a67b266,1787327763,Fix `__len__` of Sliding Sync `PerConnectionState` ignoring account data (#20124),1,1,1,0
+57cf536ee486b996309dd8b1e3dcd60664d25c37,1787325474,Update Synapse repo link in inconsistent stream error (#20128),1,1,1,0
+c0357de4eda2f32919d89b4cffa306d68562c022,1786635051,fix: presence stream stalling intermittently (#20090),1,6,2,0
+0b086d153162e7bbf741fdffb5d70a44fc035e31,1786456369,Fix thumbnailing MPO images (#20025),1,14,1,0
+93f4ea43c7d7056355b9cd960f86892150956271,1786397696,Fix tests that use `homeserver_to_use=GenericWorkerServer` not being able to be run standalone (#20017),1,5,3,0
+62a4bc46203880dd5034483b0e84156d03a3a8c6,1786373221,Fix `quarantined_media` stream not being replicated (#20085),2,0,0,1
+c3adee3509d7b6a8d22ec1f5bd5dab7b154bbc93,1785243486,Restrict what errors we forward to clients from federation and policy servers,2,4,3,0
+51988c509fed850f868836188f935d3b83e6e9ef,1785243486,Fix spoofed to-device messages over federation not being dropped.,1,0,0,1
+e39303af40afc495cb433aaf61de8a5b77f9704a,1785243486,Fix some paths being accessible at unintended locations with extra prefix components,1,2,1,0
+e8601840677a1c7ce1ccf42509c4e0dae20fc225,1785243486,Fix `multipart/form-data` mitigation being case-sensitive.,1,1,1,0
+51672809c7c01de3ba5581f53376b15ae643fbfe,1785140998,Fix `_get_server_keys_json` invalidations over replication as JSON (#19966),2,3,1,0
+97fb38eca66f74c4a761e1b1b394e4d19486e61b,1784929144,Return M_USER_LIMIT_EXCEEDED error code for media upload limits from MSC4335 (#18876),4,7,2,0
+343581a1a0328cc87ca68a62323283c26c2b5555,1784805201,fixes related to room v12 and sytest (#19898),2,21,2,0
+7cb94ab2667c49aee1dd00c48290a95afef6b803,1784729249,Fix config regression around falsy `experimental_features` (`None`) (#19987),1,3,1,0
+292bbb8f30b95ced2679c9a60e8af3e14cbbbe6d,1783945929,Fix a bug causing device list pruning to skip some rows when the transaction gets retried. (#19947),1,4,1,0
+733620acd75d7e022c8af69bc30e4992da43f8ff,1783935596,Fix SYNAPSE_ASYNC_IO_REACTOR=1 on Python 3.14 (#19949),1,1,1,0
+c0c2b37d5e21dfce3c07fc1f8259518b549ace34,1783733013,MSC4140: update error responses (#19539),3,41,2,0
+87439e55b5dd90c1e0192085e4ec54f7f8a12a55,1783676323,Fix storage type mismatches where values didn't match their column types (#19911),5,5,5,0
+cb60c157614f097a813fd890c1b6dde7a19cc7d8,1782985364,Fix two bugs in the `flag_existing_quarantined_media` background update (#19901),1,35,1,0
+6d289f7ce0156d3f2e29f10672a308971903d6cc,1782214292,Fix permanent badge inflation from read receipts before first rotation (#19785),1,1,1,0
+86c6a6ca4b29800329d33aad79963532c340e61c,1781878960,"Log table name in ""No row found"" error (#19869)",1,1,1,0
+0640a3e8386762d0084f9c931e74d4ba1e301049,1781787504,Fix TCP listener startup log for ephemeral ports (#19810),1,2,2,0
+2d06667661699698fdfc026947eb747f1e3cea78,1781690639,Fix local events being deleted despite `delete_local_events=False` in room versions other than 1 and 2. (#19850),1,1,1,0
+d6d900675c3d618320bc3d29ef2150005b007159,1781624062,resolves #19374 Refactor `get_user_which_could_invite` logic to reuse `get_users_which_can_issue_invite`. (#19732),1,43,3,0
+1b7807ae6b865686930b6f35705064bd7a01d1d1,1781604749,Fix `/sync` caching transient errors for the `sync_response_cache_duration`. (#19845),2,3,3,0
+0130929349217c9fdec2eccc82a30c207fec674a,1781523785,fix: provide remote servers a way to find out about an event created during the remote join handshake (#19390),2,2,2,0
+d7e9a3ff8321fa820f38c17a4484f0437233cebb,1781278286,Fix inflated notification counts after `/purge_history` (#19834),1,0,0,1
+ff034c1f623bc769f1f3bca801592dd42697ea66,1781109201,"Fix flakey test failing with ""twisted.protocols.amp.TooLong""  (#19832)",1,1,1,0
+edadf5768d9a39887cce99c95783fa6a26fd5439,1781013434,Fix the `/capabilities` endpoint returning a 500 error on non-media workers when MSC4452: Preview URL capabilities API is enabled. (#19839),1,1,1,0
+e8e5a421803c6ffb14ad01df95121cf0c2da1648,1780494725,Fix parsing events that have large integers (#19819),1,2,2,0
+387dfabe3b445c71ef423a420d97e107d2fb30ab,1780400076,Fix loading 'invalid' event from the database (#19816),1,2,1,0
+4655b435ee6e83518cd9ea6941d403be1cdf3a63,1779292719,Follow #19468 (Fix sending heroes in Sliding Sync) with small tweaks (#19791),1,3,2,0
+966e193e4e1900bc28891ed697aee30ab5a72dbd,1779275454,"Fix sending heroes in SSS when `m.room.name=""""` (#19468)",1,15,4,0
+87095ae500ef1371346f57ef6dfb29231e822cb9,1779271576,fix: invalidate access token cache on device deletion (#19483),1,7,1,0
+4d0e4ff9359ecf40997a5f03890cf2aece410319,1779102957,Fix `/sync` failing when MSC4354 Sticky Events are enabled and the sync request filters out Ephemeral Data Units (EDUs). (#19787),1,5,3,0
+d8b4ffdf2d987a04ab1f98d8e67388a36f79a017,1779096430,Fix validation of frozen message event with mentions. (#19634),1,18,7,0
+b233892a13a6b21648ffe3e333373004216d73a3,1778788396,Update `wait_for_stream_token(...)` patterns and fix sync fetching with unbounded token (#19644),5,1,1,0
+0eefdbcb9535d6595ca2b419217404acf57623ac,1778156704,fix: Cap `WorkerLock` timeout intervals to 60 seconds (#19394),1,28,5,0
+3f58bc50dfba5768ee43ce48c5e74c25ba0b078a,1777988417,fix: Cap `WorkerLock` timeout intervals to 60 seconds (#19394),1,28,5,0
+3cdae2e27828daf9508144fe76423e45cb796853,1776767979,Fix race in new pruning of device lists tables. (#19709),1,13,1,0
+943da0ace86cc1d608696ce23960269f75d87f5f,1776268546,"Fix database migrations failing on platforms where SQLite is configured with `SQLITE_DBCONFIG_DEFENSIVE` by default, such as macOS. (#19690)",1,0,0,1
+8291a493c735d56f2f81d69c544fffea0bb8088f,1775208083,resolves #19403 Report the rust compiler version used in the prometheus metrics (#19643),1,1,1,0
+261bfb786fd70c5d62237db291b090d606e9f723,1773849009,Fix zeroing out remote quarantined media count (#19559),1,1,1,0
+ae239280cb742968808ca1a4b7d7a84f67ca8177,1773243525,"Fix a bug introduced in v1.26.0 that caused deactivated, erased users to not be removed from the user directory. (#19542)",7,29,6,0
+c3af44339cdfa862515558729083b1c37f4194ea,1772547239,Fix `/sync` missing membership in `state_after` (re-introduce) (#19460),1,1,1,0
+16245f055096e8d0ab33b62e5769ade4b1a375c3,1771602749,Fix the 'Login as a user' Admin API not checking if the user exists before issuing an access token. (#18518),1,0,0,1
+b0b4203cb6090b9c79e597d65eadebb5b3fbb843,1771333457,Fix `/sync` missing membership in `state_after` (#19463),1,1,1,0
+84d591934ba27054fb42e807928df0901ac1eea7,1770132819,Add notes that new experimental features should have associated tracking issues. (#19410),1,0,0,1
+8ff1960878173c2a98e8156841b3a7635fd43627,1767810736,Fix: use correct parameter when calling get_local_current_membership_for_user_in_room (#19353),1,1,1,0
+a094d922c9a5b6defdff41e568ab184661ba5d5e,1767742198,Implement synapse issue #16751: Treat local_media_directory as optional storage provider (#19204),5,234,32,0
+ac6463c6daa81bb6f60c2055d0fd7a49207dd521,1767720878,Fix media creation being ratelimited for appservices (#19335),1,9,1,0
+0395b71e253b0287e17c144f08d7605c10c104b0,1765890149,Fix Mastodon URL previews not showing anything useful (#19231),1,1,1,0
+df24e0f30244b1c423f4130d64c6008be341d0b7,1765553653,Fix support for older versions of zope-interface (#19274),19,41,1,0
+dfd00a986fe12208dc4bb0fe0cc4e9770b621197,1765533777,Fix sliding sync performance slow down for long lived connections. (#19206),4,53,11,0
+8b0083cad97ca27e1bc6ce2753a75abfae8166ab,1765229958,Respond with useful error codes when `Content-Length` header/s are invalid (#19212),3,11,2,0
+4cd05baaecb4eb93c64f41785f5224160f388ef1,1764706184,Fix bug where `Duration` was logged incorrectly (#19267),1,1,1,0
+d688daf41c372f0d5790a583b5706fab45cdce92,1764706112,Fix bug where `Duration` was logged incorrectly (#19267),1,1,1,0
+08e1b63b30d889ba16f94d286b453aa79b0fead4,1764613603,Fix v12 rooms when using frozen dicts (#19235),1,1,1,0
+d143276bda3b14cf1f9a05dfcb26a2380d472847,1764596061,Fix rust source check when using .egg-info (#19251),1,1,1,0
+703464c1f78418c5f145a22e3a2f58d197be7270,1764177424,Fix case where `get_partial_current_state_deltas` could return >100 rows (#18960),2,22,6,0
+edc0de9fa00210975dad2d3faa27639ea9b7f5e2,1763140875,Fix bad deferred logcontext handling (#19180),6,44,18,0
+408a05ebbc70f94cb31e29ebac2d24df8363dfd6,1763068635,Fix potential lost logcontext when `PerDestinationQueue.shutdown(...)` (#19178),1,1,1,0
+d3ffd04f66b423153c52bc65b3c6a2e9424486fa,1762351259,Fix spelling (#19145),1,1,1,0
+e02a6f5e5d354e0862b3e018c0ef69007647f8d3,1762200430,Fix lost logcontext on `HomeServer.shutdown()` (#19108),1,1,1,0
+c0b9437ab6511cad351dc79cfabec3b8a1c767fa,1761842955,Fix lost logcontext when using `timeout_deferred(...)` (#19090),2,6,2,0
+db9a61c30f1066f87047eb60e435917c6478311f,1761646562,Fix `bcrypt` errors preventing users from being able to log in (#19101),2,3,2,0
+a4f92741072368ad5a5689a2e28b3c034f3da4c4,1760451048,Fix indentation of sighup handler calling code (#19060),1,3,1,0
+631eed91f1df4d8f15fffc0e8521f7532186abb0,1759861762,Fix bad merge with `start_background_tasks` (#19013),1,2,1,0
+1d2ddbc76e8817ea946f611bac9fe960f9a8ff28,1759493997,Fix bug where ephemeral events were not filtered by room ID (#19002),1,8,4,0
+5143f93dc9d1580ea17df155cca1e71a1ae4f5f4,1758924648,Fix `server_name` in logging context for multiple Synapse instances in one process (#18868),46,99,46,0
+acb9ec3c38e2c9af1d63dd097b8190baafce84dd,1758798781,Fix `run_coroutine_in_background(...)` incorrectly handling logcontext (#18964),1,16,3,0
+fd8fa97b6a3031dc9a951cb2720b2bdac39cfda1,1758750139,Document and fix room_config param when user_may_create_room callback is invoked for a room upgrade (#18721),1,2,2,0
+0458f691b607cc6973bfc44169d6d1305476dc29,1758727487,Fix `run_coroutine_in_background(...)` incorrectly handling logcontext (#18964),1,16,3,0
+25fa555395d1f80349a80d7c82ad8d5af8063edb,1758726728,Fix `no active span when trying to log` tracing error on startup (#18959),3,4,3,0
+e766f325affcd32b2fd08232439e7a47d6186fe8,1758711551,fix: Compute user last seen timestamp from last seen devices (#18948),1,2,2,0
+512b3f50cf30031854edb12f292ee903e966f4b1,1758711444,Update MSC4326 error code (#18947),2,1,1,0
+0c8594c9a80d16f7e769e4b70f14d10047de7fce,1758709847,Fix performance regression related to delayed events processing (#18926),5,4,3,0
+ddc7627b2255abd6a53806405d5c8fcdf0630477,1758617250,Fix performance regression related to delayed events processing (#18926),5,4,3,0
+6f9fab10890e9ad3afffb34fe40238b7e73155b0,1758135287,Fix open redirect in legacy SSO flow (`idp`) (#18909),2,1,1,0
+d48e69ad4caaa30c19cddbe5b3fcf8f8c7de31ea,1757407988,Fix prefixed support for MSC4133 (#18875),2,0,0,1
+4d55f2f3017f5307d50808634ac1d563313fa8da,1757407809,fix: Use the `Enum`'s value for the dictionary key when responding to an admin request for experimental features (#18874),1,2,1,0
+bff4a11b3ff2ea8784dd309fe0a9ef8925ef4202,1756833267,Re-introduce: Fix `LaterGauge` metrics to collect from all servers (#18791),16,124,11,0
+df2cfb393211ef5ed0c81eadf2283ecc1ac98379,1756311957,Link upstream Twisted bug: Idle connection timeout incorrectly enforced while sending large response with `Request.write(...)` (#18855),1,0,0,1
+76c9f09e099aeccf6bcfcc1ef7a96e7230b100dd,1755249302,Fix a bug which could corrupt auth chains (#18746),1,0,0,1
+0c0a9fafde12d01db977c61547331a517a167805,1754936314,register_new_matrix_user: Fix error message for registration shared secret (#18780),1,7,2,0
+2f3a075514ffacef31a1a234745a0a8bc2a02690,1754925204,Fix olddeps test,1,1,1,0
+076db0ab49976edf82f696dcad485abb8614fe7d,1754407735,Fix `LaterGauge` metrics to collect from all servers (#18751),12,131,24,0
+e43a1cec84ca0245b54a909aa0cdf61c8a0398f4,1754069398,Fix cache metrics to collect from all servers (#18748),1,3,3,0
+a6e326582f735e03e420c3b86475388fb5f2656c,1753975905,Fix `Failed to stop metrics` warnings in request metrics (#18753),1,0,0,1
+31a38f57f57000dd941ef22b8f92c93848d85dca,1753817378,Resolve breaking change to `run_as_background_process` in module API (#18737),2,6,3,0
+61e79a4cdfcbec6190540b7a240c358e78fe5be2,1753346638,Fix deactivation running off the main process (#18716),8,39,28,0
+11a11414c5ebb848f031391ad65b2cfa88b05302,1753116045,Add an option to issue redactions as admin user on admin redaction endpoint (#18671),2,3,3,0
+a07e26a93603420fc66353dfee2d383729c9e994,1752747216,Fix sequence migration for autoincrement tables in synapse_port_db (#18677),1,4,4,0
+97d2738eef1c966c841457e9628d3fadb4bf1a9d,1752577301,Fix CPU and database spinning when retrying sending events to servers whilst at the same time purging those events. (#18499),1,1,1,0
+0d0f966b31144f0cacd8d35b60f6089cda3e2039,1751536785,Fix GET /_matrix/federation/v1/query/profile response (#18593),1,2,1,0
+de29c13d41e9ae0b469597ae86a755db70df1fcd,1750946748,Fix backwards compat for `DirectServeJsonResource` (#18600),16,19,2,0
+0c7d9919fac98a1ec833ee8ba043f072e344499e,1750856358,Fix registering of background updates for split main/state db (#18509),3,27,1,0
+f56670515bc402e13ee0bb2dd99ceb6e2ea8ba7d,1749832344,bugfix: assert we always pass the create event to get_user_power_level (#18545),5,26,9,0
+db8a8d33fec3d4104de100a2360033ce9676d2d1,1749815799,bugfix: calculate the PL for non-creators correctly in v11 rooms (#18547),1,1,1,0
+1709957395d13b86db6df089824d3ea7b53f2a39,1749810563,Fix bug where sliding sync ignored `room_id_to_include` option (#18535),2,9,5,0
+978032141b0255b08116bdcaadd903eda56f782e,1749564709,bugfix: ensure _get_power_level_for_sender works when there is no PL event (#18534),1,1,1,0
+33ba8860c43d4770ea119a09a4fcbbf366f3b32e,1748269303,fix(device-handler): make _maybe_retry_device_resync thread-safe (#18391),1,4,1,0
+67920c0aca6bb23f76390fa4827ce2e6e1889547,1747658190,Fix up the topological ordering for events above `MAX_DEPTH` (#18447),2,1,1,0
+74e2f028bbcaeb2a572d03e66334f3c671bffae2,1747644526,Fix admin redaction endpoint not redacting encrypted messages (#18434),1,1,1,0
+6e910e2b2c5cef393473dcc6bf957a8671a1186e,1747149735,Fix a couple type annotations in the `RootConfig`/`Config` (#18409),4,9,7,0
+9f9eb563339079ee5ce082fcd63d0ab5d849b7ed,1746436130,Return specific error code when email / phone not supported (#17578),3,3,2,0
+c16a981f22dd559b56caa94a46392c206be9a265,1744809296,Fix query for room participation (#18345),1,12,1,0
+0046d7278bd8e350dcef40b95a05e116e6e66d90,1744788898,Fix ExternalIDReuse exception for concurrent transactions (#18342),1,6,2,0
+45420b1d42416a3461f08aa3e6752c160c93366a,1744729347,Fix `force_tracing_for_users` config when using MAS (#18334),1,0,0,1
+19b0e23c3d0af4a372194a6510281bd4ca3c1489,1744729110,Fix the token introspection cache logging access tokens when MAS integration is in use. (#18335),2,10,5,0
+2277df2a1eb685f85040ef98fa21d41aa4cdd389,1743014685,Fix GHSA-v56r-hwv5-mxg6 — Federation denial,7,23,14,0
+47e295bf3a0ec62b6a9ae675414a34dd25a6b589,1742323098,"Add index to sliding sync membership snapshot table, to fix a performance issue. (#18074)",1,0,0,1
+816054b0122fa88cde71ca03aee7f97f382af89b,1739369181,Fix internal server error when updating 3pid address with invalid email (#18125),1,2,1,0
+dcf7b392762067e5ee264df629b2ea65b3473609,1738923512,Fix performance of `check_state_groups_and_bump_deletion` (#18141),1,7,1,0
+b8a333004a9d7591ecf2c477c50e06f122f40565,1738757269,Fix legacy modules `check_username_for_spam` (#18135),1,0,0,1
+c46d452c7cdf7289ae7e8677b44a88c747761dce,1738609459,Fix bug where purging history could lead to increase in disk space usage (#18131),2,1,1,0
+a0b70473fc08611aa7ecdc50ce4404e882d9e7f9,1738196042,Raise an error if someone is using an incorrect suffix in a config duration string (#18112),1,2,1,0
+6ec5e13ec94c484a573bad11e3d80fc6b4b2b943,1737998470,Fix join being denied after being invited over federation (#18075),5,5,5,0
+5cf74c2da0c9d94db2fe8bb91234890a14bb7b91,1733840798,Fix bug when rejecting withdrew invite with a third_party_rules module (#17930),1,4,3,0
+4daa533e82f345ce87b9495d31781af570ba3ead,1733216001,Sliding Sync: Fix state leaking on incremental sync,2,1,1,0
+9b2ae62d20a7862c58e1302fdfba03773caf2d83,1733153327,Use stable error code for account locking (#17965),1,1,1,0
+d80cd57c54427687afcb48740d99219c88a0fff1,1732817179,Fix new scheduled tasks jumping the queue (#17962),3,27,4,0
+02aa7adf4c3f3bf71ddfcd4bd80d6adcf74a444c,1732607118,Fix `delete_old_otks` job on worker deployments (#17960),1,0,0,1
+3943d2fde746b3adacffa25794dbf4acea249870,1732558353,Fix up logic for delaying sending read receipts over federation. (#17933),4,49,11,0
+cacd4fd7bd40465732fc302a69efa39dcb5eb118,1731084084,Fix MSC4222 returning full state (#17915),7,28,9,0
+77eafd47df9b34bfc2458b007280929ef82dedfe,1730974273,Fix other unit tests with latest twisted (#17907),1,2,1,0
+2a321bac35b872d47d8ae8da4cba31d757e96a26,1730931666,Issue one time keys in upload order (#17903),2,3,3,0
+211c31dbd77281d114b9f08ef61c867d56316e8c,1730830097,Fix WheelTimer implementation that can expired timeout early (#17850),1,4,3,0
+d427403c6776ca23a6946b67ce3fb2b3cdcb33be,1730221575,Fix check for outdated Rust library (#17861),1,16,1,0
+6c51f8649d5b17eeb218da61583f0ca132fdd728,1730196565,Include the destination in the error of 'Destination mismatch' (#17830),1,1,1,0
+60aebdb27edfe00f43b7e95bc60a730408bc3084,1728408745,Fix saving of non-RGB thumbnails as PNG (#17736),1,1,1,0
+316d635906773de8fbd53673d99d68dbb32c43d5,1728032015,Fix NAME attribute of `ReplicationRemovePusherRestServlet` (#17779),1,1,1,0
+81e0f57800590e63bbc07319db6da964595978d0,1727700753,Fix perf when streams don't change often (#17767),1,4,2,0
+07a51d2a564a83b8e285ab2990d2b466ab327171,1726750871,Fix sliding sync for rooms with unknown room version (#17733),2,0,0,1
+faf5b40520345d5e772ddfc71cb3f814a6509a17,1726734736,Sliding Sync: Fix `_bulk_get_max_event_pos(...)` being inefficient (#17728),1,1,1,0
+3c8a116e1a36a911aa92965836444f4473044f66,1726676750,Sliding Sync: bugfix: ensure we can sync with SSS even with missing rooms (#17727),1,1,1,0

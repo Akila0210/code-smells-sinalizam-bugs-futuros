@@ -1,0 +1,445 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+0d0db98d9dde2dfc27d07d0222516728b6921310,1789570840,fix: document PythonTools has no code sandbox (#10218),1,1,1,0
+bca8485a1676e3a92267b7340163c74adff938c5,1789550745,[fix] Accept text streams in TextReader (#10203),1,2,1,0
+e73f53aeb55f92e40a9dc65357e4a0fd480d6df7,1789453832,[fix] Await async chunking in JSONReader (#10167),1,6,3,0
+157982f70a30d00165e603a96b4d869fded668c5,1789164877,[fix] Use UTF-8 for infra file helpers (#10113),1,2,1,0
+ee304ffe714d2b17c8a53578d0353237c080e233,1788905126,fix: clean startup logs and initialize durable queue storage (#10071),2,18,3,0
+a330bd5d33fb989df1c9847b99ced954d79950f1,1788772818,[fix] agno 3.x: drop the caller-frame namespace pydantic keeps on cached tool wrappers (#9941),1,0,0,1
+229908e2155769cd63d1377bf0837c488ef90847,1788708962,fix: correct page serving and add selected public teams (#9996),1,6,5,0
+467a2e8e7cb6ecbfc349ba504f4792770a65ee71,1788252100,fix: surface embedding failures during knowledge ingestion (#9814),14,205,16,0
+7343f4dc80276292dd81801cee280496296f01e5,1787738435,fix: Drop no-op default assignments in search_user_memories (#9720),1,4,1,0
+c2fac22ddb2ca818ee8ba1be146d469d2c37b84f,1787737650,fix: cache tool schema derivation across runs (#9771),1,107,17,0
+d77d548729dfca0e01566a35e16b6ab3e4f54364,1787732440,[fix] Tolerate a tool schema without `properties` in strict mode (#9409) (#9578),1,1,1,0
+d25db4914c25fb56e37f0ea3097b7c199752e93f,1787634583,[fix] add PubMed request timeout (#9463),1,3,3,0
+5cc8b1bc443b887f35502d98e460553fabb596d7,1786483125,"fix: tool result caching - per-user keys, ToolResult round-trip, hooks on cache hits (#9380)",1,43,8,0
+daebf37d4a31b7789e80680a0cb17748339a29df,1786440746,fix: guard framework return annotations; add name filter to list_components (#9382),1,0,0,1
+3f8581a8a06209baa2dd062ffea65cc1fe0d40c8,1786406293,fix: fail loudly on unresolvable rehydration references; honor pinned member versions (#9381),1,5,2,0
+d28d580499e4e5ecb01e6f131cbdc9949c31f2f2,1786042682,fix: preserve toolkit instructions on rehydration (#9395),2,14,4,0
+94864b7853fb9589f5ea22e6067d20baaf3ea715,1785933854,fix: toolkit-qualified tool rehydration for persisted components (#9358),1,0,0,1
+000b8178246823db6d3e77803bda2e2401fbca0e,1785305098,"fix: add explicit encoding=""utf-8"" to text-mode open() calls (#7984)",2,4,2,0
+21de30f323f4ceaf07a429cb2be9bea236643a9d,1785232439,[fix] Cache Pydantic version lookup during tool wrapping (#9210),1,2,2,0
+d4e715b6f771ebc36fd7115cf8a7a0853fafa0bc,1784705285,fix: Support string paths in CSVReader (#8822),1,16,7,0
+a5a2a381bbc4cb5726c387d80a5e7074cd4ba75f,1784657749,fix: Expose FileTools directory parameter (#9078),1,18,2,0
+d21699284fbb14b7abd2e433fe86a131535ba20c,1784632539,fix: errors when invoking tools with empty or missing arguments (#6303),2,1,1,0
+2594f206c607834fa980204788aca1f419c7b922,1784463748,fix: Return empty string for empty content list in get_content_string() (#6122),1,1,1,0
+e2e5d13ae867845d07b7cc8e1355ae4c3de5373f,1784123711,"fix: respect configured and explicit result limits in PubMed, Firecrawl and Spider tools (#6401)",3,18,8,0
+0e1ff96ebc23048f3fef1f4353a45f881150d300,1784068163,fix: CSVReader/ExcelReader no longer share one mutable default RowChunking instance (#8922),1,1,1,0
+850d7e527f1a81c63822beac49988284c5496d25,1784022826,fix: Timer.elapsed no longer recomputes live when elapsed_time is 0.0 (#8923),1,1,1,0
+017c7317b83361c30be6570f1826cd434e9959ff,1784003808,fix: auto-try blank password for encrypted PDFs (#5160),1,1,1,0
+188133abe1c99cbc8becb1b7dac0b6c910d9ca97,1783969576,fix: PDFReader strips leading digits from single-page PDFs as page numbers (#8909),1,1,1,0
+9562931fda8c0e40f55669efff2fb05fa6a35532,1783687349,fix: honor JSONReader's `chunk=False` (#8882),1,3,3,0
+0f265aa8007df21c340fcdb3a4f53e195bca8ca8,1783667325,fix: keep root searches contained (#8719),1,9,2,0
+924a85a01f616e61799493e4493fc7ca6a0aa589,1783594878,fix: inject run_context into @tool-decorated Toolkit methods (#8830),1,1,1,0
+0846e1e2639b4bb6307c84c33e2d0c70dc19b3d8,1783088610,fix: sanitize DuckDbTools table names and fix FTS helpers (#8735),1,67,4,0
+0c15d3b4c10bff23290687e7b1ceac6489149392,1783087129,fix: prevent path traversal in AirflowTools save_dag_file and read_dag_file (#8638),1,10,2,0
+47c702278c3f9cb6c1a085620fe70310f300ba6a,1783073445,fix: stamp ModelResponse.created_at per instance instead of at import time (#8728),1,1,1,0
+16e1f30e4fb53dbb2cfdb054ec5e3cb0374240e3,1782995800,fix: quote DuckDB table name in CsvTools.query_csv_file (#8717),1,1,1,0
+920e6e0a0d32627d33a051d74cb91828300b8882,1782990043,fix: preserve async-generator identity when wrapping tools with validate_call (#8714),1,2,2,0
+b44acee84dba7b6966437bfbdc0ab5c544cac9b9,1782989660,fix: URL knowledge ingestion ignores `Reader(chunk=False)` and chunks docs (#8708),1,7,2,0
+16ffc5b8aeb36d3b01b85b30b45beccaf635dd2b,1782461872,fix: replace mutable default argument in Toolkit.__init__ (#8253),2,5,2,0
+de216236d308ca7866f19cc019c886746db516af,1782288848,[fix] Add support for citations in OpenAI chat responses (#5885),1,1,1,0
+0d94dfdffb955ca121a82d7d182fa0d056ce0217,1782279314,fix: preserve structuredContent from MCP CallToolResult (#7715),1,0,0,1
+0fa64548cc1b3f6962d278223e8c8c6492c2c505,1782241535,fix: Fixes a data-loss bug (#7659),1,0,0,1
+5645a3bf6c1232dd6f5a2716aba2d220ae1e7832,1782182922,fix: report supported search types for clickhouse and pineconedb (#6907),1,1,1,0
+5608623097a4227d7f1b1feb2c9fe4312946b6b2,1782160849,[fix] prevent unicode escaping in knowledge serialization using ensure_ascii=False (#7041),3,4,4,0
+379bb8bb04d73120dd2d7d711c123a2d61638865,1782126517,fix: await async cancellation check in async delegate paths (#8489),1,1,1,0
+61fdbd79e5b73e334cd5b570660048da4ca155bd,1782124203,[fix] emit POSIX paths from FileTools search and listing methods (#7526),1,3,3,0
+0a46a862bf412d678d8f39e22079f71916af14e1,1781882766,fix(hackernews): read user id from the correct API field (#8422),1,1,1,0
+0c2531ebb638ef19c458aba15bd0bee7defa403c,1781725937,"fix: resilient DB component loading, provider round-trip, and catalog dedup (#8461)",1,12,2,0
+5db8815354c86f69775fd313bff624346e6c8dcb,1781090917,fix: json_schema handle Optional dataclass fields without a type (#8329),1,4,1,0
+aa70c77f8904bce0844f95332105edf0e616bd20,1780660136,fix: update arxiv `Client.results()` in `ArxivReader` (#8261),1,1,1,0
+a2f800dfe5fb9d9ccd98250e480bff438d360950,1780585196,fix: enable_agentic_state tool receives correct schema for dict params (#8231),1,0,0,1
+b815971d559554cb1012e8503e120a33bcdcc5d9,1780375399,fix: read csv toolkit files as utf-8 (#8107),1,2,1,0
+c688f822140d5c2d4b645be99d34134b3fa4c6ad,1780043714,fix: NULL embeddings bug (#7566),1,6,1,0
+0b63db52739031be9f7b234dc96ec627b8c57679,1780004152,fix: tools use async entrypoint in async execution chain when no hooks configured (#7765),1,1,1,0
+060578f9bbd1b4304a36d9028cd22bcd6f32b875,1779905071,fix: URL-encode search query in Zendesk tool (#8022),1,1,1,0
+6ea96a32003fe153f5ac7b1996f0fcdef8a54b20,1779825180,fix: replace deprecated asyncio.get_event_loop() with get_running_loop() in embedders (#8111),1,2,1,0
+a054fdd3c983f2916e3193bb8d3e4f1727c210cb,1779699436,fix: avoid kwarg collision when MCP tools have `team`/`agent`/`run_context` params (#8066),1,0,0,1
+0bcc5b2f1e93e22149f8f41447d9478371bfee6a,1779641081,fix: CSVReader.async_read uses newline join to match sync read behavior (#8025),1,2,1,0
+6d6f2ce5a608fce33e33b4113518ab8dd8ac264b,1779385610,fix(pgvector): use literal empty tsquery for hybrid_search fallback (#8053),1,2,2,0
+7ed0ff226f3d8666266f4db25aaa39eeb0687518,1779382018,fix(pgvector): make prefix_match=True actually do prefix matching (#8048),1,4,2,0
+66f8d107b3a22606886d87cfc8cf9680d577f7df,1779143216,fix: centralize path safety and harden filesystem-touching tools (#7707),1,17,2,0
+65a708b14e83831c15553299fffd42146f998097,1778849492,fix: add `allowed_hosts` SSRF guard to knowledge readers (#7892),2,8,4,0
+26e7326b8b62aee870cd57d3cc3d71a0573cb654,1778840245,[fix] fix duplicated word in docker container network_mode comment (#7913),1,0,0,1
+d968d2116f6a7758f9fd3e91ad951908034c59cc,1778746319,fix: remove duplicate sparse encoder call in Qdrant `async_insert` (#7893),1,2,2,0
+80103dab8f5be58e77817f0d826dc4367bb6f1bc,1778052022,fix: include identity fields in update_memory and delete_memory tools (#6550),1,3,2,0
+85e7c0db12f7a05e080f5c5876421b31e917b5c2,1777976535,fix: chromadb offload async batch upsert/insert to worker thread (#7711),1,2,1,0
+c8b6b0fe2a605eda943b7bfb8a406ed8855de3b9,1777447354,fix: include column default in describe_table (#7703),1,1,1,0
+d83b206ccc83c89b5e4e36e871acf38036289062,1776427754,fix: utc normalisation for traces filter date (#7499),1,1,1,0
+cc01a2b9e07fc5e45d7542e4163a27179c36145a,1776075622,fix: exclude framework-injected params from user_input_schema (#7485),1,1,1,0
+a37571fc97be9303ec2422357c13e8773a01c32e,1775653233,[fix] handle Wikipedia DisambiguationError and add configurable auto_suggest (#7222),1,9,4,0
+c3f0cd4a1618aad3f5e4f7fe7971426d0a1c5ff5,1775648054,[fix] compute audio_total_tokens and correct cookbook metrics examples  (#7417),1,0,0,1
+130445162108ef11a71f2a48d841684e141815ba,1775572112,fix: stop injecting shared HTTP/2 client into OpenAI-based models (#7328),1,9,1,0
+9f7158582b1d4309fca606cc8deb10495d1cedba,1775571044,[fix] Add error handling to get_top_hackernews_stories (#7343),1,10,2,0
+46b1854cd64048b8447c7f662acfac012f9dabdf,1775141005,fix: filter non-conversational messages from learning extraction (#7280),1,1,1,0
+a52baec0307be4bc4fc19295c46e2566031c2346,1775134625,"fix: patch review bugs across fallback cookbooks, JWT middleware, and OpenAI error handling (#7299)",1,4,1,0
+995ebf3839f1b4e17b925396c4914e620d07aaa2,1774949942,fix: implement dynamic batch splitting for ChromaDB operations (#7148),1,12,3,0
+2e760077bd85d53f5d5d6f27e410f9362f7f77f2,1774942457,fix: propagate chunk_size to default chunking strategies in reader classes (#7212),6,6,3,0
+9423789ec756010049a15a6f3013e61ea600cd90,1774446261,fix: lancedb deduplicate search results (#7061),1,1,1,0
+776e93f581b8022f7c2d8ab381a65c2c6c868f19,1774227420,fix: assign instead of append function name in streaming parse_tool_calls (#6989),1,1,1,0
+cf0b56d762c6d0b47164495f0a3158c25ad75846,1773751584,fix: use list comprehension in parse_tool_calls to prevent shared dict references (#6579),1,1,1,0
+d058399e5c615b865935a05386bc907149c94fdd,1773414095,fix: separate chat and responses metrics (#6973),1,0,0,1
+95e8fd7acfb61ff27081da3710ca937f2006b134,1772995416,fix: remove (None) prefix from tool parameter descriptions (#6906),1,2,2,0
+b5a32a37ae82a6cf64a0dbf6294b24a576629883,1772538736,fix: deduplicate ChromaDB document IDs to prevent batch insert failures (#6714),1,2,1,0
+f3f7aaecb8bb26c2f8e90ab29ed012a67ab70711,1772535603,fix: wrap input as list for non-default Azure models (#6809),1,6,4,0
+baa47c292b7973530116410e87eea4fcc6cdd1bd,1772463331,fix: use Coroutine return types for arun/acontinue_run overloads (#6836),1,2,1,0
+6093a0ed75193294d49f5d1718efd5764bf725b9,1772195761,fix: add support for Literal types in JSON schema generation (#6723),1,3,2,0
+7c01830c03e3fae3eff3ee3186610afab5a052bd,1771838363,fix: @tool decorator fails with Agent/Team type annotations (#6610),1,12,6,0
+7db3e1a3fbaad5f5e5d5931116551c655793a307,1771832362,fix: handle Pydantic model serialization in tool cache (#6678),1,1,1,0
+3e654045ffc4dadd96c5270f2a8840afde122d71,1771006801,fix: Cache FastEmbed model and reset reader state between calls (#6029),1,1,1,0
+03da248734942d087fbfe8baaeeab4a79b013823,1770906929,[fix] remove include_answer kwarg from tavily tool method  (#5755),1,1,1,0
+30b60be644d16f5627285d07c2c4f29a7a0a8de5,1770372822,fix: LanceDB cloud integration (#6337),1,28,13,0
+67f45dd997136f97b23d6ca173c4ae5d3f22b44c,1770111759,[fix] don't always require openai when using WebsiteReader (#6091),1,2,1,0
+1adac170b4f57ff572207bdc194bc91b7871bbc1,1770110763,[fix] Extract 'session_state' from 'run_context' in update_session_state tool (#6260),1,1,1,0
+19b4a2b2e0fc853d95cff7944e493a34113660dc,1770036649,fix: use list_tables() with table_names() fallback for LanceDB backward compatibility (#6273),1,7,1,0
+33bdac9fbc7cbb5bd17ccbe55f400fc5176fba42,1769598407,fix: Replace deprecated LanceDB table_names() with list_tables() (#6208),1,9,4,0
+ed615b4fd466598ff4153de6a0d459e5c91f786a,1769555152,fix: knowledge cookbook bugs and improve consistency (#6184),1,1,1,0
+f4a062d3eab91b2dfbe756b295ac3d3a50b7e7ce,1769465122,fix: knowledge cookbook bugs and improve consistency (#6052),2,2,2,0
+d7ef640abe50384679a29b904fa6fbe91f121296,1769452358,fix: add `silent` option to suppress verbose messages for HITL tools (#5842),2,0,0,1
+7e78444bd4c5b89a4767e84910f96acf5d9c03b1,1769428918,fix: LanceDB vector field None after Knowledge.insert() (#6149),1,6,5,0
+5842b3e20546b0eab94a619b07dbe58e34293f99,1769172145,fix: yield CustomEvent from tools in continue_run/acontinue_run (#6146),1,0,0,1
+655576ee0c4208301be219d2e4b0e4079295eba5,1768994874,fix: Perplexity streaming token metrics accumulation (#6058),1,1,1,0
+8d688ebbbfe7905df4fc5928be7546486ec6b4e3,1768839784,fix: knowledge metadata propogation (#6078),1,3,1,0
+be185ff5397c70a99f54627161928cd96b2f13ba,1768824855,fix: Update failing integration test prompt (#6074),1,0,0,1
+6aa1aeac5ad2abcf5d62ac14eed0737148006393,1768736128,fix: Allow empty string passwords for PDF decryption (#6053),1,2,1,0
+5be99671973c6b46e0e5d6d4b44e6ae5749648d6,1768404482,fix: prevent duplicate embedding in LanceDB insert() (#5919),1,1,1,0
+2f1a669f81e00a740bdd2b60610bb9ceb32bbca6,1768403289,fix: use async embedder in async search methods for qdrant (#6002),1,4,2,0
+bb274f4186748370beb96f46956494ec5b7420f7,1767852840,fix: Knowledge apatch content support (#5942),1,3,1,0
+cbf675521d4d2281925a051784a3b94172e56416,1767800746,fix: replace eval() with type mapping [SDK-417] (#5912),1,1,1,0
+ea35f13518be03ef38a41a64665fdc270b9d12d3,1767799811,fix: introduce proxy_config to the Crawl4aiTools toolkit (#5859),1,0,0,1
+6a67be81e7371d9537b50ea316d0697d856a6461,1767799376,fix: HITL consecutive rounds of user input (#5926),1,0,0,1
+8f8ba1512c4aad712b81d47b637f92c5098bf7fb,1767789934,Fix: team run cancellation (#5932),1,0,0,1
+d75efd37877b8ea3858393ebacb748cf3581832c,1766566267,[fix] Added vllm to be included to remove unsupported fields (#5848),1,1,1,0
+5af23abe74bb0ced62e7a2dc84e1894585c4a6de,1766392187,fix: clean up finally logic of agent/team (#5786),1,1630,57,0
+f6838a4752970f557b216ff25c647273dab35443,1766149331,fix: SemanticChunking to support custom embedders [SDK-401] (#5781),3,11,3,0
+3de10e4f44fc0d4f89646192e7a180aade29133a,1766088594,fix: readers (#5777),4,47,8,0
+0477489e47838f6a5b6bc5d837ba742efc9c7866,1766056610,fix: use async session read in _arun_stream [SDK-394] (#5762),1,1,1,0
+a12d8805dc88a6f10994dd792cf9d23fd5bdeaf9,1766051777,fix: yield tool call error event (#5759),1,0,0,1
+c21ea57b243ecd00b2087fc4a8c130159c0a5932,1765984321,feat: persist runs containing errors (#5539),1,684,44,0
+fe27d6eeeefb74c019ae9eee7f40e0ced8e5370c,1765879163,fix: resolve BaseEval circular import [SDK-387] (#5730),1,7,1,0
+69cef5d0adaf15225cb846a7cefabb819b6da06a,1765566519,fix: csv reader (#5706),1,2,2,0
+3101d3c22a8e7402c045c5cf3de1ae3d0a60cf82,1765546359,fix: AgentOS Knowledge reading async.  (#5700),7,74,15,0
+16e3d800e7e38317993992ba1fe6c8b27b9fd9bc,1765531000,fix: Include content name and description fields for hash generation (#5697),1,1,1,0
+50324cb6b58d87590d98c7a9251f5eb6577b75a0,1765456551,fix: Knowledge updates (#5689),2,8,1,0
+8ad53ce8d53e768f96569962fc91bd66785b3811,1765383988,fix: Stream persistence (#5678),1,8,2,0
+95b84fe48d949b02ccb7855d1c7ff14813b9c374,1765383972,fix: Generator function session state updates (#5671),1,22,3,0
+5ec42f179c40b0ab4bd30d164c39ac5c5b589120,1765374086,fix: Gemini URL context stream (#5670),1,0,0,1
+9c00d5b22644dc87cb93394128707b3eb054ffe3,1765359896,fix: Streaming agent crash in evals [SDK-363] (#5668),1,1,1,0
+a9d6eeb6769edc95a2022d35b71f4ea169d7662d,1765213178,fix: get pdf files output (#5316),1,0,0,1
+ef243599621efb7f66f2bf4dad52ea13d7fb0143,1765209940,fix: agent retries (#5645),1,62,12,0
+73ee3584cc421ce6236343e13864df3864af2b49,1765208746,fix: Firecrawl tools limit (#5639),1,7,2,0
+bb1f62159553681e2860f0ee74d369fe7723c899,1764928741,fix: Pass dependencies to custom knowledge retrievers (#5621),1,2,1,0
+eda41bcec8778ee12ae8503588396308c0114b13,1764843500,fix: Pass dependencies to custom knowledge retrievers (#5601),1,6,4,0
+422bc46ad30b07145b36bf07cc74c9ac81fcf70f,1764774330,fix: preserve empty dict references (#5589),1,4,3,0
+8a43912e8e36e9c65d9debcba36e2621ab05e3bf,1764752850,fix: cancel run race condition for registering (#5583),1,6,2,0
+195f70dd2991958ca24ce26eefae74d33bbecf5c,1764736816,feat: unifies model auth errors (#5578),1,3,2,0
+b87dbb45c61abed42435d8abc73251298b23bc82,1764597645,[fix] ToolExecution.created_at shares timestamp across all instances (#5563),1,1,1,0
+3e26f5b6417d56ac00e1c9defd12589a3c788829,1764153260,fix: PDF Image reader generate UUID (#5533),1,2,1,0
+33ccf95b4eb29a41e33b606e41dd2aa6fc61a723,1764055331,fix: update how team events are handled for members (#5509),1,65,3,0
+d6985b9e83bb66ec20e301e3517b87b01626c917,1763994827,fix: Async knowledge retriever (#5503),1,1,1,0
+0caaf2bde108a3eeba4eaeb75a635c30aeae09ca,1763791596,fix: validation,1,1,1,0
+feb720fd0b9252701d0c3979cf1099f335c7e2a8,1763786909,Fix: memory table (#5485),2,4,1,0
+5d62915c5dee404c8eb4820b72e3c747dec77d73,1763714440,fix: Filtering on knowledge with Async (#5282),6,68,17,0
+0c6f7b04e62dccf7f9ce8331d93119f9674a267b,1763642457,fix: `get_previous_session_messages` function to return most recent session msgs (#5472),1,0,0,1
+870e7c5a721f79f56fa15a5fa1c5c5fc6f475f83,1763562245,fix: Remove stream_events parameter from print and cli methods [SDK-269] (#5408),1,17,2,0
+b79c5558b493b2d5f7944bf41d82269b9928de85,1763561461,fix: update http clients to a global singleton pattern (#5227),2,12,4,0
+29e5046fa69d05d4405ce3f100e09373ae626107,1763104042,fix: AgentSession deserialization (#5411),1,13,5,0
+414099f48cce55e67f50c216c60c7b6a0ed6673e,1762917795,fix: Workflow session summary (#5394),1,1,1,0
+201cf75e8110f8b1e8a8061531c07cdf3cf590ed,1762859772,fix: Serialized team events (#5384),1,0,0,1
+90463cf222b2476652855471dcc23bd95ec14eba,1762776743,fix: resolve race condition causing zero embeddings in SentenceTransformerEmbedder (#5361),1,2,2,0
+50fcb74f31013e5e4e60e24efcc0ad2803c1597c,1762554389,fix: run context param (#5357),1,4,1,0
+85a6455c21ebe8ca1002a1e67100beb90387d828,1762485479,fix: run output flag (#5339),1,15,3,0
+f49be81c1d61a3103becd77479bb5135a83c7d2d,1762313455,[fix] Correct type annotation for pre_hooks and post_hooks to allow mixed lists (#5307),1,5,2,0
+bfa449805afe6602101b4fa1338770a491e0006a,1762278030,fix: Async DBs on Knowledge filters (#5306),1,7,4,0
+0c977500c19f2ebfebc5112c438c05ce8e418d7e,1762228392,fix: Remove highlights parameter (removed from Exa API v2.0.0) (#5280),1,13,3,0
+9bf2386f9f619c9141c1ce41863ee881edb3d780,1762214921,[fix] no run_response passed to model.get_request_params (#5266),2,5,2,0
+56db446e1f4af499843f5d04a5b64a9b207404c2,1761950625,fix: runoutput as workflow event (#5268),1,2,1,0
+cae61d4db5215d1a95837357609b70ad286b48c1,1761905950,fix: persist model client [SDK-60] (#5253),1,11,3,0
+eb6ab0d7d8ca2cb37552508448a5e945e83bddca,1761761303,[fix] : change file name from agent_os/mcp to agent_os/mcp_demo (#5238),1,0,0,1
+e16887e01fe99900e97725bd43b579822d32e395,1761738335,[fix] Persist model clients and improve http_client type safety [SDK-60] (#5168),1,11,4,0
+0e8d015057058e4d3932549c0a75eb07e1e1ef41,1761727764,Fix: OllamaEmbedder not respecting custom dimensions parameter (#5222),1,0,0,1
+0225ae9062fd669e8bed6b096369556dff633ef8,1761685358,fix: Convenience functions that break with async DB (#5183),1,128,8,0
+ba81b82da3cba678ce4e212f3c8247ea8d4d3254,1761677510,fix: MCP refreshing and connection handling (#5181),1,10,6,0
+f9b2233a77c59e864adc2c5da9d36ba63592faa4,1761669239,fix: handle empty memories in the OS API (#5209),1,0,0,1
+e33e12e127431bfcfb0ef9f673745f8f369bdbf6,1761668775,fix: Tool definition instantiation (#5158),3,368,28,0
+b90ae5c24b6dc3d6f3f2fa9ccf1d2eab787cb74e,1761656490,fix: support async databases in async run continuation scenarios (#5206),1,1,1,0
+802c9e015f1948cf6c0105be638a97166ea33067,1761332666,fix: Update Elevenlabs toolkit (#5178),1,0,0,1
+8850961976df46a8270bb54d90fc3b55403788b9,1761232653,fix: Metadata on teams for posthooks (#5153),1,0,0,1
+404bc20305c5a9bd4f553d9b4501b9ec27da364b,1761150878,fix: Various issues with team history (#5104),1,26,3,0
+9c834a48aff05aab2d1cde3e98b7405c95ea5990,1761147256,"fix: Concurrent memories, session summary events, run content completion events (#4998)",1,872,34,0
+e040c574a3755fced5e2f2f8d406282fb8d79841,1761129230,fix: accept inputs containing only media (#5129),1,12,4,0
+636ed554d67ffe08cf52f9b9f558a84b2214fc80,1760703022,fix: pass the correct dependencies variable name in agent async run (#5080),1,3,1,0
+7282e274a592657fb61b88e47e0f05cce02d8910,1760688936,Fix: fix AttributeError when continuing agent run with run_id only (#5070),1,2,1,0
+4a40649d062492c8fc09550ddd8c9d698d9891c8,1760644530,fix: enhance memory retrieval for asynchronous database support (#5067),1,5,2,0
+3e42106cd6ffdc2f9f1452d59979386e7c802c36,1760620526,fix: Clean up unnecessary attributes (#5061),1,4,1,0
+55b5c923f624487dc528436792792aceecf0374e,1760539860,fix: add missing team_id and agent_id when creating memory with the async methods (#4895),1,2,2,0
+43858b5c0167d144383be787a09ae60952484469,1760448586,fix: PDF reader chunking strategy initialization bug  (#5023),1,5,2,0
+50de80a4249c75a67b2ca863a8fdb76a1fcc3e8d,1760351959,fix: Fix missing content hash deletion and metadata in PineconeDB async_upsert (#5006),1,2,1,0
+216340e695ecce183fb0bc45c2d000ba5a2519af,1760098424,fix: run tool post-hooks in case of tool failure (#4926),1,15,5,0
+47a8714345f4677e72ec2fe9b83bcfd670fc4c4d,1760019294,fix: ensure the RunCompletedEvent is the last created event (#4959),1,20,4,0
+553426edafb3124ed847cbcbd5e3abb5fbfe5d19,1760014143,Fix: Dictionary Key Order Causing Redundant Cache Files (#4907),1,1,1,0
+e1466f3e4577526468c47e045a07d985613e085b,1759938143,fix: make file names relative to base_dir (#4836),1,2,2,0
+665949a56c6ed14722a68ffa0a69965492be1bde,1759844039,fix: workflow session state in custom function and parallel case (#4929),1,1,1,0
+cb72729fca02417c17b51c129a9b7657d346fe03,1759832684,fix: Explicit check for reasoning content being a str (#4931),1,0,0,1
+2a3ee7cb2a0d7a260a74efa32fb228f972db4136,1759311854,fix: Update DX of AgentOS (#4649),1,1,1,0
+aa92d281017324d14f31da8df22f135b32818ce8,1759306722,[Fix] Rename tools named `search` to relevant ones (#4863),3,8,6,0
+08ed1a5d427a510a5c6721385f4a515302f5f392,1759305984,[fix] Remove redundant code (#4865),1,1,1,0
+a7fdcc4d22eeb48423f6f7a42a6808fb53c4dabe,1759242873,[fix] preserve extra_content on early return in _clean_page_numbers (#4717),1,0,0,1
+1ec2b403a5bf25c6f4b689eee0d8a3d5a4273b4a,1759229510,fix: Async member delegation (#4790),1,0,0,1
+dc4079eb09efdd3b2d3bb1fb7a167b5d150f4b1f,1759227860,fix: kb filter with output schema (#4842),1,1,1,0
+df76739882792a758a36f969e77a24879df5f211,1758879779,fix: resolve `user_id` not being passed when creating `RunOutput` for response of `agent.run()` (#4765),1,0,0,1
+77ef4adab2a3821b330e89377c31f7c37ed36179,1758730533,fix: reasoning for thinking models (#4760),1,0,0,1
+044fd3c215ea06103e6e9f79a757c7476a42b753,1758722637,fix: telemetry reasoning and memory flags,1,2,1,0
+0d2b57abada5353068a736551ef34b772db31798,1758549924,feat:  fix initialisation of  the sentence transformer client directly in get_embedding method. (#4738),1,3,2,0
+3b644ce59e43e8d8ea2dbf8e72ebe84236ac3211,1758534333,Fix: Ensure session state precedence (#4735),2,9,3,0
+925d7d78221e23341272777e3a5df78f98bd364e,1758313807,fix: Add fix for parameters on agentic filtering (#4702),1,21,3,0
+e1620dcafea1fc804b8b978b333b99aa65be257a,1758305145,fix: favor session db state for subsequent runs (#4704),1,2,1,0
+1af576b415673f72f3faf3e8a4820f91ee1e844e,1758293482,fix: Allow for passing tool_call_limit to default reasoning agent. (#4703),1,0,0,1
+3a9f1606702f02eb5d037d00b6832bb510c76615,1758287664,fix: Pass dependencies correctly to member agents (#4700),1,17,2,0
+61e75af3a20a864a54fefb301b88410c6ef6ceca,1758284753,fix: system message role bug fix (#4701),1,1,1,0
+154f8e6facfa7c7a848d7e042d86ef08e656cc28,1758203723,fix: Add support for handling provider_data in agent and  response flow (#4684),1,0,0,1
+fe38102080506c9fb7a4f5720ad17d13074534aa,1758198097,fix: improve functionality of send_media_to_model flag (#4683),1,0,0,1
+3aed9ff063d77bbca41b341e36459d612b05c54c,1758180363,fix: custom app cors (#4673),1,1,1,0
+95bafa8c81bd36d6e107245377c6bb87727c06ee,1758136776,fix: LanceDB metadata handling (#4659),2,5,2,0
+c6251ab5820e6188cbe2090635b3fb09993dcf99,1758127703,fix: search session history to be user specific (#4661),1,3,1,0
+5f8463752bd107ac6004c60cc7af0a421a96ae9a,1758124913,fix: improve WebsiteReader content extraction and crawling (#4555),1,11,7,0
+f3028f805161c72bc447b9ed1b4bf8b59e532c70,1758118254,Fix: skip if exists on add_contents (#4656),3,3,1,0
+63432e06e25cad20375e32fbcdb6e4325c89238e,1758115485,fix: Chroma metadata flattening (#4653),1,22,3,0
+ccf9b1e6481d0ad702c22bcf5beecd5ed8651f72,1758098644,Fix pyright issues,1,5,4,0
+d4b141a109991f091dd6785441df207e6dc68541,1758074533,fix: session summary generation (#4639),2,55,5,0
+4aca1807fcc72e1773a34af384d2c778d94f6335,1758044025,fix: media deserialization from messages (#4629),1,0,0,1
+a9ba45ffcd9055e8052c1b76d94ed1e34ebf568e,1758040280,fix: tool call none argument (#4631),1,1,1,0
+2221323c0834bd93aefeabf98ff39870c03b7115,1758029069,Fix: reasoning content duplication issue (#4618),1,6,1,0
+fbbc3ca77e3caff6872eabf4a88bda6b595c598d,1757950876,[fix] update parameter name in Google search function for consistency (#4607),1,1,1,0
+9f94716d80045681059e8416dfc2996e5cc30c09,1757787228,[fix] Remove @dataclass decorator from Streamlit class to resolve AwsApp parameter inheritance (#4581),1,2,1,0
+f20af5f6f933b91f6fe6ad590ece808939c96edd,1757703473,fix: Handle contentsDB insert is skip_existing triggered (#4549),1,1,1,0
+c9cccf5c2f1a56f7579235ecde76fb0bb0580525,1757685907,fix: Resolve dependency issues (#4565),1,53,8,0
+42c1b6e103ea2ef71264da69d1d197d69e8e1232,1757685122,fix: ag infra config path (#4572),1,2,1,0
+1f01612050123b231952e3a78239c70aeb6d4961,1757679165,fix: workflows event handling in to_dict (#4569),1,2,1,0
+d04556e7ba29b4b532a766e89d926b0b4ef327b0,1757674105,fix: agno infra config (#4558),4,57,2,0
+65b825a93952862fcd6b80d7c1d4d4d7be347ee5,1757623897,fix: Update infra CLI commands (#4556),1,21,1,0
+4372073109e1c599b7d561e2d0a84de973981843,1757604206,"fix: Add agent_id, team_id and child_run_id (#4542)",1,0,0,1
+ec2c43fa60906058dbe7adc9bf289178245e4ff4,1757593378,fix: Agent deep copy (#4544),1,0,0,1
+36920ccb6d07d9704783f2ff4f229b135dd45b84,1757518331,fix: dont raise if no session when getting chat history (#4516),1,1,1,0
+75d9a3be717dea34fb3dc8fc9e2ef545ff050dee,1757427914,fix: agno infra (#4492),3,6,1,0
+875ad1cbec7e42e80145ede20d87aea719a04cfb,1757427758,fix: knowledge cookbooks (#4491),1,14,3,0
+d5ace795ce4d8a902c6c63801ea04b4931c4afd2,1756572916,fix: use async context in arun (#4386),1,2,2,0
+1ec2ec05527705d367f9ebac27449d5bcdfee8ab,1756284202,[fix] Knowledge: fix wrong metadata and filters (#4284),1,4,1,0
+67345eea9687c16483384aeb3aa855b788474467,1756151186,Fix: issue 4313 (#4314),1,0,0,1
+18541a067ff6c09ac034718f3d0bda99734aff56,1755877533,[fix] PgVector upsert respects Document.id and unifies record building (#4269),1,35,6,0
+43b9bbcf4de0bbdf73a190e7d0354b144204b446,1755720707,fix: transcript function from YouTube API (#4280),1,10,3,0
+172b6d04180f40e05a47d501d652d3275a0a5d15,1755544311,[fix] Make Gemini aware of pre-tool messages (#4252),1,0,0,1
+b67af7130f42817115545a4f412d1c36943ac158,1755514708,"Fix: Preserve context, session_state, and extra_data when creating default reasoning agents (#4081)",1,0,0,1
+730e5bc587d3288785028dfa06c59d0c9cb08d7f,1755089106,[fix] Document ids in Markdown and Text readers (#4143),1,2,1,0
+b784eabb1510a14783e19b56ea134213250b5b11,1755088371,fix: Allow setting of customer markdown chunking strategy (#4199),2,4,3,0
+125861bea4fb4ee802be53928c803c0899b0645a,1754668396,[fix] Implement weaviate knowledge upsert. Improve AgentKnowledge class. (#3784),2,52,8,0
+db748aa2917197d1805ee782cc6405f4a31ed9e3,1754585341,fix: remote lancedb (#4145),1,2,2,0
+363bfab0065d680bc01243e2352258cce20033ad,1754581111,fix: output model events (#4133),1,4,1,0
+10b21430f40238e7d51d9241a71bc3f672ef7a35,1754571180,fix: add reranker in pgvector hybrid search (#4139),1,0,0,1
+af2a006485071ae92e6c1df424e597e62f37d1b6,1754553142,feat: fix messaging order for conversation (#4109),1,15,2,0
+a98254165930a77498f79194cbedfcc7abb47a54,1754311610,Fix AttributeError in message.py tool_calls handling and confirm parameter validation in decorator.py (#4069),1,2,2,0
+e9a414591e3ccf5b8a522c9eae762be7f87c93e1,1754249777,fix: incorrect async type checking and pydantic version conflict in function.py (#4074),1,10,4,0
+ccc5203d9aed58fe0925521d933170d674227b4d,1753989166,fix: set num_documents default before retriever calls (#3913),1,4,1,0
+0b0fe5ac784fa9a6648375f649bce819bc912dd4,1753976870,[fix] JinaReaderTools search_query read timeout error due to invalid parameter (#3982),1,5,3,0
+633311107d9deeaa143b0017da457a338ffc6482,1753943661,fix: Session state in streaming (#4021),1,15,1,0
+0e6c7025a7dddedda77886227271f2e33b017474,1753692401,fix: openai embedder dim len (#3993),1,3,3,0
+1adc6c0a0d706c79cc93979ae720d0354c63d881,1753172672,[fix] Harden PostgresTools against SQL injection and bugs (#3754),1,140,4,0
+7aec64b5cfdc7f47b2b1e461c0fb2080c57f8e11,1753103186,feat: fixed special symbols handling of pdf (#2306),1,5,2,0
+361467d901f4583e17090037cbf913217c2d8c85,1753084609,feat: Fix classifier response returning other than yes (#2413),1,2,2,0
+830e0d2e659210dcf4718d46ff1306392f1524ab,1752773416,fix(knowledge): fixed async_document_lists call in combined.py (#3834),1,1,1,0
+45fa32932d82a797ca3baf45946d2a86ce510690,1752773007,fix: Improve session memory usage (#3877),1,4,2,0
+ea09870c9c5a69302e8293e9a339821ce63dd4e0,1752765921,fix: Nested tool hooks (#3876),1,8,1,0
+40de581b8c8353ff3202d352d4b4cd36b22703be,1752570167,fix: Handle session state creation (#3824),1,50,6,0
+9831f1f9643ba09a3b256f51faef65915ef13efe,1752509547,[fix] Fix session metrics counting history messages multiple times (#3830),1,1,1,0
+3eb072c4f5482084cc1a6bd64ba4fae5276957c7,1752420944,fix: Workflows async + storage (#3827),1,38,1,0
+d6056a5847c57e7f65aeba4c81e91f3a7dda89ed,1752223634,fix: add metadata support for document kb (#3814),1,7,2,0
+1ad173f9eaee089fcf6b4780443a56abeb0bdc9d,1752007131,fix: print-response (#3780),1,28,6,0
+0af6fd669db07a681240eda29de3dc510b50ab7e,1751978970,fix: Handle assistant messages in responses API (#3769),1,1,1,0
+43703ae272fe0642c3b28b22d99ae2e09301c9f9,1751969047,[fix] Correctly detect when tool has already been wrapped (#3728),1,2,1,0
+2487b106b6d09df4628ca8843d061a0c73d3412a,1751613339,fix: streaming structured output (#3679),1,74,12,0
+b3de125cfbe8032bc4e26aca6fb201bad792d8a8,1751557427,fix: display non-ascii chars correctly in ExaTools result (#3732),1,1,1,0
+efda5e078bb017731c9dff3802d2cc26a258cd68,1751557125,Fix: DuckDB CSV handling (#3730),2,8,2,0
+393a0c5b380482e7217ecf7280970e6add67291f,1751403806,Fix: agents deepcopy memory (#3716),1,1,1,0
+f784b233c9ecbb231c841cbc894a55eef1afe7fd,1750697801,fix: HITL flow with message history (#3605),2,243,11,0
+5f24cca27fe01045314ee6ddb7619e164ada0c91,1750409778,fix: Update OpenAI content null values (#3604),1,2,1,0
+33671b203fbe895f772c5dd85e6c68c48b271212,1750141951,Fix history ID filtering,1,1,1,0
+fad5dc780a230755a6f8a7f31d099e1d16b903b3,1750111456,[fix] Reset _tool_instructions in Agent and Team classes while calling 'determine_tools_for_model'. (#3567),1,0,0,1
+4c8c2dfc166831ef6b7244bab35a0f2e17b2d352,1750110807,Style fix,1,0,0,1
+5734d1bdb7fed2e3d552a5ed624f7c2a9d4fbfcb,1749828635,Fix,1,1,1,0
+8f665e4ebe4a91a5ff6fb5ca7abac31fd59f1775,1749819170,fix: Enums support on custom tools for all models (#3532),2,1,1,0
+8f176d62a06cfca8447eb4b73f664e042a029796,1749819162,fix: Run response events agent name (#3546),1,2,1,0
+37c6938ecb5d4c95deacdcf1fcab428a43125654,1749743468,fix: Add doc KB async (#3550),1,1,1,0
+81d506f2ec5ad8c85e4a5bb33a1c6fecaa9b7987,1749738108,Fix aprint_Response,1,1,1,0
+0c06fda48487648be93ff11b93af612cf2b3c714,1749569649,fix: Apify Bug (#3519),1,1,1,0
+6b91696e0507f52dbf8380b1d50c259edc6c12b2,1749268960,fix: Remove tool caching (#3494),1,61,12,0
+411cc248acae434e41789113221d728d93a3c95c,1749268690,fix: State in message substitution (#3490),1,1,1,0
+b177a1c63a0106b9183434c4176c85690cb9f7ba,1749204263,fix: Raise error from custom retriever (#3492),2,27,8,0
+28735ed8f6ae1e427514a11d0a92ef008aaf4bba,1749200469,Fix reasoning agent creation,1,2,2,0
+09986366ccad6709c186ee283dd8f6356fd8ceeb,1749194201,Fix memory check in agent,1,3,2,0
+2733933de4ed3109049f68e998e1aef5f8675bd0,1749148598,[bugfix] use sentence_transformer_client (#2420),1,2,2,0
+15dc0222213ba319c1e8ad8f9394f72bb52241c4,1749148109,fix validation,1,4,2,0
+990b9950ff7032d98086a268585617e16c52a4e1,1749144087,[FIX] numpy<2 not required for Windows (#3388),1,5,1,0
+98b2700e024ccfef5c673795b83cc28d242361b0,1749140163,fix: validation,1,1,1,0
+771c5103f6e796a5ad9926471a6cf496ffaecafb,1748852577,fix: Openai parsing structured output (#3442),1,15,4,0
+342230736011b223baf591432713166d7bef0b82,1748614630,[fix] searxng toolkit import for tool initialization (#3424),1,1,1,0
+19e3b0bce3f4419313300b2e45138f31e1c2d202,1748545447,fix: Searxng tool initialization and add comprehensive unit tests. (#3399),1,1,1,0
+e575c7360ea58895252971a3319d6b77a7546000,1748536302,fix: session name persistance (#3407),1,15,5,0
+1eef43ed061d0b4181693f8fd2ccb73c430b6a44,1748531150,fix: Add Dict support for Gemini and OpenAI Structured Responses (#3395),2,20,6,0
+d353e07c48cc32fd4fbf12bd8a0770f29b7b7ac3,1748530553,fix: add missing async method to Combined KB (#3412),2,3,2,0
+4e9a8befd9342b87312db6d625115acb8f0715d1,1748530162,fix: enable filters for pinecone  (#3411),1,0,0,1
+8eeca6e0fd6655003f1ece495778e6853b394090,1748527485,fix: Handle None prompt with media (#3410),1,1,1,0
+51d29600f651772887cf01513b17ff53b512b134,1748499684,fix: pgvector upsert not copying metadata properly (#3401),1,0,0,1
+1a8f662792b42cad57054fc1c2e738404a7824d1,1748432503,fix: User confirmation flows with run ID (#3385),2,12,3,0
+11f18ffd480dd51a1ac3f60b86da622490eee2b2,1748331394,fix: use content hash as id in upsert (#3367),1,11,3,0
+8068e01b14cd1d8edccf11060d52e9e453f71473,1748330194,fix: Remove argument sanitization (#3364),4,13,5,0
+e7d0ab8e3e8c3475683f2e77e7c6ede103524e1b,1748289925,fix: insert in vector db passes only last chunk meta_data (#3363),1,4,1,0
+c7bd56988151d1cf94dfc7f7c550692d81bd1f7a,1748264465,fix user_input_schema (#3350),1,1,1,0
+61e7aeb33b24288073b1f8b2f6abd4c922274f21,1748262785,fix: HF custom embedder (#3357),1,7,4,0
+4a1955bfd9d2e6a3e061288ea6cf5cdf10c7be1f,1748012253,Fix model tests,2,0,0,1
+06b14590a60fae73464ea1f14d36a129801a720a,1747997927,Fix: Improve user confirmation flow (#3297),3,13,5,0
+8b517066e36b35831b8dd4ec1e312d4f164f2875,1747912178,Fix firecrawl import,1,1,1,0
+123e0b6c4d900588a0ec708628dbae239a992116,1747902981,fix: Firecrawl params (#3258),2,9,6,0
+4f13b172baa465022100420a7095f0272b199236,1747763294,Update FireCrawl: Fix Crawl Bug & Add Map Functionality (#3193),1,11,3,0
+9f546b37536783c0681e5b760461d4f19c571136,1747762290,fix: when using LangchainKnowledgeBase (#3204),1,2,2,0
+45fcbe79a1578e33bf4b9b983dce3a546e4613a4,1747761991,fix: use subprocess cwd instead of shell 'cd' to set working directory (#3217),1,3,2,0
+2c7be4d9a8a15660f732adbc2453fd2c474eb19d,1747761398,fix: cannot access local variable 'documents_to_load' in knowlege agent (#3230),1,1,1,0
+2297eededcdac6d6acedf0965dfe92de08194c78,1747318846,fix: yield-tool-call-ag-3121 (#3184),1,25,4,0
+46646112ee741f4d192682677f360b7d89959f2a,1747130421,fix: concurrent-arun-calls-mixing-responses (#3138),1,139,19,0
+3a100f264a87e22a41ec5744fe103435b30597bc,1747125673,memory-v2-dict-fix-ag-3058 (#3133),1,0,0,1
+d4307c639766c000191701a9d20095e2c4685947,1747069029,[fix] Make models stateless (#3140),5,150,28,0
+749800c205f4137cb75395e3d83dbd682312cf94,1746824565,[bug-fix] Remove null for optional values (#3123),2,5,1,0
+2e655057dce215df49e41d61696704f2e8665e4e,1746806292,Massive tests fix code refactor (#3098),2,9,5,0
+253a0f1b117cbbde934a0d0163a176f54e7b0002,1746805385,metrics-fix-ag-3052 (#3119),1,1,1,0
+235e19d6998790dd527e8a43710990aef29359b1,1746718564,fix: readers set unique id (#3104),6,12,6,0
+7c641d91063e823d27511b66a9dc2bd6afbacfd1,1746445351,Fix loading of sessions if no run has occurred (#3084),1,1,1,0
+9066c7cda3bb78055ac7c9103eb3bb8d5b4ec0c7,1746366973,Fix MCP agent import,1,2,1,0
+52d1d72ec8fcedc29c70cf7ddf1fb6067f595546,1746250562,Fix: metrics-fix-ag-3045 (#3062),2,19,5,0
+9d6fddcfa17eed6eb4697429f0533a9d854221dd,1746216943,Fix schema handling in SQLTools for table inspection (#3060),1,4,3,0
+262bd4644ce32118d4efa9965d5d83290c5a7b8f,1746206798,[Fix] Fix issues in Workflows when loading sessions with new default memory (#3056),1,4,2,0
+c42993770e6d217037167d0ac08fd3e01294063c,1746206566,fix(mcp): Apply checks for include_tools and exclude_tools during initialize. (#2985),1,9,3,0
+ac38dae32473a6c5d700ec6b762ef0fc138f3a29,1745827275,fix-session-metrics-ag-3024 (#2993),1,10,4,0
+d1df9c5dff1213151489f768b4c2a9e2bfd1cacd,1745596477,fix-hf-embedder-ag-3016 (#2979),1,1,1,0
+ce063d2066523c9d4cb17e1b93b01ad7a781d550,1745510361,Fix cases where streaming breaks print_response (#2964),2,3,2,0
+1a4813e77e4367b54952d7823e0173e80b8038b7,1745431220,fix: validation,1,0,0,1
+808ca6f2d07106a4a8bf7c46eb0adc3dd7cb0a93,1745430465,fix: validation,1,5,3,0
+64f314b778aecde004c09fc5c8ef9f798707ed25,1745427031,Fix: memory hydration (#2950),1,4,1,0
+17afe9421d87591fc8eae0abd7ae43a67f146ee0,1745409571,toolkit-fix-ag-3008 (#2939),1,9,1,0
+41ed5e40efed418920b6c610e07f30f31a3a75c8,1745385076,agent.py fix (#2936),1,1,1,0
+8bd864899a030849a18231b68a13b90ff7bd0789,1745351603,fix: fixed auto-escaping issue in debug mode when content is in Chine… (#2915),1,2,1,0
+aea0e06438fb294121f03c40ce226e8fa8ed5d21,1745256213,fix: firecrawl scrape api (#2888),1,2,1,0
+40d4ec5733cf22460f5d9bcf27373d2fe4fd8564,1744911830,add mistral reasoning True fix (#2843),1,0,0,1
+e734a753be7fc5baf94d89714e92da93603b9af5,1744361338,Fix task forwarding issues in Teams (#2757),2,1,1,0
+5501d3aec6a9f5f44a5187ea117dc1f26d83d2de,1744112947,Fix/structured outputs 2 (#2717),2,8,2,0
+cf16e9fa8308f0aec31fa68b5496c261bda0f5b3,1744089931,Fix WebsiteReader initialization to include chunking strategy (#2480),1,1,1,0
+4ea7b55418c30aff56c78d6c7eda4f0fa67748bb,1744086565,Fix gemini tools with unions (#2686),1,2,1,0
+f6db19f4684f6ab74044a4466946e281586ca1cf,1744066034,Reasoning structured outputs fixes (#2711),1,1,1,0
+96dc34d959ffe03b4930dc83213c13650a01fc69,1743955437,Fix: structured outputs,1,9,3,0
+0ef0d09f76f5d1b86b8ae487c19db9ee820dc5c5,1743681963,Fix cases where tools passed to internal agents fail (#2658),1,0,0,1
+cb4f4e002a14d0cb9c857a6362fc1dbddd6eddde,1743601531,Fix issue with async generators (#2643),1,3,1,0
+503aa13849071c637e9ec3d43db8adc1342fca02,1743406979,reasoning-fix-ag-2924 (#2590),1,26,2,0
+4342204c098a38a5cff123fbfc66a8b0367fb98e,1743169190,reasoning-fix-ag-2923 (#2581),1,18,2,0
+874d0f61f7b9c2967f378df17c7331e040919251,1743067715,gemini-tool-role-fix-ag-2920 (#2567),1,4,1,0
+baa1890d000b8933f257fbbe236125eaeeb6e846,1742981448,fix: reasoning COT for non reasoning models (#2545),1,4,2,0
+c42dcdf95c4f99e9065f2fe3e7713b5d87b97901,1742916605,Fix the update_task for todoist (#2533),3,5,3,0
+7fdd7982847af7b0b754edfc95fd3eeb365b6972,1742852439,improve-openaichat-error-handling-ag-2910 (#2525),1,4,1,0
+bfa26e9764e25f000de4382ed4ffca14abf339d0,1742848859,Fix issue with team memory (#2519),1,4,1,0
+82927d8d6418e34a2c756da6d35cc7f012691e40,1742817190,Fix for team session ID (#2481),4,7,2,0
+696ad5ea568f2c320bf6573389071f2f2a8eed9a,1742382700,Fix multiple issues with converting type hints to JSON Schema (#2379),1,8,2,0
+44234786c7fa1e0425ee78cb8909106017f66484,1741954092,Fix issue with structured output (#2407),1,15,1,0
+1793db9d6917a02d7c3d714b94a0f94c91d37ed3,1741889203,Citations fix,1,1,1,0
+a5f4bdea981c9dee84d133fc29e38b2c8b8b124f,1741874784,"limit parameter addition for MemoryManager class, fixed a KeyError in MongoMemoryDb (#2389)",1,1,1,0
+d4002c6fb87bacb1051d4284ab3082c1ecfa2ffc,1741701259,Fix ollama (#2351),1,14,4,0
+daa3ecf8f6d86422195affa6795134c5061a7da0,1741178805,fix: remove llama (#2292),1,0,0,1
+d781a2460ac6fe87e17c9ecacf67a538f37b656f,1740996345,fix: Get embeddings from the correct URI path (#2271),1,1,1,0
+d3c321f7a18ecebe5e322b189ce00db0762d16d9,1740647566,Better OpenAI invoke error handling (#2244),1,8,1,0
+cd8c469635db55e186c401c0a3ad2b2c8e109fa8,1740411257,playground-memory-fix-ag-2740 (#2216),1,1,1,0
+0d2145f63392e2c23ccb455bbb6dac09b6e51775,1740397405,Web Reader - Do not ignore http error (#2178),1,0,0,1
+a2070cb0ba2e922a3892c32cc5658cf56ff807bf,1740158767,Fix how quotes are parsed in json (#2189),1,32,4,0
+f0affe21b5eb560474e133d19350d34520c7ed72,1740158040,Fix structured outputs on various models (#2109),1,0,0,1
+e8caa3895a4ecb9362a661eae19ac38e8ff3f0dd,1740111311,Fix how tools are parsed for Ollama (#2182),3,2,2,0
+9fd481ce673ad112313151864be26393463dd0ca,1740111210,Raise model provider errors (#2181),3,18,3,0
+07e870a37803163af453c626bb5bce4f22b042c0,1740068949,Fix/telemetry (#2192),1,10,2,0
+eaaac4c7a54e30b5b96de9cceda84d6b726c0ee1,1739941039,Fix issue with telemetry being overwritten (#2170),1,4,2,0
+7450248702094a0f7ca80130027ff85735f4490c,1739819992,Fix Chroma DB if multiple docs are inserted (#2144),2,10,4,0
+9beb25a8b5386cfce893c628006e80a18d21be2a,1739807453,Add tests for Gemini and fix error (#2152),2,5,4,0
+8df14ad340f63b6c31c15974dfd8c5ed20a41751,1739549956,Fix mongodb vector database (#2125),1,3,1,0
+beb21332ea1344e4a29aeed8f4bf97f8441a79f6,1739548817,Fix singlestore database (#2108),1,20,2,0
+f66cebd6841103388ab6025253e0881c8ea086d1,1739519824,Fix history growing exponentially (#2101),2,2,1,0
+05401a666184f71cb4c882dd242f93f6f3ddc1d3,1739519804,fix case where memory is None when you get the system message (#2111),1,31,3,0
+135a5f78b54dd492024f76e7a9511a1c7b753333,1739459062,fix: mistral initialization (#2106),2,15,3,0
+c4ca80dc1d6f3365f7a1afed2bb771b47e53998e,1739451510,Fix Chroma DB (#2104),2,34,5,0
+b47519ace0ed087efff83e360790137fec57ce47,1739393004,reasoning-fix-ag-2692 (#2096),1,4,2,0
+551aadb20bf4a5a402407599e35de7e6893b822d,1739380139,Fix audio on responses (#2091),1,1,1,0
+38594b760d44cc7cb1906819894f6d069feb8bb1,1739366115,Fix for teams with weird names (#2088),1,1,1,0
+d91b92df5252a34f06012168519cb5309bd3cb83,1739366075,Fix Playground session name (#2085),1,1,1,0
+113574664b82e20ed810ff42510bd2ec3897e4c3,1738939349,Fix Pineconedb use namespace value from global variable (#2041),1,2,2,0
+77f4e1131a8595a1df15c4bda9ca5f45d1da34d4,1738929611,Run response default dict fix (#2034),1,0,0,1
+c504a81400ff397c452c2a084adea518900b54ce,1738921592,fix-memory-ag-2662 (#2028),3,29,5,0
+a27d960b832cf783f530aafc1011af1ae0c9f137,1738508626,claude-bug-fix-ag-2579 (#1979),1,0,0,1
+29885e17b11e30a3a00f88cc6dccce0751c2a826,1738321851,Fix azure embedder (#1959),1,0,0,1
+f465828e45a2c1df81caa6bf0e1b7b182fadc59b,1737559319,Fix claude text block issue in Stream (#1849),1,6,2,0
+8832361f4edfe90303f2dd4b269c2813afe240f3,1737452982,Fix function parsing for custom functions (#1840),2,5,2,0
+8954eea37726ef41fc9678d1652e99a795d136ed,1737366591,Fix tool calls with response model (#1812),2,3,2,0
+e1e52b8f441d3c628e62712b13815c382170e075,1737213460,Fix AzureOpenAIEmbedder to work with AzureOpenAIChat (#1819),2,6,3,0
+a9b942ca0b82cb4c9a183c2a485fefc3101ca7eb,1737055747,:bug: fix: checking the class itself instead of it's instance (#1731),1,1,1,0
+1a179ccc44c8d112a78c0c8d21d72b2c7ddf872a,1736875189,lancedb-fix-phi-2404 (#1787),1,5,3,0
+3da1084db3d15d7600c7825f8395001fb0f700ef,1736870400,Fix OpenAILike roles (#1775),1,2,2,0
+7aab2d1cdcd0c41b0ad7352d92c8b05c07dafc3d,1736780219,fastembedder-fix (#1745),8,14,7,0
+df76203f62d5d37b0e3e5065b23e0cdf4c8f20e6,1736352389,fix knowledge (#1728),1,1,1,0
+9ac65949ff9d33725088410816040a429e218034,1736347784,Fix issue with duplicate contents in one document list (#1256),1,0,0,1
+5f90cdb07c614075cf776ae702e26fcdaa835dc6,1736262137,Fix: handle error when model doesn't support async (#1641),2,3,3,0
+d2819f5174b6fac6d1f784c110651069a8bd1b3e,1736229806,lancedb-fix-phi-2240 (#1691),1,23,3,0
+774e301cc0b0d1496efa65f2e7032cdded71becd,1736201216,fixed HuggingFace Embedder #1654 (#1670),1,1,1,0
+4fea6cf809d06f8b20f58be6de6347b327f42790,1736200122,"""Fix upsert_available to return True for ChromaDB"" (#1699)",1,0,0,1
+2b75e11358e495b5ce511cb90f620484e94846e9,1736155990,Fix gemini client type  (#1680),1,2,1,0
+141ac8c1511453455573f71d69e854f74c48ef72,1735571504,Gemini import fix (#1663),2,1,1,0
+c6f6d86779bafb68acc75eeb05dae003f363c430,1735570724,Improvement: Better error handling when python-docx isn't installed (#1640),1,1,1,0
+9f518086260c51c991f5f06abee92ae074525db0,1735569826,fix qdrant default embedder (#1643),1,2,1,0
+1b484e9f66145d7d3e083af78df84ea253df6b28,1734532181,fix-memory-bug-phi-2229 (#1599),1,9,1,0
+96ecee2c454b8156a83bd0aaf57e5721b0ffd496,1734518243,Fix tool parsing for ollama (#1597),1,0,0,1
+40fa7453dc24d00b2a7e63c78832af79ee3639a5,1734450018,Fix: deep copy agent memory (#1583),1,4,1,0
+f5667a3df0ed59f2eb6c03eba60930777b19b422,1734428642,Fix: function tools description (#1582),1,1,1,0
+c776e503a59c541e7bec7991077dcf7b4db37b04,1734297456,Switch to crawl4ai async to fix issues with webcrawler (#1563),1,10,2,0
+2dc30b0fb691fe6aa5db7e4f1bb658db0b1f4f82,1734060494,Gemini audio fix phi 2202 (#1557),1,5,2,0
+d10bc9cc9166248ff910a48ab7e233c7be8a6a52,1733913771,Fix style,2,2,1,0
+0e98701b58b3fcccfcb8f34f3b20a6d0b3786d62,1733847454,Fix gemini reference,2,4,1,0
+74bde7fce40a8df8d86011c189d96c325bd01bc3,1733822995,Fix style,1,2,1,0
+11adf3e9281fc7662c93f6fb1f50895971ab6288,1733816754,Fix cookbook for replicate,3,12,4,0
+b52b03f357c5e8c79a6739dbeaeddd0719ee3fc5,1733522370,Fix ollama,3,3,2,0
+c217c72a6488bcb23b7e3a09e0e2b7d5ff18550b,1733494024,fix validation,1,1,1,0
+55cd9c72875cc3a79a626093d7745eb416b112bf,1733492689,Fix cyclical imports,4,5,4,0
+9237c7da7342f2cefbc3727692c11ff737ea04b0,1733342266,fix validation,2,5,2,0
+d9eada9b9f1ab6c0a650d0723643453b67838377,1732890418,fix validation,1,1,1,0
+c787e863d03e0ff18ea0881043a2e189025d5734,1732873633,fix validation,2,3,2,0
+9561feadb4dc22ef61a799b11d68ebde32b889aa,1730886498,Fix phi tool and add a cookbook,1,3,1,0
+9f9f65f8c921ef7cef7bf5920a96130bfd7b026a,1729506981,- fix mistral embeddings import - fix response call args - add usage example,1,3,1,0
+e486b5a77210a49247f7384c91f3c6cddbaefaff,1728907923,Fix: filter sessions based on user_id,3,5,3,0
+d71bb3c1071d0c7c2cdad2d3e3e5ea7cf99ce75d,1728837971,Fix transfer tasks and instructions,1,87,12,0
+022a10728b21440edfd667e283af980f295b3963,1728703694,Fix: updated_at in postgres,1,0,0,1
+0d607160377459b9787a721e9a9899759a675d26,1728660196,Fix sqlalchemy issues,4,126,12,0
+567d962191b2753a786c6deb8ac850610040f3a8,1728645846,Fix oai completion metrics,1,34,2,0
+b4f9ba8d076517c8c091b1eba9abb4eeb6bed54d,1728506677,fix hybrid search lancedb,1,7,2,0
+8773539318057233f1f9ef5e00a602b9e352439e,1728249502,Playground fixes,1,9,4,0
+8400b45423a9b3e9cce24dd5a389d60918922799,1728177049,fix #1203 ollama tools usage always returns empty responses,1,2,1,0
+40afde42d6288017e7dd1df245f1f3528667a04a,1728127622,resolve merge conflicts,1,3,3,0
+fda2dea7a68add7353b9d8f7bce727139ba142fe,1728127373,resolve merge conflicts,1,0,0,1
+a452e08ea22fdff0b8f3b0152414aa709107b424,1727843297,fix-openaichat-metrics-streaming-phi-1361,1,6,2,0
+f8c87c7f1833b0e17d60e5d5e604da9d3dc491df,1727476235,Fix structured outputs,1,20,3,0
+fe60110791c99a77de6f9506300cf1d28c626891,1727188610,References fix,19,17,1,0
+91dd1d96e6bf7211f8b18b7569eae1d27ad1137e,1726860505,bug-with-runresponse-model-when-no-model-is-provided-phi-1235,2,9,3,0
+9d4d49b428d69baf48a9994daa5f5a337d2a1e94,1726859580,fix-cohere-llm-data-types-phi-1256,1,10,2,0
+dcdda9131d46b904a794b5a588b372e8f61c5513,1726784264,fix-agent-output-model-phi-1236,2,3,3,0
+31b9a381369901a50b4cd7cd2237d9c82f61835e,1726763511,resolve commit,1,2,1,0
+c4375753ef8541a1e9576dd003aefbd892ec4f9d,1726763160,resolve comments,1,2,1,0
+fe6be267142c8af3cf3b5682aadfb94102517841,1726762684,resolving comments,1,10,1,0
+cfcaad354be3d849fee97fb9b7327a01eb5c92ef,1726761367,fix-openaichat-model-metrics-phi-1233,2,2,2,0
+6e9bd63b49db1f309abe4e0dcd8e0164f64da86c,1726745991,fix: do not request the LLM to provide a $defs field,1,1,1,0
+ad4da8f8944f59eeb1a46a6a660f6741724b6254,1726737809,fix: accept assistant with output_model when delegating tasks to a team,1,1,1,0
+3980e9c575a8355eaba278eeec8213e5ae757f15,1726701114,Fix Serve,2,43,8,0
+a128192c28230a64bdf061e7843ce167e9c0c009,1726679938,Fix Serve,2,4,2,0
+720876eba546217b4133684e8c62cac9b3d24312,1726669478,Fix validation errors,1,1,1,0
+d81b4296754ff63bb032beb2e5d1f39f69a05ac5,1726660018,Fix validation errors,2,3,2,0
+cebd7102f215ab513ab6e966d4d2360abb1355e7,1726633745,fix-agent-model-class,2,72,6,0
+2e103cb6020c2e7d3de6e69f2bdaab85e079fd5e,1726357968,fix: bad response type in /anthropic/claude.py,1,1,1,0
+fdcc32e0effd959cdb322cc1412737551e7bd5e8,1726246895,fix-updated_at-for-pgvector2-upsert-phi-1114,1,0,0,1
+15ec36a313413b0b9eac7ea98f19ad87a20c17b1,1722078047,Fix: append correct latest user message,1,7,2,0

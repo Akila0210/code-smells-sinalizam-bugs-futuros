@@ -1,0 +1,16 @@
+{
+ "repo": "pyfa-org/Pyfa",
+ "sha_T": "954a16492228ad50ff0fdf07b3f8be4b06361dc7",
+ "sha_fim": "8b04f3b271e614b3e103853b44a7851a63d79d0e",
+ "commits_na_janela": 269,
+ "assunto_com_termo": 32,
+ "excluidos_cosmeticos": 1,
+ "fix_commits": 26,
+ "ghost": 4,
+ "taxa_ghost": 0.1538,
+ "pares": 44,
+ "arquivos_T": 579,
+ "buggy": 19,
+ "pct_buggy": 0.0328,
+ "segundos": 175.0
+}

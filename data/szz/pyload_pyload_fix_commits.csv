@@ -1,0 +1,157 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+79c9d331226fd9af740700d5d73e64cb3876ff16,1788644449,Fix a bug in the package reordering logic that sets an incorrect order for cached packages when moving down (#4759),1,1,1,0
+a8edfc34d3742ca9a2714ceb1da2814f503cd54d,1788208233,Fix package/file reordering and job retrieval edge cases,2,57,7,0
+357989b3fbb64a4f1b6b8173da96bcf473b169e6,1788199201,Fix NameError when logging a missing extraction target,1,1,1,0
+97dd7e893ab2dbc1377bf03e8282df85bfa6f3f7,1787687242,Replace time.time() with time.monotonic() for internal time tracking to avoid issues with system clock changes,19,74,17,0
+66a0ae2fcf34f1df696d61a3b3fdb3b2ec228315,1787681150,fix regression,1,1,1,0
+70f7669ef5652853b1eb795f5d6f761e432ae624,1787611309,"[MegaCoNz] implement chunked download support with resume capability, properly wait when over-quota reached (fixes #4584)",1,7,5,0
+09eec1b431b6942a1917f094f2c77bfbf5637f60,1787175582,fix GHSA-fr26-jjhm-638c security advisory,1,2,2,0
+08d15869f41cd95ecc88477c1017ff0f9abcaf02,1786029838,[MegaDebridEu] fix #4772,2,2,2,0
+00d1372510f915f843b1574a3f1b28fbb724a42e,1785596688,fix GHSA-r44w-v6gf-x3p6 security advisory,2,11,3,0
+20940c15fb41dba8f2717e46affd2196b26ecd46,1784828641,Enhance thread safety for account accessors with locking mechanism (fixes #4769),34,54,27,0
+2a7d04a93c7b72653d26061490af75bc82b7035b,1784576820,[DdownloadCom] fix #4767,1,1,1,0
+e80c940cd604e60d93e3164429d4fc4aac54468d,1783547036,fix GHSA-j92p-c242-7hfx security advisory,2,9,4,0
+c7ae0d50c9320179435b6f1f8dcadddaeae7765c,1780790211,fix failing test,1,1,1,0
+55898709b5c307efc0087d200e6253bd1fc72367,1780520672,[UnRar] bugfix,1,1,1,0
+e9a0abebc207692c4664aaabd83f842121ad4e1c,1780439618,[ExtractArchive] fix #4755,4,3,2,0
+8865a9ef5dd437c38a32393a2b34ef698d005957,1779751134,fix off-by-one rounding bug,1,1,1,0
+ad249dd5b0e074926148538ca70a3fcf1e7b6507,1779750343,fix failing tests (2),1,20,1,0
+1b12dc7f348db8c144e0f39215680415e90ca4d2,1779578852,[EventManager] purge inactive clients before processing new ones (fixes GHSA-c2f9-4mc8-j656 security advisory),1,0,0,1
+f09201955c2c229afdcf49cf2a3f4e11bfec7ee9,1779569074,"add path traversal ""Zip Slip"" attack prevention in archive extractors (partial fix for GHSA-qx72-x46h-wr9p)",6,6,4,0
+355c3f8d78a91f72d049e58f1edee8a972f845eb,1779552497,more detailed error messages for SSRF requests,2,9,7,0
+ececd36f2b037857ca5043a10e26dc757b32e416,1779482926,"fix #4749, fix #4748",1,2,2,0
+04994c956296376df9a624f57051f00d5cc559fa,1779446436,add user-friendly error message when failing because of server-side request,1,2,2,0
+ba7491046b2d430732be490913e4cbf1f1e899c2,1779446162,fix GHSA-m5x5-28jr-gpjj security advisory,1,4,1,0
+8a9dc284889b537b369603fd1292485da226c689,1779396891,fix GHSA-rmq9-7q78-w343 security advisory,1,4,3,0
+461cd66f30fa9e96453fb4d8c5c47467e452363c,1779370729,fix GHSA-vq8p-m3wm-gv5f security advisory,1,0,0,1
+a53e84edb82d7f72c91d74cd5f83f1d9c2b63456,1778279473,fix GHSA-w727-595x-pc3r security advisory,2,7,2,0
+3c5e1c667c17ae2cf0550408fe3a1543a4b0b068,1778097374,[HTTPChunk] fix #4744,1,0,0,1
+e104dc727e3a3399cb5f3789bbe7d76c555ff08b,1777716788,[_pre_request_callback()] fix false positive when using HTTP proxy (#4743),1,6,3,0
+fbd3b9b9af33d8ea973ec5d464e920c6d8dec99f,1777277272,fix GHSA-838g-gr43-qqg9 security advisory,1,0,0,1
+e60472ac91b09a099dff085ec3e4f6cd4628ee34,1777129553,local_check() add error logging,1,0,0,1
+779d46f98540c43a9a941cf54b99ff57736a9510,1777010962,fix GHSA-pg67-9wjv-mr85 and GHSA-ccxc-x975-4hh9 security advisories,1,0,0,1
+6d39af69228281e78e137cc59c827900312e6b32,1776717812,fix unit tests * remove obsolete tests * delete vibe-coded import hacks * declare test dependencies in setup.cfg * move system_check script out of tests * use pytest for all unit tests * adapt name() ,1,0,0,1
+3776f8bd4814e74a0926cf18899276a415437fb6,1776546250,[ClickNLoad] fix #4732,1,7,5,0
+98af9e45740dd0b02ea29281de60ab312c2ab692,1776370098,check for valid auth first then csrf protect fix #4731 (2),1,7,4,0
+7315b2750b8404040c2f277ed47262ef3985fdb6,1776291423,fix #4731,1,37,7,0
+95e3e94713ccc16c8f433a30fa78f4839a1b4a1f,1776286345,Make CSRF error response depend on the content type,1,1,1,0
+6e788201682c0a0a1dead74afee44d7b6878a55e,1776275266,"increase plugin version, small bugfix",1,2,2,0
+dead7edee8a45751ac40dcd1a740245a48d2de54,1776273814,fix(ddownload): premium and valid_until pattern,1,3,1,0
+e95804fb0d06cbb07d2ba380fc494d9ff89b68c1,1776117682,invalidate user session on user modify/delete/password change (fixes GHSA-66hx-chf7-3332 and GHSA-fj52-5g4h-gmq8 security advisories),1,4,2,0
+4490a8a51835df2414ac0f1e0b1b27e9825153ba,1776111566,fix is_safe_url(),1,5,1,0
+688162be1bb2f14ca6ae0fe4f08aad94830838dd,1776011321, do not use X-Forwarded-Proto header for setting secure cookie (fixes GHSA-mp82-fmj6-f22v security advisory),2,27,12,0
+3bbb40ec09338edcd7a0635b1e0d40d70e9f89eb,1775772786,fix #4723,1,1,1,0
+d431cdf5e2d87aa7ecc71345dc17b0fa98b52dff,1775730834,fix immutable argument,1,2,2,0
+6b61bdb26f38759ccdff27bf34301fc63ffd18c6,1775657043,some bugfixes,2,1,1,0
+9ce88a8b01bed81aa17380c3288bb8c973e0859f,1775543841,synchronize JSON blueprint permissions with the API permissions (resolves GHSA-8rp3-xc6w-5qp5 security advisory),1,8,4,0
+3070b9238cfdd5d5e3b861616b77b21049627ddb,1775477678,fix is_safe_url() function,1,6,1,0
+0fc250c94270a43605e4197dcea5b44998190977,1775321496,fix GHSA-mvwx-582f-56r7 security advisory,1,7,2,0
+6bec00bc3c8b359e85fc01ef16fad48baccb32f9,1775294137,fix GHSA-ppvx-rwh9-7rj7 security advisory,1,2,1,0
+c4cf995a2803bdbe388addfc2b0f323277efc0e1,1775166568,fix GHSA-4744-96p5-mp2j and GHSA-w48f-wwwf-f5fr security advisories,1,16,1,0
+33c55da084320430edfd941b60e3da0eb1be9443,1775162171,fix GHSA-7gvf-3w72-p2pg security advisory,5,12,4,0
+499bfbdf042837603347f3a0d9cef73f16a3547b,1775128032,[API] don't return exception info to the caller on error,1,4,1,0
+7c65813eb0de8a1faa50e9136ef231c8aa48bed5,1775080587,fix import error,1,1,1,0
+4032e57d61d8f864e39f4dcfdb567527a50a9e1f,1775080108,fix GHSA-2wvg-62qm-gj33 security advisory,2,3,3,0
+9a5542cef7486ba71d9ce797a05f9bac5be5b910,1774909080,fix bug caused by https://github.com/pyload/pyload/commit/572b5dd739cffa24df0c788e5f200990e16e0684,1,7,1,0
+67a15b0ff6348e32b5b334a3b386938378788fbb,1774854636,Fix Filer.net new API as of Dec 25,2,58,10,0
+3e5fb1cab6e070b34c3efd128c9b081e50f3d46b,1774693264,[OneFichierCom] fix #4717,1,3,3,0
+81bbe2bdbb4ede81e75edc35c80638849b5fdff8,1774523462,fix #4713 (2),1,1,1,0
+932a7cc323b6b06293844ab7fc542782e58814ca,1774463482,fix bug in API key generation (fixes #4714),1,7,2,0
+b76b6d4ee5e32d2118d26afdee1d0a9e57d4bfe8,1774443286,fix GHSA-m74m-f7cr-432x security advisory,2,0,0,1
+ad2f32bfe6fead10aec7b5d8de1ac0ebb53099db,1774361756,fix a bug with isresource that can return None in rare cases,1,1,1,0
+b1ffd34bb3b382fc83266b5a62f5be42fa750491,1774361532,Improve JSON API error handling and refactor CNL security checks,3,23,5,0
+788f1937ef659a24fabca9c18697cb39cb940e1a,1774220263,Fix API key error when sending requests (#4712),1,25,2,0
+f5e284fcdfeaf08436bb03e5fcf697aaac659d8b,1774036472,fix GHSA-r7mc-x6x7-cqxx security advisory,1,3,2,0
+0689b6dc90848a7c7b578e68983aaf10a8b29c3f,1773927403,[TurbobitNet] fix #4707,1,2,2,0
+dde3d60a788b56439db2e805fc8ae5c2348305ff,1773872596,fix GHSA-q485-cg9q-xq2r security advisory,1,8,4,0
+8f352d59ede04966cc7460c495557e283659d3fe,1773872382,fix(DdownloadCom): traffic left value (#4704),1,1,1,0
+e8bdb7b1778b312200d3f09b1b2af838885b749c,1773697351,fix: account stays valid on password change + DDownload detect deleted files as offline (#4706),4,22,5,0
+5f4f0fa5fed3520e57f2cb5a1053e3654c082eea,1773536741,fix GHSA-7g4m-8hx2-4qh3 security advisory,6,22,11,0
+3060b51384f2489d9126db55e9313efd7cba18ed,1772658110,[PixeldrainCom] remove unnecessary trailing slash in the API_URL (fixes #4701),2,4,1,0
+a6e29b3784c61f5461aaf6ddacf6882790b686f2,1772636432,fix GHSA-6px9-j4qr-xfjw security advisory,1,1,1,0
+ac03c5016b75507f7fcab99f23a9160ff7cc6bf8,1771449261,[HTTPRequest] fix #4696,1,1,1,0
+b4146b7128bf422a2f5318ed2fda42f3c8548bd0,1771447328,[OneFichierCom] fix #4697,1,2,2,0
+4dc13191d5dd424e3facecc989211cdcf0f7bdd5,1771108342,fix #4691,1,4,2,0
+20498eddc4f88560bb4f1733fb343abf811fbdd5,1770938455,[FilerNet] fix #4692,1,16,3,0
+d65857c5845b0de3eb740e866ea5409e66e61982,1770928626,[API] fix remove_user() method to return bool,2,2,1,0
+b6a2388a7fb751288e6871bb08e1f98424a80707,1769896777,[ClickNLoad] add support for subnet filtering (fixes #4687),1,20,2,0
+33d0e6a2138f7011647f3ad3d238ee34dc9057d1,1768949012,[DailyuploadsNet] fix #4686,1,18,3,0
+c4e13955ada3b9df8d1e62ee8bd0d217c9956ba9,1768769465,"[XDCC] fixes #4598, #3583 add TLS and STARTTLS support add xdccs:// protocol for explicitly using TLS connection add passive XDCC support",2,142,19,0
+a604409d94889aa0e71858642701aecaeee29a75,1768301379,[FilerNet] fix #4683,1,3,2,0
+a6028b5da096d3adab5bd161b2bada067f194430,1767828911,fix wrong import,1,1,1,0
+18bc34c0b3db0a17ed54e6451c27ae1779cd31f9,1767828548,[FilerNet] fix #4676,1,6,1,0
+fbaf617aeb034832d708869c112146c8b783ef16,1767826731,[KatfileCom] fix #4680 (2),1,0,0,1
+8a95f95017935387b9f947d7fced000b60079e2e,1767742959,[KatfileCom] fix #4680,2,5,3,0
+9d8d249465c5d22dbc6a38306d88fcc07ff9b892,1767657689,fix a bug that caused the cookies= parameter to be ignored in some cases (#4679),13,45,20,0
+6d416d21ff84097d98f80cdfbd15b8426f23d779,1767041415,[KatfileCom] fix #4674,1,3,1,0
+da6674abd39b5fe1cf402c1401615dada56bfa30,1766964203,[GoogledriveCom] fix #4625,1,0,0,1
+e6f1ae65c7772b6ebaed53f348cced5afb23dc04,1766962648,[RapidgatorNet] add Turnstile captcha support (fixes #4672),1,3,2,0
+d8a0541044489bb504d7262ed329c0a1c1c31ede,1766529846,[AlldebridCom] update __pattern__ (fixes #4670),1,2,1,0
+79a35cf046aeb804d271354aac26848698a8e529,1766529562,[AlldebridCom] update __pattern__ (fixes #4670),1,5,4,0
+ba0dfe513a3d89fd3fe646adf8f2d790718a11c7,1766528955,fix issue with secure cookie detection (fixes #4650),1,4,1,0
+9adb1aee9e0883693739c3e2fdc470e2266be90e,1765577163,[AlldebridComTorrent] fix #4651 (2),1,2,1,0
+1bcd7a2dc4059cee22c527dfb34746129499d6e2,1765272470,[FilecryptCc] fix #4666,1,5,2,0
+e5c0c4b9c54a6bab26a8eac39ac497b8325187f4,1764876448,[FilerNet] fix #4637,1,2,1,0
+71f2700184ee9344dc313d9833ca7a6bb36007db,1764798719,[DdownloadCom] fix #4661,1,2,2,0
+8b34aefdeacce501576d8a3073e0b5e3a5c19a8f,1764544388,[AlldebridCom] fix #4651,3,17,5,0
+760881e042d335aa73750c2a776248220ef5a0ba,1764539424,remove SexuriaCom (fixes #4657),1,109,20,0
+590138d55de2d16a818e9a6d29dc7a17bc9babfe,1764538898,minor bugfix,2,4,1,0
+89ebb7c5b95c2112087f6d2c9e5c13c512a50092,1764458067,fix #4653,1,3,3,0
+53e42d6bd869d3a357f6ae96e983fb3ba9c0813b,1764281871,fix #4656,1,2,1,0
+f4c163a87863fe70b1c937e36bb26182f5caae5b,1764281841,fix #4654,1,0,0,1
+e93397788a4006214c81b9b83b8a19ba34998dd7,1764111721,"[Network] implement SSL Authority Information Access using aia-chaser (fixes #4469, #4367)",3,3,2,0
+f9e84f0373d321eb7e0e3d7f6347d121773fed8c,1763590266,[HTTPDownload] speed() should return an integer (fixes #4647),1,1,1,0
+c825c72d2933e359a0d1f84ba227b25a89b0dcee,1763411199,Fix: Make deprecated login call csrf exempt (#4645),1,1,1,0
+b1f7518dbbab45cd90c9198c9f7ea13eb16c5c16,1762818208,fix: replace mutable default arguments with None,29,50,25,0
+00ecff67d7167937d4bfaba267954d406c0799dc,1762722609,[FilerNetFolder] fix #4637,1,7,4,0
+681c76870cc5ae0a42fa8301569c277aff14fe5b,1762634863,[FilerNet] fix #4637,2,66,19,0
+dd0a28b5d15180a30debac056ad888c5aa38b1ce,1762548846,[DdownloadCom] update OFFLINE_PATTERN (fixes #4638),1,2,2,0
+b66f651bcb621defa55a0598c38a35b51b0f6fac,1761598540,[ClickNLoad] * Restore old localhost restriction * Make cnl_blueprint disableable * Add csrf exempt to cnl_blueprint * Make ClickNLoad disabled by default * Add security warning to ClickNLoad's `enabl,2,2,2,0
+c5cb98141e84bbc900d66725492f4b4f3b645a49,1760775667,minor bugfix,2,2,2,0
+4a5d7dada785e3807898f86816cab9e047669acf,1760562418,Fix CI OpenAPI specification check (#4633),1,11,3,0
+472d43ec5e77d8ce5fd6d352b8f7797fab206f14,1760194435,[KatfileCom] update account (fix #4629),1,4,1,0
+53784110e7fae552ef00b04697a23c9e5d5dc70c,1760185715,fix issue with path handling on python >= 3.13,1,8,1,0
+c2c3e99abd3e0bce02334855e308127a9869ccb3,1759960644,fix path traversal issue,1,1,1,0
+fe75c069c6cdbebefab09aad2cf83cec472e3809,1757882854,add better error handling,1,13,6,0
+13eb13eb1afbd6742edef3482be3070bd75d9b71,1757620206,[KatfileCom] add katfile.cloud domain (fixes #4619),1,2,2,0
+b55b794d884a620bfbc6cbc80ae7972270c42c26,1757279833,fix #4616,1,1,1,0
+7ce61da5dfbd0a89a6558ce2ce586694555b1bde,1756304361,remove resource.RLIMIT_AS usage (fixes #4608 #4612),1,7,2,0
+3ae0fe4ded02642c430259edb51f4eca7f42996b,1756304175,remove resource.RLIMIT_AS usage (fixes #4608 #4612),1,6,2,0
+f67b4887466b7fcae3ad8ee9b9e73acf1a3e83b5,1756142333,Fix indentation for validuntil field (#4611),1,1,1,0
+e3307818e25da7ac8f8ab710d0e245584ca8a4f6,1756073934,fix #4609,2,3,2,0
+0a6cf77458c62eb4457cf0a852de5e8429a41de1,1755967383,use utf-8 encoding for logging (fixes #4550),1,3,2,0
+b0d64fa87070a8a93343bfc353cb6997f69c6b9d,1755819766,some bugfixes,2,8,5,0
+f725c17990469c80062e73d5272408dc4908159e,1755798425,remove js2py and dukpy in favour of mini-racer. Add time and memory limits to eval_js() (fixes GHSA-9gjj-6gj7-c4w),1,18,4,0
+aa9300fb4e524b98e931a87576d1396d17671e96,1755727101,remove js2py and dukpy in favour of mini-racer. Add time and memory limits to eval_js() (fixes GHSA-9gjj-6gj7-c4w),1,18,4,0
+ab97e8ec7a3d0544e39837836552defe4da55bd5,1755725882,[OneFichierCom] update name and size pattern (fixes #4605),1,3,2,0
+d9cc8e95348158e7197a12c5a233b678ede1af8f,1755122099,[XFSDownloader] add Turnstile support (fixes #4597),1,1,1,0
+134edcdf6e2a10c393743c254da3d9d90b74258f,1754779343,fix GHSA-pwh4-6r3m-j2rf security advisory,1,5,3,0
+a123accec0618798db77f9f5bc66838b741d9f58,1754770938,[MediafireCom] fix #4594 (2),1,1,1,0
+70a44fe02c03bce92337b5d370d2a45caa4de3d4,1754089652,Fix uncontrolled data used in path expression  (#4596),1,3,2,0
+568bbdcb9e166e25304ac228be9355e41973a557,1754082983,update MediafireCom (fixes #4594),2,4,4,0
+ddf8a48b83aaf36052b08732c424cffcf9ffccca,1753741931,fix https://github.com/pyload/pyload/security/advisories/GHSA-3wwm-hjv7-23r3,1,2,2,0
+6c52b198d8837e2afd8daaa0e83aa55ac4f914e7,1753741688,bug fix in safepath() under windows,1,1,1,0
+fc4b136e9c4e7dcbb8e467ae802cb2c3f70a71b0,1752872211,Fix uncontrolled data used in path expression used in add_package() (#4589),1,1,1,0
+22785de5e38aad27574342ec4a457641dae79eb9,1752685456,set SESSION_COOKIE_SAMESITE to `Lax` (fixes #4585),1,1,1,0
+924d1f243ae813160b6e42f2be1da1e2b18781f1,1752015926,bugfix package version,1,1,1,0
+f4e2d12416ba2dfac7b036d5c8d6dab5461b9840,1751929322,fix GHSA-x698-5hjm-w2m5,1,5,4,0
+9e3410ffb01e0fd8920d118d30b629661f31bbdf,1751748075,"Fix Keep2ShareCc ""Traffic limit exceed"" error and refactor (#4511)",1,72,10,0
+cb256b5220aee519e4cea12d38cb1374a87dd673,1749827092,[MultiUpOrg] support MultiUp.io (fixes #4581),1,10,6,0
+2035ee7e0671f614cc19c59ddb384058f06b392c,1749073484,bugfix when deactivating addon,1,1,1,0
+0587756b6a145633aba43560459fb7eb8436e5a9,1743198138,[NitroflareCom] fix #4555,1,2,2,0
+d6817d8e54e7133b7ff35856c0b78c585fc1bd88,1742333104,"Add ""Proxy"" switch (on/off) right to the ""Reconnect"" (fixes #4549)",2,0,0,1
+b1b2096e9919b7c1c0aabe36d91bc3d4c816e84d,1741891276,ArchiveOrg: Fix login check (#4548),1,2,1,0
+bf86570b348ba70cca3f3a387bdd4a9437492ae0,1739737618,"fix the expose decorator, add service_call() API function",3,40,11,0
+e5fe7038f3e116d878c58059323b682e426f9c84,1738404696,[DdownloadCom] fix #4537,1,3,2,0
+52b220773a9eb94c71bee7dcd91f361911ee4279,1736721540,"cgi module is deprecated in Python 3.13, stop using it for HTTP header parsing (fixes #4535)",2,2,2,0
+d2764813ff8e23da428aa4b4e2d0e66f1d78675b,1736710562,Fix detection of parallel download (#4536),1,3,3,0
+9fb24de85dbe66277a35c41341ae5ec58b596174,1736287084,fix #4422,1,1,1,0
+385cbe4c7a66f960b672d8c128c0e447409d7184,1732144988,fix #4523,1,4,3,0
+e1f9bef9234c4bcd0876a52dfdc42602049becd4,1730504132,[UnTar] fix isarchive() returning false positive,1,2,2,0
+c2ba448de36c0e5cfed245f2a2b2781fec45f9b8,1730327901,better web.parse.name() (fixes #4524),1,8,3,0
+bbd07722ce208aca1e8774075b57d3726ea46ebb,1729453056,[AntiCaptcha] fix #4516,1,26,2,0
+8558e088b7220302757fb79341930559c2f50dad,1728856558,fix #4514,2,4,1,0
+48f59567393a19263c8a0285256a7537dc9ce109,1728328960,fix GHSA-w7hq-f2pj-c53g security advisory,3,12,6,0
+946c25615ee7f52c452c084aeff190941317bcbf,1728327563,fix some encoding issues (2),1,7,3,0
+794c6f74dc84cb0525402b424a5c6f724b888eac,1728159553,fix some encoding issues (probably fixes #4517),2,5,2,0
+8e21b7c0b06bf12de3647ac946f836ab1585b7dd,1727303733,fix ImportRedirector,1,31,4,0

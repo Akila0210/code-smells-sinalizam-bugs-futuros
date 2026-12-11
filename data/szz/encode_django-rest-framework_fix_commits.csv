@@ -1,0 +1,20 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+ce3dcc77106d33b0ef73eaaacb791ad4d9b9b956,1789235536,Fix UniqueConstraint validation with conditional fields (#9707) (#10021),3,33,8,0
+018982819da29d18494904f1a44a7364cac17c6b,1789217753,Fix `blank=True` fields in unique constraints being treated as required (#10039),1,0,0,1
+4f774289a486a41fe3c7f26531c10bf256e268f8,1788689305,Fixing issue #9484 (#10033),1,12,2,0
+5668281ee6a95730c9bf366c529b9fa64c042305,1788451649,Add a compatibility setting for ListSerializer error formats (#10027),2,0,0,1
+1f599b1ec4e1d2e2d990a625a53f2ba219a89bb3,1786431097,Fix duplicate validation errors for GenericIPAddressField with protocol (#10011),1,1,1,0
+7508e0cf122d5250a2cba824a3c537a288acb489,1786006646,Raise clear error for unsupported list update validation (#9981),1,0,0,1
+69d1cd7f1322060397b7f747d199e3926f5d297b,1786005984,Fix DictField HTML input returning empty dict for missing fields (#9891),3,5,5,0
+cf582fb58e9e5ffcc8ed78a2cb9aaa8f4865666a,1781070050,Fix OpenAPI zero numeric bounds for list children (#9977),1,2,1,0
+2a910c8c2b31b857db7695c83d27ef3cf70a4054,1780995673,fix: Handle unhashable BooleanField representation values (#9973),1,6,3,0
+7433faa98f27c200e34c04586c20024d4d6aa935,1778745673,Fix CI test to actually use the Postgres database (#9954),1,1,1,0
+3e40eb4ec395c5925ee1100d44acc22cb2af2dc7,1778661794,Fix#6855 browsable api extra action (#9934),1,0,0,1
+65aa4b8608e3fd5f32d1d077504e8671991ebe28,1775116324,Fix partial form data updates involving `ListField` (#9902),1,3,1,0
+c0407dee6ef8a5603c2d5d34373d724be7b98188,1774362402,Fix `HTMLFormRenderer` with empty `datetime` values (#9928),1,2,1,0
+648ded9574f0f3d3688d49694cd25f5ae40476bd,1761840444,Fix mutable default arguments in OrderingFilter methods (#9742),1,2,1,0
+fb1db15f38ab2768e025394798cf8e7602826738,1760970861,chore: fix invalid SPDX license expression in __init__.py of rest_framework (#9799),1,1,1,0
+e454758fb6edf1dcf5aa5417a388b940c871469c,1749556048,Fix regression in unique_together validation with SerializerMethodField (#9712),1,1,1,0
+543996711d323722a1017e376619ae462a726ada,1745398994,Fix `UniqueTogetherValidator` to handle fields w/ `source` attr (#9688),1,1,1,0
+17e95604f5056c4f5ceb40ca30cd349acd74c101,1739779292,Fix unique together validator doesn't respect condition's fields (#9360),3,23,10,0
+a8595a8eae2649b763f4882da643c1dc9183d6f1,1734167302,Fix raising on nullable fields part of `UniqueConstraint` (#9531),1,0,0,1

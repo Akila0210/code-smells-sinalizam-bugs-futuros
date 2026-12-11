@@ -1,0 +1,16 @@
+{
+ "repo": "Xpra-org/xpra",
+ "sha_T": "458ecb8bd01731f0f765358b607173d2ea8de2aa",
+ "sha_fim": "d4aa77773e82c67ff7fa1a25f9a9b7bac3b8e1b9",
+ "commits_na_janela": 6100,
+ "assunto_com_termo": 490,
+ "excluidos_cosmeticos": 28,
+ "fix_commits": 236,
+ "ghost": 28,
+ "taxa_ghost": 0.1186,
+ "pares": 856,
+ "arquivos_T": 581,
+ "buggy": 196,
+ "pct_buggy": 0.3373,
+ "segundos": 63.8
+}

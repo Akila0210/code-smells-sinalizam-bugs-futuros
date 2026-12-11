@@ -1,0 +1,16 @@
+{
+ "repo": "celery/celery",
+ "sha_T": "f51c2bd8c175f5ea235da684aed870e5884fa941",
+ "sha_fim": "5fe98e390c4fe2440f57327db2ba3a56e038a07a",
+ "commits_na_janela": 646,
+ "assunto_com_termo": 173,
+ "excluidos_cosmeticos": 16,
+ "fix_commits": 119,
+ "ghost": 18,
+ "taxa_ghost": 0.1513,
+ "pares": 231,
+ "arquivos_T": 152,
+ "buggy": 58,
+ "pct_buggy": 0.3816,
+ "segundos": 9.3
+}

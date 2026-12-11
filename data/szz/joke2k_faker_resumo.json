@@ -1,0 +1,16 @@
+{
+ "repo": "joke2k/faker",
+ "sha_T": "4240ef8fc783c0c1598085b596783ace9ccaee03",
+ "sha_fim": "975dd2a11d7f083cb028e2f07478ab401b5fde17",
+ "commits_na_janela": 558,
+ "assunto_com_termo": 100,
+ "excluidos_cosmeticos": 22,
+ "fix_commits": 55,
+ "ghost": 5,
+ "taxa_ghost": 0.0909,
+ "pares": 110,
+ "arquivos_T": 659,
+ "buggy": 43,
+ "pct_buggy": 0.0653,
+ "segundos": 2.7
+}

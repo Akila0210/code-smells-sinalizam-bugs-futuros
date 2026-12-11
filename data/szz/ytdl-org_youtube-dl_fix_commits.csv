@@ -1,0 +1,32 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+956b8c585591b401a543e409accb163eeaaa1193,1764126156,[YouTube] Bug-fix for `c1f5c3274a`,1,1,1,0
+aeb1254fcf89ea43876522371ca6d1e3c2bff25f,1763689931,[YouTube] Fix playlist thumbnail extraction,1,7,2,0
+39378f7b5cdd6e11ff0ba6ec0f6b4a7788cfea9a,1763689931,[YouTube] Fix incorrect chapter extraction,1,22,4,0
+a96a77875023407233bae4111a36d113b756a4e3,1763689931,[core] Fix housekeeping for `available_at`,2,1,1,0
+f2a774cb9d661b1f19df4ee0e91f402a15c4d413,1759108505,[YouTube] Fix subtitles extraction,1,0,0,1
+a084c80f7bac9ae343075a97cc0fb2c1c96ade89,1746359514,"[YouTube] Fix 680069a, excess `min_ver`",1,2,1,0
+4a31290ae14705100814b88f158e7876f83a5b67,1746227361,[YouTube] Delete cached problem nsig cache data on descrambling error,1,0,0,1
+c052a16f72af7dd7671d4dd62826de71cd99dfb6,1744073940,"[JSInterp] Add tests and relevant functionality from yt-dlp * thx seproDev, bashonly: yt-dlp/yt-dlp#12760, yt-dlp/yt-dlp#12761:   - Improve nested attribute support   - Pass global stack when extracti",3,19,10,0
+67dbfa65f220e358de713977bed8d818059f7f27,1744073940,[InfoExtractor] Fix merging subtitles to empty target,1,1,1,0
+1b08d3281d3343a62007aacdc5b669c263bcebeb,1744073940,"[YouTube] Fix playlist continuation extraction * thx coletdjnz, bashonly: yt-dlp/yt-dlp#12777",1,16,4,0
+3eb8d22ddb8982ca4fb56bb7a8d6517538bf14c6,1743391269,[JSInterp] Temporary fix for #33102,1,0,0,1
+420d53387cff54ea1fccca061438d59bdb50a39c,1741658424,[JSInterp] Improve tests * from yt-dlp/yt-dlp#12313 * also fix d7c2708,1,1,1,0
+32f89de92b652bf246aa458a552c9bb397abef77,1741658424,[YouTube] Update TVHTML5 client parameters * resolves #33078,1,1,1,0
+283dca56feb9f23978733810ab155472d6473c38,1741658424,[YouTube] Initially support tce-style player JS * resolves #33079,1,8,2,0
+1dc27e1c3bda9cb8f44b805c89918aa7d11ffcdc,1741658424,"[JSInterp] Make indexing error handling more conformant * by default TypeError -> undefined, else raise * set allow_undefined=True/False to override",1,2,2,0
+974c7d7f349831cf32026ec57e75bc821843a07b,1741658424,[compat] Fix inheriting from compat_collections_chain_map * see ytdl-org/youtube-dl#33079#issuecomment-2704038049,1,2,1,0
+673277e510ebd996b62a2fcc76169bf3cce29910,1740704540,[YouTube] Fix 91b1569,1,1,1,0
+91b1569f68471d685382b738806b2e07d8f52707,1740700930,[YouTube] Fix channel playlist extraction (#33074),1,2,1,0
+711e72c292327674c4a0593fdbb83d6347738ec9,1738886510,[JSInterp] Fix bit-shift coercion for player 9c6dfc4a,2,6,3,0
+5975d7bb96095fae7c35e7cfcd819255a5b57087,1737528760,[YouTube] Use X-Goog-Visitor-Id * required with tv player client * resolves #33030,1,8,3,0
+1036478d130c5f2001eca2d7d12558abe601d933,1736127544,"[YouTube] Endure subtitle URLs are complete * WEB URLs are, MWEB not * resolves #33017",1,0,0,1
+176fc2cb003b7a74f5781a64a4e1ce32e740c149,1735656689,[YouTube] Avoid early crash if webpage can't be read * see issue #33013,1,1,1,0
+d55d1f423d6473ae6a9e13462d94bad1d71d28e0,1734352731,[YouTube] Always extract using MWEB API client * temporary fix-up for 403 on download * MWEB parameters from yt-dlp 2024-12-06,1,5,2,0
+eeafbbc3e59bcd6513053f5c942a55e2ff309488,1734352731,[YouTube] Fix signature function extraction for `2f1832d2` * `_` was omitted from patterns * thx yt-dlp/yt-dlp#11801,1,12,5,0
+eed784e15f6066b152a3cce8db6fe3f059290b22,1734352731,"[YouTube] Pass nsig value as return hook, fixes player `3bb1f723`",1,1,1,0
+b4469a0f652c450a81901795a8f522ae5457a1cf,1734352731,[YouTube] Handle player `3bb1f723` * fix signature code extraction * raise if n function returns input value * add new tests from yt-dlp,1,13,8,0
+60835ca16c052eb00bb9bccd44f8843edac66a2e,1734352731,"[jsinterp] Fix and improve ""methods"" * push, unshift return new length * impove edge cases for push/pop, shift/unshift, forEach, indexOf, charCodeAt * increase test coverage",1,21,5,0
+94fd7746084d87a43e34b094c5db1325f91ce053,1734352731,[jsinterp] Fix and improve split/join * improve split/join edge cases * correctly implement regex split (not like re.split),1,5,3,0
+5dee6213edddb5ea00775db6b3b73f8355144485,1734352731,[jsinterp] Fix and improve arithmetic operations * addition becomes concat with a string operand * improve handling of edgier cases * arithmetic in float like JS (more places need cast to int?) * incr,1,19,9,0
+81e64cacf2b8c144ec1e9d3258db792f0eb8443e,1734352731,"[jsinterp] Support multiple indexing (eg a[1][2]) * extend single indexing with improved RE (should probably use/have used _separate_at_paren()) * fix some cases that should have given undefined, not ",1,15,4,0
+c1a03b1ac3a453508b358b6d1bc5d158cc80a0ce,1734352731,"[jsinterp] Fix and improve loose and strict equality operations * reimplement loose equality according to MDN (eg, 1 == ""1"") * improve strict equality (eg, ""abc"" === ""abc"" but 'abc' is not 'abc') * ad",1,9,4,0

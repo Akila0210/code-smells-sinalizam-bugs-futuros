@@ -1,0 +1,140 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+4379e7931fe7572aacc4f3b4b5f2298d5f3ecc96,1789412453,fix(account): username collation vs rate limiting,4,23,8,0
+cf80d702b1c06e5c3163c26eae4dccb4840ce7c4,1788978531,fix(mfa): handle race in recovery code (re)generation,1,11,4,0
+3cf60bf88e0023d9ae1aba5575c873b39846b11e,1788977035,fix(mfa): atomic TOTP activation,2,16,6,0
+407bdfc23d502f62d2ad3d0b308d841e02beea9a,1788976377,fix(mfa): claim TOTP codes atomically,1,9,2,0
+1a0bf4394c5cebae424f1dd40494584fd4697f48,1788975609,fix(mfa): consume recovery codes atomically,1,0,0,1
+192277dce7ab11214298c999f889a163ea8a44dd,1787228489,fix(headless): reject unsupported JSON payloads,1,1,1,0
+f4b93013c7969d37e83721f617ef746b9b765d8f,1787213434,fix(mfa): tweak MFA TOTP enrollment error message,2,3,3,0
+01e106d8c87e07c6d2fef6ef19e1145d360bd4e6,1787212199,fix(mfa): Ensure mfa code enrollment is rate limited,1,0,0,1
+7c5405d3145142029f997afc972db27bf723dd4c,1784461311,fix(headless): reset request.user in authentication_context,1,0,0,1
+e61adf89d77424e1fe3fec897843749387eb50f3,1780942671,fix(account): handle username field with max_length=None,2,8,4,0
+05dac38081e299ba36120fdeb49f52c43cd855b9,1779863674,"fix(account): add autocomplete=""new-password"" to password2 confirmation fields",1,3,1,0
+c3be10dbe2227e5d5b9d922a642deed7708a6618,1779735301,fix(openid): use OpenID nonces for max. 5 hours,1,1,1,0
+fddccff1bc069f0cc84e05c6ae6bdc708e782ef1,1779734676,fix(socialaccount): enforce state TTL,1,1,1,0
+9c1d6ae12d017a1a03bc52355f9756bbcd9f95a6,1779733880,fix(mfa): clear session totp secret,2,1,1,0
+5a14f2f030d07478832d05b2a9b594b206f42716,1779728243,fix(socialaccount): KeyError: 'alg',1,1,1,0
+150d8b48a233e138abe9aa38709b1e9872efe443,1778019087,fix(bitbucket): pass token in header instead of query params per recent deprecations,1,4,2,0
+056c70f73635882ed1ecd8aa9534d69f40a18c9c,1776430645,fix(questrade): supports_state=True,1,1,1,0
+1408268655b3be30152b36a4683c0957e004bae7,1776429712,fix(edx): supports_state=True,1,1,1,0
+fa0766872c81734c6442e9131c612e5ca55dd8af,1775813084,fix(httpkit): prevent KeyError when REMOTE_ADDR is missing,1,1,1,0
+5c5c28d8c06310ff7c765e93d6e09fbdef2b74a2,1775684110,fix: use constant time compare for various low/negligible issues,2,2,2,0
+fa07cdb6337368342c853bb4ef50ad16724be408,1775682234,fix: use constant time compare for various low/negligible issues,2,2,2,0
+a453b00dcd9fada7bcfb3d096faeb51e1707c829,1775117833,fix(templates): provide consistent context data,4,63,16,0
+a2e61d5ee45cd5c0cf816b8de660e4d870e6c692,1775076474,fix(mfa/webauthn): don't 500 when already authenticated,1,2,1,0
+b420f299a14c270a8875ddd87f279f625d23077c,1773748454,docs(Adapter): fix provider settings name in can_authenticate_by_email,1,2,1,0
+0e78150f8d7f22a83e159d2a376f04655bf1ac29,1773394651,fix(oauth): correct argument order in sess.request() call,1,1,1,0
+f640250279de07da2d5b848ef5c31c13e53986fd,1772796150,"fix(account): LoginView, gracefully handle absence of account_signup",1,2,2,0
+cb5bea87e9b81397573cb3d9bee570c5cb61dd27,1772729892,fix(mfa): don't build OTP url with + quoting,1,3,1,0
+d9a13e030941188ac945b92104419cc8ceaa3f1c,1771007323,fix: py38/39 compatibility,2,4,1,0
+8a4b13f0d878435b8a138e4f030bb2eb63340194,1770567297,fix: distrust X-Forwarded-For,3,20,5,0
+86fff68f7b2906237ea40b1aace5020746b1e62c,1770503246,fix(saml): prevent open redirect with IdP initiated SSO,1,1,1,0
+e9788b2f9c1cf15107258a01b37aea320f8757ff,1770501247,fix(mfa): assign auth.user to avoid n+1,1,0,0,1
+d26bfb098f7a9a2cf0a3bb54057a523e83c624d0,1769373372,fix(account): change unverified email vs user.email,1,1,1,0
+1ea202bf3f4993def3031c5a4e460b53091b163d,1768655633,fix(account): change email form class was hardcoded,1,1,1,0
+3b93a2c377ef2e93258621c1f94e0ae89044cce8,1768654259,fix(templatetags): csrf_token was not present in context,1,10,2,0
+d63aeadf68be2de221ba466b8e1c13f4227f7e83,1767012321,fix(account/adapter): handle port in get_client_ip,1,1,1,0
+7bf4b0008f18b74321752f4e2cf6d51831887eb3,1767010543,fix(saml): script_name and path_info for saml acs,1,1,1,0
+06cf25c5ada649a5212432134f9f5c8e296738f9,1766146551,fix(headless): hardcoded JWT_AUTHORIZATION_HEADER_SCHEME,1,1,1,0
+04b8ecd8744119a64456e8431a9a30cb870dc422,1764871085,fix: dispose requests sessions correctly,116,1007,145,0
+0a7b4420bd1330eaff4768d2c22fa52cef06de53,1764322077,fix: render login error pages with a non-OK status code,2,0,0,1
+ddc5d41403c6d8801c45205bbab08331b63339bb,1764235797,fix(steam): error handling during OpenID discovery,1,2,1,0
+3875feef8e5cf8dbc04a7a72dd7291a05e141ca4,1764184131,fix(headless): POST'ing code when login-by-code stage not active,1,1,1,0
+a74fbec2445d0e156a245b1da20c015acecc73c1,1764165062,fix(openid): handle InvalidOpenIDNamespace during callback,1,1,1,0
+f079301611bea760737f6d0696ccba944333cf02,1763646759,fix: addressed several warnings,1,0,0,1
+3142f9b121ab4147bf4f4245928b52d943eb086e,1763642159,fix(socialaccount): make SocialLogin.deserialize robust,3,16,4,0
+49fe033347b054c6e2fe3e11e8f11241c690dc4a,1761847563,fix(mfa): add never-cache headers to download view,1,0,0,1
+7a4c736cf6920980618932a52b71487a6d011964,1761836667,fix(account): create_config_fingerprint(None),3,4,3,0
+4fc10773c9b9459ac8805ceac2bdf5e815f608fd,1761828010,fix(socialaccount/notion): email is not documented to be verified,1,1,1,0
+778f5da80fa53afbcb58ed89385430c8f03b5a42,1761821628,fix(account): truncate excessively long User-Agent,3,5,4,0
+8feef46e0e07b25fc5594c8f268afa247ebc3412,1761772073,fix(socialaccount): use ``sub`` in Okta/NetIQ,2,2,2,0
+8942c09561219d0bae9323425b3962f15d66ac57,1761768378,fix(socialaccount): replace http links,17,19,6,0
+1499ce81d1810888708abf6a140685a2ce9b0407,1761203759,fix(asana): use globally unique identifier,1,1,1,0
+64f894bf9014fb127817434559043b51eb6e5197,1760882390,fix(adapter): try to parse IP value as an IP address to ensure it's valid,1,4,2,0
+b0ca02fb8e42dd776fa1afd3b3ad0b3e3edde527,1760632719,fix(account): ACCOUNT_CHANGE_EMAIL=True verification flaw,1,9,4,0
+b68d4b75d631657c0db206cc0fd0c16aebfc191c,1759587707,fix(account): email verification by code wrong template used,1,1,1,0
+db6ab1153b4ad267bb46169c385c84ec30ff7411,1759583169,fix(headless): delete pending email address,5,15,4,0
+46507a957dca0cb3152cc2643128cc3c4929a192,1758808207,fix(adapter): is_safe_url() did not respect dot prefix,1,4,1,0
+5ef542b9004e808253f8cd9f2dbae0bb27365984,1757442604,fix(openid_connect): wrong kid lookup,1,1,1,0
+79eda17fbd8f2e21d266110d111d74265404970a,1757097890,fix(vk): Actualize vk urls,2,4,2,0
+9bfab5c0b0963e0004fe0f78cc5fcd6ae031fe81,1756926885,fix: build_absolute_uri() to fallback to request from context,1,1,1,0
+f5bd47937eb50fa47dc9057c6e2f2a3f9fc9bd8f,1756926885,fix: LoginStageKey str/value mixup,3,11,1,0
+f4bb1eab266756f9ee49eacd677162ac8e1b4f85,1756317454,fix(account): optional password must not be set as empty password,1,2,2,0
+b2359f45784bc0e8f5835acb91e46208f8e250a1,1755249603,fix(socialaccount): add authentication record at signup,1,0,0,1
+d50a9b09bada6753b52e52571d0830d837dc08ee,1753366884,fix(account): dj-rest-auth compatibility issue,1,1,1,0
+df39caab67425073389548c58d6eade56af52631,1753169328,fix(headless): signup without password,1,1,1,0
+6813bba23012dcfd974a91f8532edf3953ca3880,1752133623,fix(headless): spec vs FORCE_SCRIPT_NAME,1,2,1,0
+a5782aca5e373a48e7408e02d68211d934e821f3,1752073926,fix(socialaccount): call clean_email(),5,16,8,0
+50a044707fc1bc10a3fc2ea059486dac375396c5,1751828403,fix(headless): don't 500 on anon email/phone GET,1,2,1,0
+c599e51148afc2c8b39f6bd47d738324bba1471b,1751743041,fix(socialaccount): get_provider() uses undefined var `app`,1,1,1,0
+3fe668e6915cc11aec03e5e92e615f458fa76f76,1751635737,fix(account): verified_email_required vs rate limits,2,8,3,0
+53dcbbad377b5c355c9300721adb8e81f4c76e15,1751632706,fix(account): verified_email_required decorator vs code,2,6,3,0
+bf99e77f6f3f1e6926caafe5bb890b91932e8f3c,1751197551,fix(account): add email prematurely persisted (when by code),11,206,36,0
+a7d3a4ec7ce57540a3820399d9b7f725098745bd,1750518566,fix(account): Django <5 does not have request.auser(),1,2,2,0
+0402a57b9344d32ff8afa9d39f7771b7911c5408,1750517372,fix(headless): email verification by code vs resend,2,3,1,0
+d7ea91f11e457c66e98363d8434baeb3ea087e7f,1750508479,fix(socialaccount): get_signup_form_initial_data did not return email,1,1,1,0
+173ad50bd6e80323903b4fc05d783eabfe3469e4,1750333460,fix(socialaccount): handle phone during social signup,9,15,6,0
+ae80a68774882af1e1d0f1baa32d4803ba5d8b3f,1748372199,fix(acocunt): don't add /confirm-email/<key>,1,5,1,0
+440f12dac596d303a29afa7f1925d9b1530ab712,1748004269,fix(headless): GET on verification by link caused 500,1,1,1,0
+8eb311a0ca75ebcb1a5259909a64fc4172d07e5e,1747853691,fix(account): don't clear login_failed rate limit,2,118,9,0
+895ad9ea7e00e324103ef5c3993b9c14933b61b0,1747850619,fix(webauthn): fido2 v2 compatibility,1,1,1,0
+56f4d9aa81e8389c055c87e4f29112323ea6ad65,1747850332,fix(forms): prevent email enumeration when email is empty Co-authored-by: Mohamed Ben Makhlouf <med.b.makhlouf@gmail.com> Co-committed-by: Mohamed Ben Makhlouf <med.b.makhlouf@gmail.com>,1,9,2,0
+cae122759be28047727787e1eb4955c56553ede1,1747759274,fix(webauthn): fido2 v2 compatibility,1,1,1,0
+13cce0db46aedca62dac3f9f0b634d2956d0b45c,1747385101,fix(forms): prevent email enumeration when email is empty Co-authored-by: Mohamed Ben Makhlouf <med.b.makhlouf@gmail.com> Co-committed-by: Mohamed Ben Makhlouf <med.b.makhlouf@gmail.com>,1,9,2,0
+823787555a4bbf610316736b74437a8cd90eafa7,1746701496,fix(facebook): get_avatar_url requires an access token,1,8,3,0
+92f4e1b3bc4cec59916cf3f73157b05b7edd1d4c,1746602781,fix(vk): fixed VK provider & its docs,3,41,6,0
+099f01d3a569357ba5cff02ca9cf2cb985985d78,1746539513,fix(account): handle phone number conflicts at signup (followup),1,8,1,0
+8c8f1f8d110b542eba7ba0cbbe219eddd93aaf6b,1746536751,fix(account): handle phone number conflicts at signup,8,75,15,0
+797bedb9e27279e250765fd4149d5c2dc1e1b3b3,1745702433,fix(headless): HEADLESS_SERVE_SPECIFICATION requires PyYAML,1,0,0,1
+5283e23596e862e7fd089c618f1bd351199cb2ee,1743450087,fix(headless): multiple login methods resulted in a 400,1,1,1,0
+00a2401c6d88494c62e5d0588e90ccbe13d4448b,1742471540,fix(headless): don't skip on_authentication_error(),2,10,6,0
+f1c78c38167082a19b00486186a9d5cb4b33d80a,1742467011,fix(account): support login on password reset by code,2,19,8,0
+ed529470b1641f3aad656d9672becc70af4b99ff,1742463621,fix(account/checks): lowered severity login methods vs signup fields,1,1,1,0
+32be7857c2a1418e3bbfeada33351321ba48c89b,1742458919,fix(account): emit warning with higher stacklevel to point at its source,1,5,2,0
+4412e55083868fd58b26bb462c35f88b5d4026d8,1741946496,fix(account): validation errors without ending period.,1,2,2,0
+e9b27aa4157d25ce5ee0598e44e22868cd75a575,1741892120,fix(account): login placeholder to include phone,1,8,3,0
+4f762ddc426f67f2082769bca4d5f6bb06c71531,1741885981,fix(account): signup form did not use phone_form_field(),1,2,2,0
+efe7ce708cae3bc97c222f528df7ee27723dd84a,1741258556,fix(mfa): Use a more secure random generator for recovery codes,1,3,2,0
+b6c1e511d69f9fc35b156a60fe22fbcc39b3d6c5,1740988130,fix(headless): 500 when redirecting to unknown provider,2,3,1,0
+7241e3988b385a0556e34e519b329cdb26ce3ff4,1740839407,fix(account): reauthenticate by phone/password,1,0,0,1
+a195e3b59f36a90cf434d343e5eda93190474bfa,1740822035,fix(openid_connect): expose sub_id,1,2,1,0
+f791675c510925c93ea4a9926e03dcf51162dd95,1740818360,fix(phone): phone number rate limit,1,0,0,1
+9992743a542d191545ec8c9c096bbd83cdbae7a7,1740817161,"fix(phone): proper ""code sent"" message",1,2,1,0
+eaa7cf370ddd1809088c30ff437d2986e8d35810,1740817161,fix(account): phone fixes & tweaks,3,6,1,0
+afaa82e4f6ce8660f516ee070da64b40addb94ff,1740817161,fix(account): various phone related fixes,7,12,5,0
+f2a19975986411a757d4626d6217a62e5bfc684f,1740817079,fix(mediawiki): Fix AttributeError regarding non-email MediaWiki account Co-authored-by: Nguyễn Hồng Quân <ng.hong.quan@gmail.com> Co-committed-by: Nguyễn Hồng Quân <ng.hong.quan@gmail.com>,1,5,1,0
+2108e51fb61f8ad702e9ce6ceae72dba8583c953,1740304634,fix(headless): respect ACCOUNT_SIGNUP_FIELDS,1,0,0,1
+d48ceddfa78f0007c256b86877f6992c5a974953,1739540188,fix(account): emit warning with stacklevel of 2 to point at its source,1,1,1,0
+cbd539c9512a7a441ec92dc0a5f3b2b3f5527842,1739535575,fix(socialaccount): MultipleObjectsReturned,5,5,5,0
+2e0b2b1edc7fb8e1a84a2ffc5ce875704352947d,1738919929,fix(account): AUTHENTICATION_METHOD for backwards compatibility,1,0,0,1
+d3be25e67d5a7fb2c8394f683fbaf1d905dc1a35,1738789080,fix(headless/socialaccount): forward authentication response,2,5,3,0
+089a63aabe2f7c615cb290533b5ea9a61d9ae61c,1738788737,fix(headless): forward authentication response,2,9,7,0
+fc2914771de025d4397ec1da95211e69f264121a,1738769682,fix(headless): headless response in post_login/user_logged_in,3,7,5,0
+ad5a248ffa2c7db1d13be03e88cb292beb4be417,1737726593,fix(socialaccount): SOCIALACCOUNT_ONLY vs EMAIL_VERIFICATION,2,1,1,0
+2bd5c3a5cc87d9d3df99a76fc2212062635d82d3,1736681204,fix(openid_connect): gracefully handle requests with invalid provider IDs,1,9,3,0
+c11e1429d90aa12373fb97705e18b1d8c602c417,1735328753,fix(headless/spec): Remove hardcoded template name,1,1,1,0
+0d44b982b6340cdb92821ec0fa102e3e42087d4d,1734166081,fix(headless): WebAuthn signup vs login-on-verification,2,10,2,0
+3a7bba44ac7fa769a9097fbdc665927b63ed983a,1734000667,fix(headless/account): LOGIN_ON_EMAIL_CONFIRMATION not respected,2,5,4,0
+842b0d9656635ec1d5bbf0966ab3bdfd992d8343,1733993464,fix(headless/socialaccount): Last SocialAccount vs unusable password,2,2,2,0
+b8e25d51e939a7caab9cb41a1088412d2eee9663,1733907362,fix(account): allow User.objects to use prefetch_related(),1,1,1,0
+45ea40aafe73a1de81907ea72a392fe821b51257,1733070864,fix(headless): Email verification by code & change email,4,10,7,0
+e01cc5fe60fa6778bc407fd073cb79bdbc6d1ddb,1733000153,fix(account): Account enumeration timing attack,2,7,6,0
+b1bd172f41f355b1fab9e99f798f971f4e087f00,1731061555,fix(headless): Handle fido2 ValueError on bad data,1,1,1,0
+2a8fa10df155f702372775064a837130e727803d,1731060296,chore: Fix bandit warnings,3,3,1,0
+0f3ae3cfbe50be8fabd2f11ef9dc7c654d41e27c,1731058886,fix(account): Don't redirect to request-login-code if not enabled,1,8,3,0
+e7723ba261e0013814002d16c9436850c74bedc7,1730995591,fix(headless): Respect ACCOUNT_EMAIL_VERIFICATION_BY_CODE_MAX_ATTEMPTS,1,0,0,1
+a23691d0ea9ef98d3821612c6b5d8a7038f4eb00,1730921558,fix(draugiem): Switched to https endpoints,1,2,1,0
+7fedd13214d02bb35b362cf03834900b621723b2,1730468296,fix(account): verify by code: get_email_verification_redirect_url(),1,1,1,0
+ca4dcef5ea24a8b56be5953fbdbc40daa9cf23ef,1730423155,fix(account): apply login_not_required decorator to PasswordResetDoneView,1,0,0,1
+4d7decced34be7634f8cea96c9fe6429dfbf081f,1730390223,fix(headless): APIResponse(status=500) missing request,1,2,2,0
+6c9937e57dbd8e694bf7df6e8f495302830683da,1730389800,fix(account): NoReverseMatch LOGIN_BY_CODE_REQUIRED/ENABLED mismatch,1,1,1,0
+d203ecf292e3eb4744706a16921fec1d88e88dbc,1728812286,"fix(headless): Login by code, when expired, now returns 409",1,0,0,1
+f03ff4dd48e5b1680a57dca56617bf94c928f2cf,1727946445,fix(battlenet): userinfo authentication,1,2,2,0
+ecfa8c0a41ec617431938484458d9655e2886040,1727946445,fix(battlenet): update provider urls,1,5,3,0
+44ad94fa7f6338226ec82473f679be1e389f37e8,1727944133,fix(headless): HEADLESS_ONLY + social connect + reauthentication,1,0,0,1
+02618e497f43f228a9d5319ec6c0a215ab74a1ca,1727342439,fix(account): Email verification by code RL handling,6,77,29,0
+f67118e7097b55e9f4d33e63d4145671a0732f49,1727333320,fix: LoginRequiredMiddleware,2,5,3,0
+2f78bbbd0af309cfdea399e2673353785616c7b5,1727083570,fix(account): email_added signal fired prematurely,3,13,5,0
+db1d0847c1fa9c974b6bc0781dc6f7b1cb9f80a3,1726920939,fix(mfa): WebAuthn authenticator was not recorded on 2FA login,1,3,1,0
+b3efd1bd859cfd7bc0b9d97090e0150864ab6cfb,1726917860,fix(mfa): Passkey signup review fixes,1,1,1,0
+57ae1c5a359cd08873b436d432ec1dd67a8dc166,1726902555,fix(mfa): Disable routes if not PASSKEY_SIGNUP_ENABLED,2,6,1,0

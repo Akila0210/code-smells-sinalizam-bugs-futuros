@@ -1,0 +1,16 @@
+{
+ "repo": "princeton-vl/infinigen",
+ "sha_T": "a231df309e324c51f7ac19c18459678209a5f8b7",
+ "sha_fim": "3f58bb886bb1bda681d41240344fe3126ac0e9bd",
+ "commits_na_janela": 605,
+ "assunto_com_termo": 162,
+ "excluidos_cosmeticos": 10,
+ "fix_commits": 113,
+ "ghost": 11,
+ "taxa_ghost": 0.0973,
+ "pares": 1023,
+ "arquivos_T": 750,
+ "buggy": 318,
+ "pct_buggy": 0.424,
+ "segundos": 11.1
+}

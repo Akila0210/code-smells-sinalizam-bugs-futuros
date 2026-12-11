@@ -1,0 +1,14 @@
+OR of smelly in each model
+                       analise   OR IC95_inf IC95_sup         p singular
+      reference, no covariates 6.02     5.62     6.46  0.00e+00    FALSE
+     reference, RQ3 main model 1.30     1.18     1.43  6.19e-08    FALSE
+                 S12 size only 1.31     1.19     1.44  1.59e-08    FALSE
+                S12 churn only 2.90     2.69     3.14 3.35e-161    FALSE
+   S11 6 months, no covariates 6.90     6.22     7.66 1.01e-288    FALSE
+  S11 6 months, RQ3 main model 1.37     1.20     1.57  6.18e-06    FALSE
+  S11 12 months, no covariates 6.22     5.72     6.77  0.00e+00    FALSE
+ S11 12 months, RQ3 main model 1.27     1.14     1.43  2.64e-05    FALSE
+
+Share of buggy files by window (base of RQ1 and RQ3)
+ arquivos buggy_6m buggy_12m buggy_24m
+    32462      9.2      13.8      21.3

@@ -1,0 +1,94 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+e1671869d07e49d36afb3551ccae522bcbe42503,1788769294,Fix Channels HTTP encode_json overrides (#4613),1,3,2,0
+b14f040fd049bcb3f9962563610a88e606e6ee76,1788603136,Make input coercion errors classifiable (#4593),4,10,3,0
+8957d683744ba40ec36b1cb72fc368e9d06c2b12,1788079441,fix: correct dataclass transform ordering metadata (#4591),4,19,4,0
+e104af8e81648b766028c8fbe4882e050fc8894f,1788003242,Fix operation directive argument coercion (#4596),1,2,1,0
+4fd44aa4eaafe1311e56805062cea1f8e8b8c309,1788001378,Raise an error for nested Strawberry field metadata (#4595),5,11,8,0
+3ba583f8776bb86315638191f962e79537400683,1784843908,Fix MaskErrors for synchronous pre-execution errors (#3968),2,6,4,0
+10aa40c082423df37923bd4879091e01d5103af0,1784580386,fix(relay): return correct items when combining first with before (#4516),1,3,1,0
+ac604687f87d154f1f8e409d907acf43426e9f3c,1784575757,fix: coerce non-string input for built-in scalars into clean errors (#4525),1,12,5,0
+4a1346be56273cdd05231658c8a646738cfa165a,1783589334,fix for #4507 (#4508),1,0,0,1
+3daee0a5132c9780a6dde1d652455593a11fa47b,1783333884,Fix `print_schema` duplicating types shared between schema directives and the schema (#4504),1,7,3,0
+b537a6fe1ec903754e1ac93e274413b67c5d74f6,1781718799,Fix input default printing for explicit nulls (#4461),2,26,6,0
+5c59924467562d0d385156fa109c54cdc0ca782d,1781688443,fix: Missing snake case fields from resolver input argument default (#4391),1,3,1,0
+a69221fb0b86583ceb5755758b294c8319021fd1,1779209378,fix fragment issues (#4421),2,6,4,0
+7f689b5407abec1b40046342e09deb1e96c658a7,1779206329,fix: resolve module-level lazy alias under future annotations (#4415),1,1,1,0
+ae1192b3908b774705bde7890add469d024a15a1,1777205702,fix: await cancelled subscription tasks on ws shutdown (#4319),1,0,0,1
+8412dcca0954883c23ef576711300382980b65c7,1777107214,Fix error type when field with resolver= lacks type annotations (#4360),1,0,0,1
+e34e31c0310b2ea37d00f335cca0b761a9e2e107,1777017181,fix(dataloader): cancel dispatch task when all futures are cancelled (#4379),1,1,1,0
+39c849aeff9597a5411a47b3ff3d167798d5b832,1775671433,Fix deprecation_reason not being copied in InputMutationExtension (#4353),1,0,0,1
+65474653026a41acbbc88095d3c240c60fc8cb4e,1775670979,fix: split yield await in channel listener to fix exception routing (#4352),1,1,1,0
+67263f87942d6e50eef0effc869e256ee4655caf,1775390456,Fix WebSocket completed_tasks memory leak via add_done_callback (#4345),1,17,4,0
+0977a4e6b41b7cfe3e9d8ba84a43458a2b0c54c2,1775304477,Fix WebSocket connection_init bypass and add subscription limit per connection (#4344),9,0,0,1
+4e836db9dd96b65a01d87fb9110a2c9366f0641c,1774457733,fix: use Route/WebSocketRoute for Starlette 1.0 compat (#4328),1,6,2,0
+c7d0f8a218be978b5cc5b07f5c4b1d9c3542c66a,1774114472,fix: asdict handling for Some and UNSET (#4320),1,3,3,0
+f7407bcf5a0445039f62f46663e847221e13069a,1773688285,fix: handle StrawberryUnion in is_implemented_by for generic TypeVar resolution (#4302),1,0,0,1
+5d540aa25e67b9cb612ad0961530cda517beb3ec,1773687961,fix: make EnumAnnotation frozen to support hashing (#4305),1,1,1,0
+7f90200b58f9cc2361eb42f0617a140234e05c02,1773170671,fix: skip cancelled futures in DataLoader error handler (#4300),1,0,0,1
+91a58d7d0c4761cb9f6f12a1f0387df53045d4d2,1772978310,fix: prevent async iterable detection for sync execution in gql-core 3.3 (#4267),3,5,3,0
+7854220f1a498495b135d1536ce2463af75960eb,1772972188,fix(schema-codegen): ensure types are generated before their references (#4192),1,4,2,0
+26fc0547788f827926f0bb718516371baf1e8348,1772558812,fix: handle generic subscripts in lazy type AST namespace resolution (#4270),1,1,1,0
+e4826a1bef3d749199d4e8265277055a24809dc0,1772558527,fix: handle ApolloTracingExtension crash on invalid queries (#4271),1,7,4,0
+078b6f0efddcca022ca891ebf9b0811bc85f38ee,1771760906,fix: resolve Annotated union inside generic subclass (#4235),1,0,0,1
+a10f48a2a23fbcf2b00d4883396792b0ee2c888f,1771616358,Fix: ExecutionResult not always present in execution context during concurrent requests (#4256),1,8,2,0
+a847419679bf8b9c0cd47d1e85beba9e649c927f,1771542200,Remove deprecated `ExecutionContext.errors` property (#4214),1,5,3,0
+ddbc4be47a99bece17b6fe95aa4e91c8cde2c9c8,1771514802,Fix DuplicatedTypeName for same-origin types (#4193),1,3,1,0
+80effb8b299e5ad80c848b8814e45340a88a53ae,1771359777,Fix nested pydantic.v1 model detection in pydantic integration (#4246),4,9,5,0
+4c29e399f237269125eb8b71f33dd90a706bae19,1770452975,fix: ApolloTracingExtension resolvers field not populated on subsequent requests (#4181),2,1,1,0
+1f6e519e9b868545b2f728d83faca734e9651661,1770388745,fix(test): use Any as client response data/extension return type (#4195),1,6,1,0
+861f07c728ff73865b0f1f8dddd30d71ae6f0d77,1769453422,fix: consider field annotations for generic detection (#4162),1,5,1,0
+47bbef66629c3df02c55b09da6a2781009442a21,1769384934,fix: fall back to is_type_of for union generics (#4163),1,0,0,1
+5ecb0a1f102d98206992edee8337f468be6abfa7,1769250559,fix: Provide a default for relay.node() (#3331),1,2,1,0
+282a8dbb45558f8b82fda00d95837eb5724b677d,1769039518,Fix lazy union types using new Annotated syntax (issue #4066) (#4156),1,5,2,0
+65664e96c26799f2b4e27a3beadc1d6d15bdb5d6,1768863239,fix: Fix lazy type resolution with relative imports (#4145),1,1,1,0
+ce307bb2fc3fa854e8f1ff1d524dba04bd5ed596,1768046577,fix: Fix Maybe[T] to reject null values passed via variables (#4096),1,0,0,1
+95daebf00285795bdc27a4e55755027261cfa899,1767297546,Fix `Maybe` usage with `Annotated` and explicit field definition (#4084),1,2,1,0
+5e519b62c77d16e45b527e1b93fec8dbb854dba1,1766931418,fix: resolve Info type recognition for TYPE_CHECKING imports and TypeAliasType (#4081),4,26,10,0
+4bf27f3cbd94d9b83e2f500c48f66b365ec8e2c3,1765540057,fix(pydantic): Remove pydantic.v1 imports for Python 3.14 compatibility (#4072),1,6,2,0
+b8d95a163a6bb635b8383aa64dcdf5008a281c8e,1764804198,fix(codegen): Relay Node id field generated as _id instead of id (#4053),1,3,2,0
+2437857582b3678222d20ddc318c53d6783f120e,1763742907,Fix Content-Type for HTTP exceptions (#4037),6,3,2,0
+85196f2df7675795d7bda2e987787eccf5bbf70a,1762803947,Stop setting Transfer-Encoding: chunked in multipart responses (delegate to server/gateway; fixes serverless compatibility) (#4047),1,2,2,0
+7cc4c5f618304d19b5398950fe4d1b81464ddf3f,1762369954,"Change `variables` type hint from Mapping to Any, to fix type validation in tests (#4044)",2,11,3,0
+b8c965215d3917217c5969d1da684ac6a40e088d,1759783986,fix: improve multipart subscription boundary and protocol validation (#4002),1,5,1,0
+3948b4d5e43f6d683de8331bdd998568a8aa8abd,1757276819,ensure mask errors supports strawberry execution result dataclass (#3987),1,5,3,0
+fab19a55ec3cc7ee9fb3976571198cc58cc89de5,1755624337,Unify error response formats (#3978),1,29,6,0
+5562692fd258d88367cfb1dff6c9411e64d7f4b6,1752922825,fix: fix generics resolution when using Annotated unions (#3950),2,20,5,0
+5244f704d4cde86042130eaaa65835f61aad29fd,1752841942,Rename errors to pre-execution-errors (#3947),3,17,4,0
+e0d35cc73943cb6a6629603b627054e332adeb43,1752832436,fix: fix DuplicatedTypeName exception raised for nested generics (#3946),1,29,5,0
+26a674ee5800f1b0ef61cecf38166db96ac07fdd,1752530541,fix: name conversion for lazy types (#3944),1,2,1,0
+fa1ddbe26768cdc77bb092749c1db6fd76fa89ad,1752502673,fix: handle lazy connection type (#3941),1,0,0,1
+8fb458fb3a5cdb4bb582582ff9a9fca45d6e5975,1752406747,Fix invalid extensions parameters were not handled (#3943),2,2,1,0
+93018f98a1fc9a6f0a7ff05aa59b3b677d4dfa84,1750946130,Fix invalid variables parameters were not handled (#3932),2,2,1,0
+2c27a98d041e5d47a79c3693686823d53acca057,1750881489,Fix invalid query parameters were not handled (#3927),2,2,1,0
+1bca7991351b20a259842c4d79fdbde0363c7429,1750613661,fix: filter out duplicates when merging union types (#3923),1,1,1,0
+8962608f48611a8f3f71313eae718e522aceb0c9,1750607490,Fix unhandled aiohttp connection reset error (#3922),1,2,2,0
+c6c402bb671c797a75150469a4c95a3c0a892c8e,1750352088,Fix LibCST DummyPool import (#3921),1,15,3,0
+9bd3665ea77abb3d3791a6f7a3181ea20b3a0c69,1750285242,fix: support lists in maybe annotation (#3920),1,6,1,0
+2783c8f799c2c0d2043de16836804f10d67beacc,1750110207,Fix operation selection (#3916),8,22,6,0
+45ae1fd632838aed8881099f5cc71bdbda53e08c,1750105082,Fix incorrectly typed params (#3914),3,10,4,0
+2422b68c1b08d72974f2a3539717205505681db8,1749947086,Fix chalice did not send content type headers (#3904),1,1,1,0
+958c42d6abd0478feb79fd7d6ff020cd3b6aeedb,1749946655,Fix inconsistent naming of aiohttp adapters (#3907),1,4,2,0
+29218c52fbceefbc2b05bf3f695b5df182ef0ae1,1749500484,Fix get_operation_type is buggy if the first definition is a fragment with the same name as the operation (#3882),1,2,2,0
+6b2a8c9d2d1611ae19c1ab3a889a1b272074b206,1749293211,Fix enum value was not working in generic container in lazy union (#3883),1,2,1,0
+662548384c4d71da826b899b500a0cf7bb713808,1749058718,Fix create type implicitly required field resolvers (#3885),1,3,1,0
+40a7e43e8a07bb62b0b1b234e70ef8fdcff48451,1748821195,Fix error message for operation selection edge-case (#3869),2,5,4,0
+88e959247cc940e46e34603c6fdd6111ec89558c,1748094385,Fix graphql-ws got stuck on invalid operation name (#3858),3,4,2,0
+2e23f50383fc9ccd1807f58bb6be8ca451c597be,1747916805,fix: always get last multipart separator from queue when streaming (#3866),1,7,2,0
+a7ba489a1063189dd3557d6ef885476bafe221cf,1744756488,Fix sanic adapter casting files to io.BytesIO (#3751),2,5,3,0
+46b7d6d1a755beac66ee4553e2ab429876b571d1,1743848750,fix: Ensure asyncgens gets properly closed in case of errors (#3834),3,24,5,0
+31aec1513d5fa336749db071d4bfba21ac4dd056,1743180085,Fix GraphQL IDE charset error (#3824),1,2,1,0
+a31223df6a1dae53924aef3027f789073675e1bf,1741901537,Refactor how we handle PreExecution errors (#3787),4,69,12,0
+33a5fbd7032508195fdee65799dbfd1a1f76d65f,1740657591,Fix cleanup logic in graphql_ws protocol handler (#3778),3,18,7,0
+826287f2be775e95b38ea11242744423ded703a5,1739462977,fix(printer): Fix printer ignoring input arguments using snake_case (#3780),1,8,4,0
+24701643182d19fe46ffcd38377f1ed621480e5f,1739449045,Bugfix Extensions Added Twice When Custom Directives Are Present #3776 (#3783),1,5,2,0
+9e9fe5ebe10d2120a614084b69a692a661d428d3,1739381677,(fix) fastapi: context_getter signature to allow Awaitable (#3763),1,1,1,0
+9b81a7b31502cc1393b7ee43c4a1b9269b6bc119,1739102279,"fix(printer): Do not print UNSET inputs as """" in directive arguments (#3770)",1,1,1,0
+526eb82b70451c0e59d5a71ae9b7396f59974bd8,1736447353,fix: Prevent a possible security issue when resolving a relay node with multiple possibilities (#3749),4,3,1,0
+fdfb5397e4112b2b2e80261173977ca38d5678ea,1734944478,Fix deprecated passing of keywords args to Path (#3738),1,1,1,0
+ba0fb835c89146252d7da6fcd1bbccab452e2ab5,1732376827,Fix root value and context getter types (#3712),2,7,4,0
+3561948b0a4b85705d64f04cf9f79db6caff597f,1730820534,Fix result source was never awaited if clients disconnect fast (#3687),2,29,7,0
+b701eb00b3980907993f5d0e1174a9ef213a7196,1729525006,Fix graphql ws did not ignore parsing errors (#3670),8,28,1,0
+9947fee7a548fd191a1bd1410315ac475a0f392f,1729519768,Fix interfaces with duplicate directives (#3674),1,3,1,0
+153da5e3d2904614d26fdc24916affb1dc0257e6,1728753568,Use explicit response code to avoid type error (#3666),1,1,1,0
+5c0f0b0d1ac9ce9f085aaf3e87b37b07bb358253,1728235950,Fix codegen crash on nullable lists of non-scalars (#3653),1,6,2,0
+3eb3b20157bdadb48645fc2ba4cd4e4ac2c0fb98,1727353341,fix: pydantic ^2.9.0 needs 2 extra fields on to_argument (#3632),1,0,0,1

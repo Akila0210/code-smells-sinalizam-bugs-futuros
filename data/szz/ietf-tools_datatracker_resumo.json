@@ -1,0 +1,16 @@
+{
+ "repo": "ietf-tools/datatracker",
+ "sha_T": "1bbe1861e694fd2e77bcde5e54ffe87c72670466",
+ "sha_fim": "9b7ab551a8eca46ca82005529406bc747504c2d6",
+ "commits_na_janela": 741,
+ "assunto_com_termo": 264,
+ "excluidos_cosmeticos": 7,
+ "fix_commits": 149,
+ "ghost": 25,
+ "taxa_ghost": 0.1678,
+ "pares": 587,
+ "arquivos_T": 484,
+ "buggy": 93,
+ "pct_buggy": 0.1921,
+ "segundos": 85.4
+}

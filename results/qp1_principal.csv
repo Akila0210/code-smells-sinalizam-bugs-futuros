@@ -1,0 +1,2 @@
+analise,corte,y,n_smelly,n_clean,pct_smelly,mediana_smelly,mediana_clean,media_smelly,media_clean,pct_buggy_smelly,pct_buggy_clean,mw_W,mw_p,cliff,cliff_inf,cliff_sup,cliff_mag,OR_misto,OR_inf,OR_sup,OR_p,metodo,projetos_comparaveis,projetos_mediana_s_maior,projetos_mediana_empate,projetos_media_s_maior
+main,>10,buggy,15423,17039,47.5,0,0,6.02207700434416,8.96844489688362,33.4694936134345,10.3527202300605,158939447,0,0.209619367481409,0.200498469330348,0.218218862618441,small,6.02322622912987,5.61821984677002,6.4574287223978,0,glmer,76,28,48,43

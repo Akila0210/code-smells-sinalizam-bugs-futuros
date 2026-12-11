@@ -1,0 +1,16 @@
+{
+ "repo": "strawberry-graphql/strawberry",
+ "sha_T": "294114689c4a10de4924fa516538ffe797130a43",
+ "sha_fim": "032ccee1be01eaae029893259a3458d186ef2a4e",
+ "commits_na_janela": 887,
+ "assunto_com_termo": 150,
+ "excluidos_cosmeticos": 21,
+ "fix_commits": 93,
+ "ghost": 12,
+ "taxa_ghost": 0.129,
+ "pares": 248,
+ "arquivos_T": 241,
+ "buggy": 65,
+ "pct_buggy": 0.2697,
+ "segundos": 3.5
+}

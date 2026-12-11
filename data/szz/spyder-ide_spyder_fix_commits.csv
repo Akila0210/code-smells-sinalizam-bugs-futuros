@@ -1,0 +1,344 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+0fd12d7decce544f7857dbfb6608b3bcb34e8304,1787801003,PR: Fix error when reading in-app appeal page from disk (Application) (#26297),1,1,1,0
+bffc6d8d22cbbdd29c192d49d529de2003c08736,1787763950,PR: Increase threshold to warn about large arrays/dataframes and fix error when showing its message (Variable Explorer) (#26199),1,2,2,0
+a383580e3fa787dcecdaf872d799a81dccdd9def,1787707407,Utils: Fix spurious blank space to the left of QTabBar's,1,1,1,0
+1f65aba557f837cc3ca3bf2505a958ce0f570258,1786756304,Fix wrong EOLs of a file,1,4,1,0
+95fde6fd3f8789c1590d2d171009789f08529d3b,1786199810,Editor: Fix re-highlighting files that use the Pygments highlighter,2,3,2,0
+8bb2ab05f16ebe90f304c1e222105b61b47261fe,1785961477,PR: Fix rendering text with indentation in tooltips (Editor/IPython console) (#26198),1,0,0,1
+e5f1be7e323d3a5ff751719759d18b563e2673f9,1785767000,fix: update  base classes for the correct order in guidelines,1,2,1,0
+4c974edd7cfb64192f9a7a32d30bfae7f9a095d2,1785767000,Remove diff-match-patch as a dependency because it's no longer needed,1,5,2,0
+22f330c9cbf4d387e807eb11d4b85c067e961418,1785767000,Code style and other minor fixes,6,21,12,0
+29512ca4d17b77e1eb518eef5ad46769ccd5bb12,1785767000,fix: ensure symbols and folding requests/response are in sync with text version,1,2,1,0
+51087292edb183a3a08c54c552f2048eba27618f,1785767000,fix: handle defaults keysequence for undo/redo with custom editstack,1,0,0,1
+84ae6101528ff7fd4d7223a8b47ee723e6ec0d40,1785767000,fix: remove default configuration options from LSP initializaion,1,1,1,0
+1b2a64b19e07e0fdcc2a4f47827abeb03eade9ed,1785767000,fix: normalize edit deltas line separators,2,8,6,0
+ab272e2493a54f0b8498c09659bb2551e1e549c0,1785767000,fix: replace qt undo command and undo stack with custom implementation,2,6,2,0
+794dc1cc405ad4fe997641377fffe12e8c902d13,1785767000,fix: symbols request needs to ensure document is up-to-date,1,0,0,1
+b5670a7be7657109cdce8efe33db453ee71d14bd,1785767000,fix: ensure all signature requests are made with up-to-date lsp changes,1,1,1,0
+8448028a29c8e82fba2860315c6e1acf60c83b56,1785767000,fix: use msg offset but fallback to text_info offset,1,1,1,0
+e5fff3351c661d30513bf0cced4990eaf75f18da,1785767000,fix: directly connect sig_perform_completion_request,1,3,1,0
+54cbb2e09d32e265d1f75bb8619e69c498e61c1b,1785767000,fix: convert ipython to python on document change,1,2,2,0
+6ff608c47b94c0b41d595431236cb6ec1d9d00e1,1785767000,fix: sync symbols and folding based on lsp text version,1,11,3,0
+5bb15849c91ce6a09b9e7d2a9f5846db068ced01,1785767000,fix: add ipython to python workaround on document open,1,0,0,1
+18b13fbb04a0a6694b1c15e4119479e40f537dee,1785767000,fix: use completion offset to get completions instead of last edit offset,1,1,1,0
+4954a6254d70aaba30f51155e3ffd1ad93ec278b,1785767000,"fix: commit pending edits when requesting completion, thus triggering another up-to-date completion",1,0,0,1
+c5999cf3e2f561af03ed4ac4cf89d851d622ab8d,1785767000,fix: hide completion widget if the current selected match the current word and there's only one option,1,0,0,1
+ae20b7b899c2a67c217eeddc0abffd0a15ff69d6,1785767000,fix: use completion label as fallback,1,2,1,0
+85b2391bc160288ce54fd22127d18eb168d0a030,1785767000,fix: only skip cancel previus with lsp request scheduling if index not found,1,1,1,0
+a8714a8f8c2423561bf49e78ca0591b84febc41e,1785767000,fix: sync LSP whole text after text replacement with setPlainText,2,2,2,0
+b4f0652dac16e1383c366f210c62634a7cdba225,1785767000,fix: allow to record undo so lsp can register text being set,1,3,2,0
+05cc925044f3dd8200f2647778c549b34532f7e6,1785767000,fix: use correct character position encoding for lsp range,1,1,1,0
+632cab0f81b42892110fb5b8a40abe7f7917e206,1785767000,fix: assume utf-16 if encoding not provided,1,2,1,0
+a038ab5800509e02a5ed2210f678fa9ca7d096fb,1785767000,fix: send initialization options on server settings when initializing server,1,0,0,1
+36343d8c61f6d416f99a6695c393faf656902cae,1785767000,fix: remove didChange signal on codeeditor for direct lsp changes,1,1,1,0
+ffa9f0956266d1ac8a2ba463df10900c0f715f96,1785767000,fix: send imitadte save lsp requests when saving file,1,1,1,0
+baf575aec9915d0bec50582f89f28064e37467b0,1785767000,fix: add partial edit support for  document did change events,1,14,5,0
+2a0e4ec2894b8d3aee571ff62f73cd272b87033b,1785767000,fix: reset edit stack and ignore undo when updating whole text,1,1,1,0
+7bbffbcc748c2162da77fbf71fdec388e643ce91,1784649256,PR: Fix running batch files on paths with spaces (External Terminal) (#26193),1,1,1,0
+5aab731232ea1387525e88bcd9c78f2b2efbc086,1784256366,PR: Catch error when trying to get Matplotlib backend (IPython console) (#26175),1,1,1,0
+fd06f1b081a29507654761187c4b783d05b6ef25,1784041679,PR: Show error message when update extraction fails due to lack of disk space (Installers) (#26153),1,4,2,0
+a0bff283b49d8d025ca12205f5cf086405090dea,1783983872,FIX: Comments,2,5,2,0
+9893d095e9ec91229c1b7fe5f95b3335d12c6cf0,1783907583,PR: Fix syntax highlighting of `match` and `case` builtins (#26152),1,2,1,0
+cfb94ba072745825df9cfa864e2dc8535a017703,1782234833,Plots: Fix some issues with input dialog to set max number of plots,1,1,1,0
+d57f077129407018b0c0c72edaf9e57403855eb4,1781718139,"Variable Explorer: Fix copying str, bytes, object and bool arrays",1,9,4,0
+214676fa494c79a2a1401b8fd29de3516bed170a,1781191386,IPython console: Fix kernel activation for Pixi global environments,1,9,2,0
+dbc574418812d4c94a58f393506664e2cc9ba301,1780068689,PR: Add handling for `requests` related errors when updating Spyder-updater (#26065),1,0,0,1
+409df001b9fe305af9b8caca6910bb056015d54c,1779584422,Editor: Fix error when getting current formatter,1,1,1,0
+56be6450559c086c512eae7e6f140a5d2fd9546c,1777924493,fix: move process_uri import to module top level,1,2,1,0
+27cedecc7c193998a527e2a7a0944d706bcb5f40,1777762294,Code style and import fixes,21,105,23,0
+f16475075dea4c243c43f16411636a9fa17d8207,1777752375,fix: also log notifications requests for testing,1,0,0,1
+83909c8c7191a38090a9c0fa6187e2b1a4da5645,1777651296,fix: log initialization requests for testing,1,0,0,1
+7635c4b9c3fb02e7002c7acb69160625160ed780,1777566168,fix: return any completion reply if received,1,3,1,0
+d7446303ae2430c51ac6c8dc70ccf8629b6c8355,1777566168,fix: add separate enum for spyder custom symbol kind,3,8,1,0
+edfda6a7357935fd3a6be222c035a2d42fc55261,1777566168,fix: remove pexpect unused dependency,1,5,1,0
+7c2efe942a53049c3337c3191a2cb60a967a5b89,1777496824,PR: Fix error when clicking on a thumbnail (Plots) (#25998),1,1,1,0
+8670fe83fb157d868fdb0a7ab195949b8023e53d,1777409443,PR: Fix showing signatures with type annotations in Help pane (#25747),2,0,0,1
+5f3e687f670bc7112720dc1e3bd1407d308d9ff2,1776564695,Editor: Fix hiding Outline in editor windows,1,6,3,0
+a467e60455a9de42513ac999847ff6b9ea55f017,1776564695,Editor: Fix restoring editor windows at startup,2,12,2,0
+0074ff30b29d4c1eb35298ea0a637735c79ec2bd,1776564695,Editor: Fix FindReplace margins in editor windows,1,1,1,0
+ab3747ec11b88080c6c6a8db446c308b8dfe4fae,1776564689,Editor: Fix error after closing a split stack in editor windows,1,0,0,1
+1246e1274fadc1c6c37ba64a697ba2d7603da3a9,1776557883,Fix required and optional dependencies for all plugins,20,46,30,0
+cb3e5c17daa8387e9c9964518cbc55adb2e52906,1774818028,PR: Fix error on closing collections editor from menu (Variable Explorer) (#25896),1,7,4,0
+a9af72177d4a2e1e696d3c6a73d724f24bf6ea36,1773425089,PR: Add numexpr unknown error message to benign messages (IPython console) (#25833),1,0,0,1
+c8945ca8bc1900a66c5a66478557e4f4d8fd2af3,1773180855,Editor: Fix cloning editors after a split or creating new windows,2,11,3,0
+52c6425ec8e1c1c701a86ba0bbbc5799b87a57ec,1773099114,"Editor: Fix ""Inspect current object"" action in CodeEditor context menu",2,2,2,0
+95f45a57b8cb1355d8f1a91849c9cfbb7099846e,1772840895,Testing: Fix several test failures,1,6,1,0
+4379299e38ab96e3ba1f76b0f881b06bf3560d5a,1772662448,Utils: Fix is_binary_string function for Chardet 7.0,1,6,1,0
+5b8de95860b149f0adf8dd9ba4233c20355b5379,1772649351,Utils: Fix support for Chardet 7.0,1,8,2,0
+6de5b02b18998e880bfdd01f7e7aabcb0d88442d,1772553586,Fix section order in Sphinxdoc & remove optional from param type,1,48,15,0
+7d7adc087a99fca613599af7807e480b292330a1,1772201329,Apply fixes/suggestions from code review,1,2,2,0
+03afb1fd8b65abb19279deff6a5ce596683caec7,1772201328,Fix type hint,1,1,1,0
+d584028af4aacc3298f3fff9be84565a0aa71800,1772201328,Fix error when moving tabs in tabbar w/o close buttons,1,3,1,0
+8aa384ceb179e2223e9c668fa2f4aa445cbaa53b,1772126986,IPython console: Fix error when closing multiple remote consoles,2,9,2,0
+c6f220712e11056c03dbf00f0417c5a584e479da,1772125776,IPtyhon console: Fix errors when there's one remote console and the server is stopped,1,2,1,0
+65afcdfa3dca84f1c4e55f01e8c76dfd6387d853,1772038258,PR: Fix error when renamings files in Editor after renaming folder in Files (#25750),1,2,1,0
+076f806a8da4a80b3dd8950350216e81bf76aa32,1771321534,Fix KeyError when using Run or Run Configuration action,1,0,0,1
+ee269288cda1240f652748c2f4ad1eee67014d81,1770676271,IPython console: Show Numpy mismatch error for standalone installers,1,1,1,0
+0114d1ecb0f3c444d48eda09fa210762c5ed4dc2,1770675139,IPython console: Catch error when there's a Pandas 2/3 mismatch,1,2,1,0
+3d76aba48d125fec2919c3c185bb82cc875cfafb,1770393142,IPython console: Fix showing/hiding reconnect action/button,2,4,3,0
+6a2f851bdd6c34a6e2fc8667b2e87750864db0da,1770393140,IPython console: Refactor code that displays local/remote kernel errors,1,77,19,0
+e99293d9def506c4e0310f1ae4f7beb57ca90e0e,1770242438,Fix code style issues,3,9,4,0
+acbd8e5183febf045793625ba421d6429f85404f,1770228832,feat: add excpetion for remote connection error,1,0,0,1
+197712cf7f2f02cbdd60cb56495c6c851f3d801a,1770228832,fix: show error page when reconnect failed,2,19,5,0
+d7a049e00d53b93f488f305b2e798a565aeec365,1770228832,fix: show reconnect button and action only if is remote kernel,1,1,1,0
+f8bf50f40a2567d44c53d64984fef29fd709fb27,1770227424,fix: close before re-opening new connections for pytest and remove unnecessary shell clear,2,4,2,0
+a366829d59e869ff63b9c6c07296037f3a3e6832,1770227424,fix: stop timer only on remote kernels,1,1,1,0
+0e2cb5728cb4fc2ea6c4c7c614576b821a28ebbf,1770227424,"fix: set died to false on replace kernel, as it's always used to handle 'restarts'",1,1,1,0
+c2518d5e452c8d386ce68e34f4b603689521a96b,1770227424,fix: remove unused handle kernel died for remote server,1,2,1,0
+69b7b134c5a096f13dd397988ba208f02b3dd6b9,1770227424,"feat: set reconnecting page and error message if fails to recconect, retry evrey 10 times evrey 5 sec",1,7,3,0
+0f721ece132c33c1f6dd6cc34261ad7b516b83a2,1770227424,fix: only close remote api if session exists,1,1,1,0
+e420bfdf41b08bdd4585453bf7644658a5b8fe5e,1770227424,fix: set error argument,1,1,1,0
+7c10328afeccc53c05b5d5faa1dae74164be839c,1770227424,fix: properly handle remote kernels died,2,5,3,0
+8f698000d3477f58c45e4dfc9e2c61cc1b7c1813,1770227424,fix: handle errors when restarting kernels,1,6,3,0
+5a8e1197c0de383f21874fb788dd6cf744fe638a,1770227424,fix: retry multiple times to reconnect to kernel,1,22,2,0
+055afbbfc52c607dfb06cc7372c0baad504d82f8,1770227424,fix: move all connection lost logic to base manager class,1,2,2,0
+4ef104b7f12297201060fa4f5f287561efa4818d,1770227424,"fix: don't reconnect on kernel restart, as websockets client won't close",1,1,1,0
+8b255352fd8a57a278912d8c4c245d2fdfbe04b0,1770227119,Application: Fix clicking on appeal status bar widget when WebEngine is not available,1,13,5,0
+3b2664b444f7c34c1b4451bfe082b357d376e11a,1770219705,PR: Fix issue where custom conda executable could not be selected on macOS or Linux (#25650),1,1,1,0
+0167f792d4c24aa4f51aae271e1ef6a8e2ab6b36,1770162048,Raise error on bad ToolbarStyle.TYPE & discourage SpyderToolbar use,1,3,2,0
+8c853742cdf8599c7618e7ffc7a578cd600d3fcb,1770063928,PR: Prevent error when Spyder is closed while a project is loaded and the paths provided by `fzf` are processed (Projects) (#25644),1,4,3,0
+3e9347bc9e01100a249a5fb84f259fceccf97d00,1770048538,PR: Fix error when LSP server doesn't provide save capabilities (Editor) (#25643),1,1,1,0
+9313dbcbb303bad5dbdc0c087a0a702b772b96dc,1769101639,Variable Explorer: Fix rows/cols insertion and duplication with Pandas 3,1,2,1,0
+0587b5c843a7a0ba9e144d48148106277a2dea88,1768578234,PR: Fix recursion issue when getting environment variables on Linux (#25569),1,0,0,1
+7234a219be34a89ce294909f7a26beee72e395fe,1768003668,IPython console: Fix error when connection credentials are wrong for remote consoles,3,12,4,0
+1f711833692fefb9d88e202cbd2d283096ba8fc9,1767845484,PR: Fix a couple of code annotations issues (Editor) (#25501),4,7,2,0
+ffd42614ebc1b5158c93b6d918bcab03fd79fc7b,1767742905,Remote client: Fix error for SSH connections when credentials are wrong,1,2,1,0
+e61fccd17d795e810377e845501354f2a3033893,1766633550,Make Plugins enum inherit DockablePlugins & fix get_class_values,4,37,8,0
+e956b1fc036e1659dca36bf6cd4568f399fca8fe,1766087917,PR: Fix a couple of config tips/labels misspellings (IPython Console) (#25498),1,2,2,0
+6e4ecb81ce618a47fae25b59f6a1dad1f424fe22,1765660977,Fix issue where updater triggers error reporter if UAC is cancelled. This should just quietly exit. Also fix issue where CompletedProcess does not have attribute check_output.,1,2,2,0
+f5fb577bd62550ef1ca53ca858a2c97bb77a0d0f,1765418044,[ci-skip] Fix detailed error message box to resize better.,1,14,2,0
+7b76a16ffe7b7d2ed26253d8f087eba91e0325b3,1765410826,Show detailed error message for subprocess.CalledProcessError when updating Spyder Updater.,2,4,3,0
+784eb96070b2bb8fb14c8bcf842d63ae2c2cf578,1764803815,Fix issue where IPython consoles fail to start if the username has spaces on Windows.,1,0,0,1
+d1746f63532b06c8f76d67d6f9c0ef6d4802af26,1764175048,Profiler: Prevent error when profiling is stopped,1,1,1,0
+581fbb5389e7299745d02fe3c381c029ac8c5d8d,1763564180,Editor: Fix printing with PyQt6,2,9,3,0
+65bc25dfd2908a03139d5e3283227e99dec0094b,1763064884,PR: Code analysis truncates error source in long messages (#25215),1,11,6,0
+bdec61ac591590a36a00f997c2454f46239b3bc1,1762812556,Fix a couple of translation strings,2,2,2,0
+901aa0870c79140bdb04b4782c01926094bb2abe,1762794425,Widgets: Fix double click error on tabs that support renames with PyQt6,1,4,1,0
+5249853a47b39d07030af409f812310d83b331a5,1762196662,fix: emit connection stablished signal upon server started,1,4,2,0
+1a0204984c5f88576c7d32f8a741afdb7bd5be82,1762130733,fix run code while deugging,1,1,1,0
+50d54a14189b33fc405d609090415ea3b91b8331,1761899697,pyside6: Fix error when clicking on preset entries in Preferences => Run,1,2,1,0
+aa0517db717c1655bbb6780d74b9b382226fdf5c,1761899158,pyside6: Fix some issues in Code Analysis plugin,1,2,1,0
+fb9b8c5294b0d859492e54c756c2df4ee670bc9a,1761897192,debugger: Fix duplicate breakpoints after editing condition,1,1,1,0
+06ca8806d8a0639ba13ddea1b41f5c8b8220136c,1761682415,PR: Fix test at the end of `collectionseditor` module with Pillow 12 (Widgets) (#25248),1,3,3,0
+a56acbc97db7c5fd482fe6379afb976064f5555e,1761622386,PR: Fix input method editor positioning by making cursor rect valid for `inputMethodQuery` (Editor) (#25194),1,4,2,0
+cf35dd893efaa84c89b978143b76fe6a6d042f8c,1761315861,Fix export PYTHONPATH to behave as intended.,1,23,6,0
+dd5085638969deb266bdf814c8286fdc032fb798,1760753155,Variable Explorer: Fix error when doing the TextEditor's setup,1,1,1,0
+9e565d6a7b97f1b7510a27d17b3044c1afec3c8a,1759880182,PR: Fix variable names for Spyder logo colors in dark and light mode (#25134),1,3,1,0
+79f27a32a2d8049dc03f8754f81d462365c84c04,1759690321,IPython console: Fix error setting cwd when last closed client is remote,2,3,3,0
+8f35c6932d924105b37e27975604208472a20c6f,1759636313,IPython console: Catch error in Matplotlib status widget,1,1,1,0
+d5dcfd333b861f0fffc8c87fbf786d1df57211eb,1759636237,IPython console: Fix error when closing remote files API,1,8,3,0
+3225a1f8246bfec0e81e3304b7f506acbd384ac0,1759292692,PR: Fix calling `_confirm_install` method in `UpdateManagerWidget` (#25092),1,1,1,0
+dee6f4ed0402405578acca0a6ab285df79b4eb99,1759185181,Remote client: Fix UI errors while connecting due to new statuses,1,0,0,1
+c6bbc31c25612c614eeedbbb4fd595103b3f52cd,1759164192,Fix some strings for translation,1,1,1,0
+f45d68ef810b5f9f19af26132bc7e32f82c70ae5,1758986379,Fix issue where spyder-updater could be installed multiple times in one Spyder session.,2,10,4,0
+266f5f91a743a39dd32f847d482e177809a619cc,1758954983,Fix issue where checksum comparison fails if the actual digest begins with any of the characters sha256,1,1,1,0
+c348f30cb9c484992f82fb85691cd31a1a533e2f,1758917791,fix: remove enums from protocol,1,4,2,0
+92dc9e5146e37e4dff4ed3fb8a40c61ff76e8635,1758736236,Application: Fix text about disabling Ctrl + mouse wheel zoom,2,4,1,0
+7f4a1d35af84217a76cfec30a843ce2817cb176a,1758735002,Profiler: Fix error when trying to stop spinner if kernel fails to start,1,2,2,0
+6577f810fc27119cdbc577d86be48eddb6b26230,1758733687,"Run get_user_environment_variables in designated thread. Raise the timeout to 10s. Since this should be run asynchronously, we can afford to have a large timeout; however, if the process truly hangs, ",1,15,8,0
+fe5598469f255e82ffdc8117e2ad7cb705f80db9,1758473504,IPython console: Fix a couple of errors with remote consoles,2,1,1,0
+369a2bf6b462b961342c22e5a7639d1847114563,1758296835,Remote client: Fix saving and removing connections,1,3,1,0
+0a7dfd7d9826eb79b1a1014615d11fb61179cc51,1758159390,Fix some code style issues,3,7,3,0
+447757113b54861c3d9d24b9d58d5e03e92d0d80,1758058434,"Extract zip files during validation. Resolves ""IndexError: list index out of range"" when globbing for extracted Spyder Updater conda package. This occurred when the zip file had been successfully down",1,5,2,0
+234b4555354187ea912b17b55fab3ba17217300a,1758058434,"Fix issue where checksum comparison would fail due to ""sha256:"" prefix.",1,1,1,0
+2cf3a59955c73bba0830b8b8fa7cf7670d611786,1757620511,Remote client: Improve UI and fix some issues with buttons in ConnectionDialog,1,19,5,0
+c429b908ad64ea7d2f31e9e2554683a58d63c130,1757606196,Widgets: Fix hack in layout of a couple of SpyderConfigPage methods,1,9,3,0
+7aa4cf161dbe5d61d1625ea65e8a18e817250414,1757085988,Profiler: Fix code style issues,1,5,1,0
+b6b473bcc04d074ad788fb765995ff85c00a3bed,1757085589,Profiler: Restore api module and fix name of method to profile files,2,1,1,0
+39b7071203cb725dbb329a50c3bb7cec94a8e6ac,1757083462,PR: Use icon instead of background color to report errors in regular expressions (Find) (#24868),1,16,3,0
+695d74c59e26da579926e924914a2b35e7ecf762,1756761398,"IPython Console: Fix recursive debugging test (failing with IPython 9.5.0), fix debug command history and add logging for errors",1,4,4,0
+0f18facc0b00f2c4a1399649d312a0235772a507,1756224173,Find: Catch error when directory has junctions on Windows,1,2,1,0
+95231c36d08ab8cb129b266a8a6f90a9da8d0e01,1756158229,Conda versions 25.3.0 and 25.3.1 are the only ones that cause issue #24132.,1,1,1,0
+e35bf012ac061a62d5d8ecbea8add40e8d7d4b02,1755877966,IPython console: Prevent error when getting backend in MatplotlibStatus,1,1,1,0
+abd793ff22fd5f2e0e5f76d0105671aff54f135e,1755199580,[plugins:ipythonconsole] Fix hypens followed by digit in error messages,1,1,1,0
+25ff5aae90c6d4f19734a43fc9b5d23d67c54e17,1755113088,Resolve issue on macOS that causes some issues with subprocesses when Spyder is started from the commandline.,1,3,3,0
+2a9039b44d8bb7a0888e4900731f404334cbaa75,1754871807,Profiler: Fix enabling/disabling UI for profiling on kernel restarts,1,11,3,0
+73df7495fc29fac4a64140fb7db95a982e4bb00e,1754665310,pyside6: Fix Spyder restart after changing settings,1,5,4,0
+69a1569f2dbe63fc75a9158c60258432d60596e3,1754665310,pyside6: Fix PySide6 version in about dialog,1,1,1,0
+770463231ca5ff39eae377847592061f9851a996,1754665310,qt6: Fix enum access,1,2,2,0
+ea2641b694db6d57dcb8bd4688dfc81c7f5a9223,1754665310,pyside6: Fix error in context menu of IPython console,1,20,2,0
+f2ef1f1a23673a8b7eaeeb77b10ca532344da988,1754590199,Fix text and tooltip of debug/profile selection actions,2,4,2,0
+2453afeb900ec23333a7b75842851f116f29566d,1754432739,fix: reload server config after editions,3,3,2,0
+7e5fe5518522819a375a41e9bc8f6e95c0065dce,1754076807,fix: only set spec name if defined on creating new remote kernels,1,2,1,0
+77efa3512da997292967b65254a7e1a5dc61edd6,1753985143,IPython Console: Fix comment,1,0,0,1
+4e455b5e1e264a709fa30ab9be5b4ba884138528,1753385454,Variable Explorer: Add kernel error to details in show_error(),1,1,1,0
+0c87d535e9efc8e874ce1b591512298476c39e25,1753383720,Variable Explorer: Use new function to report errors,1,24,3,0
+b941392df8cad47ae554420ba54aba87bdd23c26,1753109777,PR: Fix uncommenting code in files with tabs (Editor) (#24737),1,1,1,0
+6ef38cc856d4629348a3e9f37cb37a677a21ab59,1753086898,shortcuts: Fix error in configuration GUI,1,2,2,0
+4bec3a4aff50458f6fa07bf1cc64f9788fb30b18,1752781796,Clarify description of fix indentation,2,3,2,0
+909d33082e376a3a43fc39f9432010a1bf2213e6,1752738510,Variable Explorer: Further improve error message,1,3,3,0
+c2ada2111dd9b909b4880b65deb48ccfa55e019d,1752694995,Variable Explorer: Simplify error message,2,7,2,0
+c7197bef28faa1ad806e69959eee11a3ee48f092,1752649512,Variable explorer: Show error if missing package in console env,1,5,3,0
+a5d670aa5837582f4bf909fec9335c5fa551af2b,1752617534,PR: Fix showing elapsed time since kernel start (IPython console) (#24641),2,0,0,1
+d6a31bb14b7e734a11559d48bc7efdedb828c409,1752428967,Utils: Fix error when getting length of string with special emojis,1,1,1,0
+a06dc99350343e3f2b9bac66ba2d88217a49e326,1752188394,fix: pop remote-clients when unloaded,1,6,4,0
+1d33ec3540caff7b3060765e9ffb541c3dce1e2a,1752142861,fix: increase base requests timeout to 60 seconds,1,2,2,0
+e358934ffd2faf4437a74558fa4795d20f8c89a4,1752142747,fix: add missing set conf for server,1,0,0,1
+a638794e4e8a27716c22255e38b6d477ec951e79,1752020633,PR: Fix getting options from manager instead of `jupyter_api` (IPython console) (#24692),1,2,1,0
+09ff726e15095c10d06cb87f3b08082b9d1313ad,1751945870,Fix code style issues,3,13,5,0
+5e84169f149d389ad0985bac61518d53d312a32f,1751916667,fix: get display name location,1,1,1,0
+127f6edf00641de128e332d79698847dc7be4185,1751916281,fix: get action id if exist and remove,1,4,1,0
+bb0563a40e262658fe6079fbe09c299cf3d0826f,1751914962,fix: check if menu is defined,1,0,0,1
+431c085ed2e6db67bc8da36dd18d5199691a09e4,1751646987,Utils: Fix icon for edit_remove action,1,1,1,0
+6029a83a40f5eaab64e95b5d76c64f4bcd016a17,1751336849,fix: load_client_from_id must be called outside of asyncssh loop,1,4,3,0
+acfb40524023a6bba5e5549f6fb2c84c800612f7,1751258790,Set underline errors and warnings as enabled by default,3,6,6,0
+4b020ed772426a5df3146859602ba9951023f5ca,1751062938,IPython console: Fix connecting to kernel when full path is not provided,1,1,1,0
+ae61110c373f6e50b8e1baa531006c5b3e09a023,1750981454,Remote client: Initial JupyterHub connection page setup and some fixes,7,46,11,0
+4a302960c179150e92f687c86f49e0b3d067b476,1750793438,PR: Fix plots looking blurred when scaling is enabled on high DPI-screens (Plots) (#24585),1,2,1,0
+0d55a0a7cc5dfae07dcc7315b7101a603cf35849,1750722744,Working directory: Fix path validation and fallback value setting,2,1,1,0
+5b840b4a751f8b5fcd36792ad39e824cf014dfca,1750467601,Widgets: Fix issues in ElementsTable when it has no or only one element,1,3,3,0
+b47304aec1134eaaf09d8b9363ec67352707538b,1750274108,PR: Fix signal connection to trigger status bar update after kernel restart (IPython Console) (#24577),3,1,1,0
+5be3ff7e41095a20a1c5fba915aab1695bdf6f11,1750268621,Widgets: Fix ElementsTable layout when there are widgets but no additional info,1,2,2,0
+3ff3128cc524cb8618f9440c294df76ac12e346e,1749271465,IPython console: Fix kernel activation for Mamba 2.0+,1,2,1,0
+6b212c9d233904b6d23de68b6a0c252e17337e2e,1749175761,Utils: Move Qt import inside function to prevent spyder-base error running CLI --help command,1,1,1,0
+761c1a8095d5b0d0b70fe3e893896239ac111a4a,1748656966,IPython console: Catch any error when creating a new Pdb history session,1,1,1,0
+5826d7b02a6df14ad9f96d8ec990d3012de98c38,1748637441,Remote Client: Fix test by passing ClientSession loop when closing APIs (Jupyter and Files APIs),2,4,2,0
+5af20b5cce9b745a4f7233f25a71043a98d7764c,1748367877,Fix small style issues and remove unnecessary imports,6,24,8,0
+72006e2650cf743a461eb4cf8de2226028e90455,1747930430,fix: handle kernel died with reconnect,2,1,1,0
+bc6b8ec74d13ecb1efbf48ca02eab178adf93ee6,1747930430,fix: improve remote clients logging,1,0,0,1
+a6b8a7ffa6a65827b677f74d4ed182024b0927f3,1747930430,fix: interrupt and shutdown remote kernels must wait for server response,1,2,1,0
+ed6cae6c2328c2c305078748f3573121db004689,1747930430,fix: use current jupyter session for websocket,2,3,1,0
+7c3fe7ab0d87174598202f7e34d0433121b26144,1747930430,fix: get setver_name from plugin method,1,2,1,0
+5ab6cc34ec6189569770f1dc102d3bd11a0a4d3c,1747930429,fix: get server name based on server type,1,2,2,0
+6e6b716b2e8e7db5275915a13ef97243a562d6aa,1747930429,fix: add default client type for b/c,1,1,1,0
+d52c3463cc0646305413c7f0313e249c189044cb,1747759326,IPython console: Fix hard crash when checking conda for cached kernels,1,0,0,1
+ffe44eba9fe8561d9ce46405742f743d1ffe4721,1747674843,Fix open file dialog,1,4,1,0
+030feb0978ae732b5ca91886c7acc1bcd2a28461,1746820294,IPython console: Fix activating kernels with Mamba,1,2,2,0
+eae6c3981f5d56ea7f2da18f87ed0cc6255591ed,1746545153,IPython console: Don't display errors when calling get_value,1,5,3,0
+84a31282da1845b5bdce96847adb3f48622d8c9c,1746316673,PR: Fix opening context menu when clicking the blank area of Files pane (#24299),1,3,1,0
+5de52e8ceeed3c620ad37f1671a4e520cbc069ff,1746160689,PR: Fix width of the Find pane when searching for long strings (#24239),3,8,8,0
+6f907a5de026709094f429a6eefd6b7958a0bd4b,1746114143,Editor: Use modern and more fine-grained error types in autosave module,1,3,2,0
+df7219ca57f7f079e4183da5834d29d49487c56a,1746047136,Widgets: Fix computing the width of widgets column in ElementsTable,1,5,2,0
+8cfad157991b8ea3fe0009f701627cdbe657237f,1745595552,Widgets: Fix error when resizing not visible PaneEmptyWidgets,1,1,1,0
+e847345de8de006c5a9d994d5a449a1985bcb6d0,1745517668,Projects: Fix opening link to docs in ProjectDialog,1,2,1,0
+0e249ea9fecbe311c9017a1204aba8bf757075e9,1745517666,Widgtes: Add class constant to SidebarDialog to be of fixed size,1,3,2,0
+96c696b76a808ab43e5c64c1a2becf0f13d3c838,1745168532,Files: Catch error when xdg-open is missing and show message instead,2,6,2,0
+5490722bf0f14a348c86ffc3c1c4fb92d14ca67b,1744941591,"Fix exception handling. * Send all Exceptions to Spyder's error reporter. User is already alerted to a Spyder update, so any exceptions here cannot be quietly bypassed. * Raise CompletedProcessError i",1,18,1,0
+b3c24103da7a5860e9696771adf641fd6e53daa4,1744665413,PR: Fix applying changes to custom color schemes to open files (Editor) (#24195),1,0,0,1
+4731e41a76748031d42dbf6d7238ebc4aff925c7,1744567451,Bug fix in SpyderMenu._add_section,1,1,1,0
+8d380f2d5e2dabaf403fc650e13b447de508ef82,1744566817,Layout: Fix main window flickering on Mac at startup,1,1,1,0
+920a84817191ce580397cedcc0acfc82a147bab4,1744511772,Layout: Fix removing custom layouts from LayoutSettingsDialog,1,9,3,0
+8a1b3e85acb06126461eac682b3ecf122326d191,1744511367,Layout: Fix tabifying plugins that don't set the TABIFY class constant,1,0,0,1
+80ed6e8b1b3f350f1f489fe353815e3681bb7d42,1744383353,API: Fix visible state of PluginMainWidget when undocked,1,1,1,0
+ba618deb11464eabe13beb3b84d78dd9c0bac889,1744174220,PR: Add Matplotlib font cache message to benign errors (IPython console) (#24176),1,0,0,1
+a8c5bf616d060bed3c2b3f34b6a7747e908a4dfb,1743810312,Some small style fixes,1,0,0,1
+6ea0bdfec3689f0ec3789d4227ea3b3529a2c628,1743806523,Layout: Fix restoring last visible plugins at startup,1,1,1,0
+d31e7813368b4e1cb3ba1cf025168778c0f7be3e,1743479022,Variable Explorer: Catch error when computing max of columms in dataframe editor,1,1,1,0
+400561318befb67291e0b6e2c1f4a21a0be99f76,1743181111,Fix editing of large ints in Variable Explorer,1,0,0,1
+1a75ad7a1a9c3ad096284099aa8d44c48b64aa42,1742834122,Re-word multicursor confpage text referring to fixed shortcuts.,1,3,1,0
+1d8d3d4b61c047189d6fc0158eb02d4b55b3a8de,1742663936,PR: Fix `Check for updates at startup` checkbox being ignored when an update is declined (Update manager) (#24008),1,2,1,0
+cf7df9ad7bdbde304b167a4ba157a2afe021957f,1742586357,PR: Fix case sensitivity and history when searching and replacing text in the Editor (#23978),1,2,1,0
+21853654f63954b6e85581c3f09b087d7cee5546,1742580039,fix: wrong attribute name for jupyter_api,1,2,1,0
+e035175fb2db3ed096ace0b6b413e68a47ae01a2,1742577206,Fix minor code style issues,4,45,3,0
+98397606a37d047a7e69a2c2c21c5a87038afd6f,1742421645,PR: Catch error when trying to connect to a non-existing connection file (IPython console) (#23898),1,4,2,0
+a7de21f6df2b469b3d661f4f84370d1dcf2db908,1742415872,fix: use ssh connection from manager instead of handler,1,2,1,0
+7d758a543ef2c0e0ac146a6d48bf69c1a3fc0162,1742367291,"Fix ""git-cola"" command and prefer it over ""git gui""",1,2,1,0
+5e379e9b16209c0ec7814fd83dccea2fcb72d77e,1742346730,fix: add missing Slot import to ipythonconsole plugin,1,1,1,0
+cb7f2973740695e0ef3aac543b5f7db4f4f0cfd1,1742141933,Run: Fix selecting default executor the first time a file is run,1,5,1,0
+a215d913931803c30f723e0ba0dfae3744e3fb00,1742019345,PR: Make `infowidget` a `property` to prevent errors when it's garbage collected (IPython console) (#23845),1,18,5,0
+b117c4456200cc8aa25aca46e3a0c7663386673c,1742013888,Widgets: Fix text being cropped in SpyderConfigPage when it has tabs,5,24,11,0
+1ca83acae395c714373f2bc07d0965ec28189c89,1741384404,fix: add missing attributes for restarting/info states and jupyter_api close method,1,14,2,0
+109422d90e1fee3997e7dac7c579d4d84c99b2fb,1741379977,"fix: move check method decorator, and shell widget is_server",3,21,2,0
+8fc9907594568d1d01b26cb6b0faacf7ee7a40bd,1741377023,fix: circular imoports on manager api,3,3,2,0
+f78256d232f3059ef9af713d0a0f2a294c2c49e7,1741371017,fix: use correct section for remote consoles,1,4,2,0
+61673f32964fd05bb11a488ffb13f317df3720c0,1741363332,Fix “Git commit” action in Files plugin,1,1,1,0
+668f4512fff359cf9f07aff5cdc9a82a7b74dd75,1741363060,run: Fix wrong variable usage,1,2,1,0
+bcab5955ae2f07bc9c7ad577d1ec048fd987fa55,1741361199,Fix warning printed by Qt 6,1,2,1,0
+64a02a9f9c3aaec7a84b96a190f93f74f61101a4,1741360756,pyside6: Work around an issue in “Find symbols in file”,1,2,1,0
+ba3b5d80c8e7ad6cab0062807e5920f60cfdbe5a,1741360756,pyside6: Fix “Move” and “New => Python Package” actions in File Explorer plugin,1,2,2,0
+1ccb1118bce92aa90a3f07ac6325510dcbcd90a5,1741360756,pyside6: Fix “Close all but this” action in editor,1,2,2,0
+ca36273b475cfc70088def362414a2a824e1ef2c,1741360756,pyside6: Fix “New File” and “Save file” button actions,1,1,1,0
+cab40584f5b9cf74fd0777b7a3037703945fb9a3,1741360756,qt6: Fix underline of warrnings/errors in editor,1,4,2,0
+fb7bd59f133ad6b88d1490b353f98caad3c4e89e,1741360756,pyside6: Fix browse button in toolbar of Working Directory plugin,1,9,2,0
+98c955ba3d1d2dd20e2c67d873ca65f5103d8760,1741360756,qt6: Fix enum access,7,47,17,0
+579df661bba66fedd566b00d5bcbfecfa1a339d5,1741136772,IPython Console: Raise error if conda executable path is not found,1,0,0,1
+7e6c028953dd3f1c6b9a00a9882cf7dc32fe15aa,1741037913,IPython Console: Add validation for conda version and raise error if using version <4.9,2,2,2,0
+ecb3092dcd649e5b1b5a67ea842c2c9f20df6039,1741028615,fix: temporary workaround to manage kernels with new api,2,47,14,0
+c59f0291b7d772b8846846fa92f9d9d9671f33f9,1740786807,fix: use a custom run coroutine threadsafe to wrap asyncio future,3,21,3,0
+365fe387d7a274284db0d56a3decda70396c13bf,1740786728,fix: use new dispatcher qt api to run qt methods,2,38,9,0
+04c419b41cc8c6cd709b40ecd417f7b99bb3b0fb,1740784499,Mainwindow: Translate font error information string,1,10,2,0
+ca6271c308bf8c6a42bcb77141bd1b6ba99173b5,1740781213,Mainwindow: Give a more informative error message if font load fails while launching Spyder,2,6,3,0
+fa5ad5e4a8019337b5e5ea6ac43191a2d2e032bb,1740426588,"Fix issue where adding duplicate path and selecting ""yes"" to move it to the top of the user list actually placed it in the project path section.",1,9,5,0
+3e23f74e76a2af8fb5bdc34eb19f13c0247c31b7,1740418743,Editor: Fix indent guides at startup and for cloned editors,2,2,2,0
+c8c2670c0d71860ee000bd3e71ed68b64409da27,1740245031,PR: Fix code folding in cloned editors (Editor) (#23722),2,4,2,0
+0a0db28507efb446b61bc6c2d2f3ff87fb739964,1740097788,fix Inconsistency between menu options and button names,1,2,2,0
+4e92c60b4a1361311aa61e92d1d4712bb39b903f,1739798916,variableexplorer: Fix PyQt6 type issue,1,2,1,0
+737374c066ecf5c69c03c2e46b3b4c246e34b3f6,1739798916,editor: Fix object lifetime issue detected with PyQt6,1,2,1,0
+1ea8fe5ffe5cd0c1517ab2ff571542453c414ee4,1739571151,Fixes to make the app work with PySide6,26,77,20,0
+ab02122132e39c84a48b3931ef8e9a45023bef0b,1739523252,Add UNC to benign errors,1,0,0,1
+0e6e9dfbc1e6257a2ad52cc6c6db6f353440c2f3,1738279867,Config: Catch error when there's no keyring backend available,1,1,1,0
+09a82e8abd67bac0b0d00870f3d4dc6a623274ea,1738203473,Fix conflicts between ipythonconsole and projects,2,3,2,0
+f94c40d896bc2982e9fe03d1766599b975817655,1738203473,Fix issue #23497,2,1,1,0
+3b3d13f762b83dc544b0230f55e28b67715a72ac,1737988877,fix message,1,2,1,0
+142b2634612351679cae40cc42a4a46ffbd11e21,1737774441,refac: fix pep8,4,5,4,0
+1d7a6d25e7250895a6eead24839a3902d814a90a,1737499669,fix: set minimun version back to 1.0.0,1,1,1,0
+0c63bd8eae11cb57722be517ccdf9932b49a2d68,1737337651,Editor: Avoid error that only happens in our tests,1,1,1,0
+21506ee7eaea2deaaabb58b783e4c0d093e98a0e,1737321224,fix error,1,3,1,0
+11b42a89c1edf7e0ff66f877cc9bc709c238f06a,1737243918,Run: Fix Re-run cell when last executed cell is not in the current file,2,8,3,0
+55030dda9a2907192d013ab4442d63dfbd70daf4,1737208509,fix: ensure that the server is connected on remote client base api,1,0,0,1
+38b2581acc65afd62ba920bbcf9506569237df87,1737208310,fix: refactor client api and pass manager directly to SpyderBaseJupyterAPIs,4,711,39,0
+8ce21de3111e5a3319a39668f1c67e0abc00580c,1737208002,fix: don't get attribute value on checking for abstract attributes,1,11,1,0
+55e59de4d98dd9232d71675b5c94653313302eff,1737075992,fix case for no mouse shortcut,1,0,0,1
+e5e8344a1c7c746df2c1037cc8926fe13db90190,1736971128,Fix errors,1,10,4,0
+a56d6826dea06490b882243d7ab424c8793fd07a,1736890202,fix missed .emit() call on signal,1,1,1,0
+ed7f6e233389a4d3e47c5b6d4cd9a02eecf8a692,1736881425,Widgets: Avoid error when getting the object's value to copy it in CollectionsEditor,1,1,1,0
+c1f8cee96007bb4681277fae207524f333a2fe6d,1736880041,Widgets: Improve error message when copying objects in CollectiosEditor,1,9,3,0
+bf3b05bc32ae0327fb0a3e833ea0b26846df5c13,1736006944,Widgets: Avoid error in PathComboBox,1,1,1,0
+10cf0f3d8d07ef726b37f6ce5573d80b65229f07,1735595652,fix bad merge edit,1,23,4,0
+11cfc2a3bc9cdcf26fae61ec68fb606af867dd7a,1735581196,Improve Note error,1,0,0,1
+06a47d5ca194fd72564109800d5d6c06e394a000,1735578925,Add Checkbox to error message,2,12,3,0
+128654cec63b9b3986bb05aa90cb175bd80d2da0,1735509418,Fix shortcut stop,1,0,0,1
+235368ca61c9f7e52383756432a5ab15ce5d3e00,1735318153,IPython console: Fix detecting Micromamba on Windows in kernelspec,1,1,1,0
+87487f65d34a0d8212fd407b17f465210c7956ee,1734969743,Improve Note error,1,2,2,0
+f7eb373dc064389fbbe52d5463a9ca304c360c4b,1734116994,fix bug: actions shown while executing without debugging,1,1,1,0
+7f19855cdad41d5c31443a0ed7adb77f539ff0b5,1734025944,fix bug: column cursor click on same line places cursor on every line of the document,1,3,1,0
+c99d044b41ba3ee911f7a0b40093e00d23d7ed1b,1733965178,IPython console: Improve displaying error messages raised in several places,2,6,2,0
+e952e10c69aeecbc09d7d1d7569aaa27ef9e0b35,1733965178,IPython console: Show nice error message when jupyter_runtime_dir is not writable,1,7,3,0
+ce927ac4703ad4872fe70122998252ba759f9462,1733763045,Variable Explorer: Fix error when inserting items in dataframeeditor,1,1,1,0
+049774b74e9011697f04b35d570da398d1d9af39,1733623511,Internal console: Fix mixins initialization in ShellBaseWidget,1,6,3,0
+e3d6c915fbd258c5fd20f98bdfe1fd1d0ee2ff6c,1733519022,Fix exceptions in test_flag_painting,1,6,3,0
+13e00850bf3c16d6d977e04285d6b703d42dc8b1,1733513427,fix cursor rendering/sync with multiple instances of same document visible,1,13,5,0
+e3485deb62ea027dec80b82ae75b5d2e552f6e18,1733273587,Widgets: Fix find/replace buttons spacing on Mac,1,0,0,1
+d68bfcf6ba8c4bf16472a0302081a0f902cd8f4d,1732899271,Shortcuts: Fix getting/saving shortcuts with capitalized names,3,2,1,0
+a2b03a9fcf3e0197dde052f3c295c3a8196fadb8,1732828803,API: Fix several block comments so they're displayed in Spyder's Outline,1,0,0,1
+77a5024815e810b8d95ed28d865b5954043a232e,1732828803,Switcher: Fix shortcut context of its actions to be global,3,12,3,0
+b96896bac6b0462238006226070095e8ba7d9191,1732828801,Shortcuts: Fix saving shortcuts that use plugin_name from Preferences,1,13,4,0
+c9c71251b9b9f18031ffce1dc335a9720fc0b297,1732816771,fix: update min and max version with the new server version,1,3,1,0
+f4c6bb419f4e19d486a68894e90fe23049686838,1732752549,fix: handle no output with no server running on new api,1,1,1,0
+c56d742591b14b44ba7e50ab910c465ec8d69bf8,1732740612,fix: update commands to use refactored server api,1,3,1,0
+6fe04d458531d71fc74c6f9643d5330ed2061eb7,1732465986,Utils: Fix small error in get_spyder_conda_channel,1,1,1,0
+06572f1e22c16d4ba4320b172c9c135c480d2a28,1732203952,fix _expand_selection to not select text on extra line below folded block,1,1,1,0
+5ffd2df2b39dfb01a860039c067a9dec646001e2,1731975813,rewrite delete and delete_line to fix behavior with folded code,1,11,3,0
+d0385dffdccd0ed409a20f9c68cbaa84c6b88e88,1731973272,Appearance: Handle error when trying to get invalid/unavailable custom syntac highlighting themes,1,1,1,0
+de42e0819ebb047d2a0f9136894bf431383b0520,1731970089,"reorganize multi-cursor keyPressEvent, and bugfix merge_cursors",1,14,6,0
+2aeb19124835996054c5d01b2b2e9081d83d20ed,1731952142,pep8 line length edits and attempt to fix delete behavior regression,1,38,9,0
+64b8523ae6157614fb9d301f956e9cb942057f56,1731728535,Fix column cursor shortcut: clamp cursor position to text length not line length. Also revert to builtin cursor rendering for text dragging with single cursor.,1,3,1,0
+59ecdc85fd3fd2a4e9b234ba466593565e9adfa6,1731516494,Appearance: Fix error when updating preview after changes to the current scheme,1,0,0,1
+aa91307b9e9ed6f38f11720509bedb57fd0c04f6,1731432862,IPython console: Catch error when trying to compute banner,1,1,1,0
+ca2411be00b2fe39395603dc4947b4b23aeaa78b,1731348583,Editor: Fix selecting text up to the current line,1,1,1,0
+3f35f0afcf1c29dd884b09a5e28347ae8ddb7e39,1731337527,fix deletion of folded lines (delete and delete_line),1,22,4,0
+506531b541b85eb6278b59d2c2ddf19e140562e8,1731275121,Run: Fix saving modifications to default params,1,1,1,0
+eadbe47d1fa4c2ed260580bc20a7d34f7b98b528,1731271353,App: Fix crash at startup with PySide2,1,1,1,0
+c4360cfc80ebb7fb7550fec7889e265d3e8cb020,1730986150,Various fixes for Qt 6,5,22,10,0
+7895b99964ebc7638c79e033f6adec0cc9e4fec3,1730840652,Fix missing line for delete key handling,1,0,0,1
+d7e364932c81bae487bdbbe727f08d545352583f,1730781792,"Fix issue where user_widget was not defined if self.user_header was defined but not visible. This occurs when all paths are removed and then a new path is added, causing an error. Now the header is al",1,2,1,0
+8ca8a7e948d4e70ceb5df43dd90f38f137f07763,1730770245,fix PYQT6 error on double click (see issue #22830),1,1,1,0
+8024932c80fc5ad59644aaf7146dd56238d7ba03,1730569985,Run: Fix enabled state of its actions when run config is None,1,1,1,0
+93496f47c44d3b52a21686bb39bda12a5267d9b0,1730428434,Editor: Fix error that only happens when running tests,1,21,1,0
+aa5ae8c810e8a41bc53600426b515022f30244e2,1730424701,Editor: Fix visibility of inspect action in CodeEditor context menu,2,2,1,0
+759a8e5b6c9e56b358428b39833b641efcd7c242,1729876436,Fix TokenError from multiline statements,1,11,2,0
+f72422232b58d038fd5065c244a8f9425cfe5232,1729736360,Toolbar: Fix loading last visible toolbars,2,21,6,0
+a1ff4f37348f862bbab72f396fe3e8a2babc40d5,1729275383,"fix(ipythonconsole): provide username, host and port from hostname info in ssh tunnels",1,3,1,0
+cc1fa001308d4355c4ee801cf0b592d8def1020c,1729012989,Set WorkerUpdate.channel to pypi if Spyder is not installed by conda. Fixes spyder-ide/spyder#22572,2,4,3,0
+e8b147b2673990220347ed760300b4ecaade8e39,1728150728,fix: apply revisions,1,0,0,1
+0fee65dd991e1bd186675e4a51e37875cb641df7,1727913406,IPython Console: Handle case when kernel fault file doesn't exist and show error with info explainig no connection was possible,1,4,2,0
+b7422d9867a203afa9349cf6ff052a3004255bcd,1727761523,Fix setting of working dir in Profiler plugin,1,1,1,0
+676d35067c98439b6e9373a4a4673d80bb26cfdf,1727733765,fix: wrong variable name in running_remoteclient_tests,1,2,1,0
+255c697d5f62ce140a64ada45aa6ffebb7db33e4,1727728747,fix: add workflow for remote-client and separate from regular tests,2,2,2,0
+95a541c6daaa450d4d9691316e6c2cb5de44627a,1727283831,IPython console: Add harmless OpenCL warning to bening errors,1,0,0,1
+49a9cca8f4b7b20a5a4afdb451b2797a775ca788,1726768542,Main window: Prevent error when unmaximizing plugins,1,5,1,0
+48e7346615acf3e75fd7ed3e8a6a5583b4f31149,1726075956,IPython console: Prevent error when updating sys.path in shells,1,3,1,0
+76ed32df23211c8d9b916bdcc1f9e948791fb5ee,1725989365,fix newline char bug upon copy,1,2,1,0
+3a8853d001f1b6d004f389a31860ba1234faef1c,1725982218,fix more edge-cases when copying/cutting whole line,2,12,4,0
+f9e0434d8c9d647a2faa8eced9c036744347a07c,1725976435,"fix edgecases (last line, first line, only line)",1,1,1,0
+de9322fd5e70300ca637e2cb0477fbbff3d92173,1725972854,fix not removing empty line,1,1,1,0

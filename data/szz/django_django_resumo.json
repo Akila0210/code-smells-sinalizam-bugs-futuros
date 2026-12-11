@@ -1,0 +1,16 @@
+{
+ "repo": "django/django",
+ "sha_T": "c0128e3a81cfb07238324b185958a88631e94963",
+ "sha_fim": "8cbdd4a814397f81adf0129288f32b615bd1f94f",
+ "commits_na_janela": 2015,
+ "assunto_com_termo": 1103,
+ "excluidos_cosmeticos": 86,
+ "fix_commits": 644,
+ "ghost": 108,
+ "taxa_ghost": 0.1677,
+ "pares": 1665,
+ "arquivos_T": 830,
+ "buggy": 260,
+ "pct_buggy": 0.3133,
+ "segundos": 136.2
+}

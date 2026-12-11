@@ -1,0 +1,16 @@
+{
+ "repo": "indico/indico",
+ "sha_T": "f78e07499ea5ac83ae5d1fe1920d8238ab0141df",
+ "sha_fim": "21a2d487710c3658c41d19d682084b1dd36811f3",
+ "commits_na_janela": 947,
+ "assunto_com_termo": 223,
+ "excluidos_cosmeticos": 22,
+ "fix_commits": 91,
+ "ghost": 15,
+ "taxa_ghost": 0.1648,
+ "pares": 167,
+ "arquivos_T": 897,
+ "buggy": 75,
+ "pct_buggy": 0.0836,
+ "segundos": 12.8
+}

@@ -1,0 +1,16 @@
+{
+ "repo": "jesse-ai/jesse",
+ "sha_T": "a93047d5b75982b2d91e0c2e94d23dea353eeaf1",
+ "sha_fim": "60f882e88c2d28e0f8cbc7f916758434e6ab7ce6",
+ "commits_na_janela": 892,
+ "assunto_com_termo": 126,
+ "excluidos_cosmeticos": 7,
+ "fix_commits": 79,
+ "ghost": 9,
+ "taxa_ghost": 0.1139,
+ "pares": 208,
+ "arquivos_T": 458,
+ "buggy": 43,
+ "pct_buggy": 0.0939,
+ "segundos": 41.2
+}

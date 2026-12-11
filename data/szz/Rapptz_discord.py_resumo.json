@@ -1,0 +1,16 @@
+{
+ "repo": "Rapptz/discord.py",
+ "sha_T": "59f877fcf013c4ddeeb2b39fc21f03e76f995461",
+ "sha_fim": "65232c38702be5844cf2ce865a4777eb1928b5d0",
+ "commits_na_janela": 343,
+ "assunto_com_termo": 100,
+ "excluidos_cosmeticos": 15,
+ "fix_commits": 72,
+ "ghost": 13,
+ "taxa_ghost": 0.1806,
+ "pares": 141,
+ "arquivos_T": 123,
+ "buggy": 43,
+ "pct_buggy": 0.3496,
+ "segundos": 3.3
+}

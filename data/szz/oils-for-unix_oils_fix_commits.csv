@@ -1,0 +1,189 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+ad61317e801bd9169f812ec4b241836d2f42da4e,1789527701,"bin/osh_parse.py runs under Python 3, and mycpp fixes",18,36,29,0
+f5bd5d9c8dfe625e73aa47f5ce7993060e70a2c1,1788829845,[core/process] Fix ESRCH crash running fast external commands,1,1,1,0
+bfd4c21d90b4900a3a067cc250b3185644550311,1769374898,[main] Fix logic for sh -c special case,2,18,9,0
+ea6187279bc10c6d88e0d9c45ed815f85339a845,1768924100,[ysh] Fix crash when parseHay() encounters syntax error (#2644),1,1,1,0
+e3fd694ad0feacad16fd461013418bd874d9eba7,1766774183,[ASDL cleanup] Fix type errors,2,18,3,0
+8437d4f96e80cea64998938ded8ec18aee508be4,1766761102,"[asdl] Check types on the compiler itself, and add/fix type annotations",4,13,5,0
+9b828bceac6f29f91f5dad498247433b96e78edf,1765650566,[prompt] Fix io.promptVal() to respect ENV.HOME,1,2,2,0
+3419c79d54824b5f085b91756bf47856e1680a18,1765341057,[globignore fix] Match so that * does not match /,1,3,2,0
+37e47036c6f33b80f6f083e1a809f70a6635c3b3,1765255554,[core] Handle libc glob() errors as YSH structured errors,3,10,6,0
+a5712931cdb4d1494745f016d8e7f48e34c6cf1d,1765252157,[ysh fix] io.libcGlob(),1,0,0,1
+abfd7d7532f4d1fd58580aa0e0f10a0b237b6b96,1765250541,[core] Change glob error strings,5,9,4,0
+98013399b233b1ef5c3ab0ca44959152a9580177,1765230264,[glob fix] Fix the refactoring of . and .. logic,1,3,2,0
+e15079d1430b2a12e5244f08dc4f1f05e87168ed,1764435437,"[builtin] Add and clean up ""too many args"" errors (#2589)",4,16,6,0
+d9b198097f34946416206d1fffb64772dafcce66,1763520925,[frontend] Fix abbreviation of command.Simple,1,1,1,0
+80e47490ae8f2864d0746dc9aee02d5a3031e10b,1763433267,[osh/word_parse] Fix crash with case after $[] (#2585),1,1,1,0
+b4af2f7395f44ee070518f5f142d562f82745dfd,1763171310,[builtin/test] Fix 2 parsing bugs,1,60,18,0
+094ba0fb923f792235baf3d62d34c05152724c5d,1762919253,"[mycpp] Assert the number of type errors, so we don't regress",3,2,2,0
+d18d6e397444a6ffdc6b961265f1ec98b5491c80,1762270591,[mycpp] Fix code generation with methods and free functions of the same name (#2517),2,4,3,0
+ffeb0b5f120f1d241ddaecf58d8045728deee450,1761437471,[core] Fix >/dev/null and >>somefile when noclobber is set (#2503),4,18,8,0
+e874613ef3161f4e8960a4cdc2c18fa444f6f01d,1761415303,"[mycpp] Handle two errors explicitly, rather than generating bad code or crashing (#2513)",1,0,0,1
+95f031e0526673c5d8e900173a4f33498a401016,1761103004,"[eggex] Fix digits in char classes, like /[9]/",1,7,5,0
+66557ed1177e8313ba944039e196950fb14a171b,1760672905,[builtin/alias] Fix error locations,2,9,6,0
+532ec9b559db232af5cda1742506baa25bb69368,1760587509,[frontend] Fix parsing of say x=1> - redirect should not consume LHS number (#2479),6,43,14,0
+c5d4d1079e91a4b8c603b316eab775152db05e0b,1760194781,[builtin/trap] Fix error locations when multiple trap names are passed,1,18,4,0
+c52b099ddad71bbea88864ec5d015d8778d87f35,1760190082,[builtin/trap] Fix sorting of signals,3,17,3,0
+cb655d64ebceff642b3ff781e0131e4677b1827e,1759689326,[core] Fix reflection on PATH lookup - command -v and type -P,2,6,3,0
+5fff771d04517cbad3575e1ca11c10f8c182c011,1759546366,[osh] Fix crash with FOO=bar $undef - empty argv (#2442),1,0,0,1
+9be8460bc0383312daf04886b4c864039d74b5ac,1758302302,[fix] Crash fix: don't try to update SHELLOPTS if it's not initialized,1,17,7,0
+024273505b2e11ce33775f7612f27e5747220e7c,1756508111,[ysh] Fix bug in Str.leftMatch() and a|b alternation,1,2,1,0
+6d853eebc241815f77a15bc465cc4090562bee4c,1756491318,"[doc] Add backtick error to error catalog, and improve message (#2397)",1,3,3,0
+d822d3e184ee4d8424cf5d6329ecda38e95c311b,1756235740,[osh] Rewrite IFS algorithm to fix several bugs,4,40,16,0
+39bca7d009932353c377abe697a28ee6905284a2,1755801643,[core] Fix evaluation order of redirects on command.Simple (#2363),3,49,16,0
+df7725c5f1ddc51104e9265f147fc6be195d8087,1753995156,[osh] Fix behavior of unquoted substitution like *$v when v contains \ (#2349),2,28,12,0
+ce611e5688d27a30853e43d7c7a16ce73403c933,1752710440,[core] Fix descriptor leak of open shell scripts,1,1,1,0
+f9ed57695540617e30b6d5dba3bac0a41b7e2564,1751815429,"[builtin/read] read -n respects backslashes when not -r, and other fixes (#2350)",2,14,3,0
+d69e825b543dde5feb04a4d839e19de3f440acc5,1751754136,[osh/word_eval] Fix word splitting bugs (#2348),1,3,1,0
+c7227ed8ea2774b8278928a584ce3ce72267a40e,1751126285,[ysh] Fix heuristic to disallow $''' in YSH,1,1,1,0
+07fa45b1065617058825df9c998b4c74ced27366,1750994214,[main] Fix 'oils-for-unix-static osh',1,1,1,0
+122de6a2bb792ad0eaae4f847c83723dc3841e39,1750882725,[mycpp] Add epxlicit --facts-out-dir to fix test,2,7,5,0
+dd790c53f612d8fb3eadfe8ef33a946d2f147ba9,1750446307,[translation] Fix build,1,1,1,0
+4d5e435a8bc1ba29fa0db56fb1a8c5d945cda159,1750349005,[translation] Fix build,1,1,1,0
+94d66c8f47049d33deb10189ee3e9e99c3eff35c,1750347509,[fix] Fix bug in last commit,1,2,1,0
+71e83e7adda9e823bc92e89a2b4c142521670961,1750344768,[translation] Fix build,2,4,2,0
+b6b845d4985a174f8fc5691f9762e2eb86c81d93,1750121233,[builtin/invoke] Fix test,2,4,2,0
+2f58c1e368deb01bd3223695c883f244b26c9f90,1749953541,[translation] Fix build,1,1,1,0
+984832e4dcfe24aa8356e49f979df02098382b02,1749945475,[translation] Fix build,1,3,1,0
+c7567e6327da982d99f4785fd8ade02debdc4ca4,1749935310,"[builtin/type] Fix ordering: procs first, then shell functions",1,2,2,0
+c4a17fdb224ed5f6f7bb19ed0a9f4bf98163314b,1749934958,[builtin/type] Fix bug where we didn't respect the special builtin rule,1,8,4,0
+e3176710b8829afcdb56aa26308b001b0dd27bba,1749933485,Fix build.,2,4,3,0
+c5b421f1d2b63d3ee3c0dfb418fcccf1273c9260,1749916268,[spec/builtin-oils] Fix assertion,3,11,4,0
+86e99def87ddf3d51901690965cd3c9e6e002c61,1749914344,[builtin/command] Fix bug in command -v eval,2,12,6,0
+32840f80d3575a690d7a6fc76ed510b689299c0b,1749876265,"[builtin] Stub of 'invoke', fix builtin -- echo",2,8,4,0
+6adf1053c92df8217f76f5b0353027cbedc9c791,1747534246,[spec/parse-errors] Remove obsolete test case,2,17,6,0
+77ca1710eceb0bda98aea3eb11569a3f5aafb6a2,1747437592,[translation] Fix seg fault in GC,3,24,5,0
+57cc010413b60b1573ad36655701abc7f66a2176,1747363457,[translation] Fix crash by omitting GC rooting of pnode::PNode,1,7,6,0
+1bbb50704b10cd9c43ac62009766f6dce12da1dd,1747078492,[spec/builtin-cd] Failing tests for bug tickled by Perl package build,2,4,2,0
+88ef4f8f5b8f3ec16f21139292f36a91741be0ba,1745781790,[spec/ysh-xtrace] Fix tests,1,0,0,1
+57c511c4edc488010e9675bba0c4bf7738b75198,1745764326,[test/unit] Fix build,2,3,1,0
+6512becbad5476e4a8020b09ddea2b145ee7694b,1745723439,[core] Fix cleanup condition,1,1,1,0
+32ff9a14348858bb2cca987988c629567fdc38b0,1745722621,[core/process fix] Clean up child_procs Dict in foreground case too,2,1,1,0
+72709810b0828ce904d0c11475dd411967a92847,1745719695,[core] Fix build,1,0,0,1
+5fc19d6f1cc38bf28094f9092cc5f45965cccf40,1745719415,[core fix] Only PopChildProcess() when job_state_e.Done,2,7,4,0
+29691e2d8e9c8347d8afb36b482934247171732f,1745638692,[spec/background] Add failing test for 'wait' issue #2295,2,3,2,0
+f7be69bb2f421cc7b80dcd1591650e236f66cc35,1745460030,[bug] Fix crash due to lack of location info in {1..10},2,1,1,0
+adc61e46abbc2e866236b2372cb228544d5159a3,1745081606,"[core] Tweak error message, for the osh.html page",1,2,1,0
+0500344786e7d99233aca3efa7d845b2f721e3d9,1744043629,[builtin/bind] Fix bind -X output after bind -r removal (#2293),1,2,2,0
+a30296520c8ce5f8e5618edffe3798fc39255556,1743647702,[fix] shopt --set init_ysh_globals is in ysh:upgrade,2,3,2,0
+c6f68dc8cd7b695380798d51ea8dde138b839152,1743574579,[osh fix] ARGV should not be defined in OSH,2,4,4,0
+77d65f2933c18fa89daea224e0a23fad2b4bb3e1,1743377745,[error] Tweak error text,1,2,2,0
+eb0ab93d663aaa1cfba24ea7e2c9594f5d7ba5b3,1743092162,[osh] Fix cross-process tracing with SHELLOPTS,2,8,4,0
+8ad5708a3d989a48b8fa4336f0e0bfcb0374cc96,1743090608,"[osh] Fix SHELLOPTS so it's just 'xtrace', not ':xtrace'",1,4,2,0
+88d9ef7a35049eeae854fbf2426b077436450601,1743029180,[builtin/declare] Fix crash bug,1,1,1,0
+4beb8eb9f4446a780a446976529e41fe508f663e,1742622222,[spec/temp-bindings] More tests similar to IFS= eval 'local x=' bug,1,4,1,0
+f7a16c59a6c9b9f82fda377ad7b134f5cfc56ebd,1742605365,[translation] Fix special builtin logic,1,2,2,0
+c49c659ff2709060c2d05e858178519b5b4720b3,1742602183,[osh/word_eval] Fix assignment builtin detection for \builtin local,1,29,8,0
+2952ec0cba8b3c9e51d66ec2ee29edff45db2ebc,1742580767,[osh/builtin] declare and typeset -p UNDEF now prints error,1,10,5,0
+36725ba653bb01e24439eb3d91dba5cb25d551b0,1741878951,[errors] Tweak 'command not found' error message,1,1,1,0
+9ccf9598c130cdfde2258698617b144cc3720cf5,1741813691,[core] Use structured _error for purity errors,2,9,4,0
+48b6259dea42bc6cfeb9cdbe3709f09f9813c780,1741401448,[translation] Fix build,1,1,1,0
+22faf632a58ffd07348e0376d83328498cf38bf3,1741281397,[j8 refactor] Support 3 modes for type errors,4,17,6,0
+d303d93377afc394c0d77c924c86bd44c584f6ce,1741234654,[main] --eval stops on normal errors,3,6,3,0
+e587f90bbb2fb5c2cb3aae51a6931334825b4574,1741205813,[main] Handle parse errors in --eval,2,21,5,0
+89a5196f8bd73212f1e8d2f4f5b2b24990bfe597,1741055248,[translation] Fix build,1,2,1,0
+6431d76a4d3eb9158f60cafe581b13944d359081,1740945205,[builtin] Fix bugs in mapfile -t and read --raw-line,2,10,3,0
+2e7a7ab9289f0835bd02604f4cefd307363452bd,1740376439,[core/state] Make note of possible bug,1,0,0,1
+fd241a771623061ac5a0094e1c44770efafbd363,1740374488,[core/state] Mem alloc fix: Don't initialize sparse array with a long `List[str]` (#2268),2,9,5,0
+14b8a4007303e8ba078c20e948fea991dab486f3,1740358492,"[builtin/assign_osh] Fix ""readonly"" failing to create arrays with -a/-A (#2265)",1,6,1,0
+cee09c94084faeee2df7080ae2a0d01dc0f8221e,1740176157,"[hay] Fix scope bug, by making it consistent with io->evalToDict()",2,15,8,0
+c0ae1468905e7ba0bc7b7e2705293e7af9ba3e40,1740174149,[hay] Add failing test case for scope issue,2,44,13,0
+96e5806786a84c4d0e640da922c04052c219298f,1739847335,"[osh] Fix unquoted `$*`, `${*}`, `${a[*]}`, etc. under empty IFS (#2248)",2,14,11,0
+9453b08911fc9a3f184a5ee9c9f1a63da2b73498,1739550805,[builtin/export] Change YSH error message to mention 'setglobal',1,1,1,0
+2d1680cbef1ca4ff59bcdc044faf7a05d2af4323,1739074583,[translation] Fix if condition,1,1,1,0
+94d1965401dc28583362c8b3ec21ac82686096a2,1739074143,[core/state] Fix crash dump,1,9,3,0
+0002e4220b42ce55ae7fd18151527991e8aa2c4e,1738528925,[ysh] Add parse error for splat expr ...x,1,2,1,0
+1dfd7e3e56f6b3a6d872e9a2a4aed8261d8af0f9,1738526515,[ysh for] Fix mutation of List inside loop,1,4,3,0
+34aa40225198933f3717e3e9f084fc0804627470,1737433705,[build] Avoid compile error when GLOB_PERIOD isn't defined,1,2,1,0
+51c4143db4cd3920206d66b78335ac25a8d0307a,1736878235,"[doctools, lazylex] Manually fix static types",1,12,5,0
+d5fccf5314b0c2c68efd6972cecb51a08956c36f,1736658139,[lazylex] Fix lessing of <p empty= missing>,1,9,3,0
+91263bb3d383fbbee2a6255a40fc5b7ec05d5a50,1736546277,[devtools] Fix more bad HTML,1,1,1,0
+2c267d2beb52fccea9ee1c5d0392b2e7d48cd132,1736532174,[lazylex/html] Add more info to parse errors.,1,13,4,0
+25161ff44c9b44e718696b661e7ba8a7b1ecd473,1736004743,"[osh] Fix crashes on type mismatch `s+=([0]=v)`, `a+=([0]=v)`, `assoc+=(0)` (#2221)",1,1,1,0
+31ce9f63777c2e2ca85228ae7711f1bb3bae8d62,1735926601,[osh] Fix behavior of unquoted ${*:-} and ${a[*]:-},1,4,2,0
+c326e7c0fe0e6c12cd33f02bd6fd7b3f0b468ce1,1735926226,"[osh] Fix ${a[@]:-}, ${a[*]:-}, etc. to depend on string value, not array (#2215)",1,7,5,0
+94ce2a5dbe2202aff77231154182e994bbcb2e61,1735832731,[builtin/compadjust] Fix crashes with empty and sparse COMP_ARGV (#2213),1,2,1,0
+bd86d84c039cb58a76eff549c62fb795e98230d2,1735099958,[osh] Fix regression of `${undef@P}` and `${undef@Q}` with `nounset` (#2200),1,33,16,0
+380380bf63cb14496ec6bd7bfdc04b3af19d9850,1735095492,[benchmarks] Fix PYTHONPATH for cmark,1,2,1,0
+9e4a8e128cdf0e29fdc4c114bcf8b0bbc94ca853,1735094765,[doctools] Fix build,1,0,0,1
+37c6b8d0dc81f46279750f204e9c92e0f5e3e6c2,1733941460,[osh] Fix ${unset@Q} to produce empty string instead of '' (#2186),1,5,4,0
+951ca37c5cbfc80dfc97ab7f605798d093370dc6,1733939233,[ASDL] Fix bug in generate CreateNull(),1,3,2,0
+4b256bc6238499917ed71cfa67cde6a56fa9ff5a,1733884535,[errors] Two fixes for location info in word eval,3,2,2,0
+63329cec858ce91b63216cc582d2e7e92a6d5fb6,1733606175,[mycpp fix] Don't generate duplicate GC strings and C strings,1,1,1,0
+21afe2537a1fdbd9f3c46916086f755f70be9e3e,1733502796,[core/bash_impl] Name error codes with error_code_t (#2175),3,11,8,0
+2fa9e50395d9ae2b022e517ceb2218458c8acfcb,1733374920,[mycpp cleanup] Down to 23 type errors,2,11,7,0
+be0704d93430256d574bd509f325749d8df3d6c1,1733373992,[mycpp cleanup] Fix more type errors,2,14,11,0
+82e7d63fdf96d347cf81dcce399eb44ae4ae23c4,1733364973,[mycpp] Fix type errors (down to 60),2,22,13,0
+c11ed96d1c958b7916fd6db40ab8c989b370a27c,1733356752,[mycpp cleanup] Fix naming conventions,6,81,15,0
+40dc1c9a299db9aaf3f019c5d693f849171c7bbe,1733356277,[mycpp cleanup] Fix some type errors.,1,11,7,0
+8cb6f38529e826ca01a0ef03d750e3854e507d97,1733352016,"[mycpp cleanup] Fix type errors, and add unused mycpp.asdl",3,16,7,0
+aedcab4937bd528c88ebd4355383155f9b7193cf,1733332808,"[mycpp refactor] YIELD: rename vars, and fix indentation",1,5,3,0
+abc6b0502f75fe0ec18ff6ec28f926e99505ab0a,1733254211,[mycpp] Fix --header-out and prebuilt,1,2,2,0
+f82c73398c772ac59f46db33d59d8f841afc85cb,1733088075,"[mycpp] Fix more type errors, add type annotations",4,46,13,0
+421cbcf97ea1311f7e251145be3a453478316b18,1733085649,"[mycpp] Fix type errors, to work toward separate decl pass",2,13,9,0
+4deb09d96b54d37114b1f99e9c55fbe7cb59832f,1733083663,[core/dev] Fix xtrace output for `a+=(v)` and `declare a+=(v)` (#2159),2,5,5,0
+ccb48773f4ced57c84ee3788afc61755f0502b13,1733026711,[osh] Fix `${a[@]@Q}` crash with unset elements in array (#2156),1,1,1,0
+ce1a819bb6dc64eadcd8078043780f612f82c81e,1733018872,[osh] Fix last element `${a[@]: -1}` after `unset -v a[-1]` (#2155),1,0,0,1
+8518e9ba11c00bd95e888bf955a2733599e5ae87,1733006665,[osh] Fix crash in BashArray slicing with negative index (#2153),1,9,4,0
+9365025247f4e1f8121d4e10f685936ebe48e2f5,1733003871,[core/state] Improve error message for out-of-bound index (#2151),1,2,1,0
+61e568bd46c325192b9bb60311eaf23fcd95815c,1733003660,[core] Fix unset on BashArray with negative index (#2152),1,1,1,0
+57f81a09dd22e877c55c8ebf986e9fe970cc117e,1732949841,[mycpp] Fix more type annotations,7,35,15,0
+510c5a487983929064d8aed5cb49aef282b0ae17,1732903439,[mycpp] Add/fix more type annotations,5,179,10,0
+6cb2a82eadb2a9671be4986b7ae0da24bbbca45e,1732899271,[mycpp] Add/fix more type annotations,2,43,3,0
+ff71bf64185038ec962f8f51afb788ddb8f0f947,1732844641,[mycpp] Add and fix some type annotations,2,22,7,0
+f34b96650e49d82aae741d6a59d10e3eba5b5222,1732724345,[types] Fix build,1,0,0,1
+e5c42f22ac7ee9c29af736e8059b7cee928ea777,1732551474,[pretty fix] Fix measure summation in _Concat(),1,2,2,0
+232f62b450b9ebab05ba555b837a29e5453894c6,1732510583,[pretty] Fixed baseline metrics,1,13,3,0
+a30bc60817ae712ad4cb6177727e6e42f50d122c,1732477277,[ASDL] Fix Python pretty printing: value__Stdin -> value.Stdin,3,4,2,0
+5b1765d75fc5b1d83d34fec638e400350bd196ec,1732473327,[osh/sh_expr_eval] Improve error message for out of bounds index (#2140),1,1,1,0
+acee935e3c1168846d7374e1c40ea1cb202c7ef9,1732465448,[core/state] Fix BashArray crash on `a=(); a[-1]=1` (#2137),1,1,1,0
+de42f5f8171f6023b1e15c0d48cb0b2847a430e1,1732433155,[pretty] Fix separator for hnode.Array,1,1,1,0
+c2a5349ae563388d436ec7d91ebe555b32e96442,1732379109,[build fix] Include asdl/cpp_runtime.h in tarball,1,0,0,1
+313b15bca8a15560a1dc2b3e39d680f375204892,1732239114,[ASDL] Fix abbreviation mechanism for sum types,1,1,1,0
+ca9eb7d0f0029564cdf2a5f4e504d0e6194e9113,1732071780,[ASDL] Fix tests,1,2,2,0
+9ebb1369ec821f4fd0f95aa8d4e59dccda9838fe,1732041966,[ASDL] Fix Python pretty printing for Subtype,2,17,6,0
+bd837254d0ba42223d54a3a8e26dba4606040204,1731912923,[osh/word_eval] Fix bug in location info for argv,2,0,0,1
+5bcc9f6435bbdb3af92d43d9bb9be1ef25cdf4b9,1731819918,"[perf fix] Do _LeakTick() before if and case, not after",1,2,1,0
+0634190f36db324e16b5a78bcb7d02d5a792dbeb,1731818880,[perf fix] Add manual GC points to 'if' and 'case',1,0,0,1
+144e1968379262a49ca1a22bfcaa9cd998e99f82,1731458543,[osh] Fix number regexes to accept negative numbers.,1,3,1,0
+0231ef3e0d4fefb937ce54a7b841caa28d23ef89,1731044831,[translation] Fix dict ordering bug.,1,5,3,0
+4f233fbe443e987b957069e3760f584c02f4a393,1730723395,"[ysh] Fix spec test, name it Obj.new()",1,2,1,0
+ac9aa9b54fbbba02bcdeb1a359490e98ee8fdeb6,1730595300,[errors] Improve error message for strict_errexit,2,16,8,0
+ebbcce2b31a844d24ae625565f1e1b728143e588,1730560889,[ysh] Fix '= __builtins__' bug in a different way,1,3,2,0
+33f49b3385b07012028712cd8236b0e5edb49361,1730440097,[spec/ysh-prompt] Fix test to not rely on $PWD,1,11,9,0
+bd0cbff849844031c49889b0b111dbb6dbf702e6,1730331355,[test/unit] Fix build,2,28,6,0
+0c7f85b5bf0a0839d2f98c5657be2342592c0265,1730312615,[osh startup] Fix logic of --norc warnings,2,18,8,0
+129547acc2455f78e2b49b808e00fa044caea0f1,1730244669,[errors] Fix error location for Object() argument,1,1,1,0
+f7dafde5f88a3b45a48ac19077f0a985fb3cb334,1730232555,[interactive] Fix uncaught exception on Ctrl-C (w/o GNU readline),1,0,0,1
+143af85c964752d1046087ee6fddb10477d6d8a7,1730174843,"[builtin/printf] Errors result in status 1, not fatal error",1,3,3,0
+298ec0f626e10680f9f3dc4e229c16618f2c0fa3,1730133586,[spec/builtin-printf] Specify that integer overflow is an error,1,1,1,0
+2694f4b282bf07e855909e5820ff5ede5c4e3f74,1730131876,[mycpp/mops fix] Fix inverted overflow logic,3,5,2,0
+928e75e1c980c863790a94acf717d40c6d580cbd,1730131157,"[ysh] Fix ~== operator, check mops.FromStr() failure in multiple places",3,4,3,0
+117dee72814688de0472a0cc6d94636ab54f2112,1730078617,[builtin/shopt] Fix shopt -p exit code when no options are passed,3,41,17,0
+657ba876bd9513a3f444150214530c402867620a,1729697931,[ysh] Fix crash when setting index out of bounds,1,1,1,0
+c61f31e1df9a657149baff4fe6b9516da7357ff5,1729695121,[translatino] Fix build,1,1,1,0
+a6736c61bfc29bcad18012c2f2c75380f226aa0a,1729394722,[ysh] Fix Commmand closures defined in a different module,6,10,4,0
+d244ccca9eb1c028bafb1810e6682af9f70e4d59,1729394130,[ysh] Fix Expr closures defined in a different module,3,6,4,0
+04c50063b2ce9c56ad385b72c2819df868e51739,1729294095,[test/unit] Fix build,1,0,0,1
+64a3f2fa2a437418c68cac1b0ee46f88816bc76c,1729270525,[translation] Fix build,1,1,1,0
+60322ece24308823eea5171442dbfbcb6b01b067,1729226299,[translation] Fix build,1,0,0,1
+c6fe460094460da92fff275e07f900a32e81f55c,1729182720,[ysh parser] Fix op Token of expr.Slice now,2,7,2,0
+637f19b98d51021ee0d75e4491823b14c47272d3,1729148333,[spec/ysh-string] Fix tests after HereWord change,3,14,3,0
+738ee7809843bffd4611684e1cf3db686e6484c6,1729145699,[ysh] Fix bug where return [x] was allowed,1,0,0,1
+d5e3a5c6a11f7b492c98e962224b9bc22ed6d1c9,1729011379,[spec/ysh-builtin-error] Remove duplicate test,1,0,0,1
+a27b5685b29e18d9fb15daaf3a7010bf98c869c0,1729010487,"[errors] Change RequiredBlock error to UsageError, status 2",3,6,2,0
+9239ee89cfbd5ea9eb82b8c22fbe9fccc7d5f36b,1728883705,[translation] Fix build,1,1,1,0
+08131a00ea32d3d819c1b60ab7ce593b415e4ecf,1728616548,"[pp test_] Fix bug in cycle detection, and simplify it",1,32,5,0
+9c95547152bc65aad9c1f96a2ec80aef53fb92e0,1728438569,[translation] Fix type annotation,1,3,2,0
+078afb197d5204d03ce6c37a582e6b31daf8c896,1728345434,[ysh] Test and fix tracing for 'use' and 'module-invoke',6,49,11,0
+2c0fd036eea6cd818142d57d2baa057bd68676da,1728326525,[builtin/use] Improve error message for rare BuiltinProc case,4,14,3,0
+bc784ea7f699d170d4bc80249584634fbb56c50d,1728325502,[builtin/use] Handle parse errors by returning exit code,1,5,2,0
+259827d811dcec9419af9c91916603efed41f865,1728319266,[translation] Fix build errors,3,12,4,0
+73dcafe863023b19ad0884e60265edeac72c0e51,1727747058,[translation] Fix build,1,2,1,0
+5bfca4065f0cc4e034b2d1dbd2655363eeffb553,1727640251,"[builtin/source] Fix error locations, and extract methods",1,31,12,0
+2ab7ee22531a0a353531f3d05ff33cc0a4c0f3ff,1727571866,[translation] Fix build,1,5,1,0
+43ad0f298c226d91451394f61a33846f686c043e,1727568314,[translation] Fix conflict with --extern flag and C++ extern keyword,6,13,8,0
+03128fd1e60b0b0a2061e9b5df59f78e8dcbe912,1727462707,[mycpp] Fix and simplify NewDict() heuristic,3,15,8,0
+1cf4068bc8db9b52f0598570c8979bdf558fd437,1727417143,[types] Fix build,1,2,1,0
+62b57aae2c28e33589fc592cc12869e33c79d7f8,1727414313,[test] More repro for Ctrl-R history bug,2,1,1,0
+96c111808bb0a4e5619ec3c86349a31090d59332,1727375713,[mycpp] Fix bug with members that are initialized by NewDict(),1,7,3,0

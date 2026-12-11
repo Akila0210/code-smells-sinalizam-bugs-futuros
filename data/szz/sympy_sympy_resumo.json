@@ -1,0 +1,16 @@
+{
+ "repo": "sympy/sympy",
+ "sha_T": "34f74f9366e38936ff927e7a79d3688f994d8d60",
+ "sha_fim": "b5e558909dd60d7ad6762eec3db63eddd190b701",
+ "commits_na_janela": 3117,
+ "assunto_com_termo": 732,
+ "excluidos_cosmeticos": 104,
+ "fix_commits": 448,
+ "ghost": 49,
+ "taxa_ghost": 0.1094,
+ "pares": 1273,
+ "arquivos_T": 833,
+ "buggy": 256,
+ "pct_buggy": 0.3073,
+ "segundos": 74.8
+}

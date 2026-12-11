@@ -1,0 +1,153 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+8e6e4a75cc8510d0c0dfdf996970c92aee3e5e20,1789391160,ssh connection plugin: fail with a readable error on malformed ssh_args (#87219),1,2,1,0
+b1d4e8d138d3de0a9fc0c53379c330af517fb039,1788883790,pip: resolve virtualenv path when chdir is relative (#87247),1,2,2,0
+3827d66bfbdc568f58cce57b113131598c46cd5a,1788503900,ssh connection: fix ssh detection for priv escalation (#87275),1,5,4,0
+2842d80d9e200c15ca9edaba894b85beb356baa8,1787681514,subelements: raise an error for empty subelements (#87412),1,9,3,0
+b85437b7f6e39476252b271778b8c7dcebbd931a,1787163168,file: minor fix (#87128),1,11,3,0
+97867a9ecab67dfb2a993cd560f1345bd0dafde3,1785856867,fix: Reject literal empty delegate_to hostnames (#87355),1,1,1,0
+76884711a617bfe59b417df11fbfc42016c99de8,1784919116,Fix IndexError in apt_repository when validating short source lines (#87293),1,0,0,1
+c7c01063220c69c2db920b08b70a8ad2cdb432d8,1784842815,Fix mask_url to also mask password-only URLs (#87281),1,1,1,0
+908c98c92b2d1820cea4a14dfd0d31ea0917fe69,1784840401,genent: fail with error on platforms like Alpine when service is provided (#87222),1,0,0,1
+35e81f866f7e587e6cab75b2b3a94211037ed352,1784313931,Fix uncaught OverflowError in check_type_int for infinity strings (#87253),1,1,1,0
+db1e22f48e29b1925d5a3969fee839341bd4e9b2,1784057563,Fix collection loader iterator for ext modules (#84758),1,10,2,0
+3217c352bb7b77392317aac0cf8b859d7d43b5b5,1784041652,fix async timeout message that the async task produced unparsable results (#87138),1,1,1,0
+901b834c8dd6890f97d51d5451083ba67a39eccd,1784038429,Fix detecting (and by extension retrying) IncompleteRead when downloading collections (#86025),1,5,1,0
+8d63341579aa1c62024f3bce1a8af3f9a1b22a16,1783548513,Include origin in error for invalid config choice (#87170),1,4,2,0
+3d3afdb34b1416b4da444f806fa013f33a812298,1782224061,async_wrapper - fix race condition writing timeout result to job file  (#87090),1,4,2,0
+08a71d148e2b26e1e2b3102cd616d23650305741,1781021791,Fix IndexError in free strategy when hosts become unreachable (#87037),1,0,0,1
+edee59aa15abcc74d920bb3e9c3835ab8db05a2f,1780699136,Fix CVE-2026-11332 - prevent role requirements from configuring git (#87070),1,1,1,0
+1b31d6c3f1ac5c3ecba3dd3e9f87ace5013e5571,1780664245,Fix comma-splice in include_vars documentation (#87055),1,1,1,0
+2a628c04c9f662adc273add3d1d3ab323c7bd6d4,1780400430,user: fix Alpine move_home ordering (#87044),1,9,1,0
+ea0024944f03535b3881c78f0e7e41f48adcfe6a,1779885301,Fix dnf/dnf5 documentation for exclude parameter (#87034),2,4,3,0
+10186793b31b9d2cfc6b3edbdc2e0a1fb6606101,1779402499,Fix internal exception type on result thread (#87017),1,2,1,0
+5a4f60dc0338dd4d20c8a355a7878b4f9eadd6db,1779277740,git: remove redundant error checking (#86937),1,4,1,0
+e35d82cb1b7768cc944f9fbce295d306736585a2,1779203403,Fix grammar and capitalization in `vars` lookup examples (#86988),1,5,4,0
+cb535cf3d3159e24b813f4eb9085340ff67c9ac1,1778617002,Fix broken callback dispatch on skipped meta tasks (#86977),1,2,1,0
+f074c20929aad799b935a89494f7cc565ce4b249,1777578894,Drop email in favor of our own multipart generator. Fixes #76666 (#86687),2,84,5,0
+2721c9d62728f39639c3c6bdb732fea4422df3ac,1777041743,Fix git `force` to not override local commits (#86860),1,5,3,0
+44aa5b89364711fccdc68a0127c8436358adf9e1,1776871233,git: fix track_submodules using hardcoded master branch (#86692),1,5,4,0
+a250aafa9f36fa37cab82044068c27efc00dcd2d,1776290129,Add winrm hostname to stdin error (#86840),1,1,1,0
+efb9446769fef1439b7f4630a961bc435ecb7355,1775755187,Fix --start-at-task (#86345),1,34,10,0
+a0257b2dc3fdcf66514e0f0e826a41972be523c6,1774526611,User: Raise an error when force is used to delete group (#85610),1,0,0,1
+a51536f311d937ee92f7185fac445ca39b2efefa,1774455634,Fix using the server's validate_certs config when downloading (#86705),3,45,6,0
+51d5a456ef5342f5b18739d4211ac09ff9ad9a70,1773347125,Fix powershell method on non-pipelined conns (#86619),3,11,4,0
+a2873891249264732b29ec9db10b0fd64e54dd9a,1772240925,Fix network module failures on tagged RPC responses (#86601),1,1,1,0
+cdeea95a4602bba1485ce79c919845c66a5ff1f7,1771528168,ansible-galaxy: handle an error when invalid regex specified (#86546),1,1,1,0
+34b0923967eee3076a68005a1111db013ea300bc,1770307791,Fix user modification on Alpine (#86143),1,20,2,0
+1e31c7c81985bd3cae3f9c17a4822d931432eb46,1770070656,Fix ansible-galaxy collection metadata/file system location discrepancy (#86402),1,0,0,1
+2c1fdfe0eba4505251c50a0a7f3596641e966007,1770056721,Action make_tmp_path fix error (#86505),1,2,2,0
+90595736ed35a88e63b6c680d6a1daa38a2ccce1,1770040973,Fix local connection interaction with become plugins (#86473),2,3,2,0
+29086acfa61f32a9e5b087abdaf4336330ab5456,1769799329,Fix git checkmode on invalid ref (#86348),1,1,1,0
+6b5301eba7ce385056af747f309c11b5cbf79095,1768588858,Fix user module to not create /nonexistent on FreeBSD (#86415),1,2,2,0
+bf349232e236cd8397fc9d701a4e889c054f03b4,1768420883,Remove `sleep 0` Linux kernel bug work-around (#86420),1,1,1,0
+d37cec2ea8ab84e15ad455583fe5c1317552d276,1768332896,Spelling and grammar fixes (#86417),4,0,0,1
+869088b959408b72ea04905f40c2e284bd232d56,1768233759,Fixes Parsing for ClearLinux exposed by Gentoo (#86384),1,2,1,0
+f2357cdc53c99b7444f09deea398f0b80f0cb66f,1767986066,"Fix module_defaults templating for gather_facts, service, and package actions (#85857)",1,0,0,1
+612d54fc6f8bbdc50d6f242232ab2cc6c46640ac,1767968454,Fix argument spec for v1 source info schema validation (#86320),1,2,1,0
+d16aaec92d3e4d1d6e5a0e0f3db874f4d64b13d0,1767803070,ansible-galaxy - Change error to warning when no paths exist (#86341),1,4,1,0
+85d20838ce8181738bcba98cffaf398b5ebc5e04,1765822139,state=latest now installs modules when missing. Fixes #73457 (#86328),1,1,1,0
+f92490283071f437a53ea330b1bdbdf92a8c75ff,1765816398,"adhoc, ansible-console - fix traceback for meta end_play tasks (#86294)",2,2,2,0
+17fb4af38d3e8aedec91cecf6707da0f6b30bad5,1765814015,copy - fix reporting changed=True when a single-file dir is copied with remote_src=False (#85834),1,5,1,0
+9f42cefca6d1e6eefb6b806108d7da4368439a0f,1765550327,dnf: Return error message from RPM installation (#86123),2,2,2,0
+595b4f03903c8d48ffc7be7e56a42f1515e57016,1765417413,winrm - Add better Kerberos error (#86317),1,6,4,0
+e05b6e74753991ad3b25d3403f7c4612f1295e5d,1765386203,Fix types @ `galaxy.collection.galaxy_api_proxy`,1,2,2,0
+be8152a2b1c00a38a6a1d8d84aa6ab26ed0468fb,1765378654,🧪 Fix types @ `ansible.galaxy.collection.gpg`,1,8,3,0
+8a4b184620af387215418db0c5c7d229af031ee9,1764868469,fix package installation when specifying architecture without version. Fixes #86156 (#86219),1,2,1,0
+7b4d4ed672415f31689e7f25bc0b40c0697c0c88,1764762499,ssh connection: fix sshpass pipe fd leaks (#86141),1,45,18,0
+335db20951f1d860c93331728d74034a1e61aa98,1764711144,"vars loading, show file name instead of vars in error (#86277)",3,11,6,0
+ce84d3157d73fd15de45ec1b1bcfb680d5cb41a3,1763576205,Fix first_found example (#86224),1,1,1,0
+af9009b00da0e473ccf128710e681482c896f6b6,1763422183,get_url: Fix regex for GNU digest line (#86134),1,5,1,0
+76fb182b63a321aa513ee1c259eb39dd390e94c5,1763144450,Fix pip package name resolution in check mode (#85623),1,1,1,0
+e0f61dfce445241bb3bea7606dd84096ad3c1149,1762900150,Fix iptables match extension bug (#86147),1,10,10,0
+13a7393cfe982fab7cb6dbaf43e12879160afbc2,1762890636,Fix AnsibleModule.human_to_bytes (#85259),2,4,3,0
+4184d9665ed8909b51d511804c68b58d2ceff260,1762480643,Fix getuser fallback error handling (#86144),2,2,2,0
+5b8ae0b5b53e74daf1ba1fe47967ae845d319b90,1762390421,Fix deprecation comments (#86138),1,0,0,1
+3c5bb535a927b82b2965bfabd7490602a574d3d8,1762204663,Fix incorrect propagation of task.connection (#86121),1,2,2,0
+ccfb7b136499a9507e4f7b0bf5573a4cf155c085,1761002351,Fix include_role error consitency and add rescueable option (#86012),3,12,9,0
+1cb2932c95e63dbfb1e6af20c36d45dee33af355,1761002100,"config lookup, fix 'show_origin' and variables (#85356)",1,26,4,0
+9fcf1f7c587f84e773b01125b2597a858b971153,1760471940,Fix psrp - ReadTimeout exceptions now mark host as unreachable (#85974),1,6,2,0
+5a9afe4409576c815f30bff27b77ac2424ed0e91,1760387892,Fix signal propagation (#85907),2,7,2,0
+c87dc6ed7d983c102addb14956ec25bf1b794ae1,1758117577,script  inventory plugin correct error message (#85765),1,1,1,0
+5e8815b82360d065308550017d548a106a2aa0fc,1757974555,Fix ansible-doc -l/-F/--metadata-dump for relative imports in filter/test plugins (#85801),1,3,2,0
+e30da5173160887ad88d8f066fb2d4f783c7fa10,1757632199,Fix jsonfile cache on WSL (#85816),1,0,0,1
+60511c2a082d3da5e371db60f1482c766c33a727,1757434168,Fix uri form-multipart to not overwrite filename to allow retries (#85010),1,2,1,0
+4209d714dbe10e23161bbdc7fbc54c21b276ce7a,1756936342,"validate-modules and return fragments: fix bug in markup check, fix bug in missing doc fragment check, add tests (#85638)",1,4,3,0
+a8dc3fae1eb0f85a21e2f9dc6edb16440c64c7db,1756825685,cron: misc fixes (#85733),1,25,4,0
+558676fcdc6d3f083f4a5582427675842dbf4c44,1755547463,Fix marker handling in templating (#85690),1,1,1,0
+15e9f51e2d00b069f50a028948b1d35945fc9b39,1754939094,Task.resolved_action - fix resolving static actions consistently for callback plugins (#85524),4,9,3,0
+9a6420e1d55d0947aa96c0521542cbc336ed9356,1754682660,Fix nested import_tasks when the parent import contains a template (#85599),1,0,0,1
+817f0af2391388a8b9381a3fec951bf3cdc40569,1753971064,pip - fix reporting changed for empty venv creation (#85556),1,2,1,0
+c0256d6edfd984543f2a1d9391e7c5f5e3747294,1753967310,dnf/dnf5: address issues discovered in 2.16 yum tests (#83659),2,59,8,0
+fcb829f7240d6eae86cc60dba4197dc5f2fc71c5,1753814196,Fix incorrect return value type of _copy_included_file (#85472),1,1,1,0
+da6735160db41b7b31d34b5f46f17952592fac7f,1751983962,"Fix passing callbacks the delegated connection, host, port, and user (#85397)",2,9,5,0
+8207406306782657c8a74f825745e6d1592828f6,1751913859,Fixed string type in tags fieldattribute (#84655),1,2,2,0
+649c9ec4431feca274e4d14d7a1bc835d70c10b9,1750898543,Encryptedstring redact fixes (#85390),1,1,1,0
+83fcaeaa8bc9e356e4b729206772b0d0a9a19152,1750137996,Spelling fixes (#85345),23,19,10,0
+eec57ec3965a6887c737e8b629e853ccf295d3ec,1750129386,Misc callback fixes/cleanup (#85344),8,139,25,0
+ed90a424a9939e0d651530d691b6bf014eef442e,1749861419,fix script failed_when bypass (#85326),2,6,5,0
+c8324aa01a4c96073a80b9a3f67cfb0193333698,1749665892,Fix bool filter for non-hashable types (#85300),1,5,2,0
+d3977ebc88ab9088364196996a7629a704f23e57,1749655620,fix handler include_tasks templating (#85015),3,1,1,0
+1d1bbe3424a80a54ee6c0f260354d365e9d06e3f,1749604128,Fix post-fork deadlock from early Python writers like pydevd (#85296),1,0,0,1
+714f796384c66be72e558251dea5dee779de8160,1749595052,Fix nested include with templating (#85295),1,1,1,0
+532edf4c357257b68b828a620c6a890fef53c450,1749581345,Fix templating tags on plays and roles (#82314),1,4,1,0
+4956619ac222b491058121e100ea7cbff476ac72,1749487135,Fix deprecation versions in template lookup (#85288),1,2,1,0
+ea7ad90c318d0f6481c62c9fbedb1b70a51d4e3c,1749105977,Fix calls to `deprecated()` to include `help_text` arg (#85262),7,13,5,0
+1c06c46cc14324df35ac4f39a45fb3ccd602195d,1749088763,Fix YAML loading/dumping and filters (#85266),2,9,4,0
+7da24ca7b0668eede01e0a7935c38f4e002c2648,1749019053,Fix logic error in ansible-galaxy (#85258),1,4,1,0
+df0b417f2db6a51a7f74a6bc1bfa8e8f24676899,1748914280,Resolve misc DTFIX0/1 (#85247),11,21,1,0
+2a24633964e49f8ac3ae544363dd0e277992c1ea,1748637539,Misc ssh agent fixes (#85238),2,71,3,0
+cbcefc53a3d44efbb1e06345b76044502d34f83a,1748627110,"Clean up TE error handling, wrap sigalrm handler (#85232)",17,281,52,0
+356bf336bdd7741bd9044abe33d7e71ea13d276f,1748537401,fix from_yaml_all filter inconsistent None handling (#85223),1,0,0,1
+242bb9ebab567f9a6a874c199503ad141bad0622,1747702080,DTFIX recategorization and error/warning refactor (#85181),26,164,9,0
+fe2d9e316a38c96b798e830acc0a1314c35b8ef4,1747317167,Fix constructable inventory default keyed group (#85002),2,10,4,0
+9a426fe3030d7777c3291f2853dcd2d1e51cae75,1746853556,fix ensure_type to support vaulted values (#85129),2,0,0,1
+d33bedc48fdd933b5abd65a77c081876298e2f07,1746734778,Misc config type coercion fixes (#85119),5,100,21,0
+107842fd7d6304576f7374ad00e5940b9d79d30f,1746640343,dnf5: skip pkgs that don't satisfy bugfix/security when specified (#85111),1,0,0,1
+dbf131c07de1e4b9ab2c19aead87c963879e5bbf,1745934777,async_status: fix example to use finished test (#85066),1,1,1,0
+1b6b910439aa4439785a90008e37337e0015858b,1744928041,Miscellaneous fixes (#85012),7,109,19,0
+6cc97447aac5816745278f3735af128afb255c81,1744753528,Miscellaneous DT fixes (#84991),7,23,3,0
+352d8ec33a2e80c1cb58a3ae5e6e949dfd2a51f9,1744663101,ansible-doc: fix indent and line wrapping for first line of (sub-)option and (sub-)return value descriptions (#84690),1,7,2,0
+4bc40309880a483733a65852446be13c1a039fdf,1744311412,ansible-pull fix adhoc output inconsistencies on changed (#84869),1,6,5,0
+183c695be1312ac1d4829a990ab3cd5d1e4ca5a5,1743608049,Fix errant warning about client_secret and access_token (#84916),1,1,1,0
+b9e35d66c4f8a0a6f4c8e92939448547b13a14ea,1743020911,Fix markup for config variable reference. (#84901),1,1,1,0
+3690819ee81189d6cbfd62afab1c78554ff0ec76,1742501006,Fix wait_for examples (#84870),1,4,2,0
+7fbaf6cfcf5963f97196cdf4084e4d2ad227b886,1741706833,dnf5: fix is_installed check for provided packages (#84802),1,0,0,1
+9bed0413ec0a29258d24dcf89290c649913ad97a,1741100728,Deprecate the paramiko connection plugin. Fixes #83757 (#84727),2,0,0,1
+55e9e21dedeba7efa91f811624389d57fa969045,1739826734,better error message for malformed documentation (#84705),1,1,1,0
+cc30f25c42778c6d71a0f7a5c35158c18fcf3a3f,1739803790,Make timeout on become an unreachable error (#84589),2,7,3,0
+5d7b8288f87d314ffb56b685d92ea80bc55c69b2,1739467077,Fix local connection and become issues (#84700),5,49,12,0
+cdb1ce000a7f26c8f4f5985df26da0c49edef790,1738969283,Fix `is_pinned` property of `Requirement` (#81812),1,4,1,0
+48d71ba3aaf5f815d8193f7cd5bafccc76520c60,1738089970,[fix] `warn_if_reserved` expects a list (#84624),1,1,1,0
+03d6209862730daaf131226443cdb98189b911aa,1737557164,apt_key: fix module names in docs (#84588),1,2,1,0
+675d7201d827a68912f4c7b432486c6b28a4bad4,1737063223,fix template (#84563),3,4,2,0
+3030c793311ab8a8bcb47c04bf73d3e754aa8de1,1736883856,user: Fix homedir permissions when UMASK is unset in /etc/login.defs,1,9,2,0
+a046ef5a95b3011bff097c0c709680324ab27c2c,1736869612,fix incongruent ansible-vault cli options (#84494),1,1,1,0
+d79b706c06e84e3c294994de7f62dbcadff90101,1736868823,fix[doc.py]: path will be undefined (#84464),1,1,1,0
+e151cd765d45fb7b4e370536a584a09e36511613,1736868116,`with_dict` type error include value in error message (#84473),1,1,1,0
+40d364985dee5d4afecc478547f765574b3e41d6,1736787109,host_group_vars - fix Python API traceback caused by undefined 'key' variable (#84488),1,8,2,0
+20baf29a2a34dec10f7bf1865a666f81eb4ed78a,1736532198,fix warnings about reserved variable names to cover all sources (#84432),4,7,4,0
+64cbb71e6e5fb1972c0809036979ab578537f791,1736353602,FIX get_options function for CallbackBase (#84496),2,2,2,0
+c64c38900768ad668d118861d6f7c993b98daacb,1734448783,"gather_facts, fix 'smart' handling with network os and 'setup' (#84425)",1,5,3,0
+563906687bb293b685c18af637fcb1ce78c63a40,1733843602,Fix a debug message error (#84426),1,1,1,0
+59d9737788d63ea4e17b74d3c3ca1a0cf03f89ba,1733432086,fix reset_connection with templated connection variables (#84240),3,10,6,0
+eed6d480464e0fee39696cf3a2cfca1887c4aebb,1733430027,Fix `failed_when` string in the second `ansible.builtin.uri` example (#84382),1,1,1,0
+e2b454f4e331b9d77d15f7e7aff655e2c7745a61,1733428574,wait_for_connection: fix errant warning for local connection(s) (#84421),1,0,0,1
+b154e38e5473337eed397c3b03d306b8c8ffb131,1733426374,"config lookup, fixes and tests (#84398)",1,17,3,0
+5100aa3977e50b9a3affd3519d8bdb4e28461f7a,1733238877,fix documentation about avoiding apt_key (#84326),1,1,1,0
+c99493eb3f1121b73f76927e37834afa0d6e0269,1732035635,dnf5 - consolidate package resolving settings (#84335),1,1,1,0
+a27a7a27d144ff00db1d0a0b2dae494c21f83f10,1732005124,dnf5: fix is_installed check (#84275),1,0,0,1
+3e82ed307b4786ebe4dd5bb820d1c24877ad3b32,1731610214,include_vars - fix including new hash variables when hash_behaviour is set to merge (#84303),1,3,1,0
+e14f9fe725e1fb1cf37a0aac932d9b9c1f1c65a3,1731556017,Sequence query fix (#83758),1,6,2,0
+e404bc17f7551281c7019d7373d59a95ff1c8723,1731418586,package_facts fix empty packages on foreign mgr (#83855),1,3,1,0
+bf48b538f8b5757649b87a33f5f9771025beae09,1731014560,"command module, fix docs to reflect reality (#84191)",1,7,6,0
+9cdd6e58b339317cc3dd17b0d5919eb6ee49f722,1730822721,Fixed ipv6 pattern in parse_address (#84237),1,2,1,0
+abf6036bb23fcec5864fed1667e31b417f563df4,1730761618,Link to role argspec docs. Fixes #84164 (#84192),1,1,1,0
+f92e99fd8f6b49cdb24e8863f56225feab544ca2,1730569005,test: fix check_required_by (#84153),1,12,4,0
+8784469b4c541ed06448e7645200d4b1e8d3a101,1730388457,encrypt: raise error on passing unsupported passlib hashtype (#84186),1,11,1,0
+03acb22f99e0724f38c01a3dfe62574bc08febca,1730298923,Fix returning unreachable for looped tasks (#84049),1,0,0,1
+c9ac477e53a99e95781f333eec3329a935c1bf95,1729810614,Preserve `_ansible_no_log` from action result; fix `include_vars` to set properly (#84143),2,2,2,0
+d0df3a174a7fd79f91ed88dbb15e9999fa7d927b,1728340969,ansible-galaxy - fix ignoring certs when installing from git repos (#83332),2,4,3,0
+ee9e6130a7d4a3765a6e18abdd979d244c3fce7c,1727992494,Fix error message given by ansible.module_utils.facts.timeout.timeout (#83945),1,1,1,0
+0c8efa29b2c1d891f6a2c12f78bc2cdff9b70bd2,1727200721,"Ansible Errors, Don't hide stacked messages when yaml (#83933)",2,7,5,0
+0a100c7f0693ba70f40d09d6ba9ece4669af795f,1727167940,dnf5: fix tb when plugins API is not available (#83969),1,1,1,0
+bf8da52aace99515b89952939aab8ef1abd091ef,1727100285,ansible-galaxy - fix the usage for role/collection install (#83979),1,1,1,0

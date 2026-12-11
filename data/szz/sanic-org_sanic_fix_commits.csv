@@ -1,0 +1,11 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+5ffc7b3710838eaf016d2f9612a86a08626915e5,1780255749,v25 LTS security patch (#3164) (#3166),7,27,9,0
+41f2b38041e4bacc56aac1d3b99131ae183c27e8,1767181424,Fix static file serving for directories with CJK characters (#3119),1,1,1,0
+85cb988555a94ee6a24b1fed8e64a063e2ac9a0a,1766918947,fixing bad term cleanup at exit (#3088),1,0,0,1
+c0848dad21d0078b618a593c1cbf4e368e176a7b,1766914559,Better server error messaging (#3102),3,36,5,0
+96b96f5e5d3fc80fcd8e5526cfa9d3b8a79b96c1,1764495843,Fix WorkerManager.kill on Windows (#3077),1,4,2,0
+2e1b4de12b8173fed7ebf5f19b6faa8a9eb8ad00,1764491320,Fix AttributeError in close_if_idle() when _http is not initialized (#3085),1,1,1,0
+06c292b4b2280479eac4190dd5a5b310cd454cb0,1764490349,Fix race condition in worker restart causing spawn failure (#3086),1,0,0,1
+831c64f9b3e25b245ea1ed95405826d80e892d8b,1735635576,gh-2985: Fixed `mixins.startup.serve` UnboundLocalError. (#2992),1,1,1,0
+0d34d1ccef657dbb564835d95cc87d2c5f26c2ea,1734860115,Fix incompatible type annotation of `get` method in the `HTTPMethodView` class (#3016),1,4,3,0
+665234da121ed74e9155c3c455afa3ee2c71fb58,1734367132,Fix SanicException `quiet` attribute handling when set to False (#3009),1,1,1,0

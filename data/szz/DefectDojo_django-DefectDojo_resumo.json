@@ -1,0 +1,16 @@
+{
+ "repo": "DefectDojo/django-DefectDojo",
+ "sha_T": "83533efee0db491ff3ea6fd23ff14f41fc02adf6",
+ "sha_fim": "b9e7ef98d3478e94eb93f06913050625d4074cf1",
+ "commits_na_janela": 3900,
+ "assunto_com_termo": 610,
+ "excluidos_cosmeticos": 119,
+ "fix_commits": 267,
+ "ghost": 46,
+ "taxa_ghost": 0.1723,
+ "pares": 933,
+ "arquivos_T": 688,
+ "buggy": 225,
+ "pct_buggy": 0.327,
+ "segundos": 32.5
+}

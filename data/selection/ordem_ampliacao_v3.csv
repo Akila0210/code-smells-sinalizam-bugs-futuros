@@ -1,0 +1,161 @@
+seq,repo,dominio,lote,situacao,py_producao_em_T_auto,estrelas,commits_ate_T,autores_ate_T,commits_24m_antes_T,issues_fechadas_ate_T,sha_T,pacotes_detectados,gerados_amostra40
+1,facebook/facebook-python-business-sdk,web,,out: generated code (>=50% of the sample with a generated-code header),981,1605,635,115,56,421,950f296f7a0caf5ccfc5b45983105fd19dc9b1b1,facebook_business,37
+2,TencentBlueKing/bk-sops,web,4,in,951,1277,10372,77,1201,1434,9bd8e2a16133900ec03f6eaccafe02e7e1f97a4f,api|bksops_iam_migrations|config|data_migration|engine_pickle_obj|files|gcloud|packages|pipeline_plugins|pipeline_web|plugin_service|weixin,0
+3,espnet/espnet,dados,4,in,965,9976,22104,502,6253,2349,027b5326c1267a5895fa95f7ace3060ed81f187c,espnet|espnet2|espnetez,0
+4,aws-cloudformation/cfn-lint,cli,4,in,870,2641,2811,185,725,1175,8992c812cc122a337c4f1f327691757add8f4d20,src/cfnlint,0
+5,openstack/neutron,geral,,"out: (d) 0 closed GitHub issues up to T (<100; external tracker, not checkable automatically)",998,1471,28392,1270,1924,0,08fff4087dc342be40db179fca0cd9bbded91053,neutron,0
+6,rembo10/headphones,geral,4,in,862,3753,2917,166,59,2335,2d5102d29c90025f245e298240b16a5079a31845,headphones|lib/apscheduler|lib/beets|lib/beetsplug|lib/bencode|lib/bs4|lib/certifi|lib/charset_normalizer|lib/cheroot|lib/cherrypy|lib/concurrent|lib/confuse|lib/feedparser|lib/gntp|lib/idna|lib/importlib_resources|lib/jellyfish|lib/logutils|lib/mako|lib/more_itertools|lib/musicbrainzngs|lib/mutagen|lib/oauthlib|lib/osxnotify|lib/pkg_resources|lib/pygazelle|lib/pynma|lib/pytz|lib/qbittorrentv2|lib/requests|lib/requests_oauthlib|lib/slskd_api|lib/soupsieve|lib/tempora|lib/twitter|lib/tzlocal|lib/unidecode|lib/urllib3|lib/yaml|lib/zc,0
+7,PostHog/posthog,web,4,in,931,40180,18605,273,9451,5210,3a578fa3f4d83cbc4695723290fa7d2aa98f019b,ee|posthog,1
+8,google-research/scenic,dados,4,in,916,3842,703,86,309,119,b712494288c6f8b08e725c8a89e5ea16932c2b00,scenic,0
+9,ytdl-org/youtube-dl,cli,4,in,868,141444,18861,1018,249,22991,c5098961b04ce83f4615f2a846c84f803b072639,devscripts|youtube_dl,0
+10,hummingbot/hummingbot,geral,4,in,778,20331,23753,333,6177,3097,4c62419648dbb04075a994071a060f3e16c592f5,bin|conf|controllers|hummingbot,0
+11,indico/indico,web,5,in,897,2115,25226,179,1112,2898,f78e07499ea5ac83ae5d1fe1920d8238ab0141df,indico,0
+12,zenml-io/zenml,dados,5,in,891,5608,6742,114,1790,289,c5f7aab81bf86aca2c7665a404e0c91b908d69e0,src/zenml,0
+13,GoogleCloudPlatform/PerfKitBenchmarker,cli,,"out: DPy does not finish (maximum recursion depth exceeded, same failure as sphinx)",671,2013,7419,187,1359,420,cac68491a6d7a6584d5b215d5ab2892de5a60a65,perfkitbenchmarker,0
+14,kubernetes-client/python,geral,,out: generated code (>=50% of the sample with a generated-code header),725,7675,1799,209,266,1302,18fe6683d5cea52ed2174ce381d0c982768cf2cb,kubernetes,40
+15,freeipa/freeipa,geral,,"out: (d) 0 closed GitHub issues up to T (<100; external tracker, not checkable automatically)",674,1290,16010,276,691,0,97718f688c73265c0240fbe6380cf0476e873395,ipaclient|ipalib|ipaplatform|ipapython|ipaserver|ipasphinx|ipatests,0
+16,joke2k/faker,geral,5,in,659,19426,3769,603,758,733,4240ef8fc783c0c1598085b596783ace9ccaee03,faker,0
+17,rafalp/Misago,web,5,in,843,2781,5409,45,241,1205,740710cd68738bfc16f06c56fb022dc3741c14c0,devproject|misago,0
+18,agno-agi/agno,dados,5,in,889,42603,1370,51,1370,168,6b4d7e6e2deb61ccc3eafcf24fb2a70f60d6cd51,cookbook|evals|phi,0
+19,leo-editor/leo-editor,cli,5,in,577,1609,34861,86,5435,2644,83347590892cb26ec71066a7a26f26b28abbe807,leo,1
+20,google/grr,geral,5,in,646,5088,1436,63,38,544,08b20753cc882ad438cc1254632841bcdefd0fcd,grr|travis,0
+21,goauthentik/authentik,web,6,in,753,25875,15457,307,5789,2211,6b94fecf7bc8d674e07cd9d229ca9651177272c8,authentik|lifecycle,0
+22,fivetran/great_expectations,dados,6,in,839,11866,12630,462,3094,1886,ac488f64a962be56cce564d219defdb84caea178,contrib|great_expectations,0
+23,aws/aws-sam-cli,cli,5,in,538,6735,3360,320,1570,2584,4a7a900f1fdce6524c3a7db6df75d441a260ce7d,installer|samcli|schema,0
+24,openstack/nova,geral,,"out: (d) 0 closed GitHub issues up to T (<100; external tracker, not checkable automatically)",642,3236,60938,1829,969,0,f358a87417ca3ad90ea6fa45c36608d1f0339a47,nova,0
+25,Chia-Network/chia-blockchain,geral,6,in,621,10791,12983,206,3344,4931,d3971c1592892c5063f0982a713f95858cdb5bd5,build_scripts|chia,0
+26,pennersr/django-allauth,web,6,in,719,10380,3450,750,984,2379,c031add73ccac4d2f8517037a99d56d2598377f9,allauth,0
+27,hpcaitech/ColossalAI,dados,6,in,835,41441,3695,226,2610,1263,10e4f7da724d3e45135d4544678793ecd3e74029,colossalai|extensions,0
+28,beartype/beartype,cli,6,in,524,3506,1318,26,595,275,c6a3f1acb214e5b8c41152c17ed185ea24dc47bd,beartype|beartype_test,0
+29,Xpra-org/xpra,geral,6,in,605,3008,31939,68,4925,3912,458ecb8bd01731f0f765358b607173d2ea8de2aa,xpra,0
+30,openstack/horizon,web,,"out: (d) 0 closed GitHub issues up to T (<100; external tracker, not checkable automatically)",705,1406,16687,981,438,0,e967760c3b915412ae731bd55591237ec8483a37,horizon|openstack_auth|openstack_dashboard,0
+31,DefectDojo/django-DefectDojo,web,7,in,692,4984,10891,503,3310,2703,83533efee0db491ff3ea6fd23ff14f41fc02adf6,dojo|unittests,0
+32,pytorch/benchmark,dados,,"out: manual review, mostly copied third-party code (torchbenchmark/models and canary_models, 542 of 819 files)",819,1052,1932,244,1183,829,6b1c40bc29de9cba4423bd9993f7fa8e06f67496,torchbenchmark|userbenchmark|utils,0
+33,crytic/slither,cli,6,in,523,6374,4562,170,1740,888,2c5162966aef7d1daaae52cd57e21ac16a0d44c2,slither,0
+34,JacquesLucke/animation_nodes,geral,7,in,588,2384,5706,39,28,1514,b892924b0d92d80babd55c1f74059c87c68c6278,_setuputils|animation_nodes,0
+35,zulip/zulip,web,7,in,679,26007,60627,1242,12125,8423,ccddbba7a3074283ccaac3bde35fd32b19faf042,analytics|confirmation|corporate|pgroonga|zerver|zilencer|zproject,0
+36,Qiskit/qiskit,dados,7,in,796,7868,8943,631,1954,4318,87836411a897a977b3d19c4a76d71634c47d7747,qiskit,0
+37,oils-for-unix/oils,cli,7,in,513,3397,10137,92,3522,952,ba2a4c1f8e93155dd1a9deeabbe05abb701ec941,asdl|bin|build|builtin|core|cpp|data_lang|devtools|display|doctools|frontend|lazylex|mycpp|opy|osh|pea|pgen2|prebuilt|pylib|soil|testdata|vendor|yaks|ysh,3
+38,pyfa-org/Pyfa,geral,7,in,584,1795,9407,127,370,1688,954a16492228ad50ff0fdf07b3f8be4b06361dc7,_development|eos|graphs|gui|service|utils,0
+39,reviewboard/reviewboard,web,,"out: (d) 0 closed GitHub issues up to T (<100; external tracker, not checkable automatically)",673,1726,11673,283,1028,0,c6174e147b7b7c51150d7caae943418f8c2abddc,reviewboard,0
+40,twilio/twilio-python,web,,out: generated code (>=50% of the sample with a generated-code header),649,2083,1742,147,142,298,74b506ec8e7207ffbbeabd5c0e71b47ce41a70b4,twilio,39
+41,element-hq/synapse,web,8,in,546,4682,24214,650,2839,15461,03937a1cae18900350a6d16a2714111a2847c821,synapse|synmark,0
+42,eosphoros-ai/DB-GPT,dados,7,in,790,20080,2910,118,2910,965,46605a90d4c77105e5298c2ae6cf7c5ba0a6d18c,dbgpt,6
+43,nccgroup/ScoutSuite,cli,,out: DPy does not finish (maximum recursion depth exceeded),504,7837,6273,133,169,661,7909f2fc6186063e5c9e7ddef8c4d7d1072c8f3d,ScoutSuite,0
+44,pyload/pyload,geral,8,in,549,3878,7833,227,327,3030,8333d36655c9963c5f5aa4d4e61f34aba05494cd,src/pyload,0
+45,stripe/stripe-python,web,,out: generated code (488 of 542 files with 'File generated from our OpenAPI spec'),542,2053,1704,158,304,362,7b6300fde765c22abd57381de7857172fa4b1282,stripe,0
+46,PaddlePaddle/PaddleSpeech,dados,8,in,785,12690,4758,153,658,1661,f66d7d25c40987bf4262ae7f17b442b0d7d4f356,paddlespeech|third_party|utils,0
+47,Flexget/Flexget,cli,7,in,491,1979,16426,412,933,1548,57bd82f5e0b129122cbfedb37c6c009afc992580,flexget,0
+48,threat9/routersploit,geral,,out: DPy does not finish (maximum recursion depth exceeded),514,13256,813,83,22,425,d70fe7a02f53226497ec82a50d647169080c54e2,routersploit,0
+49,pretix/pretix,web,8,in,507,2535,12017,415,2849,1169,af606090ba2710fe1e0898e0861bebc86acd3e31,src/pretix,0
+50,awslabs/gluonts,dados,8,in,776,5246,1473,124,423,635,7668ce11fc296de18daf71d718f91b2f447e3615,src/gluonts,0
+51,spyder-ide/spyder,cli,8,in,487,9353,29670,278,3685,17172,be3c6541c5e153db7cab01b950ee3d29011d0bc8,spyder,0
+52,qilingframework/qiling,geral,8,in,496,6121,7109,168,425,470,ea1a17b0421b4c78dfec05dd2b9c10d509921575,qiling,0
+53,GeoNode/geonode,web,,out: DPy does not finish (maximum recursion depth exceeded),503,1722,18956,379,983,4348,7ea4846c67b7ddaabc975afb37516d4c0a6d0be6,geonode,0
+54,sktime/sktime,dados,9,in,773,10060,4895,411,1921,1686,94e59e578889f1c35ad22798384db2524c1385bb,sktime,0
+55,log2timeline/plaso,cli,8,in,477,2168,3884,98,497,1788,8ee35bb79ae368f82796f67c8ab4b416a831882c,plaso|utils,0
+56,aiogram/aiogram,geral,,out: generated code (324 of 478 files 'auto-generated via butcher'),478,5886,2086,118,393,564,a76fb42ba052cbeab40c6acd51731154cfcdfd6b,aiogram,2
+57,ietf-tools/datatracker,web,9,in,496,1099,16387,91,2083,3952,1bbe1861e694fd2e77bcde5e54ffe87c72670466,ietf|pyzmail,4
+58,princeton-vl/infinigen,dados,9,in,763,7304,2624,31,2624,178,a231df309e324c51f7ac19c18459678209a5f8b7,infinigen|infinigen_examples,0
+59,robotframework/RIDE,cli,9,in,469,1013,6258,69,611,2152,864c33da8624beac69903f5838cebabd329c46bd,rtest|src/robotide|utest,0
+60,IndieSmiths/nodezator,geral,,out: (d) 24 closed issues up to T (<100),476,2790,517,9,304,24,940ab0539dff9ec3fa8abd752f6aaad11b0c37aa,nodezator,
+61,kizniche/Mycodo,geral,9,in,473,3293,6783,64,418,1165,d031f164475bf3b93c86641a334759112ad732b8,alembic_db|mycodo,0
+62,frappe/hrms,web,9,in,479,8889,6391,225,2676,499,b91c4471440854f75bfc4a284d36e205f4b0f3e7,hrms,0
+63,ray-project/ray,dados,,"out: above the cap (main package in python/ray, 1,131 files, not detected automatically; with rllib it exceeds 1,000)",760,43979,22642,1106,8390,16931,ee320aa6670514b85e77fce8d6903affcf883cc4,rllib,1
+64,lncrawl/lightnovel-crawler,cli,9,in,462,2640,4604,90,1406,1358,827d8ac524891a315776b71218df325acb8be728,lncrawl|sources,0
+65,jesse-ai/jesse,geral,9,in,458,8615,2513,52,527,113,a93047d5b75982b2d91e0c2e94d23dea353eeaf1,jesse,0
+66,posit-dev/py-shiny,web,10,in,472,1756,1782,29,905,527,14d820c52f3f0da9d1b30a19bdafaa1eaf4a3a9f,shiny,0
+67,Pyomo/pyomo,dados,10,in,725,2539,25130,200,6642,1117,79de242452744d6f73f35904877bb296bb5b8c37,pyomo,0
+68,sqlmapproject/sqlmap,cli,10,in,460,38619,10207,145,236,5183,944e90dad5b72eb6e68e3829823dacb88f0cc91a,lib|lib/controller|lib/core|lib/parse|lib/request|lib/takeover|lib/techniques|lib/utils|plugins|tamper|thirdparty,0
+69,quodlibet/quodlibet,geral,10,in,455,1761,11748,250,547,2758,1ef4986a4dbb9d20067a5ca4abf3961fe161a718,gdist|quodlibet,0
+70,zauberzeug/nicegui,web,10,in,464,16270,5640,144,4785,968,fe3cbc22f29185d72eab1cdc30ca36a621fa4e50,nicegui|website,0
+71,PaddlePaddle/PaddleNLP,dados,,out: DPy does not finish (maximum recursion depth exceeded),725,12979,5173,331,2617,3468,e340457ece5ec67cbc7cfeba1ed68dcfc59eb363,paddlenlp,0
+72,ossf/cve-bin-tool,cli,10,in,436,1772,2834,214,1679,1267,bdd8ebefa17ad6bc77cd4491ba6679837c852038,cve_bin_tool,0
+73,vivisect/vivisect,geral,,out: (d) 91 closed issues up to T (<100),452,1000,1910,51,123,91,e3d739a4be94fb617334ca7387b481cca341c42f,Elf|PE|cobra|envi|vdb|visgraph|vivisect|vqt|vstruct|vtrace,
+74,geldata/gel,geral,10,in,451,14171,8803,142,1909,1683,4aa58f444703b7807c067cb905d9c217f7a9f1fd,edb,1
+75,learningequality/kolibri,web,11,in,458,1134,31368,252,6079,4578,bfc1c0a7f37eebe6afe7fb18810bddb08992a085,kolibri,0
+76,tensorflow/tfx,dados,10,in,681,2192,5861,202,1293,897,12d3f3e8d830deec4bab956b5b37ede6bea5d106,tfx,0
+77,aws/aws-cli,cli,11,in,387,17292,15689,477,3079,4227,68e35194242db78f51503c8caaf2ca434aa27b78,awscli|backends,0
+78,twisted/twisted,geral,11,in,436,5992,30514,327,2166,7651,6bd87d34cc9e1fa562c92779e66fbdfed0e15737,src/twisted,0
+79,ckan/ckan,web,11,in,453,5126,26332,438,2237,2873,981b35ae58b0c82e7ea7eed3e4919dd44548d0c9,ckan|ckanext,0
+80,s3prl/s3prl,dados,11,in,650,2568,3181,75,344,343,a8b595feb697d65580a0d20348bd957847a8f1a5,s3prl,0
+81,trustedsec/ptf,cli,11,in,350,5577,1512,143,23,237,65202aa23380bdd749ddd3e4a431de665217f154,modules|src|src/platforms,0
+82,Tuxemon/Tuxemon,geral,11,in,409,1144,4254,129,1348,617,16b92227119e239477b539d067e0fca1717516d8,obsolete_tests|tuxemon,0
+83,WeblateOrg/weblate,web,12,in,450,6108,66967,1723,12234,5113,51f38713a906685914ae3e374db12e0a64abecbd,weblate,0
+84,embeddings-benchmark/mteb,dados,11,in,625,3447,1881,109,1556,386,7fa38ceedcfb5b123417a0c0504115765485a0b1,mteb,0
+85,canonical/snapcraft,cli,12,in,345,1288,5983,254,815,466,19699c1b88bc3140c522e23d10d105300b32dcba,snapcraft|snapcraft_legacy,0
+86,HXSecurity/DongTai,geral,12,in,405,1312,6422,49,2240,304,7e20dc51412cc253f6cf0aa46fd5fb1cf4917f97,deploy|dongtai_common|dongtai_conf|dongtai_engine|dongtai_protocol|dongtai_web|static,0
+87,quay/quay,web,,"out: (d) 0 closed GitHub issues up to T (<100; external tracker, not checkable automatically)",439,2829,12183,146,858,0,6da65c500349722f826d5145359204d623cdb397,auth|avatars|buildman|buildtrigger|data|digest|endpoints|features|health|image|notifications|oauth|proxy|storage|util|workers,1
+88,freelawproject/courtlistener,web,12,in,433,1039,16718,108,5526,1901,1e911c042a992ee4f7d0412458495a4076162807,cl,0
+89,statsmodels/statsmodels,dados,12,in,615,11678,15487,464,769,2932,410e351dca347195779a2993c7c590e553ba2b1f,statsmodels,0
+90,conan-io/conan,cli,12,in,334,9528,8528,435,1785,10234,ab7fdf7c3d402238ceae2e691e987904f91fcce4,.ci|conan|conans,0
+91,evennia/evennia,geral,12,in,400,2109,9813,237,1708,1954,f2a5c5a85a7858b24141b8ddbb79ff16eb390308,evennia,1
+92,oppia/oppia,web,13,in,425,6842,15775,794,1323,7323,74fc93ebd425e97b3ad2f390d6703e1a00e369d8,assets|core|data|extensions,0
+93,pyg-team/pytorch_geometric,dados,12,in,608,24111,7618,541,1805,2686,ba3b906d96757e1fef173097727cabc377a7e81a,torch_geometric,0
+94,pyocd/pyOCD,cli,13,in,328,1470,2787,185,170,420,456cbf876228382af10247cf5d210b6ffea6ff67,pyocd,0
+95,google/clusterfuzz,geral,13,in,388,5608,3238,105,1183,745,63d7da22ec99478411e9965a921d02dde4fba604,src|src/appengine|src/clusterfuzz|src/local,0
+96,nautobot/nautobot,web,13,in,422,1623,10978,322,2318,2391,ecd2084788cd49113defa3e1ee456143bc59bfc3,nautobot,0
+97,apache/superset,dados,13,in,607,75061,15871,1208,3591,10625,f315a4f02c3ed3311d501602e525ea1d0c0fde8b,superset,0
+98,SCons/scons,cli,13,in,296,2429,9304,163,963,2789,f700df24f39cbfcc421eaa221869f5a12b692bc0,SCons,0
+99,unknown-horizons/unknown-horizons,geral,13,in,381,1552,16452,372,53,2166,e50348da5ed3044957b56525d8e9816b8815d3f1,development|horizons,0
+100,1Panel-dev/MaxKB,web,14,in,406,22912,1603,56,1603,632,3041fd1c304300f654bf975f2d98c0998bf834b3,apps,0
+101,pyscf/pyscf,dados,13,in,598,1689,9492,184,362,1339,3dc4547e518f06223f239ad57cbd21ad3f6f570f,pyscf,0
+102,dstackai/dstack,cli,14,in,292,2271,2092,35,1839,883,6de986f1d78c19b479c8ee5e24fc5809fb991420,src/dstack,0
+103,hhursev/recipe-scrapers,geral,14,in,381,2244,1450,198,515,458,a83ba601d6206eaa7d634cb22923aa45ad0c97d1,recipe_scrapers,0
+104,allegro/ralph,web,14,in,383,2521,2726,86,256,496,18ce7dfbdcb94158c35977bc3b43c8ab3e0c2e80,src/ralph,0
+105,openvinotoolkit/nncf,dados,14,in,596,1207,2199,82,1220,319,2af8d5cddc2f29c2a20fe28d1a7b6ff4c049ded3,nncf,0
+106,robusta-dev/robusta,cli,14,in,286,3109,1841,91,777,181,541aee3f2d1206f790625e5121130080759f7d32,src|src/robusta,4
+107,markqvist/Sideband,geral,,out: (d) 36 closed issues up to T (<100),379,1862,804,7,757,36,69ab9105909c507d0aa86b6ab336f0286b7c7449,sbapp,
+108,pythonarcade/arcade,geral,14,in,373,2088,5871,171,819,1111,0e8403a333d4c98ad340df64c353b25bec9b3d0f,arcade,1
+109,mozilla/kitsune,web,15,in,374,1660,10549,181,1423,560,ef0db4c727b2748ce68283c2fdd42c84b564d491,kitsune|wsgi,0
+110,diffgram/diffgram,dados,14,in,570,1911,5794,23,1035,362,bc44bfa77c3555ec591681a355701248564b19fe,default|eventhandlers|local_dispatcher|shared|walrus,0
+111,kellyjonbrazil/jc,cli,15,in,285,8691,3800,50,867,297,b66c5dbf55b5d58e6dc53bf0bb385cb7a6aa7fb7,jc,0
+112,OneDragon-Anything/ZenlessZoneZero-OneDragon,geral,,pending: (d) not checked,365,7237,545,15,545,,08f8007a526455bc4258cf02eca120fce8f691a6,src/one_dragon|src/onnxocr|src/zzz_od,0
+113,buffer/thug,geral,,pending: (d) not checked,358,1046,6046,47,578,,e4fb3062233f01c323cd5172971b481cd6367a67,thug,0
+114,secdev/scapy,geral,,pending: (d) not checked,358,12593,6539,505,484,,30b0398863cb0f54a1988b7e42f63c3cd5b5d506,scapy,0
+115,jayofelony/pwnagotchi,geral,,pending: (d) not checked,352,2940,3637,199,1891,,e582925a8fc6a286d3206abce8c5fc4f0c4a5d8d,pwnagotchi,0
+116,hydrusnetwork/hydrus,geral,,pending: (d) not checked,349,3229,1113,23,379,,272485f6a8a9bf6a463a5911c6d616151958a5ec,hydrus,0
+117,mozman/ezdxf,geral,,pending: (d) not checked,344,1459,8874,39,1861,,4f5e04adb9a7599acb1c6a187edb49ad6ca73d45,archive|src/ezdxf,1
+118,Exa-Networks/exabgp,geral,,pending: (d) not checked,337,2311,5230,148,269,,db9cd1b95bd5d6937afd3f3fa40b50021b34f151,src/exabgp,0
+119,cloudtools/troposphere,geral,,out: generated code (>=50% of the sample with a generated-code header),337,4943,3187,528,294,,ce908074caa402409c92a5a8e39eb7618a1759d0,troposphere,26
+120,zigpy/zha-device-handlers,geral,,pending: (d) not checked,333,1142,1455,376,511,,a0646a0794dabd8b7e9b64090d6fbf0ab28428aa,zhaquirks,0
+121,metabrainz/listenbrainz-server,web,,"out: (d) 0 closed GitHub issues up to T (<100; external tracker, not checkable automatically)",370,1030,11918,147,4031,0,d98ef2d13bd811680bc93e80753e7323e0843f19,data|listenbrainz|listenbrainz_spark|mbid_mapping,0
+122,readthedocs/readthedocs.org,web,15,in,367,8393,20550,542,1171,5376,d8c4e7eadaad56ab6e5bd37f1322d65a5b1cc029,readthedocs,0
+123,intel/neural-compressor,dados,15,in,558,2713,3573,125,1664,200,24458114c0765e177b3f4dfbb73d7cfda6b196ab,neural_compressor,0
+124,thonny/thonny,cli,15,in,284,3960,5276,84,680,2515,f8e958f45c2c392100dd75f6cd1c2a410d262ae6,exa|thonny,0
+125,intelowlproject/IntelOwl,web,,pending: (d) not checked,360,4742,2567,67,1443,,4f50c5d98bb460d7565f67f6ef0ff9279d717c43,api_app|authentication|intel_owl,0
+126,MasoniteFramework/masonite,web,,pending: (d) not checked,357,2360,4137,96,134,,a76a015514d2b152505e74bb9726a3ec5c3f003a,src|src/masonite,0
+127,litestar-org/litestar,web,,pending: (d) not checked,357,8497,2898,220,1905,,5a4bf20c4497e09b12432cbd6e7fd81cb30be8a2,litestar|test_apps,0
+128,mealie-recipes/mealie,web,,pending: (d) not checked,348,13470,3001,135,2070,,cff33cb15c9c0faa9f8a7698076bc54a833dfd32,mealie,0
+129,django-cms/django-cms,web,,pending: (d) not checked,341,10674,16155,581,291,,cca00a57a508d83a53e5e86cea6da6caa17a4fff,cms|menus,0
+130,cms-dev/cms,web,,pending: (d) not checked,334,1041,4383,98,23,,f0d969b43a3bca99241209aa65606356b3eb943e,cms|cmscommon|cmscontrib|cmsranking|cmstaskenv|cmstestsuite,0
+131,modoboa/modoboa,web,,pending: (d) not checked,333,3541,4989,121,1011,,afee21fd99404a0c6dbb45f980219f92ad234801,modoboa,0
+132,widgetti/solara,web,,pending: (d) not checked,319,2180,1604,43,1257,,89d1cac83789ad1be3da17dee475312c697329d8,solara,0
+133,psychopy/psychopy,dados,15,in,547,2093,24511,318,5055,1524,2110f49501e1b653a7868db88f0cc622f2ad8f28,building|psychopy,0
+134,canonical/cloud-init,cli,16,in,262,3828,7082,505,1287,1998,654cb4414b29ab845e0fdad97b5beca8721844df,cloudinit,0
+135,pst-group/pysystemtrade,dados,16,in,547,3542,4397,66,1713,470,d7eb7000023aa5a8f3f165527947bdc7559b1a77,data|private|sysbrokers|syscontrol|syscore|sysdata|sysexecution|sysinit|syslogdiag|syslogging|sysobjects|sysproduction|sysquant|systems,0
+136,Yelp/paasta,cli,,"out: (d) 0 closed GitHub issues up to T (<100; external tracker, not checkable automatically)",258,1734,13995,326,1403,0,a0e932bba990f8ef3e6980b1af36a60dc1f28cd4,k8s_itests|paasta_tools,4
+137,angr/angr-management,cli,16,in,257,1188,1894,61,596,263,84c85ced67441be01915e9b3ca52b0f4c5e95d0a,angrmanagement,0
+138,deepspeedai/DeepSpeed,dados,16,in,546,43206,2480,363,1353,1841,2a56f53395b2e0ef2ffe9947671fe153ba026328,accelerator|deepspeed|op_builder,0
+139,treeverse/dvc,cli,,beyond the cap (batch > 16),257,15909,9333,323,1383,4564,2c871ba432f2e6df8401ae4e2c781afd05fffbf2,dvc,0
+140,stanford-crfm/helm,dados,,beyond the cap (batch > 16),545,2935,5227,120,2123,1040,9cb6befda812332edec38cdef6b4e4fb0dc40412,src/helm,0
+141,robotframework/robotframework,cli,,beyond the cap (batch > 16),250,11926,14673,215,998,4284,d007855fea4957031cb952c4157fa36dfb3b7228,src/robot|utest,0
+142,mlrun/mlrun,dados,,beyond the cap (batch > 16),526,1702,5326,89,2981,222,b1d18cafc35ff15ecc03ee7f9c1744c6c92d431f,automation|mlrun|server,0
+143,mesonbuild/meson,cli,,beyond the cap (batch > 16),247,6642,15004,1034,2082,4393,2b80d4cca174916a4b6d0c47c54ad56795741bb6,mesonbuild|unittests,0
+144,roboflow/inference,dados,,out: (d) 74 closed issues up to T (<100),516,2474,3697,58,3697,74,a2b8c7d381dd55fb69e986be99d5b803d14c6ca1,development|inference|inference_cli|inference_sdk,
+145,explosion/spaCy,dados,,pending: (d) not checked,508,33947,16173,773,552,,5010fcbd3aa26df86f987b4b5888d93d47f4efe8,spacy,0
+146,aeon-toolkit/aeon,dados,,pending: (d) not checked,506,1458,4473,307,1499,,09cee0ae870928fdfbe01e2e4e50190c1ae1ef87,aeon,0
+147,marimo-team/marimo,dados,,pending: (d) not checked,504,23050,1713,53,1713,,5a903fd5320d71e002fde7146e8e904c8540e791,marimo,0
+148,astropy/astropy,dados,,pending: (d) not checked,478,5328,38014,664,4109,,3741ee8773214e82446eb0f0f329774e7743e7bf,astropy,1
+149,aws/sagemaker-python-sdk,dados,,pending: (d) not checked,474,2268,3839,485,1176,,9101d23eefc5cd8678d89194be218f7b0d12b848,src/sagemaker,0
+150,huggingface/diffusers,dados,,pending: (d) not checked,474,34684,4547,767,3648,,8fcfb2a456e5c35d6d532faccf4859d303c22501,src/diffusers,0
+151,metadriverse/metadrive,dados,,pending: (d) not checked,471,1252,785,20,252,,8be4087b24e58d3b834cad358e27f75d409769dc,metadrive,0
+152,jax-ml/jax,dados,,pending: (d) not checked,471,36381,23003,782,9922,,d27fce6981e8a6d27a9e2ef683f024cbf62ae2bc,jax,0
+153,smicallef/spiderfoot,cli,,pending: (d) not checked,246,23100,3742,60,72,,0f815a203afebf05c98b605dba5cf0475a0ee5fd,modules|spiderfoot,0
+154,volatilityfoundation/volatility3,cli,,pending: (d) not checked,245,4466,4513,89,916,,10ac21da2cbca02d47dc9aa938c2fe0d560af23d,development|volatility3,0
+155,mitmproxy/mitmproxy,cli,,pending: (d) not checked,240,45303,10714,565,665,,68c4e9ff35b9ce341e5d0d9f0d6b073f966ac73c,mitmproxy,0
+156,skypilot-org/skypilot,cli,,pending: (d) not checked,239,10682,1955,100,1273,,e870839aeed16c118c0eb1f4889efc20006c27c4,sky,0
+157,cartography-cncf/cartography,cli,,pending: (d) not checked,238,4125,792,93,179,,9524c42b6c40e3c845d3eb144679ed671ff3ab47,cartography,0
+158,saulpw/visidata,cli,,pending: (d) not checked,234,9323,7750,106,1754,,d1ba5c729a1b4b2290a16909d8026cd7068bbfef,visidata,0
+159,platformio/platformio-core,cli,,pending: (d) not checked,232,9509,6576,92,437,,4230b223d2cf307408fdd4b1e077f0b149221f13,platformio,0
+160,AcademySoftwareFoundation/rez,cli,,pending: (d) not checked,230,1096,3978,207,175,,f0e40fd478e1eea2d0a0f7da2556f49a857e8dd2,src/build_utils|src/rez|src/rezgui|src/rezplugins,0

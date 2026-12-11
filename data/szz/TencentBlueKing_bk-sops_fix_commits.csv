@@ -1,0 +1,224 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+01ea4b38d357e5444c0c2452c747015545a966c0,1789356284,fix: 默认关闭 Mako 子进程禁网隔离 --story=860752509,1,1,1,0
+ef7bd5281ccae85d350073813f50f507e9c453f6,1789356283,fix: 默认关闭 Mako 子进程禁网隔离 --story=860752509,1,1,1,0
+253bc2ccd77cf52871df0699b0737f67c19ad8db,1789355131,fix: 标准运维默认使用子进程渲染 --story=860752509,1,1,1,0
+3fd3e68903e70ea7e759e78be107532c8385039e,1789355053,fix: 标准运维默认使用子进程渲染 --story=860752509,1,1,1,0
+76b9bf24e34ba9a14c666ca3a864090fa3250896,1789353692,fix: 补齐HB分支 Mako 安全配置和系统上下文兼容 --story=860752509,2,18,4,0
+a9432cbd06be18bd646f62c5962c91e89a59931e,1789117277,fix: 修改智能体调用逻辑 --story=137888690,2,6,2,0
+7ed912d4f219def36d239ae6c4b895b31952a32b,1789043688,fix: 保持系统上下文持久化兼容并支持隔离渲染 --story=860752509,1,1,1,0
+846f4ca3ac8dad740833bbafbd73646047ef32dd,1789025281,fix: 修复任务清理和注释描述问题 --story=136676756,2,1,1,0
+ed406c8141369aeb44f87ed94e6e4f32da0a7dc6,1788851352,fix: 修复下拉框参数格式转换问题 --story=163479652,2,1,1,0
+af62ff090bd998daf81dee231f09cf40633d5a66,1788786449,fix: 校验 Mako 配置并修正导入防护和风险标记 --story=860752509,1,55,3,0
+39b3f8f3f9fa32c5910a593a96ee773a31ba16b2,1788784344,fix: 同步 Mako 发布依赖并接通隔离配置 --story=860752509,1,1,1,0
+04662fec2ce3b3922715b4a55ce1c51690258cab,1788443234,fix(mako): 注入模块 deny-list 兜底 + always-on 收紧回归（引擎升级后强制生效）--story=860752509,1,0,0,1
+56ba06913f246b0fc89635052491387d4680390f,1788429564,fix: 修复review问题 --story=163479652,1,1,1,0
+35ccfa313273d02bcba1fa17313c1ab4c8557d4f,1788428877,fix: 修复网关create_task变量入参格式转换问题 --story=163479652,1,7,2,0
+7781db9a3b8d7a36affbf82bde5785183a130f13,1788405839,fix: 旧 pipeline 缺少 resolve_import_object 时跳过 datetime.datetime 别名 --story=860752509,1,0,0,1
+0dfd2249fdf9d284a404e56d4b0bfd01b32bf8f5,1787846449,fix: 优化节点回调重试日志与告警分级 --story=128811166,2,44,5,0
+e34f008ae1c3214ab6763707ba8805b607ec7aad,1787642300,fix: 修复 JOB 插件回调客户端重建 --story=133649781,1,4,2,0
+f8fd808edc5ced3829957e4f2a768290636ce20d,1787558139,"fix: 完善导入yaml流程文件时，会丢失字段上的need_render问题 --story=1010131351137448174 # Reviewed, transaction id: 84930",1,1,1,0
+37dd481c9e156297bc40d06bf4bd83f9bbf7c987,1786931904,fix: 支持配置插件网关业务Scope类型 --story=133649781,1,0,0,1
+c01999333d535e737f1da498c6ebaa83a4dbed64,1786523914,perf: 两阶段查询改用排除主键索引并收紧触发条件 --bug=1010131351162150454,2,32,2,0
+bf2f0dfc49a570b4f45ddab87e377861ee2cc06e,1786503097,perf: 排除任务 ID 查询的两阶段优化 --bug=1010131351162150454,1,0,0,1
+001603cba1c1264e28c33fee3b44b887bd1d441e,1786434310,perf: 优化未执行任务列表查询 --bug=1010131351162150454,2,2,2,0
+31c55fa3ca49a93f9482e9f135cce8f23af52923,1786353871,fix: 兼容免登录网关委托审计 --story=136920805,1,5,1,0
+464059602de2e485c74f66fb7b12da9045a1d04f,1786330190,fix: 校验委托审计应用身份 --story=136920805,1,6,1,0
+41be277896ce75d0f81a74adc54b331383199410,1786086855,fix: 修复审计上报回归与查询开销 --story=136920805,9,21,2,0
+99df96e4d3ae8cd99f8c176500b6c40e8996e1fe,1785925036,fix: bamboo-pipeline 升级到 3.24.15，诊断判据降噪 --bug=1010131351157180998,1,0,0,1
+c5923c13ff067c01d151d75bec2422bce5b11adb,1785816035,fix: 补充检测加治理窗口上界，避免历史僵尸任务占满取样批次 --bug=1010131351157180998,1,0,0,1
+602349bd0d7832f126b71e47cb388fddb8616aa9,1785761342,fix: 修复卡住诊断补充检测把正常收尾的短命任务判成卡住 --bug=1010131351157180998,1,0,0,1
+028b100c5677f43c4a9169db3f6395b9115878db,1785211602,fix: 修复插件网关回调路由 --story=133649781,1,0,0,1
+5bc70f86721abbd629098bf2d0d2e58f2a7c791f,1784787798,feat: 卡住流程治理控制台(病历列表/详情/状态/动作) --bug=1010131351157180998,1,0,0,1
+99dcad2bf287d73510a680e21618c242cb43386a,1784713125,fix: 修改网关资源配置 --story=135713970,1,1,1,0
+0976c27364005ef5537a3db9e9f1e5e888eb7f5f,1784625585,feat: 诊断案例只读列表/详情端点与证据增强 --bug=1010131351157180998,1,0,0,1
+e2ea2b816e1c7b5fc64132fdc2f5363727b86b55,1784625506,feat: 接入 pipeline.contrib.diagnostics 并配置 M1 检测打底安全默认 --bug=1010131351157180998,1,0,0,1
+3bbb40e6ef4d81b96c99bcbf1a482cd5bc69654e,1784624595,feat: add task diagnostic actions and alerts --bug=1010131351157180998,1,0,0,1
+c3842fb188b962c198eede2c5a5eb2386c670a9b,1784624595,feat: add task diagnostic admin entry --bug=1010131351157180998,2,3,3,0
+adda76c44b7cc1ec09318b9a30611bc8b416bca2,1784616643,fix: 补齐插件目录分类元数据 --story=133649781,1,7,1,0
+b0691d5ba25aeefdf33cd38fabe06dcac2facafb,1784554385,fix: 修复插件目录版本与HTTP参数 --story=133649781,1,1,1,0
+131313ee529ece318472e0cc935e3b6e63d562a8,1783602659,fix: 自动跳过节点运行时允许跳过 --story=135095943,1,0,0,1
+bc654551c3b72152ba75a65159887155f759b7df,1783393203,fix: 修改上下文变量返回 --story=135713970,1,1,1,0
+aac03032daf1776aaa8b78b11914355c2ecf0a0c,1783390238,fix: 修改上下文返回格式 --story=135713970,1,1,1,0
+d9909757615e08298ccddd7fea821503a43b6502,1783337447,fix: 修改时区获取机制 --story=135713970,2,6,5,0
+d7e5b492e82eaaa69a26b563ff0739c83b448591,1783327134,fix: 精简PR修复范围 #8137,1,19,1,0
+783da43c6cc887868862e30be9b73b271f9010f8,1783327075,fix: 功能优化、页面字体显示优化合入 #8137,1,1,1,0
+dd46c2c240018fed73a9566859e978255deb29f1,1783050025,fix: 优化批量筛选标准运维界面需要更新的周期任务后端接口 --story=1010131351135399769,3,1,1,0
+375498ecb63a1dce858f0282361e3fbab64b4e0a,1782200028,"fix: 修复第三方插件输入密码变量，在输入密码时能自动解密用于后续输入操作，解决日志会打印解密后的数据的问题 --story=1010131351135135041 # Reviewed, transaction id: 82303",2,13,8,0
+437b83fd923e1a25fb75948ef1c5de93f0873cdd,1780536562,"fix: 修改review问题 --story=134659099 # Reviewed, transaction id: 81444",1,1,1,0
+a0bb50ef1683c6abada8f2f4dcd9978bcbb170de,1780481790,fix: 修复变量预览接口越权(BAC)与远程插件 Git 包源 RCE 并补单测 --story=0,5,18,2,0
+b7d236434c5fe00121fed330a79228e3c7ad2496,1780456497,"fix: 修复http回调配置校验问题 --story=134889193 # Reviewed, transaction id: 81389",1,5,2,0
+99598ae58b49d821b23bbc06063508e13fe50bb6,1780314642,fix: 兼容执行方案整型ID参数并固定CI构建 --story=134672928,1,4,1,0
+01c9d39bb17e93dd313874227441ee70b1401e47,1780295530,feat: support nodemgr plugin. issue: #8338,1,0,0,1
+a7d4ae42793f3f68cd45aef09a1fade193f54477,1780042257,fix: 处理 PR review 提出的越权与健壮性问题并补单测 --story=0,2,3,2,0
+4b7ea77166b9bceb3f08d90ae0586236d50e2a78,1780028532,fix: 修复 query_task_count 等接口残留越权(BAC)与信息泄露并补单测 --story=0,8,21,12,0
+c312acc400ae61354e12bd3a7c2f6a003018c9a9,1780025250,fix: 补充修复多接口越权(BAC)及信息泄露问题并补单测 --story=0,4,8,5,0
+a74066ad9040511f38e11c1cdcbdecf30a79859d,1779991724,fix: 修复多个接口越权(Broken Access Control)问题 --story=0,8,29,9,0
+393c6606d3c3d781e3f2f8c859225bf53c9d4db8,1779262383,fix: 补充网关日志接口对象绑定校验 --story=0,1,2,1,0
+23bc95f56f83a819f7eca835cc215d397eaa4232,1779181192,fix: 修复权限校验问题 --story=132553972,1,0,0,1
+740ac49de9b76eaf688579cadffadc119bfb904d,1779109559,fix: 优化自动化测试删除和配置解析 --bug=158125098,1,6,2,0
+893269e15ecd328e14470dcde143c1590d373fbb,1779105540,fix: 补充默认项目切换权限校验 #653488,3,11,4,0
+94cadd85404aef2d7a32c48f09366712f13de316,1779094810,fix: 修改众测测试问题 --story=132553972,3,11,4,0
+a286506e6002658c0180f017751b2b61ee06ddda,1779087565,fix: 加固自动化测试接口鉴权 --bug=158125098,7,28,2,0
+7d5e49c3b5edbbef808729f08afc037979357350,1778828595,fix: 加固 DomainValidator SSRF 校验 --story=134336152,1,5,1,0
+d50d44b23ed22933c7557ce0febbb0f5d274fef4,1778828590,fix: 修复 Legacy HTTP 请求插件 SSRF --story=134336150,1,0,0,1
+bf455db36e47832aabaeccdd5660e0b0e78ce4ff,1778749078,feat: support nodemgr plugin. issue: #8338,1,0,0,1
+1966af0589ed5db2363b68b53baf93a37d7af67c,1778575431,fix: 移除未使用的业务角色人员接口 --bug=157886771,2,27,5,0
+2504cc93fc09a6ef538b5557000cafe7cfea09a6,1778573609,fix: 补充轻应用页面入口权限校验 --bug=157879162,2,7,3,0
+68c361ec881654d78bb7baf3c68d8e2169f4413e,1778572992,fix: 修改版本号 --story=132553972,1,1,1,0
+5b4950934d4de8bdcdd5a86f5fae056128ba76d2,1778472114,"fix: 修改密钥配置逻辑 --story=157782316 # Reviewed, transaction id: 79889",4,36,3,0
+935a8d7af4a5313e46621d4cd1c5f9b41e8d0190,1778466749,"fix: 节点回调接口权限问题 --story=157782316 # Reviewed, transaction id: 79878",4,8,5,0
+534cf52272d8e138e75cffb08e2663b14dbef7f3,1778313700,perf: 优化最新执行任务查询布尔条件 --bug=157241928,2,14,4,0
+409adc315d4b0b516ba22a3006438c0ef697da97,1778229398,perf: 优化APIGW任务列表分页查询 --bug=157241928,1,2,2,0
+f0f94b94db358a4b814f8fb602ca6ef1ee0be23a,1778068185,perf: 优化任务列表关键词筛选执行计划 --bug=157241928,2,1,1,0
+cb6b45657f0f3b0c7e8f0cf55f26ad675573f7de,1777461048,"fix: 修复sops网关接口preview_task_tree没有校验用户是否拥有模板view权限问题  --story=1070120217157490643 # Reviewed, transaction id: 79495",3,0,0,1
+8abd5d080043dd70d58662a44789b208a9844d1d,1777364014,fix: 修复版本号 --story=132553972,1,1,1,0
+a87de343e2481d43d8b752a05ea55c157af43d8a,1776918078,fix: 优化最近执行记录查询避免坏执行计划 --bug=157241928,2,15,4,0
+beba98e48b8c623139330db7ffa48d18ea5dc36f,1776838741,fix: 增加独立子流程 callback 竞态修复与恢复工具 --bug=1010131351157180998,1,0,0,1
+3a04d62bbeb0c5878f49b8a0e0b23b38d5bcf66e,1776246248,fix: 修正子流程模板 ID 类型转换及回归测试 --story=133509531,1,8,2,0
+d14f03fbed60b30593ae1cf35faeb9fea0f7fd5f,1774862658,"fix: 修改review问题 --story=133100696 # Reviewed, transaction id: 77164",2,3,1,0
+9ec38f1e9fa70d9dc279bc0d6cf11fbdd1d8415c,1774595730,fix: LastExecutionConstantsValidator 增加 template_source 合法值校验 --story=132976633,1,0,0,1
+b7709d6e88d69e8a79c6e7a721d589e01cddb1ad,1774509385,fix: AI排版暂时使用本地算法实现 --story=132766370,1,49,3,0
+1fcf6668af67ba562a7afb2fe1ee8f672f3ecf60,1774338358,fix: 修复修复ujson无JSONDecodeError属性导致异常捕获失败的问题 --story=132766370,1,2,2,0
+1d383406fa44a1ebb31133e850af2a5ae1d97f81,1774265177,fix: 完善AI排版接口返回数据 --story=132766370,1,8,1,0
+25e9df5130ad38e379a9b1ad3f1524385f569d2f,1773902565,fix: 修复 monitor.py 中 django.conf.urls.url 的 Django 4.x 兼容性问题（url → re_path）,1,2,2,0
+d28733e41a013bc117ea7738c96a2f29cfa752fc,1773901789,fix: 修复 AI 通知任务的 celery 装饰器兼容性（@task → @current_app.task）,1,2,1,0
+a999fe03e95c1bd175e1c10910a41485deb05055,1773289710,fix: 修复pipeline plugin import 的问题 --bug=132544238,1,7,4,0
+2f256c281ae813bd7e58f873b8155b3d18d93e79,1773213182,fix: 流程编排鉴权 --story=131050991,2,7,3,0
+f9d3adf5c46e56d7e4b7873c3bc0c5056bc1507b,1773115987,fix: 周期任务开关操作时刷新更新人 --bug=132378020,2,14,4,0
+264e4cbf84d836da6d75ac292f72dff04378aa7f,1772703256,fix: ai报告通知截断兜底逻辑长度限制由字符修改为字节 --story=131238327,1,6,2,0
+5b89889ea1b023e9365ebfe06ea2b28e5d8c4c63,1772682955,fix: use accurate error message in get_template_info exception handler,1,2,1,0
+f1fddd65ff6520776b7cd62638c2db4f19e3bfde,1772682377,"fix: use safe pop(key, None) in both format_template_data branches",1,2,1,0
+7fbb3b3f267647a114bd4cf88bf1947776154733,1772681617,fix: use COMMON constant instead of magic string in replace_template_id_recursive,1,3,1,0
+a3a78d971e18acd66195391fef5c97b281882cf5,1772681129,fix: 企业微信个人通知修改为仅支持通知执行人 --story=131238327,2,50,3,0
+781ec32aba52cab5b2c86e4d3d4069ffc8240546,1772611156,fix: 添加ai错误分析报告内容过长截断逻辑 --story=131238327,1,10,1,0
+1c7e7c24aacc95d7606c5ee23a8f34228f548ffc,1772514945,fix: 添加AI通知独立worker配置 --story=131238327,1,1,1,0
+78600aff73059012f093e20e3316eee4fcda9197,1772433365,fix: 修改AI通知任务task_id获取逻辑 --story=131238327,1,1,1,0
+f13e07df558759f921b67792fe4d8e40987d9607,1769743553,"fix: 修复webhook请求参数json格式转换问题 --story=154050993 # Reviewed, transaction id: 73136",1,0,0,1
+c9e8b0a1d557fb629b884f4a571efc0b43202ab3,1768460391,fix: 修复apigw下两个接口get_task_node_log和get_task_plugin_log两个接口鉴权问题--story=130004643,1,4,1,0
+f4fb1b64211d13d96ded4ea491be2177bd777d0a,1767061484,"fix: 修复网关api请求变量结构转换问题 --story=152536452 # Reviewed, transaction id: 69902",2,5,3,0
+daef4b7449614735660932317f063412bb1cfaf3,1762172524,"fix: 修复模板导出和周期任务更新问题 --story=149963760 # Reviewed, transaction id: 62942",2,2,2,0
+671e85f76e2219378ad509546c8f5d3cca94f72e,1760516122,"fix: 列表接口兼容流程通知方式默认数据 --story=148213756 # Reviewed, transaction id: 60646",1,3,1,0
+ad1b01ab4f73534fd67039540f087b91f57ef32f,1760513376,"fix: 兼容流程通知方式默认数据 --story=148213756 # Reviewed, transaction id: 60636",1,3,1,0
+22780b6fd3b1a01c955a21e2b1598eddf7098ce7,1760445397,"fix: 修复任务子流程未执行节点变量渲染失败 --story=149102381 # Reviewed, transaction id: 60517",1,0,0,1
+3c3b97f81cd95a396080391d8f5f06597dc1b874,1760444889,"fix: 增加去重逻辑 --story=127854750 # Reviewed, transaction id: 60507",6,11,3,0
+2421eac8b80cfc617032df6e1a503c8bc290ac31,1760413664,"fix: 修复资源审批人为创建人和更新人 --story=127854750 # Reviewed, transaction id: 60395",5,5,1,0
+af95444deca20fcdf7d85d87cd55261331ee783a,1760147437,"fix: 修复代码导包规范问题 --story=127611598 # Reviewed, transaction id: 60047",12,94,17,0
+d0ed5ff660a1960df303ec1c03ab41059e60ec51,1759201112,"fix: 调整参数处理逻辑 --story=127611598 # Reviewed, transaction id: 59677",11,21,2,0
+2d2e5d1fe2fad4d8b2117ac1c1e4b18d17125a49,1759117081,"fix: 修复循环流导致yaml导出失败 --story=148536703 # Reviewed, transaction id: 59565",1,0,0,1
+53999c6707e9105757f166112a3b8290c646af13,1758781544,"fix: 修复参数类型处理错误 --story=127337064 # Reviewed, transaction id: 59170",1,1,1,0
+47d4d61ffbd6e3052eaf9b7ccfed65859268d56d,1758596680,"fix: 修复wenhook回调参数问题 --story=127611598 # Reviewed, transaction id: 58912",1,1,1,0
+b7b9eee6a9502ae2a6103c8ccf978b01624556a4,1758596255,"fix: 修复wenhook参数序列化错误 --story=147958653 # Reviewed, transaction id: 58911",1,1,1,0
+11bf5fb040b47c76cf591b6d6f7e74558ab3d6f9,1758543955,"fix: 修复参数兼容性问题 --story=127611598 # Reviewed, transaction id: 58885",11,19,7,0
+2a475a4eb7b182c651af0912e1741068a46a1ef4,1758195594,"fix: 修复fast_create_task生成的任务获取任务详情报错的问题 --bug=148276076 # Reviewed, transaction id: 58527",1,1,1,0
+498ec5e11433b84172f58d9262045c0e80883401,1758007937,"fix: 修改调试请求错误提示 --story=126514126 # Reviewed, transaction id: 58057",1,5,3,0
+ba474e1fccf0eb73c7087d6d81069694c484aead,1757925387,"fix: 修改数据存储为线程变量 --story=147958653 # Reviewed, transaction id: 57887",2,3,2,0
+0fde8cd473e27e6fc4e98a0937b4725fd841f5ef,1757901688,"fix: 修复用户组信息过滤问题 --story=147892934 # Reviewed, transaction id: 57807",1,1,1,0
+5e4b6d18663e920adc411f8eff5badcee131d114,1757671561,"fix: 修复job插件接口报错问题 --story=147892934 # Reviewed, transaction id: 57762",1,3,2,0
+3cf7b4dcbf2179b087556f5a517b958f86ca73fd,1757665734,"fix: 修复webhook配置信息返回 --story=147958653 # Reviewed, transaction id: 57756",3,14,3,0
+d04fa2efd7c0db83f3df3c15855cd4b29773e37d,1757662053,"fix: webhook测试问题修复 --story=147958653 # Reviewed, transaction id: 57746",4,2,2,0
+7b15f0f31102fa10a1a8e2dc6b43c027c9c96e8b,1756729216,"fix: 修复提示信息国际化问题 --story=147120988 # Reviewed, transaction id: 56252",1,1,1,0
+f875c7393af0126616cf62da45efd638c541f337,1756718147,"fix: 修改错误提示信息 --story=147120988 # Reviewed, transaction id: 56222",1,3,1,0
+aa827dc93127a54f9469ce095273466f069f7ec3,1756717534,"fix: 修改参数错误返回信息提示 --story=147120988 # Reviewed, transaction id: 56214",2,8,2,0
+49f1a8475ace7d9a021f5845f2afee492325b1c8,1756692020,"fix: 修改拼写不规范问题 --story=146567037 # Reviewed, transaction id: 56133",2,3,1,0
+a55ccc91260d04354f3f0e1f00dab5807fb6713c,1756463268,"fix: 补充任务回调信息 --story=126514126 # Reviewed, transaction id: 56095",1,6,2,0
+df47ce1388f832fd62bb3753253add2066498ba0,1756383230,"fix: 修改请求发送失败错误提示 --story=126514126 # Reviewed, transaction id: 55953",1,1,1,0
+692ddee7f76f22d354e8d723476df1cf0ef968db,1756286186,"fix: 更新版本号 --story=147302266 # Reviewed, transaction id: 55786",1,1,1,0
+9dcd5ed5b4537901c6b0f2589a2a93c8581fb6c8,1756195121,"fix: 修复变量ip选择器手动拓扑方式过滤问题 --story=147302266 # Reviewed, transaction id: 55589",1,6,1,0
+5b223f40a7f155e84e6841a4528368bdfe2dc661,1756172614,fix: 恢复异步队列消息序列化方式 --story=126514126 (#8007),4,14,3,0
+22b0ca78593806d5a6811db1fc763f1b58c509b3,1756109737,fix: yaml导出兼容旧版本流程 #7986,1,1,1,0
+54205cc58d0964241998cce39a9a9622298191ab,1755504021,"fix: 修改异步队列数据保存格式 --story=126514126 # Reviewed, transaction id: 54524",1,0,0,1
+4d4170a189283820fbe9726d416c0da8543c7720,1754987004,"fix: 修复更新功能取值错误 --story=126514126 # Reviewed, transaction id: 53872",1,4,2,0
+6f628fcd20d1566279cea0b4212cf7ef4dab395b,1754985937,fix: yaml导出兼容旧版本流程 #7986,1,1,1,0
+2f85af1e917ec70ea5fc7c748600ccb036f6d434,1754902945,"fix: 补充模板查看权限校验 --story=146567037 # Reviewed, transaction id: 53704",2,0,0,1
+03af6bd4ccb91c3e9fe58e195d8d479f3c46f709,1754895639,"fix: 调整目录接口和变量命名 --story=126514126 # Reviewed, transaction id: 53649",2,8,1,0
+26ce8b7aabf1468445637c9405c5105449d431be,1754018877,"fix: 调整返回逻辑 --story=125100805 # Reviewed, transaction id: 52551",4,4,1,0
+7194d6b4677e82433034e614fc68b60c8c6cccbb,1753778111,fix: 修改导入兼容旧版本yaml文件 #7907,1,7,1,0
+b13db7f923b4712d4194fbb1d68385dd83d2ccc6,1753777437,fix: 修改导入兼容旧版本yaml文件 #7907,1,7,1,0
+d2fadcd3fd51fc0ffeb3306b25b2b2fd349612a1,1753762374,"fix: 修改更新逻辑 #7824 # Reviewed, transaction id: 52056",2,6,3,0
+9e3f1eb49e24bc0044536471d6ddbf781476ab72,1753760444,"fix: 修复更新逻辑并同步更新时间和更新人 #7824 # Reviewed, transaction id: 52052",2,1,1,0
+52f4e3954c8fd52ef3e719eb0342a3ae337c3970,1753751453,"fix: 修复逻辑判断问题 #7824 # Reviewed, transaction id: 52016",1,3,1,0
+fbd594a176ee91bd6f719edbb14b875bda7f9bf7,1753695818,"fix: 修复错误信息提示不准确问题 #7824 # Reviewed, transaction id: 51973",1,6,2,0
+fe12f9e2962a79d5ca6b9314685c3eac08c2bcfc,1753689788,"fix: 修复列表页修改范围报错问题 #7824 # Reviewed, transaction id: 51946",1,4,2,0
+4a9502600d6d8d287818dea0cb65c01864d97bfe,1753407422,"fix: 修改公共流程报错提示信息 #7824 # Reviewed, transaction id: 51702",2,24,3,0
+5aea78f329f387e1bd8a7367be1fda794724aaa8,1753257234,"fix: 修复修改子流程使用范围越界问题 #7824 # Reviewed, transaction id: 51476",3,29,4,0
+dd8c189e31f6c2156851731d06ffdadcef8a521e,1753187305,"fix: 修改检验逻辑 --story=124852371 # Reviewed, transaction id: 51423",4,21,3,0
+b358fa4d4b556a1558e35b8bd9ec17fa14504df4,1753183060,"fix: 修复列表页面修改范围报错问题 #7824 # Reviewed, transaction id: 51388",2,2,1,0
+62570f0d43ba74b40ac6b9819934ca990297e1ee,1753165469,"fix: 修复引用子流程超出范围问题 #7824 # Reviewed, transaction id: 51284",1,0,0,1
+e13c2b7297745fb8ee948b0bf19a6d6afc67f777,1753097535,"fix: 公共流程补充测试用例并修复错误 #7824 # Reviewed, transaction id: 51184",1,0,0,1
+83e2aed259a0b786c8c5df17154ac3c2a3961bc0,1752827923,"fix: 补充校验逻辑 --story=125724568 # Reviewed, transaction id: 50993",2,2,1,0
+5dda4f341b8aa7e1e31b9ded00bfe3414d4d49c5,1752742908,"fix: 修改可见范围控制逻辑 #7824 # Reviewed, transaction id: 50799",1,1,1,0
+3740db6f53d7d65e401198cdc040fbfc7c7f9b86,1752652436,"fix: 修复规范问题 --story=125852796 # Reviewed, transaction id: 50586",1,0,0,1
+4932ef3ec3a6b96ea9ae634cb5d4b93320d0505c,1752629899,fix: 公共流程新增列表页修改接口 #7824 (#7905),2,0,0,1
+90903618f188871bb0ed7dd4e0ca6b63bcb71efb,1752230267,"fix: 公共流程使用范围返回项目名称 #7824 # Reviewed, transaction id: 50061",2,5,2,0
+021eb45f8d9472c6e9b6e974d92cca2b4af1c32d,1751942339,"fix: 修复遗漏数据返回未被参数控制 --story=124898883 # Reviewed, transaction id: 49293",6,13,4,0
+c3b7cec205cefd111afa0702cc12b3e697f36a98,1751605784,"fix: 更新社区版版本号 --bug=144422277 # Reviewed, transaction id: 48921",1,1,1,0
+aef27bb7502c8eed1363b0277384b98276042afc,1751597325,"fix: 更新社区版版本号 --bug=144422277 # Reviewed, transaction id: 48873",1,1,1,0
+d9dd9bc7b154f90a2592882934021b92db50b650,1751596600,"fix: mako模板中的豁免模块去掉json --bug=144422277 # Reviewed, transaction id: 48867",1,1,1,0
+3fddbf7d80e08bbc98a14fb3193116befdf4287f,1751562165,"fix: mako模板中的豁免模块去掉json --bug=144422277 # Reviewed, transaction id: 48841",1,1,1,0
+0ea9fbf438cfffe3100583c59ed861a4dda0e9eb,1751530140,"fix: 补充返回信息 #7824 # Reviewed, transaction id: 48757",1,0,0,1
+644879050a6cf8128aaf0bc74cd6b5651693f9fb,1751457911,"fix: 去除冗余返回信息 #7824 # Reviewed, transaction id: 48629",1,4,2,0
+235995bd52854bf6c25338b6b656b955693ac1c2,1751006795,"fix: 代码逻辑优化调整 --story=124898883 # Reviewed, transaction id: 48009",6,37,9,0
+9b7bf456ad4cc70515a66291b050ea8d515094be,1750936767,"fix: 修复单侧失败错误 --story=124898883 # Reviewed, transaction id: 47913",1,2,1,0
+e32c141056ca00f1f30f29d13f7fecbc5cf7c68c,1749634164,fix: 修复create_task 参数 execute_task_nodes_id报错问题 #7825,1,4,1,0
+fcc5bb21869331159fb4dc5f7442046ac7ef7c92,1749211573,fix: 周期任务限制支持业务豁免 --story=124434410 (#7810),1,2,1,0
+ef337252ee7d185502e99a370045e275d6a1ebed,1749179292,fix: get_serializer_class修改list_with_top_collection返回TaskTemplateListSerializer #7814,3,3,2,0
+55f1ba21f886f3084c3a94e8a81433b96f724a80,1749179063,fix: get_serializer_class修改list_with_top_collection返回TaskTemplateListSerializer #7814,3,3,2,0
+2af888ddc3914557eac054d7b10f4cbbe28e7c06,1749094028,fix: 去除list_with_top_collection接口一些字段 #7814,2,2,1,0
+6c7ba6dfda2435d4e5a00711ed6c97bd4e91462e,1749093609,fix: 去除list_with_top_collection接口一些字段 #7814,2,2,1,0
+303406bb1e3db2b7a0f407b7325eb296c9ac3ded,1748569067,fix: 修复导出yaml变量转换下拉框会变成非法数据源问题 #7784,1,0,0,1
+cae17019deb4b188586f7a2a97de97a60087cca4,1745920417,fix: 含循环流程导出yaml死循环超时问题修复 #7765,1,0,0,1
+4bf06f40e6e0edefbffe3a9b0a2bc3490d6afcd9,1745719459,"fix: 修复bkchat校验错误 --story=122528762 # Reviewed, transaction id: 40348",1,2,1,0
+f4298ba9989da2b0cb7d9532c6a08fd095bec8df,1744605062,"fix: 添加参数实现控制是否返回模板信息 #7737 # Reviewed, transaction id: 38626",1,2,1,0
+de533087162fb7e69f5c06f45826f666da8b9f5e,1742803243,fix: 修复月度查询数据sql拼接错误 #7625,1,2,2,0
+39fd1591aa4f74203f28a3917ad7e18d7265bf57,1742370797,fix: 修复bkchat名称和图标问题 --story=122065757 (#7738),1,4,1,0
+37ae34b936d20c5851c1a63058a82d3038c54040,1740377990,fix: 版本号调整 3.34.1-rc1 #7625,1,1,1,0
+a4e4a440f024b1ea76c2f1aca12e86390152bf6b,1739347602,fix: 修复数据清理中脏数据错误 --story=121862836 (#7700),1,8,2,0
+60c0715762ddec64de5d98fa69e072b699a15187,1739257834,fix: 修复批量任务清理日志主键问题 #7668,1,4,4,0
+420ebcfd19484c0a4ef17ec090976d29f03c31cd,1739241161,fix: 数据清理联调问题修复 --story=121862836 (#7696),3,8,3,0
+640ec045ca24dea29063aad6e41c7c52f09b1f5d,1737367509,fix: 修改get_response传参 #7625,1,3,1,0
+25e156fd42dd8d910d9477b850d106fbe9b5a55f,1737367509,fix: 修改Signal传参 #7625,1,3,1,0
+53bfecea246de79f8c5e5453869149ff33ef1c03,1737367509,fix: 修改LoginRequiredMiddleware传参 #7625,1,5,2,0
+648beef115279fd0546f1adae061427ab31fa5be,1737367509,fix: 修改兼容date_trunc_sql用法 #7625,1,22,2,0
+2d048d9770aacee93968d13dd1fdfc901100d064,1737367509,fix: 解决get_current_timezone().zone报错 #7625,1,1,1,0
+0ce0ca0bfc7e16bf08752367eafc024f7217f562,1737367509,fix: 未登录重定向报错修复 #7625,1,1,1,0
+ac641223c8394a9f621b79195fd4f8e56fad1306,1737367509,fix: job/init.py恢复排序、更新isort版本 #7625,1,4,2,0
+897a79baa6a3c78581ddd59e6506d0049f5c40b6,1737367509,fix: ugettext_lazy导入修改为gettext_lazy #7625,1,1,1,0
+b57a5373d0988ad29cabd275b366ab3f25efa796,1737367509,fix: ugettext_lazy导入修改为gettext_lazy #7625,210,1043,222,0
+75cbe82bb456509055db21b9534a804826a1d888,1737367509,fix: ugettext导入修改为gettext #7625,2,11,5,0
+0061d6622cd7a38f6ada9eaf8fe639f0024e1e35,1737367509,fix: 取消signal()的providing_args参数传入、force_text修改为force_str #7625,8,20,9,0
+c015f081fa147ba3d2515e90e061e003c203accd,1737367509,fix: 修复timezone修改成pytz，页面刷新404LoginRequiredMiddleware传入函数问题 #7625,5,21,16,0
+95117dc494f482d3fee04212f9add94654fe038e,1737367509,fix: send() sender参数字符串传参修改成对象，sha1算法替换成sha256 #7625,5,21,8,0
+178ae966e9d5819504457a310ce2a0b0da84e3c2,1737367509,fix: sha1算法替换成sha256、is_valid使用参数传参 #7625,3,36,6,0
+2fd71ee27d43565240b5a5e3aa81d0ab4d24dbf6,1737367509,fix: 添加补丁兼容mysql5.7 #7625,1,0,0,1
+ca1842d62937298821568bf095b772734caa4806,1737367509,fix: 修改collections.abc导入路径 #7625,1,5,2,0
+9df059cce696fcfe2ac9ff3d6caedccd3eacc956,1737367509,fix: django4.2替换url()为path()、re_patch() #7625,33,352,116,0
+2a1e7e1b2c39b11df12a4373769a8a06f9f70f81,1735896557,fix: 测试bug修改 --story=121224121 (#7670),1,1,1,0
+bea1f397f50f711e0d90be75a17e61156850ed65,1735214121,fix: 添加项目查看鉴权 --story=121224121 (#7656),1,5,3,0
+8cbe7ff62faa1aa06f3efbdabe8d60d0c2cc3d6a,1735005674,fix: 添加公共流程周期任务 --story=121334648 (#7649),1,0,0,1
+f1a2405b8f67528f8780dfb477daac947d107477,1734960668,fix: sre市场功能代码优化 --story=121334648 (#7648),1,1,1,0
+4f3737a0996b60ea02156ab0674095c8c62dd1a3,1734607951,fix: 增加项目鉴权 #7626 (#7641),1,7,3,0
+1a2d30d55c100ceb227d8ed6295390c3f943c74f,1734422257,fix: 流程模板问题优化 #7626 (#7635),2,0,0,1
+30968c0dc2ef286f376456ffb84429be01b5832b,1731901912,fix: 修复 backfill_template_variable_statistics_task 内存溢出问题,1,25,3,0
+14735e4d0cda8b1c682f9d1d92510523aeff01b9,1731312630,fix: 修复流程导入导出引用第三方插件变量报错问题 #7600,1,2,2,0
+d03c65f811324bca27de70eb8b857c77ad8e2e43,1727337647,fix: 处理模板 batch_delete 权限问题 #7572,1,5,1,0
+a6872ae79978caef1ce9fcb08f8cb9820aeb0edf,1726640345,fix: retry_v2变量免渲染问题处理 #7526 (#7529),1,0,0,1
+67f5f6da7aa2fc9f639cab907204034b16953d26,1717055585,fix: 处理公共流程鉴权没有传 project_id 的问题 #ignore,1,1,1,0
+86143271a865532602b3988328f9c2a87fa8d726,1717055085,fix: 修复脚本报错后重试后，脚本内容错误渲染问题 #7433 (#7437),1,0,0,1
+19d212ecd8f0ef28722e297f026bddd808bee45f,1717055085,fix: 修复公共流程无法重新执行，提示无权限问题 #7434,3,8,5,0
+02f82b8803faf776e989295c59cdbd7c3ed7bd4f,1710829703,fix: 修复节点自动跳过时父任务状态未失败问题 #ignore,2,5,2,0
+afc1f3b4d01bd18cb121abb9641d4801ce770a48,1710820509,fix: change_parent_task_node_state_to_running 添加日志 #ignore,1,4,1,0
+5b2c14e050428c009014f34a0958b2ebe1b4b2ae,1710820437,fix: change_parent_task_node_state_to_running 添加日志 #ignore,1,1,1,0
+9664d3a1557bbd5dae7a29fb2f9cd356e92b02e0,1710466960,fix: 修复子任务超时后跳过时父任务状态未切换成执行中的问题,1,6,2,0
+717f5d4622818047768f91950b40317e6f1347ae,1709886827,fix: 修复模版删除时关联资源判断错误问题 #7362,1,14,2,0
+e5422018fda0d472e3ab3007e0939da00370afd2,1704423946,fix: 修复独立子流程节点循环历史输入显示问题,1,1,1,0
+74364f850d4f6b447df95180564ddc0d61c87693,1702624756,bugfix: 修复节点暂停状态查询速度过慢的问题,1,8,4,0
+35ae20c69841440a3368183653a8a0bba0261fcf,1702370183,bugfix: 等待处理状态允许修改任务参数,1,1,1,0
+299a96c36a6763e96f494832187e41da60a95c1f,1702370183,bugfix: 修改子流程暂停时搜索暂停状态会搜索到等待处理的问题,1,1,1,0
+c1fdd086ea47958c5a2d197e874c72eb793be3b6,1702366265,bugfix: 审计页面返回全量数据,1,2,2,0
+1fffb74c8e7c350e4cbaee3a480010cf4cb25f85,1702037357,fix: 我的收藏页面支持展示收藏的项目,3,10,3,0
+66b408e4bae2e1fc6c94fca08c020dbf466055e0,1701778052,bugfix: 修复子流程节点文本下拉框勾选为变量时的值传递问题,1,1,1,0
+f2e5467eee1ba4e587128a4da1de7f5c21cc91a9,1701777605,bugfix: 修复在 CMDB 彻底删除业务后标准运维仍可选中的问题,1,2,2,0
+36811b06c87f271d7e7f5366a9b8e348a5c16026,1701777605,bugfix: 任务执行成功，会收到两条一样的邮件通知 #6721,1,1,1,0
+5a4d9abd8b5971fa0711c011d6c3c70fa3ed4e4e,1701679815,bugfix: 修复节点状态联调问题,2,6,3,0
+e1817daa4a3c807779b362d9b0eb05e564d09c3e,1697714820,minor: review fix,5,29,2,0
+097fbb5ccd66856a2e4fd5195d44d98a2ee6808b,1696944696,minor: unit test fix,1,0,0,1

@@ -1,0 +1,16 @@
+{
+ "repo": "sanic-org/sanic",
+ "sha_T": "da1c6465852c8fc0b77ee2618d845665292045e0",
+ "sha_fim": "5ffc7b3710838eaf016d2f9612a86a08626915e5",
+ "commits_na_janela": 58,
+ "assunto_com_termo": 16,
+ "excluidos_cosmeticos": 2,
+ "fix_commits": 10,
+ "ghost": 2,
+ "taxa_ghost": 0.2,
+ "pares": 25,
+ "arquivos_T": 125,
+ "buggy": 14,
+ "pct_buggy": 0.112,
+ "segundos": 1.4
+}

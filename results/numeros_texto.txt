@@ -1,0 +1,54 @@
+
+== III-A Project selection
+projects per domain: cli 18, dados 20, geral 19, web 19
+funnel projects (S7): 48
+drawn projects removed by criterion (d): 12 (no closed issues: 8)
+drawn projects replaced, DPy does not finish: 5 (sphinx, from the initial list, makes six)
+drawn projects replaced after manual review, generated code: 2, copied code: 1, above the cap: 1
+largest project: espnet/espnet with 965 files (2.5%)
+files of the production filter correction: 78 (0.2%)
+
+== III-B Snapshot and window
+production files at T: 38727   LOC: 6.9 million
+
+== III-C Smell detection
+files DPy could not decode in the first run: 1725 (4.5%)   after the UTF-8 run: 0
+files readable in both runs with identical reports: 98.97%
+analyzed files with the NoneType error: 2698 (7.7%)   files with a syntax error: 19
+
+== III-D Bug identification
+commits in the window: 171386   matching a fix term: 49122   cosmetic or release: 3317   fixes: 16157   pairs: 47472
+ghost fixes: 16.6% (project median 12.5%)
+buggy files: 8106 of 38727 (20.9%)   latent: 7061 (18.2%)
+buggy files that are buggy only through introducers made after T: 12.9%
+projects with fewer than ten fixes: 8
+files touched by a fix that are buggy: 90.5%
+fixes touching more than ten production files: 169 (1.0%)   only source of 18.1% of the buggy labels in the RQ1/RQ3 base
+
+== III-E Dataset and variables
+files without code at T: 3481   correction files also without code: 11
+analyzed files: 35160   RQ1/RQ3 base: 32462 (6.0 million LOC)   projects in both: 76 and 76
+smelly with n_det > 0: 89.5%   clean files then: 3396 with median LOC 5
+smelly with n_det > 10: 47.5%
+share of all detections (RQ1/RQ3 base): long_statement 36.7%, long_message_chain 26.9%, magic_number 18.0%, long_identifier 11.2%   together 92.8%
+
+== III-F Statistical analysis
+buggy files per project (RQ1/RQ3 base): median 22.3%, range 0.2% to 71.8%
+
+== RQ1 (Table II and text)
+  grupo files buggy median_LOC median_churn zero_density mean_density median_density_buggy
+  clean 17039 10.4%         29            1        89.6%          9.0                 35.7
+ smelly 15423 33.5%        188            5        66.5%          6.0                  9.3
+risk ratio of buggy, smelly vs clean: 3.2
+buggy clean files with at most 10 LOC: 98, mean density 600
+mean density among files with at least 50 LOC, smelly 6.0 vs clean 5.3
+
+== RQ2 (text)
+median per smell OR, implementation 3.93, design 2.01
+
+== RQ3 (text)
+Spearman correlation of log(1+LOC) and log(1+n_det): 0.86
+logistic model with a fixed effect per project, OR of smelly: 1.30 [1.18, 1.43]
+
+== VI Threats to validity
+buggy rate of the analyzed files with the NoneType error: 43.1% vs the RQ1/RQ3 base: 21.3%

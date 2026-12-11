@@ -1,0 +1,230 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+f545c8b62fc2a731ff539fcf670bcd25819b6f88,1788561104,Fix Conv*Subsampling mask so encoder olens depends only on ilens,1,8,3,0
+468b93c512ca0d46e30b8483a7bdb3980c617660,1788471401,Fix path traversal (tar-slip) in model-archive unpacking,1,9,2,0
+b2f5391d81e09c69ea9e1b41f149375850f8dea2,1788329243,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+aea1d8c9cf74edf8f879e25d3c7a63af16f1857a,1788327173,Fix ProcessContext import in AbsTask,1,1,1,0
+7173efb797b7b97a5b9c550324c05c4bca7b3d93,1788239255,Fix BatchBeamSearchOnline.process_one_block missing minlen in the block_size==0 path,1,1,1,0
+e4ec991328de7aaee7415b5cc342840c3515da93,1788096835,fix(state_spaces): drop the stray positional argument in DownSample.forward,1,1,1,0
+9703040903ef5961005549c3332ac4be23d8e544,1787743295,Fix state_dict: use np.generic check to correctly convert numpy scalars in all NumPy versions,1,6,1,0
+bedb46ecb60369f0c37a05ffe031026c82713e6f,1787710793,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,7,1,0
+c7b775d6b2db9f6d6631b86546f6f739942c6d10,1787710270,Fix reporter state_dict to use weights_only=True-safe types; remove CI unsafe-load workaround,1,2,1,0
+c9bb048673a489854d3dd1f5f7f6711487ab96b2,1787699937,Fix trainer.resume to use allow_unsafe_fallback=True for checkpoint loading,1,0,0,1
+b5997c52a2993b29b7aed1e1808b9f290c19ff23,1783905991,Fixed espnet2's Transducer inference API and espnet3's ifnerence config,1,2,1,0
+b02a713214f85a9da005e182b46cfb014eaf7d9f,1783704454,Fix log spam from text-length warning in CommonPreprocessor (#6075),1,5,2,0
+9d77e9c9c815754c0fcc82a2d8f6e3bd8e59c2ab,1782754512,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+de0f6441f3a3b6a0a5ac21059b9e1849faa77ab5,1780395836,fix(loss-wrappers): align AbsLossWrapper base signature with subclasses,1,2,2,0
+b65450305ac5da80582f83cbca73f54eb0d785fc,1779276340,Fix score_scp for newer music21 flatten API,1,1,1,0
+5b2e0299c58029ff4960e54fc5923f67742e4f1e,1776736474,Fix espnet2 version showing 0.0.0 after pip install,1,11,2,0
+00ff63b004e27376d1db0630f2e95432e776c94d,1774984210,"fix: add torchaudio.sox_effects shim, broaden exception in test_create_adapter, add comments",3,0,0,1
+e3ab4d4ee48c7dc6b2efbf049548dda91c0af73b,1774978471,fix: address two CI failures — s3prl/torchaudio compat shim and torch.hub trust_repo,3,2,1,0
+1753d97a45eb9ab3392f7c92971d8c8f141756ce,1774964985,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+a41a46cf751bcbb9a40e16653cfdd3598597cac2,1774963785,fix: remove unused autocast/weight_norm imports and fix E402 in trainer.py,6,6,2,0
+1f67fc74e84b33fe76f2d0b146c90ac32af64ffc,1774750347,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,3,1,0
+958d72cb8cdbf3f57b735b043a624cc74a4c6d87,1774750270,[claude-code] Fix meta tensor handling in HuggingFaceTransformersDecoder initialization,1,42,8,0
+58ec6ff69352e5e580ed2b02cfef90229d768464,1774736903,[pre-commit.ci] auto fixes from pre-commit.com hooks,40,15,5,0
+91f25cf9d56a34f17827842f2d851bd4cb355f01,1774303170,Compatibility issue fixed,5,2,2,0
+bc22417cdb202969eeefe14e075552eeac514cf9,1773724767,Fixed bug in loading checkpoint for espnet2-based model,1,0,0,1
+ce2f51b8beac3b79bcbf030b6dd5f009d43d1892,1773698351,[pre-commit.ci] auto fixes from pre-commit.com hooks,27,21,10,0
+9b3473cb59bb647e06bc1fdda6a4c3f8d7c24cfc,1772082321,Fix olens calculation with alpha: round per-duration before summing,1,3,2,0
+b1c561816eb77a55665e1de24e78242e548dadf1,1772020051,FastSpeech2: Add shape-bucketing for XPU inference and torch.compile graph-break fixes,3,5,3,0
+19b6d28187b9317b6d76692b1d1a4e552fa0ca04,1771863782,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,6,3,0
+59f6a8477a5ea40869fdb5cf113d48c0a80ac7c4,1771740256,fix: numpy>2.0,1,8,4,0
+f8de2567d708b3e9699e4135bdb8c97d54427778,1771735797,Fixed PR scripts,1,2,1,0
+e9e3c8ecf6e0ebbccf248cea9a1d737edbfdecdf,1771648177,fix: for numpy>2.0,2,2,2,0
+4a6f39f6cbfeca14e776f4b06cf7863b29a3324f,1771629066,ci fix,1,1,1,0
+3738d88463f8abc197d64ff1007faa9c5d1f9e89,1770835440,fix: use raise instead of return for NotImplementedError and avoid mutable default arguments,9,9,9,0
+41c4f68e1ca29037c197dc1ad890f2e9a3ec7c1a,1770834797,Fix division by zero in CTC builtin2 when all samples have NaN grad,1,0,0,1
+ba8539212c76ef0b9a815ee3fa1ec7ef065dfe53,1770659334,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,46,1,0
+78094e7d024007ca4d71cae972d360e4a638e28c,1770064484,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,0,0,1
+923468d4b46224127eb149ebdb6d916ad168f7ec,1770047868,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,6,2,0
+4b17e552344aa6f524ce531de7537b65cc9c1f73,1770047493,Fixed CI error,2,4,2,0
+a0741003ce82ad283e268565f3cd1217513199be,1768982208,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,3,2,0
+b638bb6677eeb8b96019fa2be58a7948a0839d1f,1768981977,fix review comment,1,2,1,0
+a533371a6b6e46d3d63b6e515a68e1026d55b562,1768917734,fix ci failure,1,2,2,0
+8ad1a1374498759a3e83988763ac82099f3f153e,1768908074,fix CI failure tests,4,5,2,0
+9301fbc8317145d6f89a69f4977696750976abde,1768578027,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,3,2,0
+4e440c0ab47b830600f6e3b47db3eff7f6d1e52a,1768543103,fix import,1,1,1,0
+d22082942f4d2b6b4c8cf3071ff2904982a549cb,1768541630,fix input types,2,8,3,0
+5723be87866514b094f214e027124651fd2b5820,1768399825,[pre-commit.ci] auto fixes from pre-commit.com hooks,3,22,3,0
+d43ab17acb2d2ef263dfc5b36b4cd1db36168dae,1768399751,fix comment,1,0,0,1
+b42a214c9de980a6d025774f132fceafc1d082bd,1768393712,fix accuracy mismatch in batch inference,8,46,6,0
+09b627867067aafaac2515e609412194094e62c8,1765509176,[pre-commit.ci] auto fixes from pre-commit.com hooks,4,15,3,0
+f183ca1eb58d2a1b6cc60dddffdb705a1077c0d3,1763985186,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,2,1,0
+b08bffad2a9970b2004800ab2eb16c2d813980d7,1763722914,fix: fix visinger2 inference 1) support phoneme duration as input,2,6,1,0
+d6f6fc3be15acab7d4710828f016c9e5961ebdce,1763426413,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,2,1,0
+17cfe8c1f92d1b6d9b62208589f62f8ffc027345,1763331016,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+6e1f5c910c8e1859976ca1a117ada2758bc482d2,1763330895,fix: remove useless logic,1,4,2,0
+23d7cb22c1b755c5bda5d21f79c1774a06b2efd2,1763329292,fix: CategoryChunkIterFactory,1,1,1,0
+5cf99eb7ca68431e12df3a5da01e6bb5f5287c71,1762569625,fix flake F824,1,3,1,0
+b0be59bf38b14a2b80c20e82fa2894e2a5e17f18,1761667120,fix CI: remove unused import,1,1,1,0
+41b66c745cef144b31799cf3a315a6e7c8a9af8b,1761664671,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,45,2,0
+e3b2a08af759e9bd97fe3f0497151a8096b5b6b9,1761662023,codec fix: DDP logic and dead code revival logic,1,28,2,0
+094c5f188ef8baa967497c7e21245df072ba7f1f,1761370505,fix small bug,1,3,1,0
+7c0bd1ea07314160da7edbfa6c1dc30491991114,1761123165,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,5,1,0
+c5e3bdf04ea9b3eeebf102f0792e4e3cf4c4edd7,1760995762,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,2,1,0
+4df70cfcfb6756c74e4ae926ac208df80cfbbb3e,1760994629,fix: quantizer detach and inference bandwidth,4,7,5,0
+8523aaa3d6b2ccdc122a292a3e4a39e97ee9ee40,1760822539,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,2,1,0
+3d37d7b0a285f6834cdabe7d98798de6c6acc16e,1760822439,Fix clamp min values.,3,4,2,0
+c11ad2fff958681c6f88a9d7888e2d79833c1729,1760729356,Fixed merge issue,1,1,1,0
+1056eb2d6272e70341609b89f4ec28a8c0394f64,1760728746,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+fa736d0843e829045bb3f2765b9289f8255aebe3,1759683904,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+a29dfed0879cdf792dc8fd94766ccda2f0649f65,1759565943,Fix dimension match when cat.,1,0,0,1
+3bc79ea9c652f24533495a82b4d7119f79708de6,1759565494,Add map fix lengths to device.,3,0,0,1
+9c4eeca6a0a12dc5a3ef98ce74336b2aead1e5d5,1759563850,Fix warning message.,1,1,1,0
+1fd616b8765d4c92dc95d08808ef072a5e361fff,1759560563,Fix lengthy lines.,2,12,2,0
+dc77404bbc65e33719ca43dcefafdacd58b65e8f,1759560357,Fix class method.,1,1,1,0
+9b126320fd676f2b70ec7e60724110757e7104a1,1759433617,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+8384ade143062ae19a7594a7f246985e1cf948a9,1759354848,Fix warning to logging warning.,1,2,1,0
+f00f82a2be484882addbfe520faf41cb044f756d,1759354734,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,2,1,0
+c08226cdfd52afb7a7dc7c0e0765655879a4e7c7,1759351791,Fix error message.,1,1,1,0
+7defb8ea5e8bcec879840320e29a0785cd080c4d,1758587060,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,3,2,0
+7eff46154476760c660aaca7ae4de9a827b2f3ee,1758512731,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+5d32151e990606eaf16cb9600b3e7bdf8336f1bb,1757866540,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,3,1,0
+b12f411f488672ddc1bbbcd63ba2f3999a02e0bf,1757866419,Fix category iter factory.,2,3,2,0
+de54089a9b201341b11b9d5903ed30e3006b742b,1757805414,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,6,1,0
+b0791352eeda293b99b6bd87e52fc8c1da2b1db4,1757723882,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+fa447fdbde460f2a8af3bfaa613c1094e36ad8a8,1757723722,codestyle error fixes,2,2,1,0
+c26d123437ede40b81e34ea1a084c8384f3770e0,1757492459,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,3,2,0
+05d80aac0ee495d711a0974cdae42106cf918c0a,1757490351,flake fixes on espnet2,2,2,2,0
+f6d17a52cba9acf3d5a9c063283077c21086c14a,1757490331,flake fixes on tasks,7,8,8,0
+57f5d6b5aabe07b0b577f9eb4119b10ed3f4ff5f,1757490318,flake fixes on asr,1,1,1,0
+876765d9e1effbd4a61b14bcd48f9336cbda0478,1757487882,flake fixes on text,2,2,2,0
+96fb9adef7a96103599fe221e92e3a2d6922cb10,1757487817,flake fixes on asr,1,1,1,0
+ccedf066327535109f10df2aeaa1a5bdf228a11d,1757487732,flake fixes in bin,1,1,1,0
+77abfb4612616b4e8320b595686e1ebbc4c6f2eb,1757462098,[pre-commit.ci] auto fixes from pre-commit.com hooks,3,5,2,0
+6031651c99f2a67bd63159a45dba72635915ae67,1757271620,[pre-commit.ci] auto fixes from pre-commit.com hooks,3,3,1,0
+153e589cf359ac6c657b883374eac87a056c58da,1757271265,Fixed CI,8,7,1,0
+2ddf462c8ae57d233f6abdee1cfe6a75bdd16840,1757268669,[pre-commit.ci] auto fixes from pre-commit.com hooks,3,0,0,1
+c3c77c173e8b3b8941b6220ae6d7229904745afc,1757251037,Fixed CI issue,1,0,0,1
+f83d23efbe1fc90de4ce97447373f1065f0e109e,1757220002,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,0,0,1
+d25a7265f81b14af37a4e1fbebeddeb3ec70f866,1756319220,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+c120b06478343409f4fedfff93b3f2dd69838d9a,1756166545,Fixed missing sampler_args.,2,4,1,0
+4ebc657228711498e1c423241e5bca2245fb2513,1756154937,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,7,3,0
+652b22791df92153de152ebd878d1870149a4331,1756147298,Fixed build_category_chunk_iter_factory.,1,1,1,0
+75da267495c7f5b33bb946711ce178f587bb69e2,1756128602,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+c8b68f348171868724c3087b8ddf1f02e474d186,1756003554,fix line length,1,1,1,0
+16ec2438b69542179537a0e50cb18df366f9002e,1755962263,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+58e7112e382be2c69cebbbdc9982b6c6044dbf53,1755954124,fixes for test import pip,12,30,15,0
+ced159df0ee2e124438a6d976efefecb940095ec,1755944011,add dummy reporter to fix ci tests,1,12,4,0
+84719111efcde512c37538d251609db6283ea633,1755503752,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+2d40f985ae0275115fd2875aaf2d7d748de1bbe0,1755313825,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+13d069531afecb211b09ffb411b764e51da3312c,1755310532,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,6,2,0
+1d305fe29a1bd76fcce22d356fcf0bee61f0993e,1755310505,Fix dirs.,1,9,2,0
+1d927acf115154cb17c596f92cfbb87eaf5b663e,1755310412,Fix dirs.,1,2,1,0
+84ea819d9561b79c26ebfb2b2f122016812226e0,1754954388,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+a00570ee4d6b0496a239e2255cbc67ca3e420d09,1754818666,Update comments and error message.,1,2,1,0
+34eb948474f3b73b88dfec9b809345d69f900f68,1754725516,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,5,1,0
+8a75ce663c3ba4585f9bbbc82c1270f91c39b50a,1754725414,Fix to device.,1,2,2,0
+fd2e8672d376c7a238b86462c0d7f1f680c817dd,1754707881,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,3,1,0
+bfeee1888fe5d50054da22420bb8c64389a82385,1754707788,Fix condition when speech_lengths is None.,1,2,1,0
+5a4381f97ee7f84ca39c2f660a4788886d9fb3df,1754707279,Update error note.,2,2,2,0
+b72441944c44bb489a1e600e1e9dfa7015ca68ce,1754693005,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+b6fb507449935b6690643998865341e2c61a5641,1754690867,Fix comments.,1,1,1,0
+e1ad75c08c716d0903d1b4d664412eab4a77d1f9,1754437584,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+1a36b0b743bd09c006662ae22526b2c2a04890df,1754437479,Fix pooling index.,3,5,1,0
+4dcfdcf1eb7ef584cf38abf2250cc252b916a94f,1754433083,Fix comments.,1,1,1,0
+9017d362bddfe233f7a56a8ebe0a32df99c88b91,1754425561,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,14,1,0
+92438f4b47e378c243164c2cf185c0cad47eaad0,1754425412,Fix overlengthy lines.,1,10,4,0
+af3cb9fe6d6cb448cbd2a0b2adf71ae04ced99e9,1754421232,[pre-commit.ci] auto fixes from pre-commit.com hooks,3,3,1,0
+75d90975fe8596f26a5217b2a0a6be7fa6a9ae25,1754375317,[pre-commit.ci] auto fixes from pre-commit.com hooks,4,8,1,0
+ed9098fbea60482981645920d3626dbab32753ed,1753691841,Fixed copilot's review,8,12,7,0
+ffe56a59ab757b42575752e879945b32e05c36a1,1753687412,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,5,1,0
+6bdc6251587180ca4e48920c0eee13a2966be75c,1753323028,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+381385b0b2af1f48fec7837c05548eabb84eb7fd,1753322526,Fix FutureWarning,1,1,1,0
+bf02dd8c365547165c68e9b5067537086871c8e3,1752762455,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+d7461509c1cbbfcde633f2a2d67f30cc9100bee9,1752226811,fix: fix bugs in svs.py,1,2,1,0
+7745f3d331032fae44f3f89806b7a0af5fa661eb,1751310762,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,3,1,0
+c7a63d86107e24dfab59a5d887b872e933c0b08e,1751229980,CI fixes,2,20,1,0
+793526d5ab01e1d430373aff8b13052a8646bc6d,1751227557,Fixed import on transform,3,5,1,0
+0c45d60875902bcf343d9fb1e56d1f1c14c28472,1751177415,Fixed version,1,1,1,0
+a58f6a9a3abbc85d4feaf30a574813492bbcb730,1750807011,Add unit test for dataloader builder and bugfix,1,1,1,0
+c271940ac4a3102d4a36fe52839fb855499e86f4,1750371179,Fix lengthy lines.,1,6,1,0
+c4ecaae74ec33e0c10282bda3cf2177f13b27294,1750365798,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+eff537a4674d96c5276935770cc07d09ae6fef53,1750348004,Fix line length.,1,1,1,0
+ac09082765423776ecc1dbdcaeb555363755b3c6,1750346531,[pre-commit.ci] auto fixes from pre-commit.com hooks,17,49,11,0
+18472105408c551404705d1be704cc0f0ee06e42,1750340276,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,2,2,0
+864cb70b8abc2bf571cab349b0753965125c7ec4,1750340182,Fix LID preprocessor.,1,0,0,1
+75a5e2746f0530268a0870ff43aa621628fbb4b3,1750311344,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,12,3,0
+8db301a7d467db51c712424dc0bc5e1c952d8722,1749824279,Fixed CI issue,1,1,1,0
+54bb052d465c50c81dcd33419b89918792369eaa,1749795828,[pre-commit.ci] auto fixes from pre-commit.com hooks,4,5,3,0
+19c6f1230fdcf3230a87831f31102e06fe71cd9f,1749795707,Fix CI issue,4,58,8,0
+d103d1e053819f53d013946f25e495c99a317201,1749753745,Fixed CI issue,3,22,6,0
+059145cc75f29fd3132c58b39bc460bf1d62032d,1749707511,Fixed CI,1,1,1,0
+59bf2c57da2d5313c4b57a3c1a4b339e4be481c6,1749706464,[pre-commit.ci] auto fixes from pre-commit.com hooks,3,6,3,0
+7d5bc1b532ae5d5d2856ac00ce6aa13e5fd7147b,1749705024,bug,1,1,1,0
+462ed5540eed00290f09b10c1237d9dd8444e36d,1749684558,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,1,1,0
+4ad473d20a15c2a6610077cf38e740e02a0d5da1,1749682077,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+8d15062ecf712458434f196f062f67b6df8e1cc1,1749681685,[pre-commit.ci] auto fixes from pre-commit.com hooks,4,7,4,0
+371e1d01086b78f479c0ccefbbc51be418ad1eb8,1749656598,[pre-commit.ci] auto fixes from pre-commit.com hooks,17,49,11,0
+9f015102e69499b39c40963762a7a9861d7c0c1c,1749565995,fix CI,1,1,1,0
+a3d51a7e6ef19ccd7e936cf6be65d07cd2279684,1749483778,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,1,1,0
+08d1b31d215275c5e4218304213e96b441dfe641,1747828311,Resolve logger warnings,2,2,2,0
+d9136dfc75fb4b2d929571e223e8f9fd62b64588,1747385829,[pre-commit.ci] auto fixes from pre-commit.com hooks,10,32,3,0
+07a15ad45682cafbfc741fe350c7e1ae7d1cc723,1747379689,Fix for issue #6112 Lagacy torch tensor constructor causes issue when using LM for scoring,21,50,25,0
+5e7b3040d7a997116b3d0455af99cb300d77c463,1747293003,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,3,2,0
+c9cd7fda8e841e2bb7f2a0bec3b7cf6c4ff88ac8,1747292356,Fix handling of ground truth duration in VITS inference,1,2,2,0
+68a16fdb1d1bf7f6700a7e7015d586eca5ab8ee9,1745966684,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+49c975b0458c4e4453f02d0aea7f1b98ad6855d6,1745966083,Fix score_dur_loss in svs vits.py,1,1,1,0
+2ba68b012f26aae48b97b60550a2f288ef7a29cd,1745343407,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,4,1,0
+d583da83849927039e3e5896f1d5f6523564bdeb,1745339631,feat(svs): fix inference with music score,2,5,2,0
+c860e6f0213cae61e02e53bd05a1094aeec83eba,1744533207,autocast fix,1,1,1,0
+6d35384db2420a3bd097370e45eb30e0af04189a,1743496116,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+a1ccbb502223980c058d7a2ed11e36eec44c181d,1742198202,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,5,4,0
+bb4e9e605a16112d1a94768aa03deb46d510e06b,1742193867,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,10,4,0
+d2f53d383624e7231686a1089a576e13fa074d2d,1741716550,fix type check for multidecoder,1,2,1,0
+fbd272c39238a5d7646d77a03459ff9e65cfc5ee,1741372317,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+3a9a145abbd584304eccf7d9e0a005477008be6f,1741310985,[pre-commit.ci] auto fixes from pre-commit.com hooks,7,22,2,0
+de35f4f79b986527540a145062af83680479ad95,1741236626,Fix CI,1,25,1,0
+b3386bc837e729e2da0a2580e390f5979a01cfa4,1741035744,[pre-commit.ci] auto fixes from pre-commit.com hooks,11,8,6,0
+e0c0d6170c3e63843d96c610775bb640fd669e05,1740588581,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+0daa200e83490aa20770e845277095224e566bc1,1740515518,fix for espnetez test,1,0,0,1
+f2e2de02e5280e676b44d9817b4a2df0a32d7829,1740424480,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+ccc2749bb5abebcb885be8dae22f653b760d77d9,1740423332,fix a bug,1,1,1,0
+66beb91b3e9b7f64c2d4c0603c8ad0dc8ce7e6cd,1740245590,[pre-commit.ci] auto fixes from pre-commit.com hooks,15,4,1,0
+32cb4994af7468aa7843c8b65871cb4bd899eadf,1740185167,fix some minor errors for SID recipe,1,2,1,0
+78d9473988f3beb90cbc0f51fbb4cae092583daa,1738781444,[pre-commit.ci] auto fixes from pre-commit.com hooks,5,9,5,0
+21d97ed8899d8005733c0d75a808ce390e7e21d5,1737951416,fix error,1,0,0,1
+8a8bd015bcf9bcd283c908e0c88e89f748359173,1737929899,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+6aa1fce6a680ba5d7c551ff5c8801eee896fedff,1737595845,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+69956b18a89b6be3b69303a4aba600e35fbe70d2,1737594942,fix logging,1,1,1,0
+9c09797a791f2b53fc325f4eebdc02926fcd7b01,1737582176,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+f3ad760d8c33472ec0bfbdeaaf0dd304c38786f3,1737582099,fix ci,1,1,1,0
+bd4fa4f1bc3b44a0b0414df4a60d92739d58bf7a,1737517724,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+78f3063d248a74dd0cc9ba87a257fd16e0f6adbb,1737508070,[pre-commit.ci] auto fixes from pre-commit.com hooks,5,14,5,0
+f3c91813df5db1cf0964aa5159624d342cc7095a,1737498675,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,2,1,0
+bf5c8193400e8394823a5c5a9a2538852ceb84ae,1737438569,fix error in ddp comm hook,1,5,1,0
+08400df6a706f2434fbb68d1cc690931522cd9e5,1737413271,fix error in newer flash attn,1,3,1,0
+10cf03c0c53698723cca3b6a462a3af57b29c145,1737333270,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+31c921865859ee255e2f584cec21df0cff2ca091,1737333115,add patching to random quantizer,1,1,1,0
+783735298463a3d52138a10a1a0e6e8616237a57,1736886447,bug fix in flash attn,1,1,1,0
+57716c9be379a2e39cc33c97bcd8a78053806350,1736434846,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+522891b301f71702d84ac81c167913f32651da7f,1736034062,fix bug,1,1,1,0
+805ed6d66e385883490076d7d2b505cf6f2c9081,1735347863,fix ci,1,1,1,0
+e6e02ea039d1c4f50d116167bbb8fe78484d5453,1735244151,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+42e0e08521fb89d9c96cf285de84c971d3a2e110,1735244080,fix ci,1,4,1,0
+d6b9ef944e8ad4285155c2e8901497bb354f6b13,1735088440,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,6,1,0
+13fa8f3ce37841b08bb76f5a70d4ee11b0dce252,1734682414,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+ec75a491bef0fd0969e9c1a567a008757847e0d5,1733584503,fix hf asr inference: var renaming,1,2,1,0
+d5382f1960845d21d6f82d9fd685f8cb713b41cd,1733565430,fix: gradient truncation bug in pit_solver.py,1,2,1,0
+dded1d5a9cd9e33bb2462e9a74726ce0d872b815,1733154694,"fix ci errors: line length, and transformers import",1,14,1,0
+6b95b4025750c500fa722b7c4fbd2ef30653dac2,1732978106,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+bac3c35a0bd3bc54c60a4d41459971a5d71c419a,1731427923,Bug fixed for #5949,1,2,1,0
+18a3c6e8220ef2ca9107621fc2324a7165b2bcb9,1731300498,Fixed config,1,0,0,1
+a7b6378e573c7cdd50eb1219b38d48da641aaaa4,1729815408,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+0bf54c19cfc6989cc0bb2a9303391be289fb8151,1729815336,fix ci,1,1,1,0
+5067c1158c319fc62055e61fb549ee15831e910f,1729560515,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,4,1,0
+32a85eaaeecd951f428a9667976268fcd3fe60ff,1729381026,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+d9ac98e011d30bc9d838f78d919d6e21b383d30b,1727717998,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+f65b76ab3ea5157a96dff56c2e7c57467751f1c3,1727469939,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+814072ae3625c6703f2e46b8acb5fe467af26fe8,1727375053,fix: replace ellipses (...),1,10,2,0
+958b3baaf027e8a11c88cd554d38529559489405,1726753967,push cluster-side fixes,1,1,1,0
+25a1bb69f3d8d9dc1003c8ee2cbf9a460143f4a9,1725376451,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,0,0,1
+89c5519c1a53f7b0c259c872d42a46db83914169,1725336006,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,16,1,0
+1d30a9a6cad12de421ad0982bed4550831abca77,1715559895,flake 8 fixes,4,0,0,1
+fd95a8558d3f845adf2b02caa2b564c1c3b6ac84,1713958570,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+602baba6dc8d6414dce8a913b7f3e319cf9eff97,1712391399,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,4,1,0
+0ba90206cd4deffd35308c99e2dfa10d51e4e74a,1711857032,[pre-commit.ci] auto fixes from pre-commit.com hooks,1,1,1,0
+09d3381adb80f1167ddee10667cf2046bc80f451,1711854005,Fixed bug for multiple values defined for one keyword argument,1,2,2,0
+f214e8b183593473be9c394e58b22d62dd0cb154,1711821675,[pre-commit.ci] auto fixes from pre-commit.com hooks,2,1,1,0
+ecc451fed021db98ba004a5723dc716db616cb67,1711805362,Fixed bug in update_finetune_config,1,4,2,0
+5ad30b46382275fc88c755bfe1f5cf5eff0c37f0,1711803982,Fixed bug for `TypeError: ABCMeta object got multiple values for keyword argument 'text_name'`,1,1,1,0

@@ -1,0 +1,16 @@
+{
+ "repo": "TencentBlueKing/bk-sops",
+ "sha_T": "9bd8e2a16133900ec03f6eaccafe02e7e1f97a4f",
+ "sha_fim": "52e674de5054340b21df8dffdb5e193c86456cd4",
+ "commits_na_janela": 991,
+ "assunto_com_termo": 556,
+ "excluidos_cosmeticos": 1,
+ "fix_commits": 223,
+ "ghost": 38,
+ "taxa_ghost": 0.1704,
+ "pares": 1111,
+ "arquivos_T": 927,
+ "buggy": 324,
+ "pct_buggy": 0.3495,
+ "segundos": 16.1
+}

@@ -1,0 +1,324 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+0c898cc047ea3dc5f55ba5bcb8357125c1f17724,1785210850,fix(backtesting): allow hyperliquid and hyperliquid_perpetual to be backtested,1,2,2,0
+1ba4e093d2cc237067313a64e96da8fdee6133e5,1784750096,Reduce scope to the on_stop market re-registration fix,2,64,2,0
+f39676bd753941ad61a838d602d23bd19709dbd3,1784747082,Scope quantization fix to perpetuals; keep the Decimal scale,1,6,2,0
+ece55997e551d404d7fa18a233fd5cf0f4c88d21,1784663671,fix(strategy_v2): preserve position exposure when executors time out during shutdown,3,0,0,1
+8ab99c4c6e14118ec33fa91a8b798b0d1e5fbd72,1784663539,fix(gemini): restrict PR scope to connector files only,3,76,2,0
+6d069490c92ce2b5bb1f1422e9f98ca4e81ed6ef,1784311406,fix(gemini): harden review remediation paths,1,0,0,1
+d20001495e71a3e753a419b933bb3a0ee277695b,1784305271,fix(gemini): reconcile orders and harden shutdown,3,0,0,1
+22ccaf65557ffb13dddecb142453a0c85e6e1633,1784126862,fix: suppress duplicate/out-of-order KuCoin perpetual trades on reconnect (#7482 review),1,1,1,0
+032830a490223928e4a33660ab9858fa99be6a93,1784046830,Fix Hyperliquid order price quantization to exchange tick size.,1,3,1,0
+a3d0efa025a4ccf98bc494c2ab711e2d7584a94d,1783443171,fix: route per-pair kucoin_perpetual trade sub to execution topic + tests,1,4,1,0
+763411cd43c206dda7b2a65f37d665bb007883c0,1783010985,fix: request at least one candle and dedupe boundary candle in historical fetch,1,1,1,0
+b6b4d472bfbb486d92f7f7536b66afacf5153d1b,1782937953,fix: expose usd_equivalent_tokens in the interactive `config` command,1,0,0,1
+da101fa4737e25bf2fa539cb40bf98496c0d2262,1782735552,(fix) validate binance_perpetual order book diff sequence and resync on gap,1,4,3,0
+52d97d63ef34305011873b705d256e10360ab734,1782735552,(fix) raise explicit IOError instead of bare raise in binance_perpetual listen key loop,1,1,1,0
+1044940c2c605754b61abe02a10aae911305fdc4,1782735552,(fix) don't derive available balance from cw in binance_perpetual ACCOUNT_UPDATE,1,1,1,0
+eaab8bd7cd62c523c7f5b4cb3c796553eb0f72bf,1782692963,fix(rate-oracle): treat USD as USDT-equivalent for balance conversions,3,19,6,0
+84630283f6ab2a13e6abc0f123449a655be7faa5,1782659899,fix(rate-oracle): treat USD as USDT-equivalent for balance conversions,3,19,6,0
+e7a676f8ab0ce647bf17d2398bdbcce9035b0201,1782330009,(feat) fix pnl reporting but,1,4,1,0
+857504ddce6c3b08bcfbb83e9b3045d13e67fcac,1781867195,fix: preserve private order change subscription after WS_TRADES_TOPIC correction,2,1,1,0
+24f3400b02595625b2ae03a9a3ece43eb13f6518,1781866954,fix: correct kucoin_perpetual trade stream WebSocket topic and timestamp field,2,4,2,0
+e83e68ee47cbabd37bff91b6bc0cf4d196a86499,1781738035,(fix) drop phantom 'raw' rate-limit link in candle feeds,3,9,4,0
+65256425a131e2df2614ef2e4ecc4e2ed2bb871f,1781019855,fix(hyperliquid): apply builder fee only when approved on-chain,2,41,2,0
+2fefc1d576432c793c519ea709f9012b6f556c6e,1781006472,(fix) handle hyperliquid reduceOnlyRejected order status,1,0,0,1
+f10ec0c403c8e98b433f7b3dc3221a44894f0b0f,1780689939,(fix) Update KuCoin Perpetual connector to reflect recent changes in their API and enable trading,5,20,3,0
+5dabc8f1c19819e1d6a13849add52dda8339896b,1780667246,(feat) adapt close order_type to avoid errors on ONEWAY perp exchanges,1,3,3,0
+0171ae336ee0943d85e206e5dd25b86819a236e9,1780643876,fix require_kwargs_on_init causing HAPI to fail,1,3,1,0
+59500bdbfcff74b146f9a584a0fd490db62667b9,1779833773,(feat) fix bybit,1,2,1,0
+10d9e467c0c0e72dfa5e05e3e11a988184a00f8b,1779833750,(feat) fix bitget,2,8,4,0
+17392f9131e117a45173a737fd4d97d82b2d643e,1779764097,(feat) fix test,1,1,1,0
+3c71db00feac70581978756eba9970b3fe2f5ad2,1779490503,(feat) fix position hold perps,1,4,1,0
+1f2d3f6aa68300927ebadfb2dc016f46f57506eb,1779464132,(feat) fix loggign,6,56,6,0
+91174ad5e7d66e636098a340ede6f6ca10a1d560,1779287835,(feat) fix prompt toolkit error,3,3,2,0
+b9a6d8979ccade2dee848b5c40446000051050e1,1778534439,(feat) improve candles error handling,1,1,1,0
+b2f258542fb02310a9264863f48588028ad63785,1778433102,(fix) hyperliquid perpetual: remove stale positions after partial close,1,3,2,0
+cbfa3fde1aaa3068723e266d385216a16c85c23f,1776710073,Fix: Skip Gateway API calls for CEX connectors in market data provider,1,2,2,0
+b5fe281ffab0a6d0e124173e8df2aa3db975ca74,1776364548,Fix connector parameter naming in gateway API calls,1,14,4,0
+74498ba0b0da853bb76f834a6f92f5a67ac6e6a7,1776364119,Fix connector parameter naming in gateway API calls,1,15,3,0
+890f5f6e881a8d124dfc64f07789b31ed5e7e553,1776293013,Fix rate oracle division by zero and gateway lp command errors,3,6,3,0
+8c244dc10dc36f0c3286b67aa51c5471956fd14f,1776291781,(feat) fix on grid executor,1,1,1,0
+9aaba7cf4d5429dc2dabba406eb9598d2f1fe7c5,1776260468,(feat) fix cum fees quote,5,14,1,0
+560f289c50270128808f455baa50b7ff6940e9b6,1776221957,(feat) fix fee calculation,2,4,4,0
+bb5b226d6909a847815147f65d8e5988ea8f04df,1775768398,Fix order event ordering to ensure DB persistence works correctly,1,0,0,1
+8c65257f160db12302aeee2eb06ace375a5d15e3,1775621647,fix: handle NaN mid_price in position summary calculations,1,2,2,0
+89ef54afcc3a95790abec4d675999ad955a59543,1773912950,fix bbrl order not process trade fill,1,21,2,0
+9ed3f578e1a07868b2fd11333c13b62839c28a0b,1773414747,fix: disable WIDE_CHARS_MODE in format_df_for_printout for consistent cross-platform column widths,1,0,0,1
+d51ebdb233a8927413b9f243de547e1e5d120098,1771964221,(feat) add fix to exit command,1,2,1,0
+2ee48259c6dbe3089dcf2d9e0a0223d7d4e65c60,1771625783,(feat) apply fix to binanac,4,132,18,0
+ea0ecd83025f6410aad64631f0c5b055d7a6d0b1,1771426301,fix: improve gateway error handling to show detailed message,1,4,2,0
+cd7963403085532de38bdfc6f566df2141ea513a,1771426271,fix: properly raise exception for gateway timeout errors,1,17,6,0
+9a34b9ace2192f705de2b6dc3cd445b5e607254e,1771426227,fix: remove bins parameter from pool_info method,1,4,1,0
+c3a3d535b10ce18c19a4e2ef1a8ab36329a42186,1771426227,fix: LP rebalance event firing and balance lookup issues,1,6,3,0
+f6d332564494da2ba1e4bb64541d3b21e0de6498,1771419448,fixes & added candles,1,0,0,1
+03eb112fac7788fe3d459e82a084320370455c6f,1771372429,(feat) add error types,1,0,0,1
+bff940bfe7800dcd113f789dc3c819139b52580e,1771364804,(feat) fix report,1,5,3,0
+b69982630a4e33ce2573d2e7da75868856d035ac,1770811510,(fix) Fix for building rate source oracle configs,1,1,1,0
+a59749b8dd127a066bb09852150ebdaebe5d3845,1770700687,add message for invalid help command instead of crashing with error,1,0,0,1
+45ee4ea4a9bf606087ab0264250b453eaa55b527,1770501969,fix config print len error,1,6,2,0
+2ff153f7cd7edd992164f7cbed6c65619d5a3bec,1770501926,(feat) apply fix for bitget perpetual,2,1,1,0
+eb9f37218e45b2b66500a964f5adb40de7abb10a,1770501925,(feat) fix bybit,1,17,3,0
+03f9a77a75b44a98f89b48ab20110d5c1e343e5c,1770094722,fix config print len error,1,6,2,0
+295ab61cdd5f0d319418dc56035d4f4c4bd6abd7,1769171644,(feat) add patch requests to hbot,1,4,2,0
+6e07b7a6dacf498722f97b65c7b2bd6ee148ee3b,1768844266,(feat) apply fix for bitget perpetual,2,1,1,0
+b5ced07dafd5fa526f5356b1485c6f0af7c06daa,1768844266,(feat) fix bybit,1,17,3,0
+24000661e2418d6d2fb25aacc19affb81990a954,1768286473,feat: Enhance last traded price retrieval for HIP-3 markets and improve error handling,2,12,1,0
+859ebe0815a5c5141be2f2af6b6aa39b7cd50cc3,1768231392,(fix) flip sign because of negative fees,1,1,1,0
+efc2ded20a4274f00482cfa2511046bf83502a32,1767969935,refactor: Enhance _update_positions to support HIP-3 markets and improve error handling,1,7,4,0
+e0e602ab5e7fe42f9f3f6430b8ec3fbac856683d,1767907082,(fix) use abs() because of negative fees,1,1,1,0
+faf522718030a3251e609ff6b1ca5bf592f2d3c9,1766759337,refactor: Improve _get_last_traded_price method by enhancing readability and error handling,1,8,5,0
+be182956dc8df3f90213fd3c50875287e2b608d7,1765953848,(fix) Optional PerformanceReport,1,2,2,0
+15916fecbd72f796b6b861c77dd9eba88d1fe52f,1765316907,(feat) modify side to avoid errors,1,1,1,0
+840de58f2113eb19deb01d79e1e0e1450769e5b1,1765240910,fix: handle empty perpMeta lists and improve DEX market processing in tests,1,2,1,0
+93f34683e70d9d27ee3aa377f0b9ee3068942600,1765077467,fix: update trading pair symbol resolution to use constant currency and improve naming convention,1,4,1,0
+611d7883df53c1efcfd81f2ccd6a0eee1564d04d,1765076671,added api wallet auth & fixes,4,80,9,0
+e02de9b6cc7b46c08c99acad62892066a1823426,1765076671,fix spaces,1,2,1,0
+36d1cabf29ba91557deb01ed8f9c7a2150b42e14,1765076671,(fix) Updated orderbook parsing to not try to get the timestamp anymore for each entry now that the request is sent to the chain node instead of indexer,1,4,1,0
+6bf78c78f851e7da300d037496ed6eee0dcd8837,1764890004,fix: reduce log spam for missing exchange rate warnings,1,4,1,0
+9fa252a2d9e529711d50c3d6f95172ab78140959,1764887534,fix: improve gateway connection stability on servers,1,12,4,0
+daf6aca0581eac7a14661d2213d3765905b15d08,1764885622,fix: optimize gateway swap and improve fee estimation,1,2,1,0
+37f7bb28c11a7c91deb167f432b662725949c35c,1763534032,added api wallet auth & fixes,4,80,9,0
+5750bfffc8ac76b7b56e6c016a58bb174ea9df49,1762956388,(fix) Updated orderbook parsing to not try to get the timestamp anymore for each entry now that the request is sent to the chain node instead of indexer,1,4,1,0
+abdaadade2fde80ec61c990ccf5fdbccdd396a3d,1762798431,fix: replace deprecated pandas append with concat in XEMM strategy,1,1,1,0
+12e0dba5e4cabeee4f46c8e7bef06d06c0088f16,1762339260,fix spaces,1,2,1,0
+61686f6e0e74d4f7129571d404fe6e1f4053c7de,1761777103,(fix) align XEMM executor maker price calculation with profitability formula,2,5,3,0
+33961e2d75797b2e18c0ac3a9c2cc9ddab221d21,1760574615,fix: add trading_pair argument to gateway lp command parser,1,0,0,1
+8951615ec1be46ea85e629ee485c13cbad7501fb,1759499420,fix tests,1,17,2,0
+028bdfc84227c5bc5d6f1c5dabbf394f2af77605,1759497447,"fixed place order, added margin set and other minor changes",2,121,4,0
+7ce9a1d60c1f90dc8f4226438de2cc12616e2496,1758776883,fixes,2,3,2,0
+ed700ca1d61c6f122dd6fe5e33b136301b1a28d8,1758737379,fixes,4,37,3,0
+9f98f2210f325b117dea1beead3afda77a7d7b70,1758737379,added bitget perpetual and tests && mini fixes,3,344,7,0
+4d37510a0da3c3419c443cd1c19d187cdd164d69,1758737379,"updated perp orderbook && user stream && fixes (constants, web utils)",4,259,3,0
+c68345ec85e5c092130728fa1db711bdf15172f7,1758687180,update dev branch to v3.0.0 and added hot fixes from master branch,1,2,1,0
+e4abe630bdeacd4ee6c5d81694706252214f7405,1758685012,fix hyperliquid_perpetual sell order,1,1,1,0
+513ce649a8a8722c071189a8c59ff64718afd51e,1758168793,fix: Add budget_checker support and rate source initialization for Gateway connectors,1,1,1,0
+f5f66acdb069f99bb6b7a7f172b2633827f757dd,1758026817,(feat) cosmetic fix,1,1,1,0
+b8a87263cd2a16f75f84f384548ee675563d3f4b,1756490772,(feat) fix exit command,1,1,1,0
+00724dca4126e40efd884e2974038ea1ee3cf835,1756413108,(feat) fix order id issue for bitmart,1,1,1,0
+86f70474613694c05829b865c9046014e06910b4,1755287048,fix: support both old and new gateway connector name formats in market_data_provider,1,12,1,0
+4e616560b9f5c25269e8741608f54b67378b1d9c,1755204527,fix: improve DEX trade script with proper balance tracking,2,4,1,0
+d7b67d717bb5fd57d64c42455560d7e06ff6d2e5,1755142416,fix: simplify gateway connector completer using property-based approach,3,12,6,0
+b7c281313006de3101294bda5bfe99d9c33c6749,1755141822,fix: ensure gateway connectors show in amm_arb strategy creation,3,4,3,0
+a3ce7dbf6786685c427d3fb702b06a84712227f2,1755138690,fix: prevent duplicate Gateway initialization in AmmGatewayDataFeed,1,1,1,0
+751b0a2414376a04bb3f34d97a3653bfcdfb28d2,1755130937,feat: update lp manage position script and fix gas estimate api call,1,5,3,0
+61a6a57dc42c45acb1e0ef0e1022819878d5b118,1755106387,fix: properly fix gateway token not found error,1,4,2,0
+83b6ed807737b7866ec56776859fad9a145b93ca,1755049816,fix: improve Gateway token search error handling,1,0,0,1
+5e5aefbe2e7b6270a23f1ae09427d5c1f5177a47,1754583317,fix: address fede's review comments,1,19,7,0
+b4bc489be0c7d194e4650afdac34d8a41513990d,1754582160,fix: petioptrv-fixex,1,154,12,0
+f605df0e0e067195b518ebf99793eba314712251,1754492590,(feat) fix current balanaces query,1,2,2,0
+50adc9a2c301bd1d2788fe08dac811942e5a0211,1754327614,(feat) fix okx exchange info filter,1,1,1,0
+bd1ae8b0515817fbec4c19d656e611a7bca66e81,1754305588,(feat) fix kill switch error,1,10,2,0
+a012aa7b2edbb5270ae72315bae6ff8e4d21a2f8,1754102845,(fix) Fixes arb-side completed events,1,6,4,0
+e9a7595641247500f6d4e5448ab9231abc37483d,1754101823,(fix) Fixes the use of the `HEADLESS_MODE` env var,1,1,1,0
+22e5de9e305b150824222c23dec109e4a24c5636,1753749303,fix: improve text in gateway connect,1,7,2,0
+48a677ac057efa6e7e35ac87c77ecd615029ad35,1753726120,fix: add gateway_use_ssl to configs,2,1,1,0
+17103215a4331aafa7847f01fd7aed0b038d7ec8,1753644586,fix: solved issue in fee calculator selector for Injectve V2 spot connectors,1,0,0,1
+acb452e8eee9c2752b8ea54307f3497223cb08cd,1753438529,fix: Major improvements to gateway integration and LP scripts,2,22,2,0
+d5f0be75892e43ab23de314f6073f3d74e180580,1753422143,fix: Add completer for gateway token update action,1,0,0,1
+13dee8bffbab6dcb64c72524e014d83bb3b463ac,1753419031,fix: Add default handler for gateway command without subcommand,3,13,6,0
+813b5ed0b0987500363cd1da9b3e2c824f799481,1753406856,fix: Update gateway connect to use correct API parameters,2,7,2,0
+87793c9eb27d59a3999368e9f672d238c3bc1179,1753352164,fix: update command desc,1,10,9,0
+774892a154333162936158cefb260498b7af389b,1753234435,fix: Resolve gateway swap issues and NoneType to Decimal conversion errors,3,180,43,0
+4c35dfe808d0b7c5442fb17ccfe6e2744c151ad3,1753223901,fix: Update gateway balance command and fix chain completer,5,121,24,0
+b7dd51830d679d2fd3d7971fdcfbcca30fa74648,1751470345,(feat) fix issue when starting 2 configs and db no created,1,13,6,0
+60aedf5287eb4f745e0238583b1556269f3d13ff,1751386096,(feat) increase sleep time to avoid stop errors,1,1,1,0
+394de9fc6f200b5046955d3ca4f2968992da85c1,1751385138,Fix gateway approve-tokens transaction hash extraction,1,2,1,0
+1525a8f6952f62c0c729ea01065150bf73e452c3,1751030835,(feat) fix UI bug and override terminal logging,1,0,0,1
+ca76029bc99fd92e4443017499856165c92006d5,1751014375,(feat) fix initialize markets methods in start,5,7,5,0
+87d406d8f835905f88196190c56ca134f8bec740,1750985885,(feat) fix start access,1,3,1,0
+d37aac6305cd47ae56028055f3e3d1d88869906a,1750984084,(feat) fix imports in start command,10,26,13,0
+78302cae8b59cc10e3fb0ea751e5c56f932739fb,1750982840,(feat) raise error if script or config not present,1,13,8,0
+9de4a149cfbb5a8ffd9aab83a31bbcc7238e7d73,1750981258,(feat) final fix,4,4,4,0
+6b348f06b4c791d8010cab1676cfe3c1507e1163,1750978165,(feat) fix db and logs consistency,2,7,3,0
+8c8cffa88d966785dec19b0095a818c9b0044d40,1750949042,(feat) minor fixes,2,4,2,0
+d68db2f6cb289d4c24df601cc99d1ebe7ffbd4d0,1750897173,(feat) fix strategy task access,5,71,25,0
+9fb485739702ae1a9ecfbde13c3381e5c4939548,1750896227,(feat) fix ui reporting,1,1,1,0
+a05933ed93d9dafcb58d41081a2c8ad570d569fb,1750895909,(feat) fix autostart on mqtt,1,4,2,0
+dff270969af20ea2c8d7ab9336d1c0fed30a62fc,1750864968,(feat) fix start command using trading core,1,42,11,0
+a857a9515bc4cad1b517475b57c654a19e5d01a7,1750440090,(feat) fix position mode access,1,1,1,0
+e894c613b6a88482fef01145b4bee49dd68461d3,1750271122,fix place order lock,1,167,18,0
+915c35484df1bbf83d492a027e7ca58d39bc14fd,1750265578,(feat) fix test,2,3,2,0
+8789e61d644808eab3f2a245ec46d94df362b17f,1750245045,(feat) fix return type,1,2,1,0
+b9ad78ecc23b0c635920035d1c0a37222d62b8c3,1749371978,fix unit tests,3,17,5,0
+83538b407e26cb78e036b95240ecd1f47ddf3ff7,1749183388,(feat) fix queue creation ordering,1,1,1,0
+a92eba421a81ec79344e80b89ef19c4e51ba3e8f,1749107309,Implement new logic to handle rate limit issue with xrpl rcp nodes,5,314,41,0
+081967993d522a2954356d7993f7b7f94e52b9b3,1749014699,(feat) fix security error (injective not loading),1,1,1,0
+878676c1b25ad8575882e1be817e1fb7e176374d,1749003478,(feat) fix listen key management,1,36,3,0
+493874191556abab70d93a228e47501184a3b610,1748969540,fix bug where connector return empty balance for new xrpl wallet,2,20,6,0
+0c9fad56937af28f8d8bf5941d9af13a459b3431,1748953563,fix exchange order id not update after retrying,1,9,1,0
+d4b3f0d7b8950aea6bd7397c04d45b011dbcce92,1748949422,fix fee multiplier,1,1,1,0
+eac2bbfff0e1d59220d48eeca0623269693a28a6,1748949352,Improve error handling for request,1,7,2,0
+4a57ebae23a9184d20b5a0e322e10da60f37db8e,1748931082,(feat) fix creation of script config,1,1,1,0
+2b7276f1ac07c4cf838557b1c13a2e25f009fb3d,1748927402,fix the case where trading pair doesn't have amm pool,1,9,3,0
+18737eb10e9a2a949ed4902005bbd450b10412da,1748556659,feat: improve AMM data feed error handling and status display,1,17,1,0
+57522cbb6cb0cfbace8d14e16849fd660539aaf3,1748547271,Fix: Gateway allowance command issues,2,19,1,0
+b40dd67d07815a8a82f503557e37a1cfee40e2e5,1748546859,Fix: Update gateway allowance command and remove trading_types references,3,39,6,0
+a1416d1bb5071ba3fef7483baadc81c24a2f1587,1747816304,fix test,1,1,1,0
+9c1f96db72682073939536e584e0fd43c3a9b5c6,1747805174,fix change requests,3,37,6,0
+bcb289d23a994e570846fe0d12725f128c87dfcd,1747722296,fix unit tests,1,2,1,0
+7954ed26b5329115da5ad32d7ed8251c4dba705f,1747380440,(feat) final fix of listen key management,1,12,3,0
+2834ea81b748f1e179ab401f5b18929b6cb60959,1747270932,Fix incorrect comment on use_auth_for_public_endpoints,1,1,1,0
+22c7c2d54c1fc24033a5594970d4f8864823d452,1747074044,fix comment based on previous implementation to match that public endpoints still work without authentication.,1,1,1,0
+b68209d684b12b9ffe05ab2fb48d18c717f49f30,1747070153,(fix) accomodate gateway 2.6 route changes,2,29,9,0
+9a86926c8ee18ac6e2dead0baa03d7963d2af685,1746810995,fix lp token amount,1,2,1,0
+b2f1aae45db17cd5dd493fe881886891d244c3ff,1746801653,"Fix ValueError(f""Missing required transaction data for order {order.client_order_id}, changes: {changes}, tx: {tx}, base_change: {base_change}, quote_change: {quote_change}"")",1,1,1,0
+371dffb2476885676b1ca74e482176ff4f045a68,1746721330,switch to fixing Coinbase connector by switching to the proper public products endpoint.,4,16,3,0
+a363d8ccd5040ae726d8ad6d248226055e9aebbb,1746720949,Fix usage of coinbase_advanced_trade as a rate or market data source.,4,14,3,0
+ebeeceb1443eacc007b3cac486985b8a24a2d1b2,1746631499,Refactor transaction result verification to handle additional success cases and improve error messaging for ledger sequence validation.,2,4,2,0
+7310ca1698cc9495fa6a47160f98c7f16e0a232b,1745927523,Add XRPL maximum digit constant and enhance order submission logging. Update transaction verification and error handling for improved reliability. Introduce AMM order type in common data types.,3,73,16,0
+f095b8ffcd57e7d2aa1340aa150d65acf8efd490,1744934936,(fix) use trading pair not poolAddress,1,8,2,0
+7a5ee4d2d6818c5c8e2dd316504d34d5cf7b7a8d,1744896519,(fix) Added unit tests for Injective V2 data source to improve coverage,1,9,2,0
+23fd22b4b198e7924902fa224c407615215528d1,1744856952,"fix: commit to undo the change in the xrpl_utils.py file, that was failing in Mac M1",1,7,1,0
+ba5c5920e8b75d1bf8bf56d57e53469c42a00b5f,1744855272,(fix) Fixed failing Injective v2 unit tests after rebase with the latest development branch version,2,4,2,0
+354fa4e672148b70f81f895e26fc9ac435d03ffb,1744651575,refactor: update XRPL secret key validation to support multiple formats and improve error messaging,1,17,4,0
+6692e43d463fc52c3d4bc07d419a0e0dae4e1f04,1744637357,fix(performance): Refactor trade type check and enhance price handling logic,1,3,1,0
+a2ba793b9292c3618805e681cf49fdb0012be8a7,1744637135,fix(xrpl): Improve websocket connection handling and order processing logic,2,91,7,0
+6166c700fb9b39e11a4f2dcb69f9440ebfe39e60,1744306293,(fix) remove unused var,1,1,1,0
+1fbede1ce3758af38aec8a694f33962cd2bec10e,1744305525,(fix) fix xemm test,1,1,1,0
+86ae931136cf18d74e69bb626a504c46e640094f,1744232123,(feat) fix account delegation script,1,5,2,0
+f9bf02be7c55c764f5f751a5059e5d2b777640f6,1744208006,(feat) fix account delegation,1,1,1,0
+4af2575c1f700367be4cfe95c499de2bfd008c6e,1744151151,(feat) fix injective errors,2,10,4,0
+406d4be1c0ccaf58dcb7b060d4c24555908dff6d,1744139221,(feat) fix completer,1,0,0,1
+2676e7ecef36cf28a3f85a60900a290063ae7648,1744138750,(feat) fix completer,1,4,2,0
+282787cfec18798c2f1f1c90d1f9949f1fa13188,1744134668,fix tests broken by performance tweak. Fix bug with last_traded_prices,1,1,1,0
+8707ecd77b0c83eb00ee9bd709b2540856d76f37,1744125529,(feat) fix dman v2,1,8,2,0
+5f3a43adccf5cb442c65695253e55caa08fb4531,1744055480,(feat) fix strategy tests,2,15,8,0
+587a9eea20ae199516da58476410794ad6928b08,1744053423,(feat) fix final test,1,0,0,1
+0a3717b041194943131058001705af9de24816fc,1744050919,(feat) fix test on strategy v2,2,11,5,0
+beee94ea80e0386d083bb092ece164c434dad624,1744045235,(feat) fix BaseTradingStrat conf,1,9,2,0
+778fb604e1d3252e08592237230a4a62d10633c3,1743809382,(feat) fix test and encrypt secrets when optional,4,15,5,0
+1db846fad3ac8fa5f43b258b4ab784dcda931cc4,1743779612,fix(): Potential Division by Zero,1,1,1,0
+181fce44a3b502671a99dffb174309564c17a821,1743724041,(feat) fix validation of spreads,1,7,3,0
+683d6d70fa5d7545687bc35fe6a86f756bfb5d0e,1743709538,(feat) fix config update,1,2,2,0
+6ad71ef108f49bf8fe8d11ce0675bd8059408589,1743707473,Fix reserve amount + xrpl-py version Add todo for fixing not getting order fills at order creation,2,3,2,0
+59abd09ddaac8f96aeabdc6b32774100ad0d82f8,1743706056,(feat) fix keys decrypt,1,4,3,0
+d1527b2aef5932ebf5675eff2886e72078ab0fdc,1743695649,(feat) fix connect command,2,3,3,0
+1b95f7fb911438ecb32e0ce7845cecc97af039ec,1743695637,(feat) fix conector connect and model construct,3,5,3,0
+6990418e610a19c517e6d0a40a26d8d0985e1d57,1743618936,(fix) update clmm script and api client,1,3,1,0
+f89eb05bb514c509afc3ebc7229143e2e71dc0e8,1743569872,(feat) fix create command,1,3,3,0
+4e854c9c1557397a7474b86bed5add06b9758633,1743446453,(fix) remove pool_id,2,10,4,0
+702c309c3737564b256e72fa9953168a87a80826,1743203188,(feat) fix gate_io candles test,2,3,1,0
+37b75711dda530f6e7d4f1835a0ec327d523f134,1743129133,(fix) remove pool_id from amm_arb,1,3,1,0
+448c6cdade4d9005aaaaa1302e7b5279b6a949a7,1743004508,(fix) remove vars,1,2,1,0
+36b1fefae4618d987c7d0fb633bbb712798cd052,1742932271,(fix) use / in gateway names,2,9,2,0
+22fee94bfb24bbbc0bb55e96953df82275aac53f,1742930824,(fix) address qa issues,5,25,6,0
+c17c7301d3e5df58a268cc1cd3e0e6c3e479bf7c,1742925036,(feat) potential fix to binance disconnection,1,1,1,0
+f7d73a63f9fa3964d7c1662bae4489ffadd35b55,1742925036,(feat) fix type of position held,1,2,2,0
+b4c7af5c214d1070ba5075e1e53d2cc5ebc0d4d9,1742925036,(feat) fix property name,1,2,1,0
+5ebe094ab33cb5e7ea6699d035dc2da6252cae58,1742844455,(fix) reverting to green QA,1,3,1,0
+87963d994078057cc378f0a84bc79c69358218fe,1742836052,(fix) first pass integrated Derive auth,1,21,3,0
+beddf80f981aecded713a6fe4cbf30b20ebe9135,1742592667,(fix) use of hex(). prepare separated env,1,2,2,0
+06523ad1dad7e7c9dd2a5e7f7206df003443d6ee,1742588551,(fix) new execute-swap route,1,50,7,0
+768eb7b96bbe248997f0c85838b84d6a7e11e60a,1742569982,(fix) Update the signed action!,1,2,1,0
+32c41525aaad12d254543896588ef60b5bd41e8c,1742495597,fix nan comparison,1,6,2,0
+bea59a38f27c47f365d7da7c79d44b0d3b156419,1742484761,(fix) derive perpetual,3,6,3,0
+dd5ebf5db768451c64f794122066f7c59075abca,1742329860,(fix) eth-account>=0.13.0. update hyperliquid,1,2,1,0
+6c09109fafd73b389ae40b9d64c01f0713737e55,1742327717,(fix) remove comments,1,1,1,0
+06e339aa07bafedcd73608195d1ddd660ee94ea9,1742309428,(fix) OKX auth timestamp - revert test and correct auth,1,0,0,1
+015ac20ea999bb6721e28b5a9d90f732608ecb8f,1742309077,(fix) OKX auth timestamp - revert test and correct auth,1,0,0,1
+0cc9e534d889bd655d18df9e0559d1006ef1d4b6,1742235787,Add price from AMM pool info + minor fixes for XRPL connector,3,100,19,0
+df70983b88de6fc8eadd7517a5e4ec44651a2b09,1742233956,(fix) issue with deque passed as np.array,1,1,1,0
+3f72815e8b5ccf2439b66b17bf9ac455e0fc59bf,1741879886,"(fix) remove price shim, fix XEMM taker market completer",7,252,20,0
+041a61d8f0a0ba0fe38586807c1b89f9be222ae6,1741837339,(fix) single gateway class,2,3,2,0
+0d9f6ce13cf0312be9554a124006426095762a58,1741789801,(fix) use get_running_loop instead of deprecated get_event_loop,1,2,1,0
+25f7ffc8f24d17ffb171ec2cded08babf3c08afe,1741744408,(fix) remove unused ethereum fns,2,19,8,0
+5ca23bd43faaaffd191d59065ef63c8a8c396d9a,1741736366,(fix) remove additional prompts,2,23,6,0
+a03b2b60375ff61c636e37db34e6c3b4f20ec401,1741735862,(fix) fix uses_gateway method,1,1,1,0
+4e673dc976ae385f96196b7e2f40c0203de51e1f,1741726599,fix gateway list,1,15,3,0
+9e620916616fd5c2624271eba9d40d2b8f501e36,1741724989,(fix) update clmm endpoints,1,3,1,0
+c891c8650c2872cd10d201f4fe619b5dc6cf5356,1741362257,(fix) use get_running_loop instead of get_event_loop,1,2,1,0
+edf5413b4d9ad5b43705a74e5ec7aa46fc2283cf,1741362056,(fix) update applymap to map. added test,1,3,3,0
+2671382d87d21d511010036d1e1c45495df07d8a,1741359380,(fix) applied Kraken workaround,1,1,1,0
+69457f2740c523e1a2b5f5f0abe6ca84d76bb05c,1740916077,(fix) adds ms to trade updates for gate.io spot and perpetual,2,2,2,0
+5e67496f797d0ebc2c0d076ce4f6993c0b4c4eb6,1740675626,(fix) synchronous decrypt_all() to enable QA,1,4,2,0
+3fea7dd4036c119e63128c58548c28e10424f377,1740520323,(fix) wallet data feed to prevent gateway offline,1,1,1,0
+ed069800593876a0d9304794ad6be59fe19f7b7c,1740515327,(fix) candle_base specify float as type,1,1,1,0
+2c9d65c4f19379f3b84d4b090853e07e2e9baf28,1740515214,(fix) injective deprecated paramter,2,2,1,0
+739e046ac835ca044f5c605f917cee4bd311e599,1740515156,(fix) coinbase update (removed package),2,4,2,0
+46c36c0d69c7f6253b92747dd26121104045426b,1740434270,(fix) set s_decimal_0 for inverse min notional size,1,1,1,0
+bc2d564e6669dbb2bd17809108c7365221467c20,1740239492,(feat) gateway restart fail show errors,1,1,1,0
+c06835bc46ce2468d4335bc789ce601d5c7326da,1740234898,(fix) remove clob data source,1,21,3,0
+cfb20df217a161d865046329fb0c5d2dcc6f7020,1740136865,fix: create execution loop at stop command,1,1,1,0
+c97a392e0a74c38c1a97a77441a52a24b91f0ac3,1739387090,(fix) trading pairs and order creation,1,1,1,0
+0ee2e244683d51f5a43fbb932b25086c5f05b985,1739365938,This should swallow the anomylous symbol addition error when a new trading pair is added to the exchange while a strategy is running.,1,0,0,1
+86f867db57eee34d9981dc71f803873829dcde61,1739301950,"Bug fix for non-existant ""patrially_canceled"" Order State Enum.",1,1,1,0
+c05ccf67fea91d688694307977e5b2ff23de5477,1738870528,FIX: Correct coinbase rate limits,1,11,2,0
+05bbd099e16d6e127e4e8006c077c83232d08f7a,1738806649,Fix in for issues with isNaN calcs,1,3,2,0
+2008a679c0b504f2961ec665f576f54efd87ebe7,1738769066,"Currently getting an error  ""bitmart not ready"" when trying to trade with any script. Committing what I believe is the fix anyway.",1,0,0,1
+56cb2f6847b8c26405b39c7d6c19db2e7922fd4a,1738026264,(feat) fix usage of position,1,4,1,0
+2a3bf99a21c1e9b2514480f0e7c707cc0a6a347f,1737725905,Attempting to fix NaN error when submitting market orders,1,1,1,0
+8b676f31009df6933f128c239a7f436e8732fa37,1737425195,(feat) Fix create order and cancel,1,1,1,0
+6a32d84939045531ab3337ac9b6f4e508a68d616,1737043304,(fix) connector-tokens completer,1,7,2,0
+0011ca3485f3ab08e77d27cae8ab576894250b71,1736946865,fix config routes,1,2,1,0
+5891b1d5d1c45fa21ca549bcf797b767a9157ba4,1736900306,(fix) remove chain_type from gateway,7,27,13,0
+41c00bd7fa4027662713ef7a7a111f3fa2ffb85d,1736825731,fix gateway config route,1,2,1,0
+a06fccfce9c18c468b74ddb9f33cb22373f71f30,1736821063,fixed chain configs and gateway connect,3,26,10,0
+56640bc795c5d212505fec628a53aa711309101a,1736802888,(feat) more gateway error codes,1,0,0,1
+dd390b2573fcadb69b642d8f744221f4dea5ad92,1736629976,(feat) add insufficient balance gateway error codes,1,1,1,0
+2fa95840aaef91581746eecc96d6dbe5636a609e,1736450695,"Should fix the market order type, it was hardcoded in the submit order params.",1,1,1,0
+01e20807ac593f68b4bce32df70cb64f8cb2e0da,1736338717,fix/bybit-update-trade-fees,1,2,1,0
+6e593e24c7eee134d26c6531baaa042be2908ec6,1736262766,fix bug,1,5,2,0
+aec16150c8fcef7fd30d40addf741705e736d383,1736258263,Fix some problems with Hyperliquid in the V2 strategy,1,7,4,0
+2c9b3d239bcde10b90dbd6cdce97f318262540fb,1735938337,(fix) remove gateway amm perp code,4,704,16,0
+e4a419ef0d902ab54700ee72ff17c609da9ce202,1735463719,fix reduce only bug,1,1,1,0
+2a0ff470566ef1363d047e652b6687ae0af6906b,1735087502,(fix) fix solana fees,1,7,4,0
+9c9d8796629420e04a3ecc5f0e019f2b7be0949c,1734976267,(feat) add error handling to prevent errors,1,2,2,0
+e91065239c8f2c5dc1b3124ea939e056841c2e36,1734551178,(feat) remove error handling from order since the rates should be available now,1,11,5,0
+3986fdcec01aa6b11c3fdeccc4c61aa530c56e39,1734481368,(fix) add conversion of quote asset,1,8,3,0
+69ad044539106387da2e05c636c917a87ab8ed18,1734386192,(fix) calculation of pnl for non exisiting orders,1,1,1,0
+1fbb76865813fd0bea4eb5f0e815e367f97c2f58,1734385955,(fix) order poll,1,1,1,0
+3e7919785c5411bacc51d87a2044fee652e517a6,1734054926,(fix) order poll,1,1,1,0
+6884f6febe847f74358be474a161059ffb29edcb,1733988181,(fix) Tegro rate oracle,1,1,1,0
+6d2d589b7381a8d1d96572ead6eb89d49dde4661,1733971801,Fixed the bitmart connector failing to update order status and failing to cancel orders due to API changes over the past year. Changes include: - ORDER_STATE constants updated from their deprecated nu,2,22,2,0
+c7cbb39b99b02291383e74dd644b4b564469408d,1733175555,(fix) fix bug in start,1,5,1,0
+3945a20404ea5429aba466d6e15ae8899b841a52,1732805228,(fix) adds gas variables to amm_arb strategy,2,2,2,0
+88abf9b79849138ad971afd1989831eca76b111b,1732647406,(fix) Update the Bitmart API endpoints to reflect the 06/24 deprecations,1,4,2,0
+13e80b7dcded89662c917fa0f24ba8d61a8f63c9,1732647329,(fix) Update the Bitmart API endpoints to reflect the 06/24 deprecations,1,4,2,0
+23721695069529194b965f34ce8dee18def3e153,1731009488,(fix) correct okx and kraken fees,2,3,2,0
+2f4263a9162e6daa6733def7a8a68155a1c86f54,1730287841,(fix) remove contract request from balance update,1,17,3,0
+1beaf4023d6bc3eb988031702dbf2cd1213dc1a3,1730168429,(feat) fix candles length comparison,1,1,1,0
+ef9b5320131d9291c137b8f66f897d56f9a99541,1730126085,fix source tag assignment,2,1,1,0
+96828eb4c9aaac9b333a674d168bb2f9bb589455,1729192084,(fix) Fix refreshing of listenkey,1,2,2,0
+cd3a4361b99fa434f4c4af44436fcfbb8375fcff,1729145983,(fix) Accumulative orderbook process,1,2,1,0
+12350b4499fb1c17efc58ce2418f05d1fa22e0e6,1729143861,(fix) Accumulative orderbook process,1,2,2,0
+102bc846eed99ec57dbdf6c9b954ceb5d39716c2,1728765467,(clean-up) OrderBook message error related to USDC pairs,1,32,5,0
+1bb6d144d00dcd7f82c204f03891caf859feff32,1728759124,(fix) OrderBook message error related to USDC pairs,2,36,8,0
+291405e52248ce765003621634e4899bc01f2065,1728753936,(fix) OrderBook message error related to USDC pairs,3,22,7,0
+53959c965cc73c3cd4b87b66f043c6e7667ef933,1728664463,(fix) trading pair since a single data is return always,1,2,1,0
+605240013d23a1c16fb5e3ddbe703d57b7870d51,1728653677,(fix) None type for trading pair,1,1,1,0
+fe1375a109ede4462acfd3ba4bb774ab8fd9f11c,1728635283,(fix) rest change for snapshot endpoint,1,1,1,0
+4106ea34bd2dfabfd57570137f9246e3d04d2a0c,1728634821,(fix) Test and refactor orderbook,1,50,7,0
+4ad575bafc71d9b68661d7111e2db42734a1065f,1728631502,(feat) fix test and restructure orderbook message logic,3,188,12,0
+a1a5125d2b82cbd47181d5259eae1b8ee9c554b8,1728589087,(feat) fix the WS subscription channels,1,2,1,0
+8b4e9cdf6a86a77988f1bff4c36af2b346ca7263,1728588931,(fix) removed default percent feee,1,1,1,0
+edc354184969f5c2fcb7b17a4f5e8ce117d8f9d5,1728563733,(fix) None for trading pair,1,1,1,0
+486cc39a248e3fd2860b9604090622bad3ef370b,1728478245,(fix) Unit test failling,1,1,1,0
+ad9e20112b1174351b8010d34dffb29e7870d5d3,1728468201,(fix) select earliest first 10 data for snapshot,1,17,4,0
+61dc5541403590fb3412d6ab73e525062533f6e1,1728460429,(fix) rebased changes for snapshot messages,1,0,0,1
+7b559e38e0769b6fad9cbe61e99d7ff88cffa53b,1728452887,(fix) remove snapshot from diff messages,1,18,1,0
+5ce3278e911e3b1355072b891ffe487a6843257f,1728452865,(fix) remove snapshot from diff messages,1,4,2,0
+4ad331fa04cd62c48e6dfaeba2ea764f505f710d,1728408884,fix bug,1,10,3,0
+cbdf2c1495c186f89b66b0e1561500046d4460c0,1728351121,(feat) improve hyperliquid logic to manage canceled error better,1,3,2,0
+bf4c087dda4e4eaaf200c46f2ae8a0757d40780d,1727808633,(feat) add error handling for uncommon market names,1,2,1,0
+db02b1eaa5de1506b07c3d58ecad5d02aa4f4a47,1727284008,(fix) Changed order state for cancel queued,1,1,1,0
+9943c7fbd3b0c58b30b3e2422cc86aa850cda779,1727172294,(feat) fix okx perpetual last traded prices parsing,1,1,1,0
+b7165f69a6fc86ef0fbabbfd3ab4de9bc72dfefd,1726680785,(fix) Added Websocket Error Unit tests,1,1,1,0
+8634c356f744c8c517a2a60eff9db95046eb5fda,1726676207,(fix) Added Websocket Error Unit tests,1,1,1,0
+5de672f1d3731342eb1576828596d1651bb65ed7,1726675472,(fix) Unit tests,2,6,2,0
+fe67e888d214d5400e95e1b40f029220f8400e40,1726659423,(fix) Add more Unit test,1,2,1,0
+4f095594e0681ca7ca7825be6575b1a07617eb76,1726593508,(fix) update ws connection max data size,1,0,0,1
+a75767f5b150b767d4bd7dc5d8b9f28cefa6aa34,1726530731,(fix) revert jwt param,1,1,1,0
+11ae57ac97f479772e6a56a81bf97274fb5394bd,1726479166,(feat) fix fee asset condition,1,2,1,0
+b85b530cac2b6a65d13d323bb664d081fc74c3c0,1726222534,(fix) CANCEL_QUEUED included in order state,1,0,0,1
+b65fdf12dea1b6b1717b045e1f8e674cebc7e31d,1726216132,(fix) order_ids with no additional parameters,1,2,2,0
+04308ef0fd5fad6e26b6c531ab8f8ebde83a818d,1726184769,(fix) Update singular api params to plural,1,3,2,0
+a550a6e8b1b24117ba4098263e910f3f345412a0,1726182440,(fix) Update create endpoint response,1,1,1,0
+e3a3b03c8e11b82e60453542abb2dd615670110c,1726097635,(feat) fix pandas warning,2,2,1,0
+10dea5055352f806d3e7c845b14b11728664d885,1726097628,(feat) fix pandas warning,1,3,3,0
+54b6f4d51d46e23b9b9c74ff83f1660b3f6026b3,1725054546,(feat) add derivative tests + fix fetch last fee payment timestamp,1,1,1,0
+c6bbc7774109f9c28ca4cc54b77277aa0f70c436,1724867560,(fix) fix update order status and parse trade update,1,2,2,0
+66b80a2d8c144eb40b4444c2173cbd3893adb587,1724775191,(fix) force string in place order price and amount params + add category in request order status params + fix wallet ws parsing method + append ws assistant to _ws_assistants,3,6,1,0
+1378199e4712b6e121e986b74ff4fda8b48d4f6c,1724302449,(feat) update parse order book diff and ws msg + minor fixes,4,20,4,0
+ff1f75796637ba8df90409f3883fcefeffa52fb2,1724299194,"(feat) update cancel order method, endpoint and error code",2,10,4,0
+c257ab80fe78d03f6a021f9d9efa16dcd53ac366,1723652810,fix issue with auto complete,1,1,1,0
+b4f77848b9cb68f4e0264c1f2ca4c6ae9a375523,1721808538,(fix) parameter name for public_rest_url in get_current_server_time,1,1,1,0

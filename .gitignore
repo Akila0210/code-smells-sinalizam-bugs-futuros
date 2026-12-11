@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.Rhistory
+data/dpy/raw/
+scripts/repos/
+scripts/revisao/
+scripts/dpy_out/
+scripts/szz_out/
+scripts/hist/
+scripts/funnel/
+scripts/manifest.csv
+scripts/repos.txt
+scripts/contagem*.csv
+scripts/*.jsonl

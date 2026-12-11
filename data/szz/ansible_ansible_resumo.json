@@ -1,0 +1,16 @@
+{
+ "repo": "ansible/ansible",
+ "sha_T": "f00e3d7762091a3427ade2df7812d551491c4528",
+ "sha_fim": "95dcca51010681a4bcf9e0521ccbb43b8338ef18",
+ "commits_na_janela": 959,
+ "assunto_com_termo": 268,
+ "excluidos_cosmeticos": 20,
+ "fix_commits": 152,
+ "ghost": 19,
+ "taxa_ghost": 0.125,
+ "pares": 543,
+ "arquivos_T": 479,
+ "buggy": 120,
+ "pct_buggy": 0.2505,
+ "segundos": 64.9
+}

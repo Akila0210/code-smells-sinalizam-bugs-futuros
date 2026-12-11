@@ -1,0 +1,145 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+5acff165161f7754565563c3313b3f2abdc6736d,1789364970,fix: restrict FileClient read/delete to upload directory (#3237),1,3,1,0
+14a7edba4bd4b76900cf8d7aceee8e421d4bd26c,1788667287,fix(model): return the config dict in the worker config handler (#3220),1,1,1,0
+3a8c60a2a4c10bb96f2f746459a0ccbae3ce84a7,1788599236,fix(datasource): SparkConnector.table_simple_info raises TypeError on every call (#3213),1,1,1,0
+b4456944f3fe32212371cbed8e47e07ff6d8d37e,1787910842,fix: parse LOCAL_DB_SSL_VERIFY as a boolean (#3211),1,1,1,0
+db580e952e544acf9f6c6c153da29dc67e9e40d7,1786969525,fix(dashboard): avoid KeyError when chart/sql run omits db_name (#3199),2,19,4,0
+fbe5f60de14cb086cb5696acdb9a83890802f74c,1786895617,fix(client): include flow uid in update_flow PUT path (#3193) (#3196),1,2,2,0
+6b21d210cb524616597239dc64e88d105dd29c05,1786631080,fix(agent): use LONGTEXT for large agent messages on MySQL (#3189),1,6,1,0
+1220a6de9cd9126eb64b9444195b37e7f37b7b4b,1785750266,fix(core): prevent command injection in MacOSTTS (#3129) (#3174),1,4,1,0
+31b49dd0e87880f526c10f25461d4eb0a5403796,1785654749,fix(core): avoid ValueError when LLM output has multiple json fences (#3117),1,1,1,0
+a9e7a3c026d114fcfb4ffe3eaf78851a636ded16,1785053156,fix: fix the unsandboxed jinja2 rce problem. (#3111),3,6,2,0
+c31843370a6b3cbe9e614c303022793fc0e845f4,1784726503,fix(dbgpts): inner_copy_and_install must not report a failed build as success (#3141),1,4,1,0
+39134eb3adeb89bbe8fb1851315e576623192f92,1784726465,fix(rag): deserialize table chunks when a separated chunk is present (#3140),1,1,1,0
+bf767392314c12ff8f7c039ff1d0c52d3b6dc2ca,1784717901,"fix(client): create_datasource/create_flow must POST, not GET (#3138)",2,2,1,0
+a44c0356bdf1dcfa4c62de2dd1613237a6f25f47,1784632544,fix: fix CORS allowed origins security (#3123),2,5,2,0
+100acd76f9510d4e974707bb11a63f71d957d431,1784202667,fix(core): StreamedBytesIO ignores negative read size and drops seek(SEEK_END) position (#3136),1,4,1,0
+b6bd1ee3060c5dcacb123a9186c4406283c8f845,1784202641,fix(core): handle native bool value in VariablesProvider._convert_to_value_type (#3135),1,0,0,1
+4752f9fa8cf82134d553e0fc9ce69fafd17b216c,1784200490,fix(rag): ExcelKnowledge._load must handle headerless sheets and multi-sheet workbooks (#3137),1,1,1,0
+7996544a43759506e13a2268e367c26e6b4c0976,1784104063,fix(rag): correct empty/non-list guard in TeiRerankEmbeddings._parse_results (#3133),1,1,1,0
+d8c2abf02733c8c4e08dcd5d00a5a0ea382c69de,1783135991,fix(config): allow Milvus vector store type in TOML configuration (#3041),1,1,1,0
+1c9e320521c011fcd500ac445571931071bc7e76,1779887376,fix(model): support DeepSeek V4 Pro (#3079),1,3,2,0
+5dc365682a6748af8fe860b3583131f54e64dbd3,1779724017,fix(rag): use size chunking by default for markdown knowledge (Fixes #3030) (#3033),1,4,1,0
+51c4e8cdaa3553a89f0a4d45f3460a736db82f4f,1779362217,fix: handle knowledge space id responses (#3070),1,2,1,0
+fa1a8d2f70a36dce50d2f8ea9020d0a3dbcbfcb0,1778643759,"fix(chat_db_qa): tell LLM the table list is a TOP-K subset, not the full DB (#3045)",1,1,1,0
+22e87ece6eec2eb1c4a77df6e4b00c9be5e63534,1778304794,fix(milvus): make MilvusStore compatible with milvus 2.5+ (#3042),1,1,1,0
+c78fa1a10fae5eadeece3b28795fe7a35e658a3b,1777991516,"fix(storage,datasource): per-chunk error tolerance + per-db indexing lock (#3040)",2,24,8,0
+e46db3053b71975449dae5cbc508722a1e8985cd,1777441226,fix: add authentication dependency to knowledge module endpoints (#3038),1,4,3,0
+9ed8671f4cc40252e5a6d5155ba5d627b9d8c16e,1777207040,fix(awel): BranchOperator incorrectly skips shared downstream nodes (fixes #2935) (#3035),1,0,0,1
+294dfcc30d0484c98667f021694fa4c4e33e0226,1775132221,[Fix] Fix DuckDB datasource creation from Web UI (#3009),1,1,1,0
+55bf3bac2d71a4aa0cd14e71c8911741e3b382e8,1770702650,fix: temp handle the agents that need optimization (#2975),2,4,2,0
+a7a7811496c1dd07f0f4d5cce23da84c36c3cc70,1768915100,fix(2965): correct the number of arguments in BuiltinKnowledgeGraph.aload_document call  (#2966),1,1,1,0
+a5c7296ea0fc88d06adb291de569542059c3d7ef,1767615527,Fix：#2859  (#2944),4,157,11,0
+4b52cfa670fcbb170ea0348e187d4c26e28b0c2b,1766049860,fix: enable Elasticsearch full text search support (#2947),3,13,1,0
+062bc01bc58b30a422fe8c91c360dc9126d34989,1765849006,fix:Error when configuring data sources via environment variables (env) (#2924),1,0,0,1
+f74311f754d37ab2d6cc5e0bce73e32e83d3abfc,1762220577,fix: Add missing file_id parameter to BuiltinKnowledgeGraph.aload_doc… (#2926),1,1,1,0
+6bbf8c56358bffeac520d69b4315b45416bc2ed5,1761204981,fix:Object of type time is not JSON serializable (#2915),1,1,1,0
+14f40dda0e8b51e9aabd90656439fd58af58a47d,1761037086,fix: pgvector_store  read connection_string from env (#2887),1,1,1,0
+db69d44068133ed80781c799a6d8cb89d89f6759,1760324314,fix(ChatKnowledge):Merge sheet cells problem in Excel Knowledge (#2907),2,39,2,0
+6e304c230b04ee0a26cf595af7fda06776559c73,1757296529,fix(core): Delete corresponding Milvus data when using with TuGraph (#2858),9,9,6,0
+4e7070b6eeb2235f5baef12107e8c7a27637c33b,1754401959,fix(RAG): fix url document rag mode (#2874),1,6,4,0
+150e84ed185157b16f99ad77dfef59a16a2900a4,1753434815,fix(awel): Fix HO context key error (#2862),2,1,1,0
+db2e94348f20f5697aed7f17711c28122b457ac2,1752739819,fix(prompt): resolve KeyError and validation issues with custom prompt templates (#2848),1,0,0,1
+83101f90967b712508a785aa9b7e63560d730901,1752739785,fix(dashboard): improve JSON parsing robustness in output parser (#2850),1,1,1,0
+06de6ea08df43c1b928fdbd846f77bc1f7433a32,1752666574,fix(core): Fix newline escape issue (#2854),6,36,11,0
+8c14f1981a0b96c7d388433c39cd55d8d86abc46,1752556550,fix(core): Update Milvus truncate method for GraphRAG (#2847),1,4,2,0
+441cb55377953a43d462e3c62469b348c13852ab,1752484690,doc: fix ob rag doc (#2840),1,1,1,0
+cecac56a26795489eac3edacd8faff04f3676c51,1751899922,fix: Fix milvus vector_name_exists bug (#2818),1,7,3,0
+00af86d89e94aa96b3ce051266c845f0269d88c5,1751463822,fix: Fix SummaryExtractor not found error (#2805),1,1,1,0
+bf6f38906d9ea6183055416daf2e890dfae070d5,1751017594,fix(api): fix v2 api error message  (#2801),1,1,1,0
+c56f8810e60235ecf0d6f9d08da84d591fdb752a,1750430588,fix(model): Fix proxy reranker bug (#2783),1,1,1,0
+9084c6c19c221679e511fe8ae2bb4e479799442c,1750257019,fix: Change plan manager prompt in order to avoid calling tools directly (#2778),1,0,0,1
+569770e47d8a7d529e5d56fe0620e57d74d75d5a,1749539297,fix: correct argument limit error (#2758),1,1,1,0
+bf21ae36f393b090aa11f8361e787c118eb79b94,1748413717,Fix agent retriever resource (#2719),1,4,1,0
+761c75a2c349bd2555283e7f03bf4f1a3d5eb9bb,1748256772,fix(prompt): Initialize prompt templates to ensure all templates are load (#2729),1,0,0,1
+fe98239d3d8b2a6e2330a3dae53e9a7881d8467d,1747991156,fix(scene): fix chat scene config custom prompt (#2725),3,11,3,0
+cbc28ea335388a1172523a722580de2c311ebaa7,1747904403,Bugfix(RAG):handle exceptions in aload_document_with_limit results (#2712),1,1,1,0
+d2429eeff4b6b1708962ffaf7baf3603c31c36cf,1747298498,fix: resolve KeyError: 'question' in chat_dashboard prompt template (#2695),1,0,0,1
+0b6d4cb545c0324f29aec8ebf71c421393420fb4,1747297805,fix: 修改提示词模板错别字“种”->“中”,3,3,2,0
+d300a4d4127355f7eef2f64c150fcf65c44ab6ae,1747295716,Resolve warnings of logger library (#2681),11,17,12,0
+4f39850ac1e6fdd03824a75ebc39a4edc2798b1c,1747032265,feat(model): Add patch for Qwen3 moe (#2676),7,8,3,0
+3a65e1b65fc27d6c1f2641909116e9a23102d2e4,1746853826,fix(VectorStore) fix MilvusStore to use serialize function for metadata json encoding (#2672),1,2,2,0
+4eb06299e8cb73071362b32cf69523ebb811149a,1746545020,fix(VectorStore): fix task concurrency and batch processing,2,7,5,0
+bcb43266cff30b702d6b996c840fb2466cd5318b,1745819681,[BUG] SQL Injection through CVE Bypass in DB-GPT 0.7.0 (CVE-2024-10835 & CVE-2024-10901) (#2650),2,110,9,0
+b16c6793ecf857995091a8a2d0a17a63abac930b,1745819622,[BUG] RCE Vulnerability in DB-GPT Plugin Upload System (#2649),1,0,0,1
+430235bd1b3a00ea71e1c5c8d5c1e272ba7656a8,1745505886,Fix Clickhouse SQL syntax error for RdbmsSummary (#2651),1,1,1,0
+0b3ac35edee8c3c7c1e301d81c3f2f72d02f79d7,1745464640,fix(model): fix remote reranker api & fix long_term memory (#2648),3,4,2,0
+a059ef14128162aac8f4f33d26aa9d4213388c13,1745377799,fix(agent): Fix long-term memory error,3,3,3,0
+cc287702bc0537a9d6947bd0aee0c67b8066b5ea,1745047210,"fix(reranker)In the recall test scenario, the reranking logic is updated based on the application configuration",1,4,1,0
+2991c7e437b4a2b5db6536c93c70154ab49ac840,1744637381,fix:memory create collection bug,2,2,2,0
+4c6386ad3f2349a9f5075971ccaf1e2144619d59,1744518256,fix:add create collection method for other vector db.,3,2,1,0
+5d67f166d90010f807e9afcc035bc6e8b1830a5d,1744438692,fix:storage add collection,4,52,11,0
+c04e3c7cb0a5aff93b67a23ba3c8637c62b9fcd3,1744375608,fix(storage): Fix load big documents error,10,16,4,0
+61565f7369dd299b27cac66c1ca503812f402ca5,1744360864,fix: the issue is the app_code can't be stored in the chat_history… (#2606),1,0,0,1
+5ddd9e5bf87e265bde12f419e83ae75552796032,1744251829,fix(model): Fix apiserver error (#2605),6,37,8,0
+90e22ac1362b00d7543b1c9bb293bd356ba09375,1744241803,fix: Bugfix/elasticsearch store read config dict (#2577),1,3,1,0
+0fd578cf87b390060dd32b2fab3336433987e12a,1744002295,fix(agents): fix ReActAgent (#2588),2,3,1,0
+5dbfb24a8639d816dbd7671470a887be0988f0c7,1743644988,Fix ChatWithDbQA param validate (#2569),3,4,4,0
+9719c0abcd95b368df14bd05d37146fffccd878b,1743423165,fix(knowledge):Fix KB document questions list check logic (#2565),1,1,1,0
+beafca5c6cba9f2e82b5192e1a66c05dbe9a2fe2,1743421604,fix: make tugraph work again (#2551),2,8,3,0
+0bdff7a0f265315d121d89b5b7f100f619313c00,1743381064,fix: fix vllm tokenizer count error (#2555),1,7,2,0
+b880082586e4ec2c0ebc3d00f415e616116c6406,1743217543,fix: issue 2549 (#2550),1,0,0,1
+7c05bc1784e8d65ccbc1f587bcdba803df40e063,1743112004,fix: clouse issue #2469 by fixing the type (#2533),1,3,1,0
+10619aaf9636c3285d0653362ef18c668284c171,1742997814,fix: wrong name close #2530 (#2532),2,1,1,0
+201e216a15233a6c51b42fb5788b4e7731d4e719,1742801878,fix(log): Modify AWEL init log param (#2510),1,1,1,0
+d095091525bacebf6be8c698f91f0a3e138dae65,1742728663,fix:rag workflow error fix,2,7,4,0
+2107f472e1f02d92d2aa7000da0a4e94f9f05b21,1742718040,fix:rag workflow update,11,77,10,0
+e4d91ff7660902d3efbe77e5560b98903b43f915,1742543708,fix(core): Fix param cache error,2,1,1,0
+ca0d1ecea353c252b2ac961934815ce620ef32f8,1742543443,fix: column alias bug fix (#2499),1,5,3,0
+2d489bfe45a2cb92dad8576c4593ec1de057b802,1742370400,fix:issue2484,2,4,1,0
+43763945a8d16c90b99463b85c6499621ecd5b50,1742295523,fix:issue2484,1,2,2,0
+88bbd695d05cbec1bb57b560705edb87ccb85695,1742270021,fix(LLM extractor): handle empty response in LLM extractor (#2480),2,2,2,0
+82392dc4ebd37ef571f42a157172da8b65ab5531,1742198266,fix: Fix chroma check exists bug,1,5,1,0
+9f2e747698c3cd40dba573b1adb62e369fb3bf37,1742197111,fix: Fix retrieve error,10,16,4,0
+34d86d693c0f85abc7fa4cf586138d1bbf7bc769,1742047352,fix(knowledge recall test): Add system_app parameter to knowledgeSpaceRetriever initialization (#2472),1,1,1,0
+6a79c8c6227e78d268d0e94442bb43d5851653bd,1741934624,"fix (vector store) Database refresh error, vector collection deduplication consistency issue (#2465)",1,4,3,0
+a1c9a16868a7c9d4beeb281f2e06184728c49977,1741924098,fix(chat-excel):Explicitly create data tables from the `df` (#2437),2,5,1,0
+676d8ec70ff0e341f75feceb53e5ae46d436bc47,1741915100,fix(awel): Fix AWEL flow error (#2461),7,29,4,0
+ccfce5d279492ffeb9e47375e7b6bd6eb20f4a48,1741848214,feat(dbgpt-serve): Agent fixes and parameter additions (#2457),4,0,0,1
+c68f627fe6ee6e088733978043ebbbc4934b8c7d,1741838610,fix(datasource): Correct the import path for StarRocks dialect,2,2,1,0
+dc5b1f79aaf1cae3c7faa5da97c6858fac10ebdd,1741748079,fix: aembed_query type error (#2441),1,1,1,0
+1a2a8a6f43f63df623967cdfd7f1699d1805a545,1741746397,fix(build): Fix build from source error,1,1,1,0
+ee1ac0df8ea1830225c81f0f54111d37b2099c99,1741740040,fix(chat): Fix chat completions API error (#2443),1,4,1,0
+37660eec41d977beabcc1aa4a54e2b736960c7b7,1741684540,workflow(pylint): fix pylint workflow,1,3,1,0
+e0af6fdc6859640d3efa0d26bd6648f6f1f66eef,1741597378,fix(agent): move app resource implement to serv pkg (#2310),1,2,2,0
+fdadfdd393e422508d03c9f07f95778aac83a4ea,1741523738,chore: fix unit test (#2421),1,1,1,0
+2697aba4f5fdc6505e1780cc9b82d78d7fce7e20,1741248494,fix(model): Fix reasoning output bug (#2405),1,6,2,0
+3bd75d8de266a5639c1e68feb362ad4b73a59c4b,1741201750,refactor(GraphRAG): refine config usage and fix some bug. (#2392),3,38,7,0
+243e98123d708a8f085980cc46ac68f2c33b505b,1741134189,fix:solve default persist path (#2395),1,2,2,0
+6acfb162e4e58ee8aab141fd1ca8421ad1046e3c,1741093533,fix(datasource): Fix datasource resource error,2,1,1,0
+c8e252c4de245e6cc52a86dec6722ad43435952d,1741081873,fix(model): Fix reasoning output bug,9,34,6,0
+904e8e03932fe47c3c66ec8e9474a37791e02fee,1740841392,fix(clickhouse): resolve clickhouse connection error (#2380),1,3,3,0
+55daa31dd96fb027cb98cd00dd4e1b535c673246,1740664579,GraphRAG: add new feature and bugfix (#2373),2,3,1,0
+1e0674c54d4b9fb47f9c6e88f7424106ea2c64ad,1740585085,fix(model): Fix local embedding error (#2371),1,0,0,1
+fb369483833d6f83aa56c28321fb232a07985743,1740401669,fix(i18n): Fix read i18n config error (#2368),1,4,1,0
+69a20c3e7e76b67ba5d5a0609987ff58675ad1fa,1740023643,fix issue2321:Provide an implementation of the truncate method,1,0,0,1
+0310ce9fa333f14954bed4c4994da5ef419c27c7,1738899353,fix(agent): agent's llmclient bug (#2298),1,2,1,0
+bb5a0785505a70ff4bb7207e9f1f1e9720c42313,1738883502,fix:issue2323 (#2325),3,17,5,0
+523ad323f1ed5943b20b95fcd1ca725b6a941b39,1736424096,Fixed agent&awel examples (#2256),1,4,1,0
+d5213004d2440bf58885e25bd0c8ac67da266eb2,1736422951,fix(json_utils): fix function find_json_objects (#2289),1,7,1,0
+ddfb435fd4012a3dd3b16a70a7c66d0770c4c838,1736408183,fix(agent): Fix load db models error (#2290),1,0,0,1
+295cdb8723663d5b0954d5d1dfb4f02b7223b8ff,1736155105,fix(security): prevent SQL injection in chart data query (CVE-2024-10901) (#2269),1,6,6,0
+d40e80153b743c9763e397ce2bb4b40568912152,1736149536,fix(security): prevent arbitrary file write in SQL editor (CVE-2024-10835) (#2268),1,3,3,0
+ad1e8e27a5afdff4a75ae8e68a693ad51b87a05c,1735885131,fix(security): fix path traversal vulnerability (CVE-2024-10834) (#2267),1,10,3,0
+6b4ccc8dfcb70c0c2449cd7231ceddb1945aaee4,1735293041,Fix Bug #2224 (#2240),2,0,0,1
+78c036846303b818e30bec2e028b8838a35df030,1734756453,feat(agent):fix agent overrid bug (#2235),1,2,2,0
+f0d89eaf0dc938fa17cc7513cbd22993da86a84e,1734662934,fix: awel template css error (#2220),1,1,1,0
+d4031f0dd8b950554efff5ec7054fb3a1c03d862,1734607993,fix(GraphRAG): create same graph name error. (#2215),5,0,0,1
+38a8fc11d9d2edaadbf191b4f18f616803463cd2,1734425671,Print the necessary resource for the action in error log (#2197),1,1,1,0
+4da1809b317d8e32423518fe0405b12c66e689b5,1733970871,fix: httpx v0.28.0 proxies bug (#2179),2,7,5,0
+23aedea0928db031c2ecd1e87b92db167c714211,1733899547,fix(rag): Fix bug fail to delete files when deleting the knowledge space (#2185),1,0,0,1
+af2d042aa7c2d2aadbd2959b78ac8d25a0b30db9,1733233793,fix sql not found error for chat data (#2152),2,14,7,0
+4fa60037ddcc9cc7a9b58b40ffa9b780e5e05af0,1733144183,fix: VectorStore can not be attached to EmbeddingAssemblerOperator bug (#2170),11,61,7,0
+3ccfa94219e4443d26ad273fc13ae04a39a53aaf,1732030202,"feat: call xunfei spark with stream, and fix the temperature bug (#2121)",7,174,21,0
+4efe643db8f7a54c96abd891ba528747129b035f,1732024124,fix the issue that lost prev observation memory in toolExpert bug (#2136) (#2137),1,0,0,1
+780ce803e325b87f4ddfbe5824451e379aeee56c,1731894393,Fix Critical Directory Traversal Vulnerability (#2098),1,46,11,0
+b392d51adfbfe84364b83c83b463b7c6fa4312bc,1731894378,fix:core agent dependent prompt service bug (#2129),2,2,1,0
+2decf02c12efbc92cfa960e34c852c09908c7e07,1731894363,fix(milvus): Fix milvus store search with topk always set to 4 (#2131),1,1,1,0
+0044bcf3a8888f99f307d7b1fea887d4884ec53a,1730300832,fix the issue that OceanBase config in .env does not take effect (#2108),1,10,1,0
+b8f1e098f637f02984c3698267d1151edf2d70dc,1730100938,fix:excel_reader.py unicode bug (#2095),1,1,1,0
+6c682befa8e5015db3c1e61f7d97ccf9ec3b5fff,1729566961,fix: GRAPH_COMMUNITY_SUMMARY_ENABLED = False error. (#2086),2,11,3,0
+d9e20426feadc2d0f2a697e196f82c7e699ae9ca,1729560951,fix: fix unit test error (#2085),6,29,5,0
+253c367cebfb12b06161eabbb328833a46edb626,1729239808,fix: replace deprecated method and add missing decorator (#2072),3,10,1,0
+3ef7f69baed9f60468f7dfa3f854d285762a89e4,1728384705,:bug: Resolving duplicate dependency (#2055),1,2,2,0
+f5de05b2636bc0628b3a92d32b22a26f88a18f2a,1727432344,fix(model): Fix  vllm inference error (#2025),1,1,1,0
+6ce620f4ed2d80837408b41f66bc8b8d32f6082e,1726667897,fix bug - Tongyiproxy embedding model error (#2018),1,9,1,0

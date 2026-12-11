@@ -1,0 +1,4 @@
+smell,projetos,OR_min,OR_max,p_max,n_p_menor_005,pior_caso
+deep_hierarchy,11,1.87658763632743,2.75620388232784,0.00873574853629392,11,sqlalchemy/sqlalchemy
+rebellious_hierarchy,45,1.16930179428933,1.3985005919602,0.109112721344183,36,python/mypy
+long_lambda_function,51,3.15429456078274,3.75330298780705,5.82553298267568e-17,51,ietf-tools/datatracker

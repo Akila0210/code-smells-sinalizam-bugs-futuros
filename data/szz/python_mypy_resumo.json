@@ -1,0 +1,16 @@
+{
+ "repo": "python/mypy",
+ "sha_T": "5c38427a53f409bae068c314e119fecc77730d76",
+ "sha_fim": "8e5b0e34a5032760fa1916c39202a185d5fb0ea0",
+ "commits_na_janela": 1827,
+ "assunto_com_termo": 500,
+ "excluidos_cosmeticos": 41,
+ "fix_commits": 377,
+ "ghost": 69,
+ "taxa_ghost": 0.183,
+ "pares": 1082,
+ "arquivos_T": 221,
+ "buggy": 110,
+ "pct_buggy": 0.4977,
+ "segundos": 95.3
+}

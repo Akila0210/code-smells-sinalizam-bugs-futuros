@@ -1,0 +1,16 @@
+{
+ "repo": "pennersr/django-allauth",
+ "sha_T": "c031add73ccac4d2f8517037a99d56d2598377f9",
+ "sha_fim": "4379e7931fe7572aacc4f3b4b5f2298d5f3ecc96",
+ "commits_na_janela": 697,
+ "assunto_com_termo": 258,
+ "excluidos_cosmeticos": 16,
+ "fix_commits": 139,
+ "ghost": 17,
+ "taxa_ghost": 0.1223,
+ "pares": 756,
+ "arquivos_T": 719,
+ "buggy": 200,
+ "pct_buggy": 0.2782,
+ "segundos": 10.1
+}

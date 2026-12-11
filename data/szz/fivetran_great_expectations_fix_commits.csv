@@ -1,0 +1,146 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+8e24d3083307ee53dbe2d1027c0c0e9433f92db5,1789386249,[BUGFIX] Pin UTF-8 for config_variables.yml save/get round-trip (#12182),2,2,2,0
+0b98060cfca286514307ab6d5f2b398737ae3a1f,1789043086,[BUGFIX] expect_column_values_to_be_unique raises KeyError on mixed-case column names (#12180),1,6,1,0
+f62de1f99b6c30f0f26c4c05c6b04490fc824eb8,1789027114,[BUGFIX] Make ExpectColumnValueZScoresToBeLessThan pass rather than fail or raise on zero or undefined variance (#12145),1,2,2,0
+4b5dd52306872ec130f7bc0093eb4aebf6b7515b,1788966817,[BUGFIX] TupleFilesystemStoreBackend reads with ambient locale encoding (#12125),3,4,4,0
+f28cd7f4a77fd66c9f6e6a5b3aca82e2a9211e64,1788857040,[BUGFIX] Wrap a query asset's SQL whole so Oracle does not add FROM DUAL (#12162),2,5,3,0
+88d0b3c855120952a765989ba1e776e9d7422b5b,1788431549,[BUGFIX] query asset SQL ending in a comment fails validation (#12124),1,13,6,0
+30c22e6633342eed9c1185ece24a1ea0a2e1ec76,1788357848,[BUGFIX] Cache the SQL execution engine across calls instead of rebuilding it every time (#12148),2,1,1,0
+48452696298cbba3fc5d0ff885ccab45fe709bc9,1788177245,[BUGFIX] Stop add_store from crashing and truncating great_expectations.yml (#12081),3,19,8,0
+1671e0b31d21bdbb2168cc10868990ccfe1823ff,1787909723,[CONTRIB] Fix pandas column-pair validation with non-default indexes (#12097),1,1,1,0
+d4a2b5245c92f8ddb1f63910c54e46bda8a09b94,1787908273,[BUGFIX] pass usedforsecurity=False on non-security md5 calls for FIPS hosts (#12099),7,7,4,0
+7d629784159c5b9720700aafded1b07c8bfe3218,1787902832,[BUGFIX] Render Data Docs pages for results whose meta has no run_id (#12098),1,3,2,0
+712e8f170346aa5180aabbfe4db2158f58aa1eb4,1787751056,[BUGFIX] Render the derived-table alias in the form each grammar accepts (#12104),2,3,3,0
+dff9bf3a68222e7ec8469d35c31d744c09f26711,1787749188,[BUGFIX] Add an Oracle branch to the dialect-regex helper (#12103),1,0,0,1
+bf43e2b6897b23ea9b8dec89967a55dd7f10c6a5,1787748833,[BUGFIX] Give the date-part string cast a length Oracle accepts (#12102),1,12,4,0
+6d3e59f98cb9de48837d74b06fc5dd0cbce214f4,1786103823,[BUGFIX] Exclude nulls and fix the rank offset in the SQLite quantile metric (#12008),1,8,5,0
+f9297d16ed35aa8bfb72d198c6da563297fbaa67,1786094800,[BUGFIX] Report an unmet expectation when a column has no quantiles (#12026),2,12,2,0
+4ab7fb3013f5bcfa54358485d8d4663809db60f5,1786089209,[BUGFIX] deduplicate sql metric aliases to prevent view schema collisions (#10926) (#11905),1,16,2,0
+e49f2e19cd24ff3e106a7237eabf3cb34cd1e0b8,1786088026,[BUGFIX] Narrow single-pass column_values.unique on SQLAlchemy (Redshift WLM) (#11863),2,49,10,0
+4d21d05884a62f412005eebd7732ee2ccfefae52,1786004964,[BUGFIX] Support standing up a FileDataContext on a read-only filesystem (#12000),2,14,4,0
+8fed38ca518009f34344077217cccc8eb7cd7e5c,1784728078,[BUGFIX] Render id/pk-only unexpected indices instead of raising (fixes #11933) (#11935),1,3,2,0
+c7d2377a83aa4f1b380ebe91ad65c333f2a15d10,1783590476,[BUGFIX] Reject empty regex_list in ExpectColumnValuesToMatchRegexList (#11958),1,0,0,1
+d07c5e9454ef4f9c24c2c1b7570729f0bc8a3058,1783429955,[BUGFIX] Preserve date-like strings in SQL distinct value sets (#11947),1,2,1,0
+c1aa052f0903b5e6abae60688e1432dff49da8a7,1782304439,[BUGFIX] Fix .rdd usage in Spark distinct-values metrics for Spark Connect compatibility (#11922),1,4,4,0
+6be8c645cd211ddb248fb322ee6d14487a3610a0,1781205576,[BUGFIX] Regex angle brackets not HTML-escaped in Data Docs (#11909),2,3,3,0
+1fc4b7dd68492a6fbe8615676ffa8f1d8ed45c0d,1778750995,[BUGFIX] Restore SQLAlchemy 1.4 compatibility in column_values_unique (fixes #11875) (#11876),1,2,1,0
+b77da1f4de933f7ec22db1a1f5ecd16db6dd75f6,1778075762,[BUGFIX] Preserve boolean values passed to add_csv_asset (fixes #11206) (#11867),1,0,0,1
+53d3fccfb86bf70026d87b6552f59a30427469bf,1777581577,[BUGFIX] Avoid .toPandas() in Spark multicolumn unexpected values (#11633) (#11861),1,7,2,0
+08c47741d02f41eb9a1dde9f549854734e3cbd27,1777568657,[BUGFIX] Pydantic Field alias not respected during expectation validation (#11854),1,0,0,1
+5dd8833fa31cb686da672671278142610496a448,1777534162,[BUGFIX] Spark column names with dots not recognized in BatchData (GX-3274) (#11851),1,0,0,1
+b10d824432df0e48fa9b1515fb517a7534302e14,1776873455,[BUGFIX] Spark nested columns break unexpected_index_column_names (GX-3253) (#11835),1,2,2,0
+07ed42c70a681f89846063dc016c04192e763623,1776800515,[BUGFIX] Spark ignores strict_min/strict_max in column value lengths (GX-3252) (#11834),1,3,1,0
+75f7884286a09ca7d222d152567ca6992cd01d61,1776788864,[BUGFIX] SQLAlchemy ignores strict_min/strict_max in column value lengths (GX-3252) (#11836),1,5,2,0
+f9eaf6fe1037b8cc833317a3ad699c1fc245d3a6,1776761411,[BUGFIX] Fix Spark metric strftime validation failing with timezone-aware formats (#11817),1,2,2,0
+6f966e1cf46a0c43be57bed19234be86d32931c4,1776721987,[BUGFIX] Fix SingleStoreDB expectations (#11828),4,9,5,0
+42162fd221a55ae41626ad3b411fbf3b63716ac1,1776264000,[BUGFIX] Fix ExpectColumnValuesToMatchStrftimeFormat failing with timezone-aware formats (#11812),1,2,2,0
+ab97bfe1b4af313425396e0a8f1ab43620d05321,1775663010,[BUGFIX] Fix default exact_match value in ExpectTableColumnsToMatchSet renderers (#11785),1,4,4,0
+65ee05fa2bea0661e7bd34f405faa64a8372ba39,1775158792,[BUGFIX] Fix unclosed SQLite connections causing ResourceWarning on Python 3.13 (#11766),1,0,0,1
+83de99e95c6a9b21dcc5203b15b6d14d39a3f6b2,1775147847,[BUGFIX] Fix suite freshness check after add in ephemeral context (GX-2891) (#11758),1,4,3,0
+d3eb6414b60a8f75a7c5ddc0c5b850adc54e5192,1772830209,[BUGFIX] retry individual metrics when bulk resolution fails (#11708),1,8,3,0
+21cb17cdfd8d73a2f8b0bcf949f90726c01afdc4,1772477136,[MAINTENANCE] Improve error message on ConfigStr substitution (#11693),2,3,2,0
+a06a7a8810137ff704b9caa8044cc8aa16443c5d,1771878018,[BUGFIX] Roll back connection after failed retry in _execute_query_with_recovery to prevent SQL Server teardown hang (#11680),1,1,1,0
+f0cb821e4ebeb3f2b54860cd36eba0c138a267a6,1771449505,[BUGFIX] Fix Databricks identifier quoting in batch query compilation. (#11671),2,2,2,0
+090967a7776af2a1ea168fcdac236921257c2b5d,1770671565,[BUGFIX] Fix missing unexpected_index_query for ExpectCompoundColumnsToBeUnique on SQL (#11639),1,16,4,0
+2f9184d999607cf8a63f73b38bbab30cc5e33234,1770162219,[BUGFIX] Remove table domain key from ExpectColumnToExist (#11630),1,4,1,0
+b40d39dc17318fc06afb2e88cbdbf1a4384b0fb5,1769691855,[BUGFIX] Update isinstance check for ColumnElement in SqlAlchemyExecutionEngine (#11612),1,1,1,0
+455a27328ed79af1059f9547836a117e715fb111,1769505263,[BUGFIX] Fix Redshift fallback column detection for schema-qualified tables (#11606),1,1,1,0
+0a9915c98f9c6bd83dca15818b6e4bb539248792,1768925184,[BUGFIX] fix CustomSQL & MultiSource row-level result population (#11601),1,7,2,0
+0e673111cde16f672f37733e98b3c283fd330074,1768249888,[BUGFIX] Include Expectation ID in equality (#11593),1,7,1,0
+9d9687be3278005f38bad8e57b26a8fdb3608921,1767997697,[BUGFIX] batch.columns() returns empty list for Redshift batches (#11534),2,1,1,0
+0a5a29e3437a6ec1cf1e6a968a52486b783e8527,1761579632,[BUGFIX] Fix render_content generation with new row_condition types (#11481),1,5,2,0
+679d3cc5a34505f1a5fa0c7fbb1b5a4472c0e732,1761075853,[BUGFIX] Row condition for Volume Expectations (#11467),3,3,3,0
+7f61532714876483ae757e024bcce71fe79788ab,1760539810,[BUGFIX] Compile Databricks parameters in `unexpected_index_query` (#11437),3,26,5,0
+1ac676d3c7c3810c5235eaa0f1ebb9b560e66cce,1760101427,[BUGFIX] Fix ExpectColumnValuesToBeOfType for trino (#11438),2,0,0,1
+ca1a0251f04a3a7f0a011d8d437409c078447392,1759516039,[BUGFIX] Validation authentication for `PandasS3Datasource` using `boto3_options` (#11412),2,4,3,0
+56b9b843e47f05594ad73281fcc445a970c1dad4,1759455360,[BUGFIX] ensure snowflake conn str is always transformed to rich type (#11410),1,0,0,1
+a40af310aeb263fe6cdd2f81fcf8df2f01b651ab,1758299338,[BUGFIX] Fix ExpectColumnValuesToBeInTypeList for Trino (#11386),1,5,1,0
+dcbee9c569eebcd62815d3a8ceca58509069566a,1757974410,[BUGFIX] Make workspaces optional for cloud_user_info (#11378),1,19,2,0
+1a5a2c4f9c3f801fd6d3a7d3afe320eca9e59b14,1757613901,[BUGFIX] Enable reading multiple pages of S3 directory by popping ContinuationToken from query_options once it is used in a S3 request (#11361),1,0,0,1
+47b993fef29c77cf9a7012f78d20456e34278449,1757430971,[BUGFIX] Make handling of quoted schema and table names more robust (#11367),1,8,2,0
+d122a5c45febea4be73821e4c5bf1911ff47a2cf,1757086966,[BUGFIX] Fix handling of mixed case table names when computing column metadata (#11365),1,6,2,0
+a0f5fb07e6794d67b3bae842000c538a1a738b04,1757010890,[BUGFIX] Preserve quoting when serializing quoted table names (#11357),1,12,5,0
+c8c8d82e7c6ec2197685432b92ac125b2aff555f,1757007181,[BUGFIX] ensure unexpected_rows are included if requested (#11358),3,4,3,0
+c051388e1d0cbc97b1a8c4c963377144949fc29d,1754065149,[BUGFIX] Handle SQL parameter limit for Databricks (#11317),1,35,11,0
+0f0cc4f87f2554d724c88fd75d0e7c860e59f801,1753888113,[BUGFIX] change pyspark column reference from DataFrame.__getitem__ to F.col() (#11286),6,16,3,0
+4e77d91309739e6244774a5989d88dfe6936644b,1752865963,[BUGFIX] Remove incompatible min/max types for some range expectations (#11305),3,11,5,0
+997ffee887c2984b217f98ab35cc0995e84af7aa,1752080014,[BUGFIX] Disable init analytics as it was not really getting entirely disabled when specified on data context config (#11276),2,24,7,0
+a5a2017f9a9a788b0f0455153b3837640d3c4636,1751297610,[BUGFIX] Fix renderer for ExpectTableColumnsToMatchSet (#11281),1,11,2,0
+bffa99e0a6f4cf7e875c395d6638b6fc7135ead3,1751070374,[BUGFIX] B/gx 1174/generalize schema expectation (#11272),1,68,7,0
+3bc377cf59417f6a10d80972ddc27160462ee790,1750864758,[BUGFIX] Make ExpectTableColumnsToMatchSet case insensitive (#11266),2,2,2,0
+7d75dfa31dae6fb64aeeb4e6575e7a9174b4af26,1750260700,[BUGFIX] Remove datetime types from proportion `min_value` and `max_value` parameters (#11259),1,4,3,0
+9521ba25eaeb04b451ea864e8ebd538596e9cdf5,1750257153,[BUGFIX] `add_batch_definition_whole_directory` only loading 1 file (#11254),8,28,5,0
+1e25dbd54398496b3992bbd5c1762a0cbf144b33,1748384650,[BUGFIX] Handle UUID in rendered content (#11204),1,2,1,0
+64bb064185d1334f53398db0292993dfb713e053,1748368631,"[BUGFIX] Make type expectation case-insensitive for Databricks, Snowflake an Postgres (#11192)",2,18,4,0
+ab12f299f59dfeee7583bf2b56c617db212b2a6d,1748368339,[BUGFIX] Handle unhashable data types for ExpectQueryResultsToMatchComparison (#11193),2,0,0,1
+81af1a71d2adbd764b7ae5b35199610785ddc70e,1747747479,[BUGFIX] use existing LRU cache for secrets store (#11184),1,1,1,0
+a3ead68c3751850235e1b87273252b4eff3d4fc6,1747168063,[MAINTENANCE] Resolve datetime deprecation warnings (#11134),1,1,1,0
+39c19b28bd891228455e4d0b63c562fde68aab45,1744904843,[BUGFIX] expect_column_values_to_be_between allows both min/max values to be None or empty strings (#11102),1,8,2,0
+cf193495fdb21a56130d06f59e75c5d8948f2a37,1744904715,[BUGFIX] MicrosoftTeamsNotificationAction failing with 400 Bad Request (#11106),1,1,1,0
+ea9f350267d595401d6e59e8270da7117bfd8ce3,1744300784,[BUGFIX] Expectations fail validation when using sets/tuples as value_set due to JSON serialization (#11082),1,5,3,0
+bf6750136a373854b641f40fce388d4660ad53a8,1744221646,[BUGFIX] Respect context_root_dir in get_context (#11078),3,2,2,0
+ed43727f41359c193c358807f1adddeaadd0b1fc,1743799043,[FEATURE] Fix ExpectColumnValuesToBeOfType bug and also work with sqla2 (#11062),3,0,0,1
+e1077ac9de9a12db66a554da96287e0e41617c5c,1743712657,[BUGFIX] Add test for 8-bit character support in row conditions parser (#11053),1,1,1,0
+6158a31d5265ea9d32de51687633f2eb75340f47,1743520546,[BUGFIX] Prevent sqlite metric impl from overwriting default sqlalchemy (#11055),3,8,6,0
+d35b0c59d24aefc004a5d6a2d62055e34e1cc702,1742494369,[DOCS] KL divergence gallery fix (#11040),1,1,1,0
+b1b383abfda749baeedf660323b672391433c13f,1742405572,[MAINTENANCE] Fix atomic diagnostic observed value renderers when used with datetime (#11033),3,8,1,0
+5a331923838f5b5e9a3ce1716eabe7ede53cfdd5,1741989914,[BUGFIX] Distinct values expectations correctly compare dates and datetimes (#11030),4,11,4,0
+fbd47e49cfb769688cd28db498b468070021c4dd,1741119503,[BUGFIX] Raise error when ExpectColumnValuesToBeBetween is run against an unsupported column (#10995),1,0,0,1
+6e03a1786aa1a9cd4f51709f2d415755f892391c,1741074842,[BUGFIX] Ensure Asset.get_batch_definition returns BatchDefinition with ID (#10986),1,0,0,1
+4e312d2395285990610931f9e9a77079a1decb91,1741037627,[BUGFIX] Fix 3 batch.compute_metrics bugs and enforce len(metrics) == len(results) (#10979),1,74,2,0
+51614248671e3b8e18be74d4b4782b646fed35b3,1740783481,[DOCS] DSB-1312: Fix validation definition parameters display (#10981),1,0,0,1
+d97db413efaa42992e98f713363a3b52dfe2aafe,1740778665,[BUGFIX] Validation Definition factory add_or_update doesnt allow updating batch definition (#10960),1,4,1,0
+c8b7792395cf2918473f45cbe91daba43e0ab7fc,1739980468,[BUGFIX] remove unused domain key (#10951),1,5,2,0
+6bd4ced0ff7aa3b0b7b23a6678043a6b3c4aff55,1739504925,[BUGFIX] ExpectTableRowCountToBeBetween fails validation with Runtime Parameters (#10925),1,1,1,0
+b5a50e78e3b33df1f480e226c29f8c8e05a1a443,1739417370,[BUGFIX] `test_diagnostic_checklist` import error (#10934),1,3,1,0
+4c12b23c001c8f9a6bda1b8df6239316570ec1fd,1739377919,[BUGFIX] Make `MetricConfiguration.id` immutable (#10929),15,93,33,0
+5c604081aa56b8bf3dec11cdfc23dabbf478d1d6,1738946031,[BUGFIX] Quote password before passing to SnowflakeURL (#10919),1,0,0,1
+10850f7cf22f3be25638e0ea0fbfee65ae4e1552,1738858448,[MAINTENANCE] Ensure clear error if cloud mode requested and env vars aren't found (#10916),1,5,2,0
+d5170577b419c9a2ff838d91ef1712431173d9cc,1738002212,[BUGFIX] `row_condition` datetimes getting tuncated to dates (#10891),3,27,4,0
+91e59a092e9e9a63f387a941f1fcc5e3594be4be,1737499835,[BUGFIX] Allow adding Expectations with identical attributes to Suites (#10884),1,1,1,0
+bfc264127c56ecb023d16ca034f9445ca5f97ef9,1737490824,[BUGFIX] Make validation results' describe_dict return a serializable dict (#10863),1,7,3,0
+168f4d052caa6f37cfc9177843d7079c922d7f95,1737121010,[BUGFIX] Add input args validators to various Expectations (#10833),4,1,1,0
+7bdb2273425a9da4ca90fc10813d14fe2695c13f,1736454973,[BUGFIX] Extend existing version logic for pandas `series.between()` `inclusive` to missing conditions (#10837),2,9,2,0
+a19c64b687432a312dded6ef34e8d9420ce61b30,1736443638,[BUGFIX] `ExpectColumnUniqueValueCountToBeBetween` `strict_min` and `strict_max` not getting set (#10835),1,0,0,1
+996c72de6060edc1a890536ed82a6565612c69f9,1736295057,[BUGFIX] Stop overwriting template with description (#10826),1,7,2,0
+3c34d40d6e56df191de6e91390b5e0ad183eb6b3,1735839628,[MAINTENANCE]  Update expectations to use canonical data quality issues (#10807),4,11,5,0
+29a4dba2c51dd4b0477a336a701b2eb9a8a4f6f3,1734644689,[BUGFIX] Ensure datetime.time can be serialized to JSON (#10795),1,2,1,0
+ab0a7f7ce6384f1693a2e496011f81900ab38472,1734628398,[BUGFIX] Metric `table.column_type` should properly evaluate for Postgres (#10793),3,5,2,0
+5e11e7c8c77d496077bdc6505bce4fd5d9613158,1734560483,[BUGFIX] `Databricks` Fix Type Translation - `ExpectColumnValuesToBeInTypeList` and `ExpectColumnValuesToBeInType` (#10791),3,7,2,0
+7308db306db8470393f20bf5458823ab21f87f41,1734463372,[BUGFIX] Fix expectation description rendering in DataDocs (#10789),2,5,3,0
+68ac439ebdd0b2107e6743a45ad26acb54109df3,1734120808,[BUGFIX] Metric table.column_type should properly evaluate for snowflake (#10776),3,4,3,0
+06e809f7557c7411892ad420ebe0e72ec4c8f7aa,1734054010,[BUGFIX] Renderer for UnexpectedRowsExpectation (#10758),1,2,1,0
+0db18ae6aad35b4b292e6ba1f5c84fa3a615009d,1734053994,[BUGFIX] Handle expectation description from cloud (#10768),1,0,0,1
+cf3490b2d84637cffdd265497464cfd39270abf0,1733870511,[BUGFIX] check for variance in validator and batch asset (#10744),1,0,0,1
+737b636b786bd012d6fec9c89454834458acd65e,1733847432,[BUGFIX] Default `exact_match` to `True` for `ExpectTableColumnsToMatchSet` (#10746),1,1,1,0
+e8cbab2dd763ac70468853e5e03afe0159cf1f85,1733492552,[BUGFIX] Fix like pattern expectations to work without optional SQL deps (#10745),1,10,1,0
+7b93b5d774790057245ccbca214c5da0b36dc6ea,1733330379,[BUGFIX] `UnexpectedRowsExpectation` - Unable to use `{batch}` keyword with partitioner for some backends (#10721),1,48,2,0
+f14f13514726ad90a17261848858ab11f5bd5c5e,1733173132,[CONTRIB] Handle connection error during version check (#10720),1,1,1,0
+a3058e5b60b3f3d30a1e30738a03ef77a2a7cb96,1731518858,[BUGFIX] Stop masking config strings (#10625),2,4,3,0
+2fff213058148b8816362bb3d3ce260824ba0efe,1731088998,[BUGFIX] double-sided z score renderer (#10648),1,3,2,0
+6e36067a461d4105969442662a9ebc6ae3905cf0,1730913830,[BUGFIX] Missing renderer params when `row_condition` is used (#10632),1,8,2,0
+099f09d68f8965dcf34a6cdfc62a496a3ba3ba0a,1730757605,[BUGFIX] Mask conn_str in configs (#10626),1,1,1,0
+72129d3c434daaf1bc5d187289401fee9eb9fbad,1730756120,[DOCS] Fix column name in failing example for ExpectColumnValuesToBeB… (#10620),1,1,1,0
+ffc5ab9bfd7b68a40d913e759afac19fc2dbb5a5,1730492142,[BUGFIX] Batch Expectations correctly handle `date` min and max values (#10613),2,0,0,1
+86d68ec65748f591a0dba38ddfecb70bfc2e8a9e,1730490292,[BUGFIX] Parse spaces in row condition column name (#10611),1,6,2,0
+1521ad81e0a52635e150ac87d8fd0af84bbdf71d,1730392925,[BUGFIX] Incorrect row count when `UnexpectedRowsExpectation` returns more than 200 rows (#10604),9,28,10,0
+494a0f84ad257187fb665bfe02c3f1f56f009d03,1730391383,[BUGFIX] Ensure that data docs are accessible through MS Teams action results (#10599),1,15,1,0
+58e2823a00d881949ee7d2e0776c56c5f8ae8327,1730323064,[BUGFIX] Support string substitution for EmailAction (#10600),1,12,2,0
+307ef8886ddbec3cc231b66f8e2f69833548a19c,1730307561,[BUGFIX] Get `MicrosoftTeamsNotificationAction` working with V1 (#10593),1,145,5,0
+e1ef1e820592f574b42367dcd25eba4c5d901063,1730301518,[DOCS] Fixes small friction points noticed during onboarding (#10560),2,2,1,0
+a9d3665f62d7040620373fffb1781c419cb866d1,1730138575,[BUGFIX] `ExpectationSuite` equality should ignore expectation ordering (#10562),3,5,3,0
+75f591dbaa4eec2364767fecf50d105abc5774fa,1729864061,[MAINTENANCE] Return informative error when saving expectation suite (#10570),1,1,1,0
+4bf0658e6df9cafd4b28a867dbeef8814a5ccc62,1729681837,[BUGFIX] File Path Batch Definitions serialize incorrectly (#10543),2,6,2,0
+c90361d3f78948a47d95549b2201496920874750,1729529354,[BUGFIX] Ensure that file-backed domain objects are stored in JSON files (#10523),4,13,6,0
+b973d08fc966c9c3c156825d13b32878d2863a01,1729175737,[BUGFIX] fix rendering performance (#10530),1,33,8,0
+608bc5488848afa22f336d8dfb19c6f1492c780a,1729031439,[BUGFIX] Remove `row_condition` from Expectations for which it does not apply (#10519),8,23,8,0
+ddae131fe88805d6a9efd9df97daa7d2e487c152,1728329203,[BUGFIX] Ensure that Cloud-backed validation results get IDs (#10478),1,0,0,1
+369002a17032e9c8ac3bde70bfee3d55a4899627,1728315183,[BUGFIX] Ensure that `SlackNotificationAction` credentials don't get serialized (#10476),1,19,1,0
+70a651a9f8f48bca643ecb5377991510a6820d9e,1727898636,[BUGFIX] Enable `SlackNotificationAction` variable substitution (#10443),2,12,3,0
+39e70d2f8f2c4b8844e5573e803aa79cff7d1442,1727885703,[BUGFIX] Ensure that fluent_datasources show up in context (#10438),1,0,0,1
+4680ce2c52c927afd1f0f341828b63b730b1652a,1727729810,[BUGFIX] Ensure suite.render() is called when loading suites (#10434),2,1,1,0
+29a1e27d4b21113ad98ef74b674ffadedc29c5c1,1727717378,[FEATURE] Descriptive error if open_data_docs called with no data docs (#10439),10,17,8,0
+f567c84ddf0030195a1e4153c0d4f1ecf43275f3,1726762969,[BUGFIX] Handle DatabricksSQL attribute error and update dependency (#10424),1,1,1,0
+5b2a96958e7ce9cf1eb6c5cd297b9d0ab6c58342,1726747704,[BUGFIX] Support Spark connect dataframes (#10420),2,5,3,0
+c49d7284ac6ba3d193a499a43f72dd07c3b5cef1,1726598581,[BUGFIX] Fix Databricks SQL Regex and Like based Expectations (#10406),4,18,9,0
+0b351176bf70fdac9ca325e2761d064ab4c31a89,1726590902,[BUGFIX] Using `{batch}` keyword in `UnexpectedRowsQuery` (#10392),3,17,8,0

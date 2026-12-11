@@ -1,0 +1,16 @@
+{
+ "repo": "log2timeline/plaso",
+ "sha_T": "8ee35bb79ae368f82796f67c8ab4b416a831882c",
+ "sha_fim": "0635f694980fca10a5fe18355b256300c5bfe4fe",
+ "commits_na_janela": 213,
+ "assunto_com_termo": 3,
+ "excluidos_cosmeticos": 0,
+ "fix_commits": 2,
+ "ghost": 0,
+ "taxa_ghost": 0.0,
+ "pares": 5,
+ "arquivos_T": 465,
+ "buggy": 4,
+ "pct_buggy": 0.0086,
+ "segundos": 1.8
+}

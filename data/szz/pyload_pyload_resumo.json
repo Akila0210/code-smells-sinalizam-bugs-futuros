@@ -1,0 +1,16 @@
+{
+ "repo": "pyload/pyload",
+ "sha_T": "8333d36655c9963c5f5aa4d4e61f34aba05494cd",
+ "sha_fim": "172ca1a96181895f5a144e217371debb53dbbbe1",
+ "commits_na_janela": 459,
+ "assunto_com_termo": 205,
+ "excluidos_cosmeticos": 4,
+ "fix_commits": 156,
+ "ghost": 12,
+ "taxa_ghost": 0.0769,
+ "pares": 576,
+ "arquivos_T": 549,
+ "buggy": 128,
+ "pct_buggy": 0.2332,
+ "segundos": 9.7
+}

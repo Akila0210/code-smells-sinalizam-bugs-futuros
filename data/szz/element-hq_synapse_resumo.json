@@ -1,0 +1,16 @@
+{
+ "repo": "element-hq/synapse",
+ "sha_T": "03937a1cae18900350a6d16a2714111a2847c821",
+ "sha_fim": "82aff09c4770b6252129372316700963f94e4801",
+ "commits_na_janela": 1743,
+ "assunto_com_termo": 308,
+ "excluidos_cosmeticos": 88,
+ "fix_commits": 155,
+ "ghost": 19,
+ "taxa_ghost": 0.1226,
+ "pares": 566,
+ "arquivos_T": 540,
+ "buggy": 175,
+ "pct_buggy": 0.3241,
+ "segundos": 32.7
+}

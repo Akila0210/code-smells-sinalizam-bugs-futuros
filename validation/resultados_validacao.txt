@@ -1,0 +1,24 @@
+labels: {'fix': 297, 'not_fix': 99, 'undecidable': 3}  low confidence: 93  projects: 76
+undecidable ids: ['39', '118', '272']
+checked against the linked pull request, issue or ticket: 7
+
+all                                      n=396 fixes=297  precision=0.750 [Wilson 0.705, 0.790]  weighted=0.756 [bootstrap 0.719, 0.794]
+kept by the S8 filter                    n=368 fixes=294  precision=0.799 [Wilson 0.755, 0.837]  weighted=0.806 [bootstrap 0.771, 0.840]
+removed by the S8 filter                 n= 28 fixes=  3  precision=0.107 [Wilson 0.037, 0.272]  weighted=0.110 [bootstrap 0.037, 0.220]
+strong term (fix/bug) in subject         n=359 fixes=286  precision=0.797 [Wilson 0.752, 0.835]  weighted=0.794 [bootstrap 0.757, 0.828]
+no strong term                           n= 37 fixes= 11  precision=0.297 [Wilson 0.175, 0.458]  weighted=0.322 [bootstrap 0.248, 0.396]
+S8 + strong term                         n=340 fixes=283  precision=0.832 [Wilson 0.789, 0.868]  weighted=0.831 [bootstrap 0.798, 0.863]
+
+S8 components in the sample: bot 5  type 20  mass 3  removed (union) 28
+  bot: n=5 fixes=0
+  type: n=20 fixes=3
+  mass: n=3 fixes=0
+
+false positives: 99  of which kept by S8: 74
+categories: [('feature', 18), ('documentation', 16), ('typing', 9), ('refactoring', 9), ('maintenance', 7), ('error_message', 7), ('behavior_change', 6), ('automated', 5), ('performance', 4), ('style', 4), ('improvement', 4), ('release', 3), ('ui_text', 2), ('tests', 2), ('instrumentation', 2), ('build_ci', 1)]
+categories among those kept by S8: [('feature', 11), ('documentation', 9), ('typing', 9), ('refactoring', 8), ('maintenance', 6), ('error_message', 6), ('behavior_change', 5), ('performance', 4), ('improvement', 4), ('release', 3), ('style', 2), ('ui_text', 2), ('tests', 2), ('instrumentation', 2), ('build_ci', 1)]
+
+sensitivity: low-confidence labels among the decided ones = 93 (fix 61 )
+  worst case (every low-confidence label becomes not_fix): 0.596
+  best case (every low-confidence label becomes fix): 0.831
+  undecidable counted as not_fix: 0.744

@@ -1,0 +1,16 @@
+{
+ "repo": "rembo10/headphones",
+ "sha_T": "2d5102d29c90025f245e298240b16a5079a31845",
+ "sha_fim": "62757c0fcf3f679d5779c5589620b46ce550b093",
+ "commits_na_janela": 11,
+ "assunto_com_termo": 3,
+ "excluidos_cosmeticos": 0,
+ "fix_commits": 3,
+ "ghost": 0,
+ "taxa_ghost": 0.0,
+ "pares": 12,
+ "arquivos_T": 47,
+ "buggy": 4,
+ "pct_buggy": 0.0851,
+ "segundos": 0.2
+}

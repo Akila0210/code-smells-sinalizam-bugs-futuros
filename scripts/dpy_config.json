@@ -1,0 +1,87 @@
+{
+  "Smells": {
+    "BrokenHierarchy": {
+      "enable": true
+    },
+    "LongLambdaFunction": {
+      "enable": true,
+      "max_chars": 80
+    },
+    "BrokenModularization": {
+      "enable": true,
+      "min_fields": 5
+    },
+    "ComplexConditional": {
+      "enable": true,
+      "max_conditions": 2
+    },
+    "ComplexMethod": {
+      "enable": true,
+      "max_complexity": 7
+    },
+    "DeepHierarchy": {
+      "enable": true,
+      "max_depth": 6
+    },
+    "LongMessageChain": {
+      "enable": true,
+      "max_chain": 2
+    },
+    "EmptyCatchBlock": {
+      "enable": true
+    },
+    "HubLikeModularization": {
+      "enable": true,
+      "max_fan_in": 7,
+      "max_fan_out": 7
+    },
+    "InsufficientModularization": {
+      "enable": true,
+      "max_nom": 30,
+      "max_nopm": 20,
+      "max_wmc": 100
+    },
+    "LongIdentifier": {
+      "enable": true,
+      "max_length": 20
+    },
+    "LongMethod": {
+      "enable": true,
+      "max_length": 67
+    },
+    "LongParameterList": {
+      "enable": true,
+      "max_params": 4
+    },
+    "LongStatement": {
+      "enable": true,
+      "max_tokens": 80
+    },
+    "MagicNumber": {
+      "enable": true
+    },
+    "MissingDefault": {
+      "enable": true
+    },
+    "MissingHierarchy": {
+      "enable": false,
+      "max_branches": 3
+    },
+    "MultifacetedAbstraction": {
+      "enable": true,
+      "max_lcom": 0.8,
+      "min_methods": 3
+    },
+    "RebelliousHierarchy": {
+      "enable": true
+    },
+    "WideHierarchy": {
+      "enable": true,
+      "max_children": 5
+    }
+  },
+  "skip_directories": {
+    "names": [],
+    "patterns": []
+  }
+}

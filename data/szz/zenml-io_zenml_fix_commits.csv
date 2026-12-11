@@ -1,0 +1,266 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+6e8ef9eb9a51a6c3990abf4d3665d15240407f53,1785774473,Fix scoped filters in prefix lookups (#5126),1,16,4,0
+e54f298e9c7b8b04aa4d8a29aaaac188edc87671,1785767962,Fix clean_requirements dropping > and != specifiers (#5085),1,1,1,0
+6f436c720f44447e4f121c9ea96311dd13fb3f49,1784551904,Fix flag syntax in `service-connector register` help example (#5101),1,2,1,0
+2002183e203b7321788b026cfda42d5c372ee053,1784551627,Fix missing project scope when deleting artifact versions (#5100),1,1,1,0
+38ffc7864df1a703ce975c50da11c6e2f8888593,1784186114,Fix/mlflow model registry crash (#5072),1,1,1,0
+36f66767cbc9f43ff4b38c906cf9c1379ab9a55e,1783956059,Fix truncated dashboard URLs in CLI output (#5045),2,4,1,0
+0ceb62032d83e600c74db19e12da49d63e6be585,1783929192,fix: decouple the zenml logging level setting from ZENML_DEBUG env var (#5062),1,14,6,0
+1b2e2c15487cf8abac1f900f44ed432a2f7a2453,1783670138,Fix dynamic pipeline step config race condition (#5053),1,15,1,0
+80adc86904a121f0efe4da001c38adb68018bd0e,1783598913,Fix duplicated word in service connector login output (#5046),1,1,1,0
+4c9346faa01612614e06daf214d28c67e020073d,1783079009,Remove placeholder data on queue full errors (#5027),1,7,1,0
+918f3f14ecd3e92cffebc459add5e98a9b9a8de6,1782125112,Fix dead docs links and floor transformers version (#4976),1,1,1,0
+dba091cef9ddddf072e3de7058b49ed64b6ba5c9,1781655750,Add DB indexes and request timeout fix (#4942),4,1,1,0
+e230315fe189f8526eb7a0cd6d27fb8453cac529,1781630895,Improve internal future awaiting error handling (#4950),1,0,0,1
+d9d6caf154daa1778e675d861e4e8ef167550065,1781530990,Flaky tests: Fix CI tests v2 (#4935),1,1,1,0
+14c83f40c45f8c686c4e7d3d77da782f8fbbd0b7,1781279004,Fix the GCP service connector DNS endpoint access (#4934),1,3,1,0
+a2251daa6eaa77178979c19ecffb22e6c246de6d,1781273779,Fix default sorting for CLI commands to return newest first (#4459),1,1,1,0
+8a2214bdd63eb8200ce4719d82c6f0d935e922d1,1781253795,Fix the rate-limiting (#4919),2,12,3,0
+97c61464ad7fd5012acf0b1cae3f80cf683e9b76,1781250935,Fix IndexError for bare list step input annotations (#4929),1,2,1,0
+e5a74e0c3c70b7b01a123dc799e9169f6b685c93,1781163969,Misc dynamic pipeline fixes (#4916),4,3,3,0
+b5a0a62dca31d58fe34c935da41b2122381a66f6,1781016747,Fix skypilot Kubernetes orchestrator ignoring down and idle_minutes_to_autostop settings (#4704),1,6,2,0
+d4bcf0b944b0fec6eba358fc79741cd4660620c4,1780994169,Fix breaking CI checks (#4900),5,31,8,0
+9a61404afe68099fb2b1f90e052ce9d9e9e9edbf,1780343386,Fix GKE private cluster access via DNS control plane endpoint in GCP service connector (#4856),1,3,1,0
+ecfccacb24b5b2ae45f0d1a2dc358ab121e70ad8,1779953871,fix: correct active status update using wrong field (CWE-863) (#4839),1,1,1,0
+1930233b1b8e3946bf48b9a16f357ae4d1bb268b,1779944026,fix: scoped sqlalchemy otel instrumentation to server sql engine (#4858),1,1,1,0
+ccc44f7513092d9e4eced3d802833bd7bb72f262,1779367974,Fixes for the logging env variables (#4851),2,1,1,0
+f2051f286894d49fd8e09e81d975f41254eb9f10,1779351089,Better string parsing during interactive wait condition resolving (#4845),2,7,2,0
+019840d2eb98dc6c492f8b9730c9a082ee13d224,1778579396,Introduce new Databricks step-operator and fix `tags` and `custom-tags` (#4648),10,291,18,0
+c216ffc6dba9b1a44de205ff549b6a63949e0e89,1778483690,Fix MLflow deployment healthcheck method (#4816),1,3,1,0
+98e95520a48427ee6e6e50ef32ad8cfe5e01fdee,1778174542,bugfix (#4803),1,11,4,0
+e5344539107d972e41f7baef37b899459f9721f3,1777989751,Fix multiple RBAC calls during dehydration (#4797),2,4,3,0
+eb4ebe9e5da018b2689dbbfa7cf2831a7b2aee6c,1777988547,Fix O(N) global scan in artifact-version delete (#4686),1,3,2,0
+27ce690baebfdfa046c357b8f26bd47200541fdf,1777023338,Fix pydantic materializer double encoding (#4760),1,5,2,0
+eab50e4b43c9817f6c5f40e2d64b947c3407b971,1776953205,Fix python package fetching (#4762),1,2,2,0
+bbf0118293f544ac1f3baa342c1fd08ed170ea6c,1776932515,Fix run status update condition (#4747),1,10,3,0
+161ceb56bfef483a1886114e16115b2d448e1efc,1776888096,Fix making a secret public using CLI/client (#4755),1,1,1,0
+8582af745a2cf087baae887b54e98cd7ce284fe8,1776697106,Don't resolve zenml pypi version on flavor model generation (#4744),2,33,5,0
+96a818ced05887217531616d6ed6334859e78b09,1775814670,Include wait condition resolved at in DAG response (#4717),1,0,0,1
+ee968cd8d7fc0b268cbad206b0dbfa36e5f50f7b,1775037774,Dynamically reduce chunk size if running into 414 error (#4553),1,0,0,1
+8bfa7c632690d2c1052642235f53ebeceff7a322,1774532277,Bugfix/archived schedule issues (#4641),4,6,4,0
+c9d7e4989ac4c21340002dd9e954c70d81f87120,1773842307,Fix log keys (#4620),1,2,1,0
+44456fb966a7bca3057e9aa8c2eb8fc2f7a516a1,1773762081,Improve error when not having local extra installed (#4613),1,6,4,0
+5d6bc941c934139b30919239818304b5dc32cddc,1773421978,Fix the GCP credentials annotations,1,8,1,0
+4bdd227b471a7a3b07da451716ca8e6b998bdb6c,1773392980,Bugfix/runner logs for triggered runs (#4601),5,10,5,0
+b69e03b141e7d591d6837586b2a452f468aeb09f,1773346209,Fix tzone naive expiry timestamp,2,1,1,0
+17ab8e01baad68c8b83798fe86a959982f419ac1,1773318624,Fix S3 double-close AssertionError on cleanup (#4593),1,6,2,0
+9762203b2e4d9827f47cb8c8e9dbce7b2791f471,1772634680,Small schedule fixes (#4561),4,4,2,0
+373780644e0b394e48c88869efeee0c806a166d7,1772531872,Misc fixes (#4551),2,1,1,0
+86caac4815656322d4d82ed163b0cc37eacf99fd,1772527769,Fix logging of existing job status in Kubernetes orchestrator (#4549),1,1,1,0
+15f35c9f2282a9501c5d8b9427a41cea32250e01,1772202477,Fix broken Evidently and W&B documentation links (#4538),2,2,2,0
+f3881bebd00c25ff830dca05799f2b32c21200ae,1772116774,Fix handling of variadic keyword args in pipeline function (#4528),1,1,1,0
+89a9acb87e794bee2ed59bd2f7623aa332187da7,1772104894,Suggest installing all stack requirements in import error (#4530),2,5,3,0
+e23d6b0127d350e3ebcc5131b7d8acb1fbab801f,1772102698,Remove wrong error message when running dynamic snapshots (#4533),1,5,1,0
+104f67ad481d8c4e59932e4783c109540c43067c,1771939723,Fix azure integration dependencies (#4516),1,0,0,1
+fa3088cc68d140267fd2390ba2ee1859891e5869,1771421229,Logging Metadata Fixes & Additions (#4467),1,0,0,1
+32bc645d9afdbad9e522109d9de4a3c217d0b84a,1771406617,Fix systemic CI flakiness across multiple test clusters (#4471),3,2,2,0
+e2806096b0f17d478df8ff13b971d25d111da89f,1771347815,Exclude `grpcio` 1.68.0-1.70.x in GCP integration to fix shutdown warnings (#4464),1,1,1,0
+ce9dc5a59d82a8b5c13e057a2a7b946b0b25e235,1771318392,Fix duplicate run status (heartbeat response) (#4489),1,1,1,0
+af74309e378a1e3831dabf120dc73c1ead14e74d,1770365596,Fix the SQL statement used to delete API transactions,1,1,1,0
+56e04d24b3374262240a9f7d1bc02f0c87c470ff,1770209419,Fixes around the logging context and more (#4405),16,315,47,0
+663370658b5784baebd146644c82ee6de0f40da6,1769791892,Fix data loss in artifact downloads for files larger than 8KB (#4422),6,104,13,0
+f45d27b81ffdddecae15a6e4c8d07f73eb6db696,1769760745,Fix filter OR query to use union,4,101,8,0
+7b196bed8814e18296c6a9448f5eb00e5a02f73b,1769252728,Fix unknown column warning in schedule list CLI (#4429),2,0,0,1
+f6ef83b0ff93446fbb0e4c382fa56058f454a8cf,1768232145,Misc fixes (#4379),8,53,13,0
+97197373aaef79359195b22f73a064cee8f25426,1767796239,Fix the database backup disabled case,1,0,0,1
+b4f8717a60c0826956d2027546789b84d2f144df,1767777597,Fix helm chart bugs and sql store config conversion,1,0,0,1
+922d20748d95a1701905ee61949f769ffaebfbc9,1767777597,Fixed CLI commands,1,6,1,0
+31dab3f0f521062688de65f99146c4e48aba1e9a,1765796968,"Miscellaneous fixes for heartbeat, logs, and RBAC (#4347)",11,83,13,0
+c9b7e7c16dce14ec005e7ce1c01374607fb80b69,1765381002,Fix CLI hyperlink wrapping that breaks CMD-click (#4318),2,4,2,0
+46f4c2d44302ecb679d1afbbfc1405541599f1b5,1765379891,Bug/4295 improve schedule state consistency (#4301),3,77,12,0
+dc80f7c8185ae4cf600ef8d450d046115102193c,1765021719,Fix kfp requirements (#4312),1,0,0,1
+efb8c07929126f64acbe9d7bdbb981fe819eeec7,1764926211,Fix MLflow experiment tracker crash with non-existent runs (#4227),1,1,1,0
+3a3324d1f6b16ae5e07f4c26aa0bd1f248bfa37b,1764597819,Fix weave import side-effects when enable_weave=False (#4265),1,8,2,0
+3389cacf5a9c14e8bce1e20ae1dbf2919a5fcf09,1764341571,Fix ImportError when using zenml login without SQL dependencies (#4252),1,11,5,0
+1fb40b4f8ec6a57ba5e9432c70e7de4f0d63de87,1764171186,Fix set serialization in metadata system (#4249),3,3,3,0
+5dd4ca38fa66d271dc71e7eab408f5ab7b0ee66f,1763974958,Fix CLI login error message with deprecated flag (#4229),2,2,1,0
+6b99ec45440a1a885da80e940851df104d894c1f,1763925556,Fix AttributeError in AzureML settings validation (#4228),1,1,1,0
+d2734afc748353c99e53f5989578bfc65d573cf1,1763389458,Fix deletion of dynamic pipeline runs (#4191),1,1,1,0
+597763de218ce48c1d45049ba481936f6491c209,1763126468,Fix S3 artifact store endpoint configuration for custom S3 backends (#4186),1,8,1,0
+656d6bed9b68131ef5dd3e03874ce99606be243f,1763101653,Fix UnboundLocalError in SSL certificate validation (#4188),1,0,0,1
+49b790dee8dbdf311087d14fa8339268b18fa09f,1763085441,Fix code upload logic for dynamic pipelines without step templates (#4181),1,13,4,0
+499e208f72b2e821a0e0132d01cef6fa69238c9b,1763021984,Fix breaking functional/cli/test_server.py:test_server_cli_up_down (#4143),2,1,1,0
+bac9f2f5bf6c5980be10b10bb6589287a71bd721,1763005952,Fix applying default kubernetes resources (#4171),1,3,1,0
+e1bc341d1ea0b9a7a7d81c046af9b64f23e7d33f,1762511843,[Bug:2258] Allow case sensitive updates (#4140),1,1,1,0
+40a19bb9d0764cb9f8a5567a6ead61e33f3b1721,1762486039,Misc small fixes (#4138),5,27,10,0
+3c14732daed6cab2acf86de89382f84c1f27e34c,1762412373,bug:4120 Fix skip migration logic,1,5,1,0
+e384f30aa7c92dfdb70fb80aee5d8dc047e57d48,1761670497,Various deployment fixes and improvements (#4097),1,5,1,0
+0663de6fcf3548b2b734c7ffe4502736965ff334,1761295470,Fix the HVAC configurable mount point and add to helm chart (#4088),1,4,1,0
+68d1e0ddd734fa9dcc87af6d237fc0d6f42e2a1e,1761224688,Fix image building bug introduced by deployment requirements (#4082),1,2,1,0
+c4301980d832634b2a2cd4f458cbc734b3a498f8,1760636737,Fix the user avatar URL field length (#4065),1,1,1,0
+378cd99990610fdc2e4e849537763a48f460abd3,1760599816,Fix for inconsistencies between numba and the wrapped print (#4060),1,32,2,0
+dcfcb8a70cb89e61a7c8cef0b5567262e050065b,1760081271,Fix snapshot exclusive tagging (#4034),1,4,2,0
+074bd74acd78e0c02a8632334d4cc442e78c0011,1759847508,fixes (#4052),1,3,2,0
+af4b605211b11250f18deda37723730d8112de74,1759735333,Better CLI error messages (#4035),14,66,27,0
+e889108cecfc3db98ca0cee3cd4530ee1aa237a2,1759312364,Fixing race conditions for tags (#4002),6,63,12,0
+1bf2d9ee0fcf550947321a4bf9597cfbe952a79c,1759297304,Follow up fixes for deployments (#4013),10,175,12,0
+c5fdde60e9fc606f4ac901155b51a9dabd920b9b,1759244723,Bug:4021 Unescape zenml[local] installation (#4022),1,1,1,0
+0778e8f295f0be731ade34110511b4dc4d505888,1758880398,Fix hook validators to allow for failure hook without any args,1,36,4,0
+dd3bd5c807aeb691c55241a8f018d53d87ff2a74,1758878317,Fix unit tests,2,4,2,0
+00eecc133190b2d6b7c70ad8271c16ad1482279e,1758789987,Fix deployer post-deletion checks,2,8,2,0
+ace894d9c44209deaa7b522a1b6de6c20c46d226,1758629179,Fix init_hook_args occurrence,1,1,1,0
+fd0dc662a60dc55ccd6dd3423c62ef7969e79a81,1758624186,Improve error message for duplicate pipeline run names (#3701),1,2,2,0
+05ce6c21810ef3925ec4d0403aecfdc95a104363,1758248657,fix response,1,1,1,0
+4958a795f78214908adf61627663217d200cf127,1758125228,Bugfix for handling old logs with timestamp (#3968),1,8,1,0
+3b4e1799fe05747b991a09e82c1b28d3c4ff8d58,1758117177,Bugfix for duplicated log records for exceptions (#3964),1,1,1,0
+9cc3012fdf0100f141703c20f402a694370d920d,1758014661,Fix some unit tests and some bugs revealed by unit test failures,3,5,1,0
+277c4d2ac5abaa50e631f8a368a335939c1a1c3f,1757544691,fixes,1,1,1,0
+6435def9d555027d07fdc6bc306408562311f71f,1757408717,Fix unnecessary code upload (#3932),1,0,0,1
+65bf57e6a633957f66230ce92f36136c138530b7,1757404771,minor fixes,2,0,0,1
+3280903fd4444e6fb678672945e96db0622374e3,1757361697,fixing unit tests,2,7,2,0
+a354ba8bdcdf7e1780fb618888194ecf4b931b37,1757345522,new fixes,1,9,3,0
+07c56ceb1fdbdcc3a8e1690eccab91b6618bbbd0,1757319876,minor fixes,1,0,0,1
+0035fd0fcce937eaab6e79d22e7fa2497ba727eb,1756915092,some fixes,1,2,1,0
+4a7c6bff7f8b23aa2d229368593124e7e7732d76,1756824087,fixing more errors,2,24,10,0
+52e0117ac763cb375752d169a501ee7f023f970e,1756741224,final fixes,2,2,1,0
+9e18cce62a51a6c99f490b0104fd1ac67e53c8d2,1756740163,final fixes,2,34,5,0
+710e5fa52ad456e368555654d55e4892bc0a47f5,1756737320,fixes,2,49,5,0
+79cd09ea4cd0aeb8286089a175ef404478813835,1756281893,Fix agentic examples smoke test in CI (#3904),1,1,1,0
+cd04ca7730c5193aaa941029094e612c3d570d6d,1755760675,Fix kubernetes name sanitization (#3887),1,22,2,0
+1d3d685cf4477e3b08ee102cd37427c9a1da7cdf,1754575277,better error handling,2,5,3,0
+fb69e0e8a480c7eacbcfbf7d52930e317875f8e9,1754575196,new runtime error if something fails,2,2,1,0
+304221352fb09ae1249a46b866e3750ddae44838,1754569237,fixing tests,1,0,0,1
+4ad1db4a0d60fda802838985259c80b476b0d2d4,1754568527,fixing a few comments,1,3,1,0
+98be366395f2c9f06dce7abd5805b0ee1c2cc164,1754493284,fixing messages,2,11,2,0
+ecd1d7873ca47c31adb925571e93ee432c2c4790,1754493084,fixed input,1,1,1,0
+0b0f87f148685ac708bb28ad3bb89e7e193377c7,1754482798,ci fixes,1,2,1,0
+713ba162ab275c7a3102e262550de8a2069381f5,1754389542,Fix type annotations (#3878),2,10,2,0
+1f9c30e1c5e430207646f7d3aef62edbfec238f9,1754386038,ci fixes,1,1,1,0
+e4d8dda69ce38c6722b759ba24c74e72fc852676,1754314659,Fix nonlinear scaling of pipeline compilation time (#3873),1,1,1,0
+72618d566e43ac7570c844d2dda1ac42f4fe1f35,1754314653,Fix run creation deadlock (#3876),1,0,0,1
+d76671b898490b03c40e627be840cc2bba3b985a,1754032601,Fix wandb flavor needing integration to be installed (#3871),1,8,2,0
+8b617f43002aafa046f5a4ff9d99b817a90b0138,1752839740,Fix the retry logic and credential refresh for the Vertex step operator (#3853),1,4,2,0
+e17c5317ca1d5464fc2eaf8d9a486a75b06ab18e,1752059606,fixed the comment,1,0,0,1
+f6edd6b64b8e92cae3f3741d9b1c06d39cd3da68,1752054573,Fix data artifact fetching (#3811),2,2,2,0
+595bf1fe302b68c93a9d00278ca96f44f9422923,1751644662,error messages,1,9,1,0
+8177630e6e024c3f66dc813da7c773830b844b34,1751634735,integrity errors,1,32,5,0
+0f6345b0567e00f47f8a33c0f5878946d98882d9,1751302855,small bug,1,1,1,0
+6835c5bc48b1c708798bf9bed54a19ef97039af7,1751299064,bug,1,1,1,0
+8f9fbcaa39a7ff73b131d6393965d45e838deaf3,1751298635,utilize error message,1,6,1,0
+68f41ba6f6c50ba4ee611e43a9a277856082876c,1751287630,keyboard error handling,1,0,0,1
+85aa4f1e949a75c0850351a913e56e2b2fe27cde,1751030057,changed the error type,1,2,1,0
+e9a70858ffd3c8d36b4f535361297eaa82d49885,1750923213,Fix fetching model version by UUID passed as string (#3777),1,2,2,0
+614df19c3b1b8ad0fa2a3a25ead173aa09a07f27,1750805167,THe error message suggested a command that does not work (#3759),1,1,1,0
+f4503dc08871f530d834eb1ca39c05a95c5d57b7,1749717290,Fix missing artifact nodes in DAG (#3727),1,2,1,0
+d04202054c44bd0cf41deaa40feae0503f46c891,1749714925,Fix run template fetching (#3726),1,1,1,0
+21a3b81e0d070c96df802e43d313b2983307a7fa,1749048325,Random cleanup and bugfixes (#3709),2,24,4,0
+038b9c3f8b77111e3732458d518d10d35919ca4f,1749041624,Fix potential race condition during run status update (#3720),1,75,11,0
+884414c2cd0ce813e6475cc05c275d12574b786b,1748357712,Project consistency fixes for `Model` and `ModelVersionResponse` (#3708),2,3,3,0
+3333a1a49adf6568ebbd3d16e0034de968924b5b,1748350554,New OSS dashboard fixes (#3706),3,5,3,0
+a2f7544a894b8230dc4267d7e6f014b6767a6819,1748007499,Fix GCP service connector expiry (#3697),2,9,3,0
+5be0a47adda54cf3d3098581c103dc8c2b7aabe2,1747934075,Fix setuptools vulnerabilities and switch to UV as the DockerSettings default (#3694),1,0,0,1
+1012c2d77753a6a8c050d2cc7d80263b810a375f,1747745465,Performance boost fix: don't fetch entire pipeline run to verify pipeline API token validity (#3684),2,7,2,0
+9d5caf23fb58ed632cc249087c27efae91c8cd2f,1747726260,Fix YAML extension check (#3677),1,3,1,0
+59dc92e2be9429afcbe5066e1252be1b62852674,1747080899,Fix some logs and clear token if invalid (#3654),1,2,1,0
+ed40dd2056b07dc368c9b5cbad93a63ce1d7bcdf,1746547084,Fix Dockerhub repo digest detection (#3621),1,1,1,0
+75dd00618fd323f607e8b5ba8f3f0ec4b6e48bef,1746022088,Fixing the azure integration and marshmallow (#3626),3,2,1,0
+36ef6ec509e4829a1d0cba14f66e849a9060fef2,1745908259,Add Pandas custom data type error handling and logging (#3539),1,22,1,0
+74db312608528e00a75acc8bf8a911af30538443,1745595330,Fix CVE-2024-6345 CVE-2024-6345 CVE-2022-40897 and CVE-2025-0508,1,1,1,0
+21c72b8fd3393ffdea559f93b5fa967aab2d9340,1745328024,Fix listing run templates (#3587),1,1,1,0
+4a719febc75b3a9b9d4a0854e8f733f563018328,1744720864,Resolve pydantic 2.11 deprecation warnings (#3542),5,18,2,0
+64765901af6506e3007b486494dd2128982c5b58,1744637187,Use step invocation ID in run template error message (#3534),1,2,2,0
+bd26d17e46766d87b7e4e69b32b702d036da730f,1744127603,fixing the small checks (#3509),1,3,1,0
+ad17c762dfff9f1944640c5abf97087a719f3193,1744042269,CI fixes with `huggingface` and crud tests (#3502),1,1,1,0
+ece9460565a301a834e700e0452342b0bd0d1421,1743771235,Fix the service connector list-resources endpoint and CLI command (#3492),3,42,4,0
+d4f7d1388eca78ec955baa62e1bdc168fe89a270,1743759831,Update error message for setting pipeline parameters via API (#3491),1,1,1,0
+cdf2af01b037cb77b8643d89b7f9fb215d599fd1,1743709183,Fix yanked fsspec pip resolution issue (#3493),3,8,5,0
+68719dffb3d2b46e40a8e9d7fc515d5817483bfe,1743430254,Fixing the timestamps in logs (#3479),1,13,4,0
+696991eefeafb55016dc854c84e45c8473de2402,1742560804,Fix stack validation for incluster Kubernetes orchestrator (#3450),1,33,4,0
+1b405b0244c94292bf356b91c47583360718f784,1742490005,Fix stack and component URL when connected to a cloud workspace (#3451),1,2,1,0
+566da7d6f31e0ba86fafcfb4768806efa707725f,1742338913,Fixing filter models with multiple inputs (#3410),8,181,7,0
+e085a552bbebd731cbab406b888b24f346f7e9da,1742326884,fix: Handle given cluster_name and correct reuse (#3417),1,15,2,0
+a8a71a293a9757d77145b15fa5b4c9bbeb249a02,1742325792,Fix doc links and comment test out (#3430),7,13,7,0
+4a7f149fe82e8f38b72c04f74cfc530fd6847025,1742312254,Fix ZenML Pro project URLs for pipeline runs and model versions,2,5,3,0
+f4c10ce11672d92894104565fccd1d49f40f8499,1742296654,Fix the ACR support in the Azure service connector,1,1,1,0
+1330b43f7b075109d84625261f8483dc4f0c64da,1742288257,Fix project statistics endpoint (#3420),1,2,1,0
+539c67ced58e2ae803bc81610b36caffa4e0b5fa,1742224924,Fix deprecation message for github code repository (#3418),1,1,1,0
+dfb9ad6c56505af23121598c60ff1b266f6f1869,1741959573,Fix the project RBAC resource scope for projects,1,0,0,1
+3eb6a82749b12887bb39437462e1ba243e8f2f63,1741941099,fixing the model rebuild,1,4,3,0
+7bf0238839460c1ae0598fa34209a49071d2813b,1741893152,Fix remaining failing test cases,1,1,1,0
+d71049e75ff1c7bfd649c1f919eb660ed507e1d7,1741888662,fixed the comments,1,5,2,0
+6398832a010a9da85718079e8f50c5d73b802f06,1741888483,fixing the try except,1,2,1,0
+8ece108889630057da144b500132805dfc9a5f77,1741875961,Don't retry REST API calls if runtime errors occur,1,1,1,0
+582a0ce99e5db871b49aef4fbf9b385e1b10aac7,1741860754,Fix taggable filter model (#3403),1,2,1,0
+ef7420786e5fe1c497a07b8b5a79a565c98710f2,1741715597,fixing the server bugs,1,0,0,1
+208a492994fd3f0ec4cbe99c136c43e237c2ffb5,1741704632,some more minor fixes,2,4,2,0
+c1637e9c5f27a0b7dfcd666c971a8526bbbe351d,1741688681,more fixes,3,5,5,0
+516e753fb504d9d10d1611c7262bf52e05583963,1741632606,Raise error is active workspace isn't set,1,1,1,0
+af32d53be9a07fc693ed40fcf031c5bde9edfae0,1741613556,Fix remaining integration tests,1,20,1,0
+68158df9f835604287a05875760715d412d76512,1741604623,Fix condition to create default workspace,1,1,1,0
+2350ded95674d8a6a873b869de63a9341d350e59,1741598319,some pr fixes,2,14,5,0
+181fad37418fcde3343718fcdb89e9d55fe18e90,1741594614,Fix CLI command to describe flavors (#3390),1,1,1,0
+54971fe366fe81d49793d057072b95ac88d6e696,1741357020,bugfix: pass iterator to gitlab (#3393),1,2,1,0
+e0f0e009b6e19c371f99993ee9e08dd3d8862690,1741338133,bugfix: correctly parse and match Gitlab URLs (#3392),1,2,1,0
+9fb743815190f5f9733e3eba203e17e1d4fbd858,1741211251,Add RBAC delete resources calls and fixed workspace endpoints,13,16,9,0
+5fa2158bd978222bd02ff39b9489ca5e72fc1b7c,1741197656,Fix zenml artifact list,1,7,3,0
+44dae06e235957894c377e0c3207dcadf3229def,1741163413,Fix remaining unit tests (for real this time),3,5,2,0
+7a3fb80ef4fb9fc92878a2a723133547abf46263,1741162817,Fix remaining unit tests,1,4,3,0
+5e8a0ed88cfd0dcba4860107f1e59ce9d57256b0,1741153865,Fix DB migration,1,0,0,1
+d780c11e793771790ed633578a79b675246d2c42,1741096678,Fix more tests and bugs,3,30,5,0
+7b5e8cbd78a8cb1e9a906c5a1f4ca50b20e91db6,1741038719,Fix bugs,1,1,1,0
+2cf0c1f42b14c437d27e6334f47d65933a2df20c,1741036756,More fixes and fixed integration tests,6,12,6,0
+e69a7316cb0c6544e278c797f53e27fa2671e312,1741020678,Fix some more bugs and unit tests,2,1,1,0
+58a6ff8ad9e30269eb352ef137e2b512b4a132e2,1741008304,Fix ipython import again,2,2,1,0
+77b14e6d9ca511722b480d3ff6640f516e6ef754,1741007659,Fix ipython import,2,3,2,0
+b459001277fd17bf96c8f5cb72b8bcaaf707296a,1740996800,Fix bugs,9,13,9,0
+79d70a263ad3228ba439b7e2d47b75552c7eda85,1740757396,Fix unit tests,1,1,1,0
+6a4633a640ef4df4002c032af552045441a37e73,1740730780,Fix spelling errors,1,0,0,1
+4bfc25fa53a7aea9183222fc9c92906dfb12b54d,1740730663,More bug fixes,5,30,7,0
+40634152c5f768faee56c1c1d67fc03cefbcf7ca,1740730663,Test and fix bugs,7,9,8,0
+849611bf0467bba67bf291c4d9d08c8a440237b1,1740730663,Fix the tagged filters to account for multiple inheritance,7,33,2,0
+f16e28a7a2ab04cf54cb7720dc9f8cf370ab988b,1740560128,fixing sagemaker (#3380),1,1,1,0
+7c7b6703d7dcb942407ffd4d38f3bff1e899d4c4,1740390334,fixing the tests,1,0,0,1
+04577b03d06989281193b41094c8cbc869008a1a,1740386046,Fix sorting when using custom fetching (#3366),2,4,4,0
+5d18abeb3406bb94ef4096123c697dec0ae94990,1739866398,Fix registration of components with custom flavors (#3363),1,1,1,0
+0bd6372ad7e35c41202f52237a1c3337a323428e,1739294901,fixing a bug with the request model,1,6,1,0
+dc6acf7fed2cd5078d7769238c1790bb02712d21,1739283309,client methods fixed,2,15,3,0
+ca285865200516692f611aa39ba53fd26ba209a9,1738773361,Fix filtering by run metadata (#3344),5,19,4,0
+b8a5a8a2d4e1cebfcfe7c7b47a281b82fa809055,1738759200,Minor fix for the Artifact filter model (#3334),9,17,3,0
+f84af02e64fbbd70e6cbdfb6d13e24bee9c66601,1738231531,Fix materializer for new pytorch version (#3331),1,1,1,0
+1af9ad0328e322cccd1dfe3fa554a22d4b359624,1738163502,Fixing the CI with the new `huggingface-hub` version (#3329),1,26,2,0
+100f30339440cc5a33da64ba56131f329434d90e,1738068090,Fix sorting by columns with potentially empty values (#3325),2,8,1,0
+9df93de29efe0eb3c4bc02683e2fb13255c3271a,1738051188,Fix code download for custom flavor components (#3323),5,18,6,0
+cae335cf1e900195515a28c260c72f2d6c7d8090,1737965870,Schedule timezone fixes (#3315),2,31,6,0
+3c7bb28c585f4cb03ca7863d98ea924056c9d28c,1737734743,Minor fix for Sagemaker (#3318),1,2,1,0
+ef3bc8be215d2f59f002f89b779665fa0702a591,1736515537,Fix azure integration (#3279),30,68,36,0
+c2fe19eb039c133a53ba68730251209a84876285,1736419435,Fixed and improved sorting (#3266),7,41,4,0
+aeedcd1e95a85b80df8705d9b179ab0e2a206878,1736185561,Fix the onboarding state to account for zenml login (#3270),3,4,3,0
+384cb8b936f2ec08605cfb321365cf425346a411,1734104122,Fix request model validation (#3245),2,19,3,0
+ec1ac38c985640634ef612c52c91f02897f6eb34,1734020438,Fix fetching run template using the client (#3258),1,0,0,1
+df8d0a8490a996662cd2ed5a6cf998abe727ac89,1734017715,Fix build reuse after stack updates (#3251),3,2,2,0
+bf259017e847d41792a7d1b65c26edaf15cc9a9c,1733473742,Fix workload token expiration for cached steps/runs (#3243),2,17,1,0
+61988c0751cea36b7b581d30e977b682a6dd708c,1733331357,Pipeline run API token fixes and improvements (#3242),7,23,3,0
+e72aef7ca7a6b58cd6f8b41c71d958ff4995671f,1733309914,Fix GET step run endpoint to return unhydrated response if requested (#3240),3,7,6,0
+3812ca5a9676e5a4657541dafc97746e36c9840b,1733245159,Materializer test fix on Windows (#3238),1,1,1,0
+94f34192e18aad49fba6d999a622a8d63bf786ed,1733245114,Fix artifact uris (#3237),1,1,1,0
+2b843f417daacd12128e67e85c957071425e593b,1733147449,Misc bugfixes (#3234),4,114,10,0
+766fb69fabf0d0b222073d3ec395ee033328b6d9,1733138019,Fixed broken links (#3232),8,13,6,0
+0ccb1fd68643bb2bbb349d9849e5175d65f23dce,1732885211,Fix input resolution for steps with dynamic artifact names (#3228),2,6,3,0
+d16e3a449069978d38a98672e971da703bdd7be0,1732807661,Quickstart fixes (#3227),3,4,1,0
+34f3fe91693b9fada3cf1ee12e87617cc7b81cce,1732787657,Run template CLI command and bugfix (#3225),2,2,2,0
+b5d8a4a3b8cedd5e559ec321f3ca80d7c4be6afe,1732636512,Fix passing of some sagemaker settings (#3221),1,6,2,0
+f45f739e84d625efc144400f93b27dcda409b355,1732556040,Improve error message when docker daemon is not reachable (#3214),1,3,1,0
+c58f97d1d380230b226754036d9cdc238a00d9e8,1732290816,Various fixes and improvements (#3211),12,20,10,0
+f12b02f7f4b389148ddf8acda5985ee5b0837181,1732117841,bugfix (#3198),1,1,1,0
+471ba93eaf26f0b84bcaadb49af54413ca0b5386,1732051497,Fix service connector type registry race conditions (#3202),1,57,12,0
+865a441e9ff080260dae00b8ca2c212524cd6fee,1731602761,fixing the sagemaker links (#3195),1,4,2,0
+b5fa79031f495e34c74b7a5d846eb494695673c2,1731331652,Port bugfixes from #2497 (#3179),3,2,2,0
+5dfac96bf0bd881087ff233d6fc62ddd4b1c91da,1731329494,Fix lightning orchestrator for multi-step pipelines (#3170),1,9,1,0
+b846413b676df0d4a6e2ab2568145e64ccfce413,1731318382,Fix sagemaker URLs (#3176),1,12,2,0
+a5d453110f730d7b48f41e4dd433e75d9150a430,1731073557,Fix spelling errors (#3181),2,3,3,0
+ade66f4e18aef23d45840642c3ea8590be298687,1730215611,Fix in-process main module source loading (#3119),1,2,2,0
+a347a244763f4c9c5762bb8817ab447531eb8b39,1730108981,Fix materializer type compatibility check during loading (#3105),5,11,3,0
+74a14befac9ac4a01be5f301d09b40c103a8317d,1729772491,fixing tags (#3135),1,1,1,0
+3fd4bf75e942995d1f70c243049f14d1a7560344,1729238197,Fix filtering by tag for pipeline runs (#3097),1,1,1,0
+f57ca18d0e85a328dd699f85dfede32346e9f4c4,1729181019,Fix S3 ArtifactStore auth issue (#3086),3,15,1,0
+5e89a5b4790a44003a1f1149384c1161b77b8c19,1729163320,Bugfix in GitLab Code Repository integration (#3076),1,1,1,0
+f5d39085bb129c998248c9cf28fb6a5ea6b19745,1729155363,Fix Kaniko image builder service account passing (#3081),1,2,2,0
+e9c0d1e8e871708334523bb0aad17762dc2d5992,1728976313,Fix pipeline and model URLs for ZenML Pro on-prem deployments (#3083),2,15,6,0
+8a7638a92ca23dd3ced2aaac3e1258389e9582c1,1728551697,Fix model linkage for the lazy loading scenarios (#3054),12,108,14,0
+47a07bd0282531c91a9d8870ad3461f549be39a2,1728403962,Fix MySQL warning when filtering pipelines by latest run (#3051),1,3,2,0
+758ef1201b7f3241e8dc5081e12fc3220420dc64,1728372666,Fix infinite loop while fetching artifact store in logs storage class (#3061),4,16,5,0
+b619b9b997ff5c03e267e1c744855e22ca0aec98,1728311514,Fix artifact pruning endpoint path (#3052),1,1,1,0
+302cb61df217e52c8cd922767dfe62d32cfd0765,1727423395,Fixing the azureml numpy dependency issue (#3047),1,2,2,0
+b05cfebac42595e24ce4e7271054aa5911f2e631,1727181778,fix lightning orchestrator (#3010),4,22,1,0
+43237272d31c92d12b063154b51d9b8b9278b949,1726843591,Fix RBAC for subpages in response models (#3031),1,2,2,0
+ea285923932693264f8d0828cc821438ad5582a6,1726755675,MLFlow integration requirements duplicate fix (#3011),1,6,4,0

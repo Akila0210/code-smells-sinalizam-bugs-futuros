@@ -1,0 +1,16 @@
+{
+ "repo": "sqlalchemy/sqlalchemy",
+ "sha_T": "9d49751f28c28eaa126d68c8286ee57da47c13cf",
+ "sha_fim": "4883307858ea3def775b5a1cc1c01a5be6dfe213",
+ "commits_na_janela": 833,
+ "assunto_com_termo": 149,
+ "excluidos_cosmeticos": 47,
+ "fix_commits": 65,
+ "ghost": 11,
+ "taxa_ghost": 0.1692,
+ "pares": 191,
+ "arquivos_T": 241,
+ "buggy": 53,
+ "pct_buggy": 0.2199,
+ "segundos": 10.3
+}

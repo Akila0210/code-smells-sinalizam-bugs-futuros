@@ -1,0 +1,16 @@
+{
+ "repo": "bokeh/bokeh",
+ "sha_T": "b1e7d94e13f11727de1e114e708740eeb19abe41",
+ "sha_fim": "e3f4818db3222bb590a5b7f7562e941974a80c09",
+ "commits_na_janela": 545,
+ "assunto_com_termo": 122,
+ "excluidos_cosmeticos": 13,
+ "fix_commits": 29,
+ "ghost": 1,
+ "taxa_ghost": 0.0345,
+ "pares": 102,
+ "arquivos_T": 353,
+ "buggy": 55,
+ "pct_buggy": 0.1558,
+ "segundos": 4.9
+}

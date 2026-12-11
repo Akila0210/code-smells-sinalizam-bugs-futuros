@@ -1,0 +1,16 @@
+{
+ "repo": "agno-agi/agno",
+ "sha_T": "6b4d7e6e2deb61ccc3eafcf24fb2a70f60d6cd51",
+ "sha_fim": "cbc10df7c7d377ce86f8d8f9c1e8c364fd94334d",
+ "commits_na_janela": 4388,
+ "assunto_com_termo": 1489,
+ "excluidos_cosmeticos": 85,
+ "fix_commits": 444,
+ "ghost": 62,
+ "taxa_ghost": 0.1396,
+ "pares": 1243,
+ "arquivos_T": 543,
+ "buggy": 121,
+ "pct_buggy": 0.2228,
+ "segundos": 57.5
+}

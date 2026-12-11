@@ -1,0 +1,71 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+9b3bef3315bda49cb7ad1dc3434398b59beaf821,1789042188,Close telnet connection on exit() to avoid an unhandled error log (#8065),1,2,2,0
+a4109754c56b2ccf31d97cb21070e9fb63e3191e,1789031995,Fix LocalCache evicting a different key when updating an existing key (#8113),1,2,1,0
+544f4d2d52377c7a5d6e12b51e219a310ec1b43d,1788798503,Fix missing certificate and IP address on HTTP/1.1 responses without a body (#8048),1,0,0,1
+8a0e394f16e6a5872ad061960cfe7a0a00d78d59,1788274487,Make --pdb break on reported errors instead of on every Failure (#8037),1,2,1,0
+ed6e48180ef027b1420ef877d4f43123a4c539d5,1787241939,docs: improve ScrapyCommand documentation for issue #6844 (#6904),1,4,1,0
+d12db698454fa9a01444c41a2b6b8f2c3cc759f2,1787042557,Support IDNA-2003-only domains by monkey-patching Twisted IDNA helpers (#7846),2,0,0,1
+23abf7e18f8051c2b0cc211fa6cd49fcf91c4523,1786909790,Fix open_in_browser not adding a base tag without a head element (#7879),1,12,5,0
+d772acdf19251e9a03be285353b50bd1314e3d5d,1786907503,"Return exit code 1 from check, parse and fetch on bootstrap errors (#7920)",3,1,1,0
+63d5ce6272a7a6596672d6187a0c56c819782deb,1786276352,Fix cookie lookup for dotless hosts and IP addresses (#7900),1,2,2,0
+94dff69468a9e734e10e0feea2674ae1ebf46bf7,1786266958,"Add VCS CI job, fix support for upcoming parsel version (#7924)",1,3,1,0
+56f4afd84e4a2b5d3c2957332fa79d373cdfbf52,1786266237,Fix the telnet console shutdown error after a failed start (#7910),1,2,2,0
+54da6c88aa5fb9812f7eb3baf7609c12b65a29f8,1785782801,"Deprecate the download_delay spider attribute, and fix the suggested replacement for max_concurrent_requests (#7833)",3,29,12,0
+8caaac6ecbd49ad950b7a665498ccebe9fbff052,1785513922,fix(shell): Run IPython prompt in a thread under a running loop (#7816),1,11,6,0
+b2d4eedea8873700b2597a44dabafe7c9d169275,1785335403,Fix immediate delivery of full feed export batches (#7730) (#7733),1,9,1,0
+01447f996500367fb999560d08a40cd2ff68815a,1785322824,fix(commands/parse): Restore request callback before invoking spider (#7803),1,0,0,1
+59ebb26e60ea1e776ed11d00aef1d20bdb535e98,1785234115,Fix CaseInsensitiveDict.copy() sharing state with the original (#7783),1,0,0,1
+f3693aa8ba7be410c5d892eaf5d11580d6a969b2,1785169436,Fix port issue with cached DNS (#7772),1,3,1,0
+25e6884e2f24d554e3527cbe20ff001913cc5863,1785166450,Address recursion and media ignore-request reporting issues (#7673),4,25,10,0
+e710b9c18e18f0a3fe104fbfc72d49c221dfe448,1784956830,core: fix verb tense in http2 stream comment (#7778),1,0,0,1
+d8ba1571e714b069216e5f21804f3754cdc2a032,1783972184,"Assorted docs fixes, part 2. (#7725)",2,5,2,0
+b3670369b8620ae645a08bb27f553ec6bf830573,1783964801,Solve the feed Path issue (#7674),1,6,4,0
+9d9950df69477ee1916bb0b9102fb5385e77d027,1783514969,Fix silent data loss in CsvItemExporter (closes #4002) (#7651),1,0,0,1
+bdf3067935fd262927ffddfe6bc2ebc9d15d034e,1783431574,"Assorted docs fixes, part 1. (#7710)",1,1,1,0
+deb7e2861e616bbfefb96433bd72e0d50055cd0e,1782823787,Fix _get_tag_name() crash for non-string elem.tag (#7686) (#7687),1,4,1,0
+6ad8a043cae3d4e0db906788cb60a4c8a3fd7d91,1782813942,Fix genspider --editor (#7683),2,7,6,0
+6591cb756c16bdb0ce85425071fea84a7cddaf53,1782751026,Fix to LocalCache with limit=0 still stores items rather than disabling the cache (#7663),1,1,1,0
+185d6b9a20b7d0e77f4c60435d17e5072bd4d704,1782503612,Fix request_to_curl() corrupting dict cookies with bytes keys/values (#7675),1,2,2,0
+d8d7de2339b3aeabdc144fa7d0d11cae3ecfd1bb,1782440819,Fix FTPDownloadHandler not closing FTP connection after download (#7667),1,1,1,0
+f5a62a293f82bb3a7d4be1357ae8392d61f56021,1782198241,Fix cell-var-from-loop bug in _send_catch_log_deferred (#7649),1,4,1,0
+b7824db573ca5a50890024f3e2e63c714a62aa20,1781689723,Fix rel_has_nofollow to be case-insensitive per HTML spec (#7632),1,1,1,0
+0a4a92e84334770a3aca3a3c44985cb08692535c,1781551484,Fix image store ACL settings for S3 and GCS (#7614),1,2,2,0
+cfef12392a52591bf6bbb1d3c5dc57175913a63b,1781505990,Fix request_to_curl handling of verbose cookies dictionaries (#7603),1,1,1,0
+9893a7fac62a5aa29cf2bbf3282742fbfac3b7c5,1781505873,Fix deprecation warnings with pyOpenSSL 26.3.0. (#7619),1,15,5,0
+f63a3aff254f43f06fa7de074159ff1f42546789,1781505715,Fix strip_url() removing default port from password. (#7605),1,1,1,0
+4cb049cb15207de0967e4c2b0ff2527e130f5662,1781167863,Small docs fixes. (#7598),3,1,1,0
+cd25ece58a551be6fbf20d8675f4d7c97bb3d6a0,1781119350,Fix the check for sync ITEM_PROCESSOR methods. (#7589),1,1,1,0
+df2f3d708e1ca313380a9e28e26f752b49c2693b,1780583090,fix open_in_browser() logic issue plus add new tests (#7506),1,2,2,0
+85c616c5c71d4de01746f9c190274fe3d2ac9ed0,1778781365,Fix certificate issuer verification on new Twisted. (#7520),2,15,1,0
+068aa69b350ab7e06df5d4cb372cfd15b256ea39,1777297672,Fixes for Python 3.14. (#7460),1,1,1,0
+fc4c57e7958dbbc9532a38f3c622dd990c18591e,1777020877,Fix the substitution pattern in open_in_browser(). (#7459),1,1,1,0
+27092b2cb703f2910b0a255a1b8250623999e12c,1776778036,Small download handler fixes and improvements (#7441),2,7,5,0
+9da14cdff142ec91e727e864e7844a66590dfbf0,1776179078,Fix file extension extraction for URLs with query parameters (#4225) (#7414),1,1,1,0
+b68f26726ac87c5950a4258a8e29bb7ec2e0ebc1,1775657421,Fix DownloaderAwarePriorityQueue tie-breaking across slots (#7351),1,2,2,0
+5561aaec1d68384cbcea2e19a564e0ba499eb855,1774607924,fixing oversight from #7036 (#7367),1,6,2,0
+9f4651151d70bda66ccdbd2d0890e2c7e94b8d7c,1774345008,"Deprecate ScrapyCommand.set_crawler(), remove/fix some dead code. (#7276)",2,3,3,0
+3fe89a211be02ebecabfabdede90c40f142bd583,1771496519,Fix open_spider exception handling to set exit code 1 (#7255),1,2,2,0
+06fb87f7bb0cd860536fc8d15415cb3d78314f15,1770409075,Fix override behavior in getwithbase() issue #6912 (#6993),1,4,2,0
+3ec6ae05c1b97f7c04c726cc4fb1c3ccaccd8e1b,1769024487,Fix omitting repeated dataloss warnings in HTTP11DownloadHandler. (#7222),1,11,6,0
+b6e5c58ae707a3d4bb491537b5519534050047e0,1768837443,Fix arbitrary callable execution from the Referrer-Policy response header,2,39,13,0
+6ba6b032ad6828473510e07f8423f6c1e27c043e,1765442811,"Fix handling meta[""download_slot""] == None. (#7172)",1,3,3,0
+4865a500b62fada0be245b9201339cc3d093c6d2,1760040874,resolves #6876 (#6977),1,2,1,0
+10850e7d2933506f4715e86f8cd153534d601498,1759742374,Fix extra stdout output in tests (#7070),1,3,2,0
+d239fcf936bd5950399da2edb9612baadc7ee3e6,1757510236,Fix get_meta_refresh to correctly resolve relative URLs using <base> tag (#7047),1,1,1,0
+ef01a953b108b6c60d5ed5dcf85d3a1eb7ae7a2a,1750854657,Fix setting ExecutionEngine._slot to None on close. (#6910),1,3,2,0
+ff7795b15936a8fd950feb199a07285e74b9f8ca,1750854569,Fix setting ExecutionEngine._slot to None on close. (#6910),1,3,2,0
+5e20b46e35c3affc5df7b5f63778e4fb924b28a8,1750699564,Fix FileFeedStorage handling of Windows paths without file:// scheme (#6897),1,1,1,0
+0d86fb69dcfbc51383e2e6fb926b9f166fee4395,1750697789,Fix FileFeedStorage handling of Windows paths without file:// scheme (#6897),1,1,1,0
+54474ceb0d1467d90bf047415d1c1f135263d983,1749196058,Fix a regression in errback result handling. (#6863),2,7,3,0
+d602f13e8cd22154936ded9c9356e28fe3be4cd4,1749128551,Fix a regression in errback result handling. (#6863),2,9,5,0
+c6698b9fe8d3e1f27f2982b484ba69486a8cbc3d,1749034949,fixing settings  order   (#6849),1,59,27,0
+3ca882fba86750199c2f41ef24b5495a4afa7988,1742472130,Syntax Error Fixed  (#6738),2,0,0,1
+7d5b189c1147e8aad632d4ef6759cc391d2017ac,1739547606,Fix getting annotations for _parse_sitemap() at the runtime. (#6671),1,1,1,0
+4e0a3087e4f4f2bc118d0f09b71e7440e78c42d7,1738838859,fix: Reactor info logged twice (#6657),1,1,1,0
+98a57e241879e1b56ef8bffeb8f85f868e91c1e9,1737973290,Fix error when running `scrapy bench` (#6633),1,1,1,0
+c03fb2abb8c354c56c4e8363fc602d49f956c280,1737648405,fix: added feed_options as a keyword argument to GCSFeedStorage. (#6628),1,2,2,0
+1c1e83895c15dc491c6c133982cde22d778dcae6,1736869224,Fix _pop_command_name (#6606),1,4,4,0
+b10d46d280fbc84f7a1c50e116a1ed828aa286c9,1735817788,Fix the calculate_final_stats method (#6599),1,3,1,0
+0d7a5e760d5f7761fc819e788f24448349b4c129,1733776923,Fix building docs.,1,2,1,0
+bfcee452b0f90dc3c642604bb77cd37f22ac0af1,1731609612,Added failing test cases to tests/test_contracts.py and fixed corresponding methods + removed pylint comments,1,15,5,0
+ce5a132f12341a4118edb7c8ae3b7c2a27306057,1730716807,Run and fix linkcheck. (#6524),4,9,5,0

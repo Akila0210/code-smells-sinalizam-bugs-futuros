@@ -1,0 +1,16 @@
+{
+ "repo": "hummingbot/hummingbot",
+ "sha_T": "4c62419648dbb04075a994071a060f3e16c592f5",
+ "sha_fim": "2bfaccc48dd49e71a5b6d9b3011808e127dd00cd",
+ "commits_na_janela": 3066,
+ "assunto_com_termo": 934,
+ "excluidos_cosmeticos": 73,
+ "fix_commits": 323,
+ "ghost": 25,
+ "taxa_ghost": 0.0774,
+ "pares": 1051,
+ "arquivos_T": 766,
+ "buggy": 150,
+ "pct_buggy": 0.1958,
+ "segundos": 15.5
+}

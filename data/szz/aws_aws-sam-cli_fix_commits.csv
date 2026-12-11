@@ -1,0 +1,39 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+5b20d0ec502e167ba37d2f1e8c6aa92c843ede5d,1789145668,fix(terraform-hook): improve Makefile generation (#9271),3,26,4,0
+7db57884cc169d4932b5f40aa2d1eecbdb9af182,1788367173,fix(init): reject template hooks the installed SAM CLI cannot run (#9211),2,8,2,0
+d4c18355124d1a7102ea7fa446f996001724362f,1784240817,fix(local): warn when CodeUri path does not exist before mounting (#9120),1,2,1,0
+ca0d8f5778414aa0987835e294fdc05c231ea20f,1779988261,fix(package): rewrite AWS::Include Location buried inside language-extension functions (#9030),3,91,10,0
+f46d86e526fd2063b214330a598ffbfdcedb6a3b,1779388671,fix(cfn-lang-ext): preserve inline-source intrinsics through LE-aware build merge (#9029) (#9031),1,45,3,0
+a486922ed1e6e8e04b00278bf5852f73d26c58dc,1778802143,fix(cfn-lang-ext): unify packageable resource properties (#9005) (#9009),2,15,1,0
+215994b0ebbb94bfccabb2d054643892a8010ede,1778278308,fix: improve misleading authorizer log message for non-Lambda authorizers (#8912),1,5,1,0
+d6012acf99ee8ecabb98de9b22e3bb03f01914f2,1777396245,fix: default to empty list for docker build extra params metadata (#8941),2,2,1,0
+e161557f076b2bf769e4fbf6d58e5ec0c33f037a,1774640418,fix(sync): Handle timezone-naive datetimes in sync.toml (#8477) (#8487),1,7,3,0
+cb710e8c3ab5f030785ab204ac032f2f786a9b41,1774544178,fix: fix layer unzip (#8849),4,5,3,0
+b744b3c68d136ac1664820494ecc92bea3996312,1773076688,fix: Support route-specific CORS setting (#8724),4,4,4,0
+32ed1d95199cfe9ce9042de44d2db2f3a0c8a828,1772819544,fix: handle FunctionNotFound for ECR-based image functions in sam sync (#8603),1,3,1,0
+033b787c299ebf28358c1cee87fc8e1714de6375,1771897117,fix(local invoke): ensure later Lambda layers overwrite earlier layers in Docker image (#8688),1,3,1,0
+f92e9dfd21dbbb0584f963da13b6c542f76166c8,1771024313,fix: prevent watch process crash on invalid template and improve sync test reliability (#8652),1,1,1,0
+59021a81297b10037e0bfb9bf0657870ac5db521,1770957739,fix: isolate PyInstaller library paths for subprocess calls (#8628),2,1,1,0
+411e18324e6a91b77f9cb96eed8410da4beda111,1769554182,fix(unzip): replace UserException with ValueError exception in `_extract()` (#8599),1,2,1,0
+890e7b8351dd503a32c88d6d202075d794394007,1769470476,fix(zip): Add path validation (#8587),1,5,3,0
+002a7875d1d88a2f38ca7e9545d7004d26c35474,1769452608,Fix grammar in log message for infra sync (#8589),1,1,1,0
+4f63f2145c23a7177ea8b4291e83238b3efeeaf8,1769041373,feat: add --resolve-image-repos support to sam package (#8476),3,1,1,0
+c3d64cda4590b91bddac5d9210ff05aa380afe5d,1764781497,fix: build emulator image and copy binary to it (#8484),2,5,2,0
+2fd626bac1faafaf5ba3b53f2732bbbaeef09612,1763756757,Fix tenant ID validation error handling in sam local start-api (#8453),1,2,2,0
+b0f48878201cdb8161b148bc1f42c37403ac0e53,1761078135,fix: Container runtime dind build issue (#8358),3,27,2,0
+5411d627a25cb53a92f2ea232e53d2f03048dfa5,1760557975,fix: Remove Docker client requirement for ZIP-based Lambda deployments (#8346),2,3,1,0
+2cb7c2fb593acdb66ff85359ed706bf400c88074,1759433415,fix: remove unnecessary hidden import for pkg_resources (#8290),1,1,1,0
+dc0f87917d0a3f0c8094a71d9b27187f7ed10eaf,1758322187,fix: add osplatform telemetry (#8279),1,0,0,1
+cd6ec2b462f454fe3eb8c931c68be33711a4e428,1757632863,feat: Output remote test-event list error to info log so it isn't counted as failure (#8270),1,2,1,0
+a9c9026006bc509b91c2be1e6a62fbfb3d168c45,1756420908,fix: Set requestTimeEpoch with ms precision (#8020) (#8021),1,2,2,0
+3c3dbb66648550ca06d9ddb47bdd619c85cd3a08,1756419286,fix: Prevent duplicated cdk-defined resource ids (#7931),1,1,1,0
+3e0cc7f33c0aadbcf704425feff0f9cfe6934560,1748901675,fix: inconsistent examples of shell commands by adding space after $ symbol (#8038),12,45,8,0
+c5a5a5d0f9f5f3694d0b8fcd6118c7f371dd66a8,1746830275,fix: close event loops for async tasks (#8013),1,4,2,0
+0cc1aead66d7ac83c201901a9cf756f85af46587,1746829211,refactor: remove duplicate code and fix indentation (#8011),5,15,5,0
+462b4e07b873035c25e8abc9068bb3b76e06314c,1739564982,fix: Keep symlinks when copying files after build (#7890),1,1,1,0
+42ba2f712a8f5084d6da9677febdcdf495d816e7,1739564980,feat: New parameter to resolve and mount symlinks in container (#7891),12,10,6,0
+a643c2c3fa9937733f32af0bd8583c10141d9742,1738801943,fix: Resolve symlinks on local invoke only (#7865),4,10,5,0
+65d47c9f76947aa1bfa9fc43996d5576a39aa059,1737846974,Support function alias type resolving (#7833),1,2,1,0
+575253ac235ae69c846fc5b8312b3be7e1721fcb,1732666684,fix: Another approach to parse tag string with spaces to avoid long running time  on regex matching. (#7625),1,12,4,0
+7b723b54e469b95c37b5be2b38b3862e4d68ebf5,1731530233,fix: catch not-ok http response codes for sam init (#7678),1,7,3,0
+9837c07a4ccc6b968467e192056c0913d2b4ba2e,1730141541,fix: handle generic error (#7600),1,2,1,0

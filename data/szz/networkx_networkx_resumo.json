@@ -1,0 +1,16 @@
+{
+ "repo": "networkx/networkx",
+ "sha_T": "f0e6fe5a3e4d1f60346a44862d4395bb77d5aa76",
+ "sha_fim": "8977f1cfbae61ed7f33a33d19a40fd2c3f16c05c",
+ "commits_na_janela": 635,
+ "assunto_com_termo": 128,
+ "excluidos_cosmeticos": 31,
+ "fix_commits": 81,
+ "ghost": 7,
+ "taxa_ghost": 0.0864,
+ "pares": 190,
+ "arquivos_T": 281,
+ "buggy": 51,
+ "pct_buggy": 0.1815,
+ "segundos": 5.3
+}

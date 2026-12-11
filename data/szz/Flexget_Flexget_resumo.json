@@ -1,0 +1,16 @@
+{
+ "repo": "Flexget/Flexget",
+ "sha_T": "57bd82f5e0b129122cbfedb37c6c009afc992580",
+ "sha_fim": "3b6225f8963762a2ec0f45efb41d12e13b493a54",
+ "commits_na_janela": 1685,
+ "assunto_com_termo": 294,
+ "excluidos_cosmeticos": 19,
+ "fix_commits": 110,
+ "ghost": 6,
+ "taxa_ghost": 0.0545,
+ "pares": 2487,
+ "arquivos_T": 491,
+ "buggy": 375,
+ "pct_buggy": 0.7637,
+ "segundos": 100.1
+}

@@ -1,0 +1,16 @@
+{
+ "repo": "Chia-Network/chia-blockchain",
+ "sha_T": "d3971c1592892c5063f0982a713f95858cdb5bd5",
+ "sha_fim": "e40942e908bd2b33dc6d80ae42d0bd316c6ec6e2",
+ "commits_na_janela": 1891,
+ "assunto_com_termo": 164,
+ "excluidos_cosmeticos": 20,
+ "fix_commits": 92,
+ "ghost": 5,
+ "taxa_ghost": 0.0543,
+ "pares": 414,
+ "arquivos_T": 481,
+ "buggy": 74,
+ "pct_buggy": 0.1538,
+ "segundos": 14.7
+}

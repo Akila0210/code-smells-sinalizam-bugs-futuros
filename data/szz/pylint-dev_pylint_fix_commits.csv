@@ -1,0 +1,186 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+92bb20df67d625b1b125d50f6deb91d001dfba43,1789333921,Fix not-callable false positive for types.FunctionType (#11383),1,1,1,0
+a443dd3d86f32ed92a4dc7bdf817bcb34e0c39e4,1789331817,Fix bad-exception-cause false positive when the cause's bases are unknown (#11399),1,1,1,0
+163b290623f1d8a9de54d78597e4e38aeec115dc,1789204237,Fix declare-non-slot false positives for ClassVar annotations (#11394),1,1,1,0
+4f303f68eb7e08474786c47f4c3e0672dac3d886,1788705764,Fix unnecessary-direct-lambda-call when the lambda supplies a class-body scope (#11337),1,1,1,0
+5e00da601a4c14f8321494db4dcdb4a9e42e92d7,1788705575,Fix a crash in unnecessary-default-type-args for an empty tuple subscript (#11375),1,0,0,1
+b99a594da39806f0af75981958d2521274e699f8,1788436253,Fix pyreverse crash for uninferable named classes (#11184),1,1,1,0
+47bd3be26f039e70971df122dab567130ffdfbdb,1788013621,Fix unnecessary-ellipsis false positive for Protocol methods (#11363),1,10,3,0
+5ba4f69e7a953c45852f4e0333a2fdb4900dcf43,1787825426,Fix multiple crashes for classes with duplicate or inconsistent bases (#11272),4,9,5,0
+db00e3b31cc1a96be14caa4ed382a1ccd3fcbd38,1787775961,[Backport maintenance/4.0.x] fix(docparams): guard decorated_with_property against non-function nodes,1,1,1,0
+6517dc32a77353e807ebd2662c0908e00d155168,1787773972,Fix false positive unreachable after instantiating _sitebuiltins.Quitter,1,0,0,1
+dd19343115b848d18afc3c1142ae845b0076f488,1787773778,fix(docparams): guard decorated_with_property against non-function nodes,1,1,1,0
+d19640da2ab5b221673ac352875bed3cd73167ce,1787257033,"[Backport maintenance/4.0.x] Fix `invalid-name` false positive in `if __name__ == ""__main__"":` block (#11317)",1,1,1,0
+e06bf726071bc85b7a622ef3afe01000aebe2515,1787255508,"Fix `invalid-name` false positive in `if __name__ == ""__main__"":` block (#11080)",1,1,1,0
+d59b329510da3d6e43fa544efa2818d1899e0f27,1787084911,fix(refactoring): handle non-AssignName targets in use-yield-from (#11286) (#11300),1,4,2,0
+de0d5554a18c4174dbebb4b9e556cf079df8276b,1787081698,fix(refactoring): handle non-AssignName targets in use-yield-from (#11286) (#11300),1,4,2,0
+640c7533e585f0576769d521342807620114fb84,1786995880,Fix star-needs-assignment-target false positive on PEP 798 comprehensions,1,0,0,1
+cc609701f092ba24bb79d7c39494c9e16ac86aba,1786814897,Fix class checker crashes on `x.__class__` targets outside plain assignments (#11268),1,9,3,0
+eea056903e8385c41e9bcde32baaf4205209fef9,1786629301,[Backport maintenance/4.0.x] Fix crash in docparams on raising a non-exception name (#11269),1,2,2,0
+03eaf44a7fa3dc7831ff849215751862a5d00154,1786627726,Fix crash in docparams on raising a non-exception name,1,2,2,0
+e9f5fac5326e07d53a4ed0269e6caa0050c0c31c,1786341218,Fix crash on NaN comparison with an uninferable call,1,1,1,0
+d58d7e717ad9d045c9efd8bc2290590a4c63a979,1786308271,Fix repeated output formats writing only to the last file,2,1,1,0
+893294eba03d5b394df9e6cb0be5b960091a6a82,1786287415,[Backport maintenance/4.0.x] Fix crash in comparison-with-callable on a proxied lambda (#11244),1,5,1,0
+caecb914f37607610e9a1d31b7eaeec8b9c273d2,1786285602,Fix crash in comparison-with-callable on a proxied lambda (#11186),1,5,1,0
+8cd74d4f6a7e576dfc6292ab58d3d236fcb01614,1785790224,Fix a crash on calls unpacking dicts with non-string keys,1,3,1,0
+a219ca3227524b017feab30a5f59118adaeb4eb5,1785788616,Fix a crash on calls unpacking dicts with non-string keys,1,3,1,0
+87604a16b59aa0888b9dfce73435d49b600c7534,1785667456,Fix assignment-from-no-return false positive on trailing raise,1,0,0,1
+fbf3eef4ff8f1acee51f2558f2b2104352dad4d0,1785619484,Fix crash in consider-using-dict-items on a non-name loop target,1,0,0,1
+80999752ae7c3bf4c11b275c60d49621a87e3e0e,1785249825,Fixes for Python 3.15 (#11188),1,0,0,1
+bc618ad6b9711ff3a47b2f2a97809163ce4c496c,1785184234,Fix too-many-lines being reported at another module's pragma line,1,2,1,0
+9f6657a0b862543f0e0c2b951361edddfc901a7f,1785182510,Fix too-many-lines being reported at another module's pragma line,1,2,1,0
+b7a1cbfddfabb688f205bb82999a45accebdae8c,1784755918,Fix deprecated-class for version-guarded imports (#11183),1,0,0,1
+0f39f39e04a3114900877e08a8310a1aaf2e8237,1784731900,Fix protected-access false positive for self.__class__ (#11161),1,0,0,1
+7ca811672fefd4da46e895b3da69c76b89ca82e7,1783232799,[Backport maintenance/4.0.x] Fix `useless-parent-delegation` false positive on positional-only default (#11157),1,1,1,0
+60edffe5babc4ae5906b2806f285c50776f53487,1783232749,Fix `unnecessary-negation` missing `is not` and `not in` (#11141),1,3,1,0
+d7e833f05e9f936a2ca26d6e167f070e88618cc1,1783227388,Fix `useless-parent-delegation` false positive on positional-only default (#11151),1,1,1,0
+14275a1f0b631d665bac78b900432087c2e6eec6,1783226641,"[Backport maintenance/4.0.x] Fix `literal-comparison` suggestion corrupting identifiers containing ""is"" (#11155)",1,1,1,0
+d654d3898abafa4472ce46a711aa972ac97a99f7,1783225232,"Fix `literal-comparison` suggestion corrupting identifiers containing ""is"" (#11149)",1,1,1,0
+a87eaa6d35ffe64d4f5b991ac18b6148f363c0e7,1783161014,[Backport maintenance/4.0.x] Fix `nested-min-max` dropping arguments after the splatted call (#11139),1,0,0,1
+bdd017fd2a68cd646848d1a44a06e90164cc80f0,1783156667,[Backport maintenance/4.0.x] Fix `too-many-locals` counting PEP 695 type parameters as local variables (#11142),1,1,1,0
+e628929a7213be2cd70ac315dc92361ce83faac0,1783149816,Fix `too-many-locals` counting PEP 695 type parameters as local variables (#11138),1,1,1,0
+5ce1ffd4bf755f4e1622a59df94f4f11a5bea259,1783148312,Fix `nested-min-max` dropping arguments after the splatted call (#11135),1,0,0,1
+5153a7c08877a6c20f7a13e6604b892b0a5700ea,1783143744,[Backport maintenance/4.0.x] Fix `nested-min-max` false positive when the inner call has keyword arguments (#11133),1,0,0,1
+0ad31b7c817b57e2aa8a5abb568b76a438a59121,1783142176,Fix `nested-min-max` false positive when the inner call has keyword arguments (#11131),1,0,0,1
+ecd607091f7f3c8fa9d3e2067934cda24e6242bc,1781468516,[Backport maintenance/4.0.x] Fix a crash in bad-open-mode when the mode is NotImplemented (#11108),1,3,3,0
+9dc1b477ad7ad9b32b07b6a83c2215e7d4c911fe,1781466735,Fix a crash in bad-open-mode when the mode is NotImplemented (#11100),1,3,3,0
+9f47cb8ba3a48a4499427a7aa9908b4883226dc3,1781463629,[Backport maintenance/4.0.x] Fix a crash in not-async-context-manager when the manager has no name (#11107),2,2,2,0
+c4f8d9b94dbb8fd0844154d577779b98f8edf05a,1781461680,Fix a crash in not--context-manager when the manager has no name (#11103),2,2,2,0
+8b6251ee1ea6bbbb857e4e217e3fde6db6a3d6b1,1780924023,[Backport maintenance/4.0.x] Fix crash when enum member inference fails (#11093),1,1,1,0
+dfaa480d0ce171b21ec358191c76777b625d02bd,1780921517,Fix crash when enum member inference fails (#11086),1,1,1,0
+d57aadbf5f012d9b5d2907137cce8cd33478c050,1780918263,[Backport maintenance/4.0.x] Fix `implicit-str-concat` false positive for mixed raw/non-raw strings (#11089),1,3,3,0
+16faa29d6bc6ba6533efe426038da62a81ca272b,1780905340,Fix `implicit-str-concat` false positive for mixed raw/non-raw strings (#11082),1,3,3,0
+d9ea8d91c431361bf3e9f478ef075ba6ea2d9d5c,1780905307,[Backport maintenance/4.0.x] Fix `unnecessary-comprehension` suggestion when iterating a dict (#11085),1,24,6,0
+2ef1766c3923ee7753cea771959227a35e74972c,1780859973,Fix `superfluous-parens` false negative for a single literal after `in` (#11081),1,1,1,0
+6887b7eb1dbc7c87c4f038d0c87ff45cbc651746,1780859614,Fix `unnecessary-comprehension` suggestion when iterating a dict (#11083),1,24,6,0
+5bb5498b38e2b9a858bd88445ab8aca272421020,1780435074,[Backport maintenance/4.0.x] Fix crash in typecheck checker when metaclass argument is a non-class (#11075),1,1,1,0
+c2052d677600d8ce459c0e348939d1ec5506edce,1780432534,Fix crash in typecheck checker when metaclass argument is a non-class (#11074),1,1,1,0
+a9405338d195fdc4b13cc1d0c44f8a9bfc58465f,1780260645,[Backport maintenance/4.0.x] Fix a crash in `consider-using-enumerate` for non-name loop targets (#11068),1,0,0,1
+c6ca272c8581416a7eb24beaf3fb3733ec40eb1c,1780258669,Fix a crash in `consider-using-enumerate` for non-name loop targets (#11067),1,0,0,1
+b7a873a91684e6221c46f7ca8a3e6994c1efe632,1780251971,[Backport maintenance/4.0.x] Fix crash in deprecated checker for non-string ``__import__`` argument (#11066),1,1,1,0
+fed461f75fa3317821044ffb28083b3164c01197,1780240119,[Backport maintenance/4.0.x] fix: use metaclass __call__ signature on class instantiation (#11065),1,8,5,0
+ffe2023bfac0cd0e0830e8b158d24f1e9a18efdf,1780238983,Fix crash in deprecated checker for non-string ``__import__`` argument (#11061),1,1,1,0
+d6eb4812f4a02c24d4ab986489304048618852a8,1780238862,fix: use metaclass __call__ signature on class instantiation (#11055),1,8,5,0
+2841ba30c3b9801bc1052cfd26942c3fd0443621,1780236546,[Backport maintenance/4.0.x] Fix crash on chained TypeAlias assignment with a non-name target (#11064),1,1,1,0
+96f10ed809e0a209132ae2db80fca87d9124012e,1780233667,[Backport maintenance/4.0.x] Fix no-member false positive on union with dynamic __getattr__ (#11063),2,9,4,0
+ecf358ff23b35336c4e8776458578f017048e36c,1780233560,Fix crash on chained TypeAlias assignment with a non-name target (#11062),1,1,1,0
+f27e3c09b8f26a0db12b55828ac16ea6ad6a9ac1,1780229243,Fix no-member false positive on union with dynamic __getattr__ (#11052),2,9,4,0
+1d841e55100719aa583faf21c0aff0bfeafccdea,1779853786,[Backport maintenance/4.0.x] Fix ``function-redefined`` false positive for names matching ``dummy-variables-rgx`` (#11050),1,0,0,1
+880b90d4afd327d92c16ffafaa2e445683186ff5,1779852259,Fix ``function-redefined`` false positive for names matching ``dummy-variables-rgx`` (#11046),1,0,0,1
+44ab478b09c8075bf0cfae2acb4f0956ab563a2b,1779655304,[Backport maintenance/4.0.x] Fix crash on non-constant ``TypeVar`` variance argument (#11045),1,1,1,0
+1f0794ea48cc32dd0dd44a0716e18b1f793af1a2,1779655276,[Backport maintenance/4.0.x] Fix crash when ``NotImplemented`` is used as an ``if`` test (#11042),1,1,1,0
+b0ea1ab774101252ffb36591f28a4ce18726d06c,1779655184,[Backport maintenance/4.0.x] Fix false positive method-hidden for bare cached_property import (#11040),1,4,3,0
+fce70f55606f1618393447274da7dffe403beecd,1779654965,[Backport maintenance/4.0.x] Fix crash checking a metaclass attribute chain not rooted at a name (#11036),1,3,3,0
+635ebe929cb2c9938cde117fb198110c8bb48f43,1779652286,Fix crash on non-constant ``TypeVar`` variance argument (#11027),1,1,1,0
+c8be7ea1d7a43925e789a342167c2e290e40e41d,1779607671,Fix crash when ``NotImplemented`` is used as an ``if`` test (#11026),1,1,1,0
+0b0fbe5115834bbc1378120b2d3976954c9ea11e,1779565671,Fix false positive method-hidden for bare cached_property import (#11037),1,4,3,0
+0ede7d90aa6c187f330691e2fb4845e1b4e92d13,1779463303,Fix crash checking a metaclass attribute chain not rooted at a name (#11031),1,3,3,0
+f6a72aef414411ca894a64c938a734480f28b815,1779460054,Fix crash when a name resolves to a dataclass-synthesized ``__init__``,1,0,0,1
+f29b4c09dbb034aaf15cef1e1c4dafe14883166b,1779459737,Fix crash when a name resolves to a dataclass-synthesized ``__init__``,1,0,0,1
+52efad31a35fc766e9af4bd80a651d2af0eba92c,1779136772,Fix false positive E0203 for bare type annotations (#11015),1,0,0,1
+c0aa7e58e532558b61493d4362254d0a0cd108cc,1779132923,"fix(numpy-param-doc): allow ""default"" in params",1,32,4,0
+166f071ed5c17dcc0096ab88cd81fcaaa680fd08,1779131908,Fix false positive for inconsistent-return-statements on unbound NoReturn methods (#11014),1,3,2,0
+371933bfbfb3da19264f8f1add87c0c7e35dc771,1778874225,Fix pylint skipping similarly named project directory (#10970),1,2,2,0
+0a2598191f9acdc0c3fa4ce2928bd10292a2ec18,1778187482,Fix inflated message stats in parallel mode (#10997),1,0,0,1
+b080a21ca0005b13e985456537bb8510919a2672,1776996148,Fix inconsistent `used-before-assignment` for partial bindings (#10975),1,3,1,0
+a53821e8f1d6faa998318a6d1605fa055312a05a,1776980262,[Backport maintenance/4.0.x] Fix wildcard import false positive (#10984),1,5,2,0
+0e3b9ebafe25e68a37b8d6fc2e695445e6ad7f60,1776978831,Fix wildcard import false positive (#10980),1,5,2,0
+f3bd250145137a768d7d8fb785f253bf001fda9e,1776712685,Fix false positive for bad-dunder-name on __suppress_context__,1,0,0,1
+777682b10d2de0e745d136bf37fa1645cea4d9fd,1776711457,Fix false positive for bad-dunder-name on __suppress_context__,1,0,0,1
+7748d38a4c035b41392a970ae3d383cf7bc8b626,1774817267,Fix augmented sys.path handling for parallel namespace-package checks (#10929),2,22,7,0
+47e821c5e29a82002ba1acf6033f90cd2ad14952,1774219845,"[Backport maintenance/4.0.x] Fix treatment of ""self"" arg for too-many-arguments message (#10885) (#10934)",2,14,5,0
+8faa924a0090a91f45a8cd378dbb5061dd8265c5,1774216229,"Fix treatment of ""self"" arg for too-many-arguments message (#10885)",2,14,5,0
+a3476b20388fd052e1ddff955a6d588ac43f5b2a,1774116022,Fix unclosed <details> tag when primer comment is truncated mid-block,1,2,1,0
+8931879b4be43fc9b649b6affda50cded63f5b02,1774116022,Fix extra blank lines and duplicate </details> in primer comment,1,6,2,0
+26de17d7ebb75e6fdb61aee3c26406ac17e475bc,1772962831,Fix false positive `unused-variable` for globals matching `dummy-variables-rgx`,1,0,0,1
+ae1c6c7c257909d65c79722ce8159af16629b3c1,1772960676,Fix ``BaseChecker.add_message`` unnecessary overrides (#10899),7,21,6,0
+b5e960745d204b6f1b1df45b1a9ce64549e05bc7,1772960348,Fix false positive `unused-variable` for globals matching `dummy-variables-rgx`,1,0,0,1
+f9bc32cad1c888acc0e45cbdfdf06e35114bd7b1,1772917173,[Backport maintenance/4.0.x] Fix crash in _called_in_methods when getattr returns non-NodeNG (#10895),1,0,0,1
+80c2e8ecedad0fc4188e6ea028749be484b1a1e1,1772915358,Fix crash in _called_in_methods when getattr returns non-NodeNG (#10892),1,0,0,1
+5986778d76c4c017b87a64898b7bdee7b63f2736,1771745743,Fix undefined-variable false positive with metaclass in nested class (#10853),1,6,2,0
+f56e41aae3f4759ade9f719b1f9744c4eed0d660,1771742595,Fix undefined-variable false positive with metaclass in nested class (#10853),1,6,2,0
+0b08ccb014c265700f244a885bdcbdfa3a03de46,1769527558,"Fix dynamic color mapping for ""fail-on"" messages when using multiple reporter/output formats (#10826)",1,3,1,0
+217212fdeaeb911512ae25e6e611d8a71f31a375,1769527480,"Fix dynamic color mapping for ""fail-on"" messages when using multiple reporter/output formats (#10826)",1,3,1,0
+4cc98be8b7786dbc6692493fe9cedb8585af5518,1768084640,[Backport maintenance/4.0.x] Fix setting options for import order checker (#10810),2,6,2,0
+5a770e34e27032a491ec70f89f7001be6bbda60f,1768079084,Fix setting options for import order checker (#10802),2,6,2,0
+4f6c2412097120587d6fc01fa0d344c49780f225,1767367937,Fix false positive related to overload decorator + NoReturn (#10795),1,24,5,0
+657b386c0a83202faa95c9a525b8feb80a4c11ab,1763854157,[Backport maintenance/4.0.x] [invalid-name] Fix FP for exclusive assignment of objects (#10754),1,7,2,0
+d308554ad37a6880283b41d66ee2715a1690c516,1763833533,[invalid-name] Fix FP for exclusive assignment of objects (#10746),1,7,2,0
+03f8a922a2eabe5b517457807cc992e122dcc9c0,1763795799,[Backport maintenance/4.0.x] fix: avoid false positive when module-level names match class-level names (#10753),1,12,3,0
+e55e830d6b1c18cf4249a9572476f2620aeca314,1763794268,fix: avoid false positive when module-level names match class-level names (#10723),1,12,3,0
+77b0cd8c0e40eb563ab96067be6bdb3e9e266f1e,1763022418,[Backport maintenance/4.0.x] fix(expand_modules): pass ignore_list to modutils.get_module_files (#10740),1,1,1,0
+cd2839daf0a5516c0a79b0db7e170a8f0f8661a0,1763021076,fix(expand_modules): pass ignore_list to modutils.get_module_files (#10720),1,1,1,0
+c96a9e4d232abcfa1d7f449839b68337816305e9,1762720813,[Backport maintenance/4.0.x] Fix crash when a variable annotation is used as `if` test expression (#10729),1,1,1,0
+108191ebbcd9dc8fa9e3fb71c83fd247d2f6ccd1,1762720545,[Backport maintenance/4.0.x] Fix a false positive for class attribute typed with Final (#10727),1,1,1,0
+926529bb3288402c7ccc96a9f5bd7ca85cf38390,1762719495,Fix crash when a variable annotation is used as `if` test expression (#10714),1,1,1,0
+0ed81725382db48ac0061c96c1948f42fe75f85d,1762717622,[Backport maintenance/4.0.x] Fix crash when a `slice` object is called (#10728),1,1,1,0
+b128b7d909bf541b2978d84bfe5ed4f4d67210e5,1762716372,[Backport maintenance/4.0.x] Fix a false positive for ``unbalanced-tuple-unpacking``. (#10726),1,3,1,0
+0a2cb3391e6562e17535c3cdbbb19b98f595f01e,1762715435,Fix crash when a `slice` object is called (#10715),1,1,1,0
+133681e8741d2bb80d0d6e5eb18cd2725e6fe70b,1762589744,Fix a false positive for class attribute typed with Final (#10712),1,1,1,0
+14963400ced46c4e69f46e0aabcf9bd6fe83b90f,1762589475,Fix a false positive for ``unbalanced-tuple-unpacking``. (#10724),1,3,1,0
+caf95d5985e0b3ad164de6b787e309cf748fb876,1760890945,[Backport maintenance/4.0.x] Fix FP for `invalid-name` for partially uninferable module-level name (#10687),1,2,2,0
+7ecfd9f2428384c1363d02428eb54497d79e97a1,1760889347,Fix FP for `invalid-name` for partially uninferable module-level name (#10678),1,2,2,0
+92a13dff01715c782a8321ac3dd9c5fe91dda19a,1760884406,[Backport maintenance/4.0.x] Fix FP for `invalid-name` on module-level constant with multiple branches (#10684),1,8,2,0
+6678c90dc56c8c624317cdb1b53a6e1e78b0c4d3,1760882777,Fix FP for `invalid-name` on module-level constant with multiple branches (#10677),1,8,2,0
+4c913c06cf654f1d4e4cc0a973a1d9159f60922a,1760625529,[Backport maintenance/4.0.x] Fix FP for invalid-name for TypedDicts (#10674),1,7,1,0
+4eabe269672110f83150e04a03a8f53499618237,1760624183,Fix FP for invalid-name for TypedDicts (#10673),1,7,1,0
+e60b80eec7e065361dacae2572e5667678a6d86f,1760351922,[Backport maintenance/4.0.x] Fix `unused-variable` false positive with `__all__` or `__future__.annotations` (#10653),1,0,0,1
+bbbdb9d7609f3c46747982e36478a51ddce17f3e,1760350063,Fix `unused-variable` false positive with `__all__` or `__future__.annotations` (#10643),1,0,0,1
+dd1275875c157bc594420cb995bd0de4a577a7e9,1760337773,Fix two multiprocessing issues (#10642),4,3,2,0
+8cf4887e6755157d465e94a11a092ff6ec855939,1760012322,[fix] Crash in 'nested-min-max' when using ``builtins.min`` instead of ``min`` directly. (#10629),1,12,2,0
+9d4f550dc81b924acacc2025f9386463ddecb290,1760010308,[fix] ``unnecessary-dict-index-lookup`` for in-loop deletion of an index from enumerate (#10628),1,1,1,0
+a85bf0cc607c4f32ad8a8e78c0ec5bca246ed720,1759778767,[breaking changes] Add intention behind a possible fix (#10618),1,6,2,0
+2400732c01a68273d0d8d69f74b9bca83078f36f,1759740229,Fix: function-redefined not triggered for functions with leading underscores (close #9894) (#10606),1,3,2,0
+1ef673b1fbfedf5575046376397885c046abd70a,1759422859,[Backport maintenance/3.3.x] Fix flagging undeprecated importlib.resources functions (#10605),1,7,1,0
+f941edd5e48495ae299e4240aedcda8c02a70574,1759421802,Fix flagging undeprecated importlib.resources functions (#10595),1,7,1,0
+98238705507065c20bf62eb0ddbe021d44f9b111,1758394460,fix: handle `inconsistent-return-statements` false positive with `quit()`/`exit()` (#10572) (#10573),1,0,0,1
+e694467ce0754d7b051b1b868820802cb1496703,1758376345,fix: handle `inconsistent-return-statements` false positive with `quit()`/`exit()` (#10572),1,4,1,0
+16fe1270fecf08a9b79483b9c9954adbe1a9d3e6,1758256030,fix: handle for-loop variable shadowing correctly (#10569) (#10571),1,1,1,0
+ed6b306246b403a5e092c7dd8f36c359ec58c2c1,1758255008,fix: handle for-loop variable shadowing correctly (#10569),1,1,1,0
+65efb677aa3b74088c9f35293138ea2435f925a7,1756066704,[fix] Better approach in 'unnecessary-list-index-lookup' to avoid crashes (#10511) (#10512),1,11,5,0
+a52dd5851604d72249b29b022f52b742a5730d61,1755850646,[fix] Better approach in 'unnecessary-list-index-lookup' to avoid crashes (#10511),1,10,6,0
+78444bb70696fbeee3df56f2fb9f36fed89b4971,1755203204,Fix used-before-assignment for PEP 695 type aliases + parameters (#10488) (#10497),3,9,3,0
+bbfcb381342c10693bfb8cb38b28e1f91998ea00,1755201408,Fix used-before-assignment for PEP 695 type aliases + parameters (#10488),3,10,4,0
+b01a3fe40952fd0ce740b12c7fba88aeb2a40d1e,1754852887,[fix] Permit to display the output even in case of unicode errors,2,2,2,0
+cef60cc3a557e22e70a25de121ac2810869a0256,1754560560,Fix false-negative for used-before-assignment with postponed evaluation in function defs (#10482) (#10483),1,1,1,0
+d363fca110725ac58a009a01a2c505b867bed1d3,1754559700,Fix false-negative for used-before-assignment with postponed evaluation in function defs (#10482),1,1,1,0
+5a5a9be7abcf44e55f789b8fb917f32d7a01a509,1754504975,Fix `unused-variable` false positive when using same name for multiple exceptions (#10436) (#10481),1,3,2,0
+9e72867c1ac46cb0a2f88abf6f596530c2fa1708,1754490654,Fix `unused-variable` false positive when using same name for multiple exceptions (#10436),1,3,2,0
+8d4c687fc411adecd6876130ae9cd1c653e6ace4,1752393674,Fix false negative for `deprecated-module` when a `__import__` method is used instead of `import` sentence. (#10454),1,0,0,1
+d9927e4c1471c5a9f2fc5597b094ff4602388832,1750790860,Fix `possibly-used-before-assignment` false negative for type-annotated assignment (#10437),1,4,1,0
+8a041aa9574b5058c4f28e63b1309894df4e5547,1749385706,Fix UP007,8,61,15,0
+58092f5273a8581ee39750ec10e4332dc14cb112,1749385706,[pre-commit.ci] auto fixes from pre-commit.com hooks,6,24,10,0
+51234e556d7c6054993097f2df8ae3927686a964,1747849516,"Fix Pyreverse: Aggregations aren't filtered according to filter mode (PUB_ONLY, etc.) (#10379) (#10401)",1,0,0,1
+ed5963235706741560b095bd7e5a8865e3be1009,1747848460,"Fix Pyreverse: Aggregations aren't filtered according to filter mode (PUB_ONLY, etc.) (#10379)",1,0,0,1
+045f179c0e86ff3a31f7b9e329caea0976c59757,1747597333,Resolve `possibly-used-before-assignment` false positives from `match` block assignments (#10393),1,0,0,1
+3356e5eac6529d054b84c112bc7ade3f75439ea8,1747424382,Fix pylint-config help output test for Python 3.14 (#10386),1,0,0,1
+a0c180dbb02be891000bf25a475d71432c45ef76,1747410968,Initial fixes for Python 3.14 (#10384),2,3,3,0
+05331112c04c4322656333075cdc077e199e7f7d,1746265769,[fix] Fix a crash for class decorators mistaken for class attributes (#10362) (#10363),1,1,1,0
+1812899d04b535e2099ea0f9b8814ff3b266d9a9,1746261244,[fix] Fix a crash for class decorators mistaken for class attributes (#10362),1,1,1,0
+887b1b649b9deea0bf91023b23e11ed8cdaf8d72,1746172701,[fix] AttributeError crash when a slice is used as a class decorator (#10350) (#10361),2,2,2,0
+77481a6e36fa7fa6b8530e9a300af840867e4df4,1746134883,[fix] AttributeError crash when a slice is used as a class decorator (#10350),2,2,2,0
+544464a9ca2dc90c48e1c587b122a3764c070dd1,1742301488,[used-before-assignment] Fix FP for inner function return type (#10275) (#10285),1,8,4,0
+78666e488de130712c1084acaec6da39192a4edf,1742299338,[used-before-assignment] Fix FP for inner function return type (#10275),1,8,4,0
+553fd50d7c9bb3f29521d590f376535d9cb3fd22,1741031042,Fix FN for `invalid-name` for type-annotated module constants,1,8,3,0
+b9f515f66545d9e466c8791d4b623c664c2c7e64,1740060520,Fixed conditional import x.y causing possibly-used-before-assignment (#10240) (#10241),1,1,1,0
+7b28cf474796ecfb875c3c812e30865222623e41,1740059200,Fixed conditional import x.y causing possibly-used-before-assignment (#10240),1,1,1,0
+abb81878fd114f309297b35e1d392bee0d196fbf,1739831366,fix incorrect basenames caused by a lack of __init__.py,1,17,5,0
+51503445475103fadd2fb02e4cf11a3a8b593894,1739646443,Fix crash in catching-non-exception when something besides a class in except (#10232) (#10234),1,1,1,0
+007a745c8619c2cbf59f829a8f09fc6afa6eb0f1,1739644363,Fix crash in catching-non-exception when something besides a class in except (#10232),1,1,1,0
+bbd73ce6a6c3d9a5b49628aea7e63aebb361b569,1738243330,Fix a false positive for ``invalid-getnewargs-ex-returned`` when the tuple or dict has been assigned to a name. (#10209) (#10210),1,1,1,0
+8138620456cc1af795747e9ede650c9c9888ea50,1738223873,Fix a false positive for ``invalid-getnewargs-ex-returned`` when the tuple or dict has been assigned to a name. (#10209),1,1,1,0
+649c8757c7b04af559456597056967f776833946,1737101416,Issue 1554: add progress reporting (#10178),2,6,3,0
+d6992b8cf993af7a94a9a3044185fb3ea838ac49,1736601676,"fix ""skipped files"" count calculation (#10141)",4,3,2,0
+d94194bef40aa634e422c81a1c01f9e9ef325237,1736600652,"fix ""skipped files"" count calculation (#10141)",4,3,2,0
+a7202b145b81e86bed9ddcddf54439cccc73d4f3,1734814352,Fix  Python 3.12 generic type syntax (#10135) (#10146),1,1,1,0
+be1968e6aa59c8de19a778c280b192e53471a96f,1734813171,Fix  Python 3.12 generic type syntax (#10135),1,1,1,0
+995570109a3edaa76606558df8758451ec2d85c8,1733287610,Fix 'use-implicit-booleaness' wrongly emitted for generators. (#10107) (#10109),1,7,3,0
+a4e91d7f116fc46307e0aa007ad965980cfa9a4d,1733265092,Fix 'use-implicit-booleaness' wrongly emitted for generators. (#10107),1,7,3,0
+621ecf68c9cfda6fcd64c082c59d545556814ca6,1732459170,Fix `potential-index-error` false positive when iterable contains starred element (#10097) (#10098),1,1,1,0
+3e9e613bf5e84c9078466c8650209079a4e8ce4b,1732437217,Fix `potential-index-error` false positive when iterable contains starred element (#10097),1,1,1,0
+5597aae8757a70abf8eb7842b4f1c575aaf7ac47,1732133444,Fix source root not recognized (#10036) (#10083),1,1,1,0
+a18a27f8ca83545c548fb8e6eba2ab9f99401fe3,1731168791,Fix `used-before-assignment` false negative for nonlocals (#10075),1,5,2,0
+5c59b48acb5e0c8ec92e656f820b53cd41915f8d,1730758311,Resolve `used-before-assignment` false negative when a function is defined under `TYPE_CHECKING`  (#10034),1,19,8,0
+15a5ac03c45f6888a5a3b6acc72a72da27495567,1730403204,Add detailed documentation for Pyreverse options and fix `__init__` (#10045),3,62,18,0
+be530855265e6548ce1e5db54b2e3dd95448f45a,1730062691,Fix source root not recognized (#10036),1,1,1,0
+0d7b0d7059e07d3cb204f4f47901ee759b92bc9b,1729173370,Resolve false negative for `used-before-assignment`  with TYPE_CHECKING guard (#9990),1,27,2,0

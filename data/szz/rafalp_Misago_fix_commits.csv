@@ -1,0 +1,7 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+52124358d0d52f92cd2b2080486e271299996fff,1786053323,Fix thread subpages layouts (#2184),13,463,27,0
+497c09efc6c9f84ece77258c6b075db24c48b156,1783969671,"Validate other categories exist to move threads, fix read tracker for empty categories (#2157)",3,4,4,0
+99b308e1d584b73ef1a24e68726473a65f4ef1a9,1783829010,Remaining moderation fixes (#2154),2,17,5,0
+d5c5b765e700e5a21d4b0f09dd5ef5e97fdd779d,1782236456,Fix OAuth user email fallback (#2125),1,6,1,0
+aad19c642b79b3f08b1a2bd444394425b08c146e,1780343501,Fix unapproved threads and posts do not mark as read (#2051) (#2077),1,2,1,0
+485618d52a2e4f99b60922e251e104cf281752dd,1778003090,Fix indexes on models inheriting from PluginDataModel (#2069),6,11,7,0

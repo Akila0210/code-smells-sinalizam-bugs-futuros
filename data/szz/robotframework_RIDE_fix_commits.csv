@@ -1,0 +1,42 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+66c69cfb71d6ebfbd79fb726ee2b4b6f0c71d64b,1786524934,fix open dir for wxpython 4.3 (#3064),1,2,2,0
+fbc9ff1005e43b52a01f16ca7db745e2fd4a638c,1781050075,Fix FOR colorization,1,2,1,0
+664eb4e723d44b25aec4cd9b2743a8a2ab70ef23,1780963759,Fix CONTROL_MARKERS color in Grid,1,1,1,0
+0971f770ddc56f542b281ecb1c34e0963c84aa00,1776783998,Fixes and Pull Requests (#3041),8,20,10,0
+11db8b571e01e45a3577ce02bacd6dda3da9706c,1776040204,Fix postinstall and ui/notebook errors,2,2,2,0
+0c0588344240caf3c07fcfbf8d2ed28881cf9350,1775951688,Fix wildcard imports and resource leak (#3033),2,4,4,0
+9abf0c53f6d333e929473413aa4b788519ec0e92,1774787005,Fix 'General' settings not available after upgrade (blocks startup) (#3013),5,18,4,0
+eedf25c8024a92665bdeb7acda07e9d55251e3fb,1774712118,Fix AttributeError: 'Project' object has no attribute 'datafile_controller' (#3012),2,0,0,1
+8f56a74ecf1089af1b9b2c2dee19d4750b8a1fe9,1759679313,Fix repeated resource (#2988),3,7,6,0
+3effd5fa9c3933641e2ff0cabaab09d1d70ee3e6,1758932371,Minor fixes. Language updates (#2987),2,5,2,0
+07618138880e71b5e1cca98f2781a27d22d279ff,1755385751,Fix crashes when editing Tree items.,6,12,8,0
+257c69933e972a2ccee7045bc3773c8855c7e7a1,1755204335,Fix missing text colorization in suites and tests settings in Grid Editor,3,2,1,0
+91ed8486d896c0a33903a458af4bc38a86000e37,1753443384,Fix Settings editor in Wndows 11 and Python 3.13.2,1,1,1,0
+f8bf2091441000cd15d952f5a50f8fe18f87b679,1753400604,Fix merges (#2976),30,114,39,0
+74e910d6c866f08a415cbe856d356e1d25055512,1750432051,Fix Ctrl-Shift-Down selection in Grid Editor. Closes #2962,2,1,1,0
+43232cb1216d43d09004ab63a45ebb5f9112d32c,1748142322,Fix Create Desktop Shortcut (#2956),3,5,2,0
+4afc172e0e0dea549454017792ee5eda7c242274,1747328099,Fixes missing context menu in Grid Editor (#2948),1,0,0,1
+e8a44d31312cd4f8d69608bf721cdb4ae2eab4b0,1746297207,Fix blank squares in Tree and avoid crashing when execution is too rapid (#2947),3,11,7,0
+983bddeb5e52887de81ea2cb38f1509b0c408f9f,1743341816,Fix language detection error,1,2,2,0
+60927f6591fd3ded81a6824cf59d11774a278892,1743122669,Fix texteditor unit test,1,1,1,0
+e1d700f743b0f382c27b56dcb22b2daaa00ebd3d,1742880415,fix: AttributeError: 'NoneType' object has no attribute 'name' #2928,1,1,1,0
+de8c31cfbd5a1735518bff1948536990a748c1b5,1742744979,Fixed matchin list on TextEditor,2,6,3,0
+5c66c19fb7b948a7cf8f135c6e7d9ac1dda16140,1742744974,Fix text color in row labels in Grid Editor,3,2,1,0
+5cd453e99eef126b2770e39b6c0af3b1342f1e7d,1742744974,Fix broken Code Editor launch,3,7,5,0
+3daec3ad81c7506f16bb492582321bba5129ae70,1742744973,"Fix colors of line numbers in Text Editor, add folding and tab markers",4,28,6,0
+53c2fac9b46e93ff19a6ad5a2aeeb966f852d7d5,1742744969,Fix bad selection of items in Project Explorer with Right Click.,3,4,3,0
+d898599db36d17e26fe556c37bce251fa50258a2,1741229166,Fixed matchin list on TextEditor,2,6,3,0
+adc9c3fb8b2bdd47aa9ed505d442713854803ad4,1740252629,Fix text color in row labels in Grid Editor,3,2,1,0
+24c15f1fe3af01740b3036d455118ab1ec2e4f5b,1740152808,Fix broken Code Editor launch,3,7,5,0
+bfe60add4bf9c4ef1cac727f199e232fb231b470,1740013813,"Fix colors of line numbers in Text Editor, add folding and tab markers",4,28,6,0
+716540ef27e43705932eaf527f93d546a06cb870,1738280668,Fix bad selection of items in Project Explorer with Right Click.,3,4,3,0
+6733ceaad0a5c5fe1059796ef6408201bfc375a4,1737673280,Fixed FindOccurrences,4,17,3,0
+c9db1eb3909580b37b988a18de3af45f5b24a9f4,1734483320,Fix unit tests for ReplaceOccurrences tests,3,4,2,0
+af78296276c9efe0262bdf6245b7b1452cbb63c8,1732114184,Fix full path keywords (#158),6,18,9,0
+7e5a888c8d49f4ef76e8e5dfe689b44567f194e2,1731549119,Fix broken go to definition after editing resource file. Closes #2291,2,5,4,0
+b1926387cd37c7a427a836db2192a96cc5ac28a4,1731288416,Make progress error reporting more resistant in unit tests,1,2,2,0
+a0a0fd9a3178a680e953e78a74c53fc0e0effc07,1730940136,Fix unit tests and adjust fo Python 3.13,2,0,0,1
+e72b81b1295d9f2182cee74b7129cd8b0258fa8a,1730485672,"Fix long arguments calls in fixtures, appearing in Grid Editor",4,11,4,0
+3e95cb3e1a3adae9081155b7984249c6400d882b,1728782239,Fix variables recognition from variable files (#2901),7,76,11,0
+81b31da83aea8749ca24f931f16b83c71d5f3ec7,1727744092,Fix keys in Text Editor by limiting key range to activate autocomplete (#2893),3,3,2,0
+993c5d04bcc8220fc99a16cdca24dddd182e25f4,1726789465,Fix exception in files without language set,1,1,1,0

@@ -1,0 +1,16 @@
+{
+ "repo": "scrapy/scrapy",
+ "sha_T": "ee9ee2d12d386764044ac7c73f5062548bd1157d",
+ "sha_fim": "cace2dad8fd835f31c7e2d8f4cf2a9c7a0252627",
+ "commits_na_janela": 879,
+ "assunto_com_termo": 138,
+ "excluidos_cosmeticos": 22,
+ "fix_commits": 70,
+ "ghost": 7,
+ "taxa_ghost": 0.1,
+ "pares": 190,
+ "arquivos_T": 170,
+ "buggy": 48,
+ "pct_buggy": 0.2824,
+ "segundos": 2.8
+}

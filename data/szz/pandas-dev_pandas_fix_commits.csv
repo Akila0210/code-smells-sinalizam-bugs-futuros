@@ -1,0 +1,971 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+baac16ef9eb46b14abdebca405b8f2cf2a2c8e8d,1789590461,BUG: interpolate leaving NAs unfilled for pyarrow dtypes (#66117),1,12,3,0
+d6655bc07429d34914ff94a534a2172737cdf115,1789582444,BUG: qcut does not validate a non-positive integer q (#67406),1,1,1,0
+f017556a7b43f8bea0d2fdc7f801c2af9135d188,1789572896,BUG: full-slice setitem into a pyarrow-backed array shared memory with the value (#67990),1,0,0,1
+f60d9048ca5983075b493bc5d827b83e11735af0,1789543024,BUG: prevent external mutation of RangeIndex._data (CoW) (#67462),1,1,1,0
+a290443f9e0f1dee4ea6aa9d9a5effb8ba5dbaee,1789425351,"BUG: infer_freq returned ""B""/""bh"" for indexes with fractional day/hour gaps (#68153)",1,4,2,0
+a77f7cd865b78bb728d410d946a5ec20e9d8511c,1789425256,BUG: convert_dtypes casting a float to int without a range guard (GH#68315) (#68315),1,6,2,0
+d3c7be82eee5b0af901e62b00d6c4108d110f5eb,1789421882,BUG: list-of-tuples setitem silently written column-major (GH#65264) (#67976),1,5,1,0
+00398c9ee6b775d2b11621b57c69072e9aa2431e,1789421853,BUG: loc setitem-with-expansion raised or silently coerced the appended row (#67974),1,7,2,0
+fbed531cff0391f24c1a0dcb9f5a9725e665b6f0,1789407562,BUG: read_json/read_html reported every OSError as a missing file (GH#29125) (#68687),2,30,7,0
+249a4f5ed65845535a337fbe656dfc70fc85275b,1789406368,BUG: td64 dtype ignored its unit for numbers mixed with timedelta-like objects (GH#68639) (#68639),1,5,1,0
+533889e01ebe40856cfbdbaff13b52e2e4f62e06,1789405932,BUG: object-dtype astype to timedelta64 ignored the dtype's unit (#68688),1,5,4,0
+240b68b8d40ac104afc6b8d4ed81d4406dde0f2b,1789332933,BUG: ufunc accumulate on a SparseArray raised instead of accumulating (#68566),1,0,0,1
+ff083d09483d1202e71db6c6db19e6e5261f87c4,1789332898,BUG: sparse comparisons densified a masked operand and lost its NA (#68579),2,6,4,0
+c261ec94d06ea2666cbfbdad5b463470a696a518,1789332869,BUG: SparseArray.astype silently changed the values for a different fill_value (GH#35795) (#68561),1,5,3,0
+e76564f049797ee6c0a3decabf70953c90cfddc7,1789332829,BUG: HDFStore where-clause with a None operand answered instead of raising (GH#64348) (#68642),1,0,0,1
+334b78b32547c783731532e6de9b2a7dcf5eb552,1789324843,BUG: slice and other subscript keys raised in query/eval expressions (GH#49905) (#68575),1,6,3,0
+086c74129c26f80cbb56cfcf230b7238a2286687,1789324600,BUG: sparse logical ops answered for a Categorical operand where dense raises (#68569),1,2,2,0
+fdcbb0de42a4e7799ab864706f84dc8ff489d769,1789323315,BUG: SparseDtype stored an NA fill value verbatim on a datetimelike subtype (#68558),1,2,2,0
+289dd8337fba10a0c81748abc73f3c8ea28ef40f,1789323280,BUG: SparseArray object subtype took the truth of an elementwise comparison (#68586),1,3,3,0
+fab71f1372abaa7d39d9fc6f09edb046f1da1cdd,1789315769,BUG: unstack size PerformanceWarning missed multi-level and NaN cases (GH#10582) (#68508),1,2,2,0
+06bb5d434364a27aa02a4356710dcc5b84140b10,1789315714,BUG: unstack added a column for a level value no row used (GH#68588) (#68588),1,3,2,0
+7e408bf2467eaea9be742061b07a2d14c8d8266d,1789314763,"BUG: date and tz-aware Timestamp mix raised ""Mixed timezones detected"" (#68577)",1,2,2,0
+be67e22c70e16baca524127be0988830ea1944ba,1789314724,BUG: date_range emitted dates past end for non-Tick offsets (#68554),2,16,3,0
+bc38df452e2ea5413ca616f533271d6d7ea1917b,1789314213,BUG: datetimelike sparse reductions returned unboxed numpy scalars (#68555),1,18,10,0
+d847f07da5949c4b833b248b6e36b32bada8fbb9,1789313684,BUG: SparseArray.sum mishandled a non-missing object fill_value (#68581),1,0,0,1
+ae99f56a355ef0db1ae58bfe242b81fb8cd050f9,1789313619,BUG: cross-type sparse arithmetic returned Sparse[object] (GH#68562) (#68562),1,4,3,0
+6336a58aac392d9e910d5a13038f95b9379b85e3,1789313561,BUG: sparse cumprod/cummin/cummax read the NA gaps of an int subtype as 0 (GH#68187) (#68557),1,1,1,0
+a547f69e8cfd60ff2ee17946066c099fa64ee933,1789313529,BUG: DataFrame.sparse.density warned for a frame with no columns (#68564),1,2,2,0
+2106a8d21d3bafef020ba90f0f61c8cb5973cff1,1789313285,BUG: SparseDtype equality ignored a non-default fill_value (GH#68582) (#68582),1,3,1,0
+a7eae5cdbccb66c3b3560df3cd01568c40e7309c,1789313054,BUG: sparse any/all raised for a pd.NA fill value on a numeric subtype (#68559),1,0,0,1
+bd18e9d80a0d44075a56a2a7ddda9c5f8944fa85,1789312632,BUG: sparse to dense astype rounded uint64 and mangled a boxed datetimelike fill value (#68573),1,11,3,0
+47f59b339d1ac59b7968eb76841d770e5eb2c671,1789312605,BUG: SparseArray.shift raised for a boolean or datetimelike subtype (#68580),1,1,1,0
+c55b1c98f8ec989e26a5dfca14f080de6729e425,1789312585,BUG: HDFStore.append silently reinterpreted stored rows when tz-naive and tz-aware data met (#68583),1,0,0,1
+6bd17a5ad8379a9d15eab952e0f996bfca2f83ad,1789312487,BUG: SparseArray truncated a boxed Timestamp/Timedelta fill_value (#68589),1,0,0,1
+4478d75cc3b5a1015499f81ca297792a2afa6a5e,1789312461,BUG: densifying a datetimelike SparseArray mixed pandas and numpy scalars (#68590),1,10,5,0
+14de06cf28232d7b5cc2b1a2b58fbc59a815db2d,1789256387,BUG: SparseArray accepted datetime64 units pandas cannot hold (GH#68522) (#68522),2,1,1,0
+852c5e3b8ee8b7d97605c068c6085ea24e352259,1789256360,BUG: HDFStore.append silently reinterpreted stored rows when a PeriodIndex met an integer index (#68523),1,0,0,1
+8238bdda33494661c590687444b76626477aff2f,1789226119,BUG: sparse logical ops raised on a masked boolean operand (GH#66306) (#68483),1,1,1,0
+cacc8a11864a7e8d82e03b894b60a905ffffd973,1789222474,BUG: median and sem widened the dtype of a missing result (#68487),1,6,5,0
+d34d3e05636e8be8617d89d352f3d636558fbc12,1789222201,BUG: select_dtypes ignored the closed given by a subtype-less IntervalDtype spec (#68491),1,13,3,0
+e6429c047a2d43b42b60d2d29c59479410651ca6,1789222123,BUG: select_dtypes deprecation warning leaked a numpy repr for an ndarray spec (#68492),1,1,1,0
+967a5b106cae3a273873643e120a5df504d11e6e,1789222088,BUG: select_dtypes did not match Sparse[object] columns for an object spec (#68494),1,1,1,0
+a08bf987bbcf7ca03768477f9b01a7fea33ad634,1789222017,BUG: select_dtypes matched nothing for an unsupported resolution in an interval subtype (GH#40234) (#68493),1,18,2,0
+faaf7d752bb441749860c4def399520c39dc80ee,1789221849,BUG: SparseArray.mean warned or raised when every value was missing (#68484),1,4,3,0
+87db2963ff7d7bfb4bfc4e12fd647d885370c0a5,1789217869,BUG: to_numpy raises when na_value passed and no missing values (#68206),1,1,1,0
+27449ca07b66d95222b9f6d4b1463aa6b40ce9e5,1789183920,BUG: select_dtypes matched a pyarrow date column at the wrong resolution (#68488),1,1,1,0
+b9d2c70eea606bc8e9962b2aed2d135bd6004d41,1789183846,BUG: all-NA argmin/argmax raised numpy's empty-sequence message for every EA dtype (#68467),2,0,0,1
+c09926a15c2a47f79e597a248a7f3e4299428b34,1789183808,BUG: HDF5 append silently mixed a CategoricalIndex with an integer Index (GH#65576) (#68480),1,1,1,0
+f2bcc9c4aa53ae4d05e3b56f2618d3f52417b1e3,1789183773,"BUG: read_hdf read a missing value in a string Index of a pandas 3.0 file back as ""nan"" (GH#9604) (#68482)",1,8,1,0
+eef6e78bc9886ed3751acd3501bdd228d63fe58b,1789183730,BUG: deep memory_usage raised TypeError on an object subtype SparseDtype (#68490),1,0,0,1
+1869462a71d9fad0a96b246e005e87f88c514ad6,1789171767,BUG: DataFrame.describe raised on an array-like include spec (#68470),1,1,1,0
+b66a2ed2ffc71300ee550ee2d0616e5becc986c7,1789171746,BUG: SparseArray.density raised ZeroDivisionError on an empty array (#68468),2,2,2,0
+7fff1343ae797a4a42aeb511cc0cdb9c400bd883,1789171722,BUG: select_dtypes dropped explicit str columns when excluding object (#68454),1,10,5,0
+25e995d224c8bc5c02df399bbfc37e5fe9645790,1789171704,BUG: sparse ops with a datetimelike operand raised on the fill_value coercion (#68466),1,2,2,0
+32b3ba3573f72a1e39539f4f26ca11cff324c6f1,1789171681,BUG: SparseArray.take promoted the subtype for a taken fill position (#68469),1,18,7,0
+2babb371105ab7a16f2b294ff228fdb17184c722,1789165559,BUG: SparseArray.astype dropped a datetimelike fill_value (GH#49631) (#68463),2,5,2,0
+625e80e4a7fc1e0c59e5e128c1fc17f3ce7e225a,1789164880,BUG: SparseArray argmin/argmax ignored the fill value when no stored value survived the NA mask (#68462),1,0,0,1
+d234e64cda8215ecad1600dd08f5fdad47397972,1789164783,BUG: EA sem() method rejected ddof on masked and Arrow arrays (#68391),2,3,1,0
+95aaa1af4e7bbb0416c3c274fa6151ca2394f11d,1789163565,BUG: DataFrame.dtypes could be left permanently stale by a concurrent write (#68446),1,2,2,0
+6b7588246a51ae33486c05e4c1dcc03ecc98cc60,1789163425,BUG: bool operands were not rejected against datetimelike data (GH#68452) (#68452),6,2,2,0
+4eee97c23317d2d55db1141f3654ac4d0707de1b,1789160864,BUG: SparseArray ufunc reductions dropped the fill_value entries (#68453),1,2,2,0
+60f04b68f0f6756106e3e8728537b0412acb4de9,1789160416,BUG: nanvar/nanstd honored an explicit mask only in the denominator under skipna=False (GH#65373) (#68464),1,21,7,0
+1f32fb44c03b9a5badc441898d0ac76a8c4db08a,1789159964,BUG: spurious select_dtypes deprecation warning when str columns are already named (#68442),1,9,3,0
+daaf85c468d1cd18a348a229c1d035cffdbf76f2,1789159815,BUG: select_dtypes ignored a specified ordered on a categories-less CategoricalDtype (GH#40234) (#68444),1,8,3,0
+3f740f65bdbc2a617310d1ade7738c5659b7d3b5,1789155310,BUG: sparse any/all answered for a datetime64 subtype where dense raises (#68438),3,6,2,0
+b5d6c49f4cfdbdb26d52ca596415183798ae5a35,1789152327,BUG: select_dtypes with a unitless interval subtype matched no columns (GH#40234) (#68450),1,17,2,0
+ff25df5e7dce41a3d2458e31f659c171652d1dde,1789152130,BUG: select_dtypes raised on an array-like include/exclude spec (#68448),1,0,0,1
+0825b0fa068f5ccfd21b00f960cdf89d1e40e9ed,1789152099,BUG: pd.NaT fill value broke a datetimelike SparseArray (#68449),2,4,2,0
+4018f34f63ceaa91332cb0bad75b451ebe2e5b7b,1789139747,BUG: group bars correctly in list-valued subplots (#68003),1,3,2,0
+bf48e6c16aff4c903665bdd1314b67ecce997dbd,1789137018,BUG: SparseArray argmin/argmax reduced the array with its NAs dropped (#68387),1,1,1,0
+6370fc79b32586141116d44feac3269fe3a2adaa,1789136694,BUG: fix GroupBy.indices/get_group for multi-key categorical groupby (#68090),2,24,11,0
+1fe89671adf561e88970c8550b3afc987eac271c,1789135788,BUG: Series.mode raised AttributeError on float SparseDtype (#68421),1,3,2,0
+2f612fa9001b58a320be7cabe57a454427a89b94,1789092118,BUG: StringArray reduction methods bypass the string-dtype gate (#68389),1,0,0,1
+ea0cc1f0f109b626aa4307146a23c8343a7d50b5,1789087594,BUG: SparseArray.any/all counted NA as a truthy value (#68390),1,6,4,0
+a6961ff6d0ac3ed6a1b12d99cb726256a0f26b93,1789051589,BUG: assert_almost_equal on 2-D arrays ignores check_dtype (#68366),1,2,2,0
+801a933fad5cdd531a847c94981c0860252cd96f,1789046967,BUG: Remove cell content length from the UserWarning in ExcelWriter (#68168),1,2,1,0
+a183ef5779ecce1a5f3d6b766e130cf860afdfaf,1789006862,BUG: read_csv silently used the truthiness of a non-bool bool kwarg (#68341),1,1,1,0
+4007190dfa973ce44d49b32b27b9f28a462f0948,1788992629,BUG: big-endian timedelta64 construction silently byteswapped every value (#68342),1,0,0,1
+5fc04f1f0f959caf0fc22ce21501bb1f586388f5,1788888043,BUG/PERF: Series.combine passes Series on duplicate index labels (#67446),3,5,4,0
+2c3e7a7d39cabd4c81a27248a685fb1745e91ffb,1788887908,BUG: bypass pc.replace_with_mask for null-dtype ArrowDtype to prevent SIGABRT (GH#66703) (#66708),1,0,0,1
+7ea7ede82c93d4bf4704e14f26a7cebfdbc178f8,1788828774,BUG: Fix KeyError in pivot_table with margins=True and dict aggfunc (#66234),1,4,3,0
+ce7f4faa0e22ed937879a1e3e8d4b1dff0cbfdfe,1788827583,BUG: Index.replace raised AssertionError for a dtype-changing replacement (#68192),1,9,1,0
+07006c4818a6254074b7067cd498d66aa25ec53f,1788826509,docs: fix 'affect to' grammar in east_asian_width option doc and a comment (#68282),2,1,1,0
+d7e305d5e06bd73e4104dd1f8d48d5ec43b3bd2a,1788802196,BUG: Export pandas.api.internals submodule (#68081),1,0,0,1
+5da8c75ad2c461384de5205490c0c9bf720085b8,1788720394,BUG: SparseArray reductions without a sparse-aware kernel raised TypeError (#68194),1,13,3,0
+52374579d92bdb45a7ee5e0b7b57463071a31f7e,1788660092,BUG: DataFrame.median(axis=1) returned a Series holding a 0-dim array (#68191),1,1,1,0
+1447bf1e6cc4f12d89f3cee43b7037818396c8b7,1788656976,BUG: select_dtypes raised AttributeError for a pyarrow date32/date64 column (GH#68075) (#68188),1,1,1,0
+9ca84cfcd3eb1f5132720716a6c2f95763e02bec,1788656548,BUG: Series/DataFrame accumulations raised NotImplementedError on SparseDtype (#68187),1,1,1,0
+e4804a0683781af6f296aa5de202c11294668bd9,1788654210,DOC: complete eight doc fixes that missed a sibling copy or an adjacent line (#68184),5,7,5,0
+46948767cc5a6ff13f44b643e65be9447bc174e8,1788654059,BUG: shift/where/mask/setitem raised AssertionError on void dtype (GH#52373) (#68185),2,2,1,0
+eb37ad244238052a40c1be0870b939a7e794809d,1788644748,"BUG: do not use numexpr 2.14.1, which can silently return wrong results (GH#65408) (#66956)",1,1,1,0
+70e6c48ff317f87272d88b71acd7f0f2bb2e08e8,1788623128,BUG: NumpyExtensionArray repr double-quoted numpy bytes values (#68080),1,1,1,0
+3503a22d0c486efe430b8468100982be06431723,1788617398,BUG: read_excel/ExcelFile raised AttributeError for an xlrd.Book without an explicit engine (#68086),1,17,7,0
+7e6af9f314842d8369f4fd9c9304f84dfbbe4e20,1788612695,BUG: future.python_scalars raised AttributeError on platforms without np.complex256 (#68068),1,2,2,0
+04dff44f6224b15ed647ad5cd865905bca8b116e,1788584138,"BUG: HDFStore.select ""<"" where-query matched the NaT rows on datetime64/timedelta64 columns (#68031)",1,2,2,0
+596c74ac048872e9dc9f525f79bb49c79a3b190a,1788582600,BUG: Sparse[datetime64] Series repr printed the raw i8 value (#68073),1,0,0,1
+f645a3201e353f40aeb2ba7be66e16ea88b5f1f7,1788580421,BUG: select_dtypes selected tz-aware pyarrow timestamp columns for a naive datetime64 spec (#68075),1,0,0,1
+aa6d31210388b9681439e829ab0f5e3032c9bb65,1788578486,BUG: IntervalIndex.is_overlapping counted empty intervals as overlapping (GH#26893) (#68069),1,1,1,0
+9c0769af8b0f7f340a6253b98e97566fbfe4b6fd,1788577019,BUG: read_sas returned page padding and metadata as data when a SAS7BDAT file overstated its mix page row count (#68067),1,0,0,1
+14a35af7166741417d28d09e79a85454f13f6441,1788573213,"BUG: read_csv dtype=""category"" now infers numeric and boolean categories (#64659)",5,31,7,0
+607cb2a73971b58c8b6fa8e706c1286a285805eb,1788573134,BUG: HDFStore start/stop row windows were not resolved against the table length (#68033),1,20,5,0
+a7c63c92869d396054fb5d88ece4d860c909f168,1788568913,BUG: read_stata %tC passthrough saturated the value it hands back (#68034),1,9,4,0
+48bae12facf10e5e541aa90501265adce1697ef5,1788568780,BUG: HDF where-query answered ordering comparisons on an unordered categorical (#68040),2,0,0,1
+239fec7dbf610ff36f34d3f1b05d3fcf0f47e323,1788567785,BUG: read_json converted non-date strings to year-1 timestamps (GH#63473) (#67975),1,5,3,0
+fcb88797e5e183aee913c9893a54e75e26fef483,1788567513,BUG: HDFStore.select emitted the GH#50598 nested-OR warning twice per read (#68037),1,2,1,0
+dbde4cf8c84f79cbfb8c7b7ce2cb6f1b514d5fec,1788566875,"BUG: HDFStore.select with ""col != [a, b]"" silently returned every row (#68030)",1,1,1,0
+3ad9e837c68d9f20078f3c295b25bec0ea0e3731,1788566773,BUG: HDFStore.select with out-of-range row coordinates raised a misleading TypeError (#68029),1,19,9,0
+4d48cf1908884f65fcc1707590b8e9decd267368,1788566711,BUG: HDFStore.select where-query on an integer column rounded a non-whole value (#68032),1,2,2,0
+ab7c682a4c11c89faa787bb1a920d53be79d08ed,1788566491,BUG: read_sas dropped the time of day from a fractional SAS7BDAT date (GH#47339) (#68039),1,8,4,0
+3c6130a49a735ffbc6e34616170a9a829cc73a4b,1788561380,BUG: partial string indexing with a generic DateOffset freq (GH#48210) (#66999),1,8,3,0
+7819518dc1f77f4a0cde840bbf88aa2ee5077d80,1788560314,BUG: DataFrame.query gave an obscure error or a silent NaN mask for duplicated column labels (GH#65588) (#67997),1,1,1,0
+3c1b272caec542955f7717ad1427df527f1bc577,1788557983,BUG: iloc/loc setitem could not broadcast a 1-D value into a one-column selection (#68021),2,6,2,0
+b750c9ba4aa0fee7e4b497091b40ada62a245287,1788555407,BUG: assert_frame_equal raised for freq mismatch in MultiIndex level (GH#66761) (#66765),1,12,3,0
+4629146f48d18e69c9f7b36e88ec09228df62086,1788555340,BUG: DataFrame reductions forced the result into the SparseDtype column's own dtype (GH#55123) (#67999),1,1,1,0
+146842178caf6007678c1dedf728cccd9cb493b6,1788555223,BUG: pyarrow-backed comparisons with a range not elementwise (GH#63429) (#67979),1,4,1,0
+cb05771f531906203f7388d7e115458dc6c6bd21,1788543176,BUG: read_hdf lost the dtype of a string Index (GH#9604) (#67971),1,5,1,0
+5691aaffed720212c653773d10d6466dfe3175c0,1788543004,BUG: HDFStore nested-OR warning missed single-chunk tables (GH#50598) (#68023),1,22,1,0
+c78af25971ce939a9b9f2bddc82fadd512b2209b,1788535158,DOC: fix stale Excel IO guide text and inconsistent GH#62423 deprecation wording (#67998),1,1,1,0
+11a75a90bc26a970803f505fd1377ed517979ffd,1788534657,BUG: object-dtype reductions silently converting non-numbers (GH#34671) (#66909),1,45,15,0
+9c508d2bc003bb325078e571d485c5dcd2574d61,1788491802,BUG: read_stata decoded far-out dates to silently wrong values (GH#36096) (#67980),1,16,2,0
+2c509ccab06d871596a189df4ee7f7a941d29d2d,1788486051,BUG: select_dtypes byteorder and unit-multiple dt64/td64 specs (GH#40234) (#67973),1,16,4,0
+0a5f661b2206bb7bf3077b7ca2e7cf599811163d,1788475321,BUG: read_csv low_memory mixed-dtype warning named the wrong columns (GH#67375) (#67725),1,4,3,0
+aa47ee895af0859d06047c805dbf14567f9e952a,1788460596,[fix: #66346] deprecate get nth item with [] by return warning (#67716),2,14,2,0
+b32d372f555912dae6d829ed1281e5e51484c42a,1788460037,BUG: Interval.overlaps mishandles empty intervals (GH#26893) (#67945),1,1,1,0
+ef96a24c636510b75bb78537dbc59ca0311028e7,1788459481,BUG: assert_series_equal wrong with check_category_order=False and NAs (GH#62008) (#67723),1,5,3,0
+964b99e97a9856a66fdec90f8eede7d9a6301324,1788374558,BUG: raise on nullable UInt64 overflow in to_datetime and to_timedelta (#66988),2,65,14,0
+b5b52cfe9581dfd583210e9b6168204e698012fd,1788341038,DOC: fix misplaced copy deprecation notice in Series.set_axis (#67883),1,7,1,0
+6de181b1211fa91a22bb61e5822a61c3fc953c13,1788228595,BUG: preserve NaN position in Series.unstack(sort=False) (#66719),1,1,1,0
+f4ba79eacff2715f285fecf1acd2b53534d46c90,1788209544,BUG: DatetimeIndex.tz_localize dropping freq for calendar offsets (GH#36575) (#67037),2,8,4,0
+b18bbeec78325cb83ac332e26c9b4497eb234649,1788206148,BUG: Normalize MaskedArray input to ndarray after construction (#65495),1,2,1,0
+5963e96072151df86350e70e7f4154cfb9f3bb4f,1788195673,BUG: to_clipboard Qt backend leaked the process locale (GH#44625) (#67471),2,5,4,0
+7710c0834ff59e15fe4005e534bc6572eae07de6,1788193336,BUG: arithmetic on length-zero ExtensionArrays (GH#40624) (#67291),3,5,3,0
+3aaf65e0fdd1f12b1d3efb3e278908d2f4ae44b3,1788118565,BUG: display.max_colwidth below 4 silently ignored (GH#16097) (#67343),1,2,1,0
+e34122aa1b84ce133fd973c83ecac014d15dcf01,1788026380,BUG: nansem ignored axis with a mask and skipna=False (GH#65373) (#67068),1,2,1,0
+973d0af19822d4fc8bd58f986e78c533a16dbb53,1787941575,BUG: Fix deprecation warning stacklevel in option_context (GH#63235) (#65329),1,24,8,0
+91ce25acec78e62dd314a338e6f88b4b8bf3c920,1787927941,BUG: Fix str.split on categorical dtype returning string lists (#66438),1,4,2,0
+20a9eefed7b620a78ff40620328739de272861d3,1787877571,BUG: year truncated to 32 bits in the datetime field accessors (GH#66549) (#66851),1,2,1,0
+23a9ef9f30ad8c256e6d05b850816fc24cc27e87,1787830661,BUG: raise on empty-string conversion to pyarrow float (#66836),1,2,2,0
+0b54092c19202b579a1114e2d74f4b8028d5d573,1787760677,BUG: correctly honor specified dtype=str in read_csv pyarrow engine (#62242),1,0,0,1
+6eba694f5d8555717aea3acca35869537ba4856b,1787699936,BUG: handle NA in MultiIndex labels in assert_frame_equal (#66352),1,0,0,1
+f5b7ae88fb94b89d54ba6fe58116a732e130ab09,1787606423,BUG: Read values from CoveredTableCell in ODF reader (#66584),1,3,2,0
+426801e2a2289a9951309dc7060d85577d14a0e0,1787511509,BUG: hash_pandas_object gave different hashes for equal float and complex values (GH#28363) (#66955),1,2,2,0
+f08f1cc72df6aaff3bc057ae2f6eed21816d6424,1787509354,BUG: Series constructor RecursionError with dict-like ExtensionDtype na_value (GH#41377) (#66954),1,5,2,0
+427b08ac93852e4574e6b9ca4a54d9e5f46b27fc,1787496600,BUG: read_csv sep engine fallback used the filesystem encoding (GH#46456) (#66957),1,4,1,0
+e2094b0201eba11cfd1bcc548d56979a4ffa9412,1787496498,TST: fix and test tm.shares_memory (GH#55372) (#66930),1,10,3,0
+66d98e5d527ed7beb50feaa85a6d222938dd713d,1787436616,ENH: clearer error for duplicate MultiIndex level values (GH#19432) (#66878),1,3,3,0
+ae872a9b8d81c2424b65cf1ff60f87715a01caf7,1787436012,BUG: mixed-frequency plotting of business-day data raises TypeError (#66824),2,10,5,0
+54f0938e30bb5491cb16a314b17e60522d2de9ee,1787435372,BUG: file handle left open when get_handle raises (GH#58131) (#66887),1,119,24,0
+bc7c68a44b71b85991949c0cafe671d3858b6395,1787434984,BUG: read_csv ignored encoding for binary buffers without a mode (GH#52252) (#66914),1,3,1,0
+ba37833b5b98d4b22da41a0ecf7d0cca1039748b,1787434778,"BUG: read_csv silently mis-parsing sep=""\r"" (GH#43528) (#66896)",1,4,1,0
+9225024cdd165c657c4ead6d5c715e3492369674,1787237827,BUG: pyarrow-backed .str methods raise or lose the result type on degenerate chunkings (#66822),2,19,5,0
+8cb88cf1fbd02c747abd1e5d51201bd379c27b71,1787158733,DOC: clarify sort_index determinism to fix #63154 (#66340),2,6,3,0
+30cf078325091298d637073ab0308b2a5261c758,1787158327,BUG: shift bytes dtype with missing value (#66600),2,2,2,0
+5c3f8899f9bc2c65d3be6021a126e3650abdd5b8,1787085080,BUG: read_sas silently read an out-of-range SAS date as NaT (GH#47339) (#66814),1,0,0,1
+8c4443dd06db0441a27cd6c747e4af942e6ffff6,1787084982,BUG: int64 ndarray input to PeriodArray read as a literal calendar year (#66830),1,0,0,1
+0cccc8f2cebb20093e109179b593f87e43db393d,1787076849,"BUG: to_timedelta float branch ignores errors=""coerce"" (#66823)",1,4,3,0
+61d547dd90259e6d7db5b966530a3746d2c38d20,1787071466,BUG: reject SAS7BDAT files that redefine their layout partway through (GH#47339) (#66812),1,6,3,0
+aa389a6189a674e742ba95769e3004a19cc5da87,1787006198,BUG: bar plot raises AttributeError when the DatetimeIndex freq attribute is unset (#66771),2,1,1,0
+95817db6a8f309b573450e03c16648541883e362,1786829175,BUG: secondary_y hid the primary y-axis over collection-drawn data (#66789),1,1,1,0
+96b3ea45912032b20954857b9a690b9043f78372,1786829125,BUG: read_csv(sep=None) raised TypeError instead of falling back to the python engine (GH#66639) (#66790),1,4,3,0
+5d996b539996defb0e2a43aac6beb516f3fd89c4,1786829099,BUG: convert_dtypes raising OverflowError for out-of-int64-range integers (#66791),1,1,1,0
+9f9b3dfbc0e721569bf80963786281e0ed0bb8e1,1786829075,BUG: ArrowDtype str methods raised for regex flags and compiled patterns (GH#66348) (#66792),4,35,9,0
+7188e5ed04be1475619cee8f67079d1c30705050,1786829035,BUG: isin gave false matches above 2**53 across mixed numeric dtypes (#66794),1,5,2,0
+89b168165d1b12cfc49c038c1a2f9aa68a8c0c0d,1786746031,BUG: MultiIndex.get_locs regressions in the vectorized list-like path (GH#64807) (#66717),1,24,3,0
+41b3e40b9b60190acd1788fd788294d761747f66,1786557317,BUG: ensure from_arrow() methods use same arrow->pandas conversion as other IO methods (#65696),2,2,2,0
+3b7651241d4da534b3559b60ef128e1c34f54116,1786476096,"BUG: stata mixed-tz object dates and version-error enumeration (GH#64556, GH#63082) (#66726)",1,19,4,0
+99fc41da30855dc942c1a728f9670363d255498e,1786464506,BUG: parallel read_csv could leave the file mapped when it raised (GH-66259) (#66715),1,2,1,0
+a96a201bc3ecb03c15abf6b7155d1a1ab961205e,1786463185,BUG: parallel read_csv kept NA tokens literal where serial masked them (GH#66259) (#66714),1,0,0,1
+ce55183f1a5f1c79fb92d8ac2357a1b403f86463,1786463161,BUG: Series.str.match raised for regex flags other than re.IGNORECASE (GH#63108) (#66716),3,21,5,0
+c1d5cbf8210bf46b2032b45e4eab8baedf6c04d3,1786400492,"BUG: to_json(date_format=""epoch"") ignored date_unit for datetime-likes behind another dtype (GH#66709) (#66713)",1,6,2,0
+6029136003e9bf58b87f09cd6a5423192905009d,1786400082,"BUG: parallel read_csv raised on huge ints with dtype_backend=""pyarrow"" (GH#66259) (#66710)",1,4,3,0
+c7883d370e04985fe849f664debf7f50f8089c23,1786400022,BUG: replace with list/dict left blocks untracked by copy-on-write (GH#58966) (#66712),1,7,3,0
+ea7ceaae5d529cc8043cf3eb55a53ba42f1b87ed,1786399990,BUG: plotting timezone-aware data labelled the axis in UTC (#66701),4,9,3,0
+08059157957f986292c0f6261e37f34044d74055,1786393071,BUG: str.find raised ArrowInvalid for pyarrow strings with null-only chunks (GH#64123) (#66706),1,3,2,0
+2d49902023333c940458cfe9eecf585475c9a2be,1786393015,BUG: str.contains/count on pyarrow strings mishandled regex \Z (GH#63705) (#66707),1,9,3,0
+0fd13e8b9f12c51739291b611e1a9190f1440757,1786390765,BUG: parallel read_csv repeated a ParserWarning once per chunk (GH#66259) (#66705),2,5,3,0
+67d73aeaa6516ae23c2bb270106c5de918e7a7fd,1786386912,BUG: plot.scatter raised for datetime columns (#66700),1,5,1,0
+1a559bfdfae0983de9c883a6b450e5fcec5968d9,1786386810,BUG: loc/iloc split-path 2D setitem silently transposed non-ndarray rows (GH#64230) (#66702),1,10,3,0
+638f80d8236e029fd0230bd844cf592a8bc2c59a,1786386792,BUG: assigning NA to a sliced Arrow binary column corrupted it (GH#64320) (#66704),1,5,2,0
+4d629067f706f06c70f562aa3942f8934429f260,1786375593,BUG: parallel read_csv raised EmptyDataError on a blank first data line (GH#66259) (#66691),1,3,1,0
+44ae06694d5a11b8876f2925ea81d68aedb64661,1786330892,BUG: SparseArray groupby mis-materialized the fill value (GH#64758) (#66690),1,2,2,0
+b4b3082721233676fadf2821d67926a509271448,1786330863,BUG: read_csv parallel path takes the corrupting path for falsy non-False low_memory (GH#66259) (#66686),1,2,1,0
+6663b2123b9a90c1d77212d7928c2a915fc69c38,1786329670,BUG: unstack(sort=False) placed values under wrong row labels (GH#62816) (#66680),3,46,20,0
+6faf2dcd0c55fa7f41caaf5bed887890122d455a,1786328036,BUG: concat with null[pyarrow] altered the other columns' dtype (GH#62343) (#66687),1,2,2,0
+d0b87950099a242dc66868b5114bc72140de540e,1786325300,BUG preserve index in Series.dt.to_pydatetime (#66444),1,4,4,0
+4da652d8d2a6840c74f9e744b361abc9a0418e0a,1786323663,BUG: Period minus Period raised OverflowError for a count of INT64_MIN (GH#66552) (#66682),1,2,2,0
+2caec3229372bc64f77d996f7640326d08a62d12,1786313596,BUG: setitem-with-expansion saturating or raising for integer EA dtypes (GH#65094) (#66677),1,4,1,0
+7cfb7e4e360c3b29a68ecc750d4baa7af925c97d,1786313565,BUG: loc/iloc setitem transposing nested values on single-block frames (GH#65241) (#66676),1,0,0,1
+e121ab99172d6342587d2e2d6dcb1bc848083a3b,1786297756,BUG: PeriodIndex.from_fields rejects non-December quarterly freqs (#55784) (#66553),1,2,2,0
+f4983f3f37ef84ba191d0905cadf258a2030d83a,1786295751,BUG: read_hdf returned a sentinel string for missing values appended to a MultiIndex level in an older file (GH#9604) (#66667),1,0,0,1
+fd9e79889f7f080409e8a447a78e738bcf8b7d35,1786199828,BUG: DateOffset added to a datetime64 array landing on the NaT sentinel (GH#66552) (#66648),1,5,2,0
+9fcddfbcad41d4d1cf13e355915a83a95f3e7565,1786126174,BUG: Timedelta mul/div by a whole-numbered float computed in float64 (GH#66551) (#66640),1,0,0,1
+e7ed83ad33600979f659d2f946d016743d7d0c24,1786126143,BUG: segfault reading from a closed read_csv reader (GH#66622) (#66642),1,0,0,1
+9e01ba9c74cf452389f08c5a79f5084dc947c1b0,1786046590,BUG: DataFrame.stack raising a bare AssertionError on duplicate levels (GH#66588) (#66590),1,0,0,1
+300a0cd8d3539fc9ca8539fbffd31809cc2f1fa5,1785954317,DOC: Fix halflife math rendering in DataFrame.ewm (#66381),1,5,1,0
+4ced8bc29077413ab4134bc3b35d888053787c6e,1785953734,BUG: Fix merge not upcasting datetime64 join key to highest resolution for inner/left joins (#65102),1,2,1,0
+310b25674feb9a91d5e74bb835029d3d24e62b82,1785873541,BUG: read_csv parallel default ignored CPU affinity and cgroup limits (#66613),2,13,1,0
+8e81452d52152fc66f5dbfad61bc78822fc36eac,1785861174,"BUG: IntervalArray/IntervalIndex only validated left endpoint dtype, allowing dtype.subtype to disagree with right.dtype (#66530)",1,1,1,0
+4c6298080fd8be5aa76e6cf4415d02aa951b6ed6,1785783166,BUG: skew/kurt on ArrowDtype returned the biased statistic; kurt raised (#66336),1,0,0,1
+323f161ad217b0a307849686cd098f896554e24a,1785682859,BUG: fix segfault in read_sas from out-of-range row_length (#66557),1,0,0,1
+85bd2c8a4a56c1263f1b1d30727c6bb2839cfbf0,1785635499,BUG: Timestamp constructor silently ignoring arguments (GH#31930) (#66535),3,6,4,0
+eac34231b720d3f9fa2130bc87dcfc607f2138c2,1785629421,BUG: Series/DataFrame.sum on timedelta64 accumulating in float64 (GH#66551) (#66582),1,4,3,0
+3bfe257e3a12b2d5c00c09c7ecdbfa1a225dc7c3,1785598573,BUG: cumsum on timedelta64 silently wrapping (GH#66551) (#66576),1,0,0,1
+b97836b5bb8b6e78a93ae7c500d96dd873de14e9,1785530268,BUG: validate errors keyword in to_datetime (GH#66542) (#66543),1,0,0,1
+cbae8aea4a31a4052736ab0d23f284ff1e78aa06,1785434199,BUG: object and extension-dtype reductions honour skipna=False (GH-4147) (#66508),2,22,7,0
+1c560739ff14f627ce81a3d4fc1ff80460b80ef5,1785397241,BUG: avoid crash when `self_destruct=True` is passed to read_parquet (#66515),1,4,1,0
+982854070758cd2015fc9e64395684546b1c5444,1785295325,BUG: read_pickle dropping Timestamp tz for pandas<=1.2 pickles (GH#61792) (#66506),1,1,1,0
+86cbc18b7d3df8ca4280fe2ab4133c02b837f3d5,1785273565,BUG: to_datetime ignoring dayfirst/yearfirst with unit (GH#63472) (#66472),1,6,5,0
+3e11cbe8be56240f478011dbd2ac4b10bef89055,1785172288,BUG: reject SAS7BDAT column metadata that does not fit the row (GH#47339) (#66469),1,0,0,1
+83585beddc2916427b2583da7ffcc302325260e2,1784927017,BUG: DataFrame constructor from unique integer MultiIndex with flat index (GH#26460) (#66399),1,8,2,0
+b9a1b0f40f12d6eb2ba69110554e20b579e54e4e,1784926768,BUG: fix mask order mismatch with values for nanskew and nankurt (#66408),1,2,1,0
+b205111088d2db3c6213668282ac9ba47516c73c,1784733909,BUG: interpolate with an ArrowDtype temporal index raised (#66338),1,1,1,0
+dd91abb5e2cc984ed05f5d8d199eae2cb08d8e2c,1784674412,BUG: Fix regex inference in ArrowExtensionArray._str_split (GH#58321) (#65287),1,2,2,0
+3cbfb58f731626268db5ac5d2d2099be14b8964d,1784667782,BUG: register_option can clobber an existing option's namespace (GH#29242) (#66401),1,0,0,1
+5f8c52423ce12805bf9ad959a0b99add7e639911,1784667740,BUG: setitem-with-expansion not retaining datetime64/timedelta64 resolution (#66402),1,0,0,1
+76bac9e32eeee63f003ffecd431e8463a35e9b3c,1784581018,BUG: setitem-with-expansion silently corrupting values above the integer bound (GH#66394) (#66394),1,1,1,0
+c783be5e397ec67089f3f6dd581f8f8bb1125f0b,1784580588,BUG: Categorical.map() errors when mapping categories to tuples (#65841),1,1,1,0
+32e6988fa84deabcc2baba117ef2b75e7838f491,1784580221,BUG: Timedelta.total_seconds drops sub-microsecond nanosecond component (#65389),1,1,1,0
+0351167329f3d03830859d2247416f0fa8f95f91,1784497704,ERR: clearer messages for various cryptic errors (#66311),8,15,9,0
+b108e252ae6b89cbde809956befae361c6b7d906,1784487653,BUG: prevent silent corruption of Index via .values/.array (GH#38547) (#65994),5,2,1,0
+ad69b35ffb5bfd9c754f46446b4e7bef295274ea,1784487042,BUG: merge(sort=False) silently corrupts matches for extreme integer keys (GH#64148) (#66253),2,5,2,0
+5441d6aa20f70555dd4b7249ef711c7f855928b4,1784332031,BUG: make resample with Day freq consistent with equivalent Hour freq (#64793),2,4,4,0
+d982e59797d94f7f7bb3e6ed8b1f2a23fe6601b0,1784324236,BUG: Fix TimedeltaIndex string slice resolution (#64870),1,6,2,0
+8af7837a1f33e2aff5d2f3a9eb1a5c748c2c3b93,1784303252,BUG: PeriodIndex resample to a finer frequency bypassed aggregation (#65096),1,12,6,0
+59a21692b2d81110a8e5b8a1f72a587c46972c72,1784249332,BUG: read_csv parallel path silently corrupts data under low_memory=False (GH#64347) (#66327),1,0,0,1
+b6d6f07f3a3dbd2b0c9ffa3f4e6757b43122dc0d,1784238273,BUG: Fix to_period losing month anchor for start/business offsets (#64954),1,14,5,0
+f2408dafb15cd7f125c0aedc76fcd5c74e055c7f,1784231584,BUG: DataFrame.agg with list of funcs mishandles non-reduction methods (GH#65031) (#66173),1,3,1,0
+c04543082b79f50c5419ce379fa6d09f8c3581f4,1784231551,BUG: nullable/arrow EA setitem silently storing out-of-range values (GH#47776) (#66321),1,1,1,0
+415bfc01ff30f15693e636b3ef8be67d2d27c525,1784212333,BUG: setitem-with-expansion casting regressions from GH#62523 (#66251),2,3,2,0
+763b98debc8df2dde02bfcf1fac33e8590f05ef2,1784212309,BUG: SparseArray.astype to int silently dropped NaT fill via Series.astype (GH#49631) (#66175),1,3,1,0
+b65e5f2b8c5e4c4333535ad7bac48750d2196a33,1784212284,BUG: loc/iloc split-path 2D setitem with a list of 1-D arrays silently transposed (GH#64230) (#66244),1,1,1,0
+a4d62d242e6ecc737dc17c4baceb834f959ee4a3,1784166763,BUG: unstack CoW-aliasing untracked for tz-aware/period columns (GH#65748) (#66163),1,3,1,0
+06200bf22171aec8c91bc6941fa30a9945589510,1784166718,BUG: groupby quantile with non-null NaN and all-NaT groups (GH#64330) (#66183),1,1,1,0
+cdd3ab99431e3a2e6706be5c962c6e1c780e2f9f,1784163618,BUG: Series/DataFrame constructor to honor unit of timedelta64 dtype for all numeric input (GH#63499) (#66180),1,2,1,0
+78fff143ce6e2d5a29a4e60ce18cfd4814a3b6db,1784150103,BUG: plotting BDay data with subplots or mixed frequencies (GH-64311) (#66222),3,39,14,0
+8de38cfcaa2538414f951a81cfce958e6f1a1165,1784149500,"BUG: idxmax/idxmin wrong row for nullable UInt64 with NA, and when all values tie the NA sentinel fill (GH#64478) (#66250)",1,2,1,0
+2d99384e1ba88a7ba143629e19ba22157993db62,1784084339,BUG: preserve mixed date and Timestamp MultiIndex levels (#66136),1,2,1,0
+d72e3c423b5737daae17b3635b95198991e3a19d,1784083297, BUG:#22183 : Fixed Groupby Legend Labels for scatter plot (#66027),1,5,4,0
+6570954c873eebd0cbadc1e19f2e8381259d45b0,1784079842,BUG: loc setitem 2D list of lists/tuples on object-dtype frame (GH#37629) (#66320),1,1,1,0
+f7c1a27ade86b038985b3b04fda91652d26c5836,1784079222,BUG: get_dummies stopped encoding object-fallback ArrowDtype columns (GH#66091) (#66328),1,5,1,0
+a7bea45ca74c0bfcfe50525af17b13e81bbaa94d,1784075421,BUG: masked array setitem silently wraps out-of-bounds list-like values (#66332),1,0,0,1
+1b69c5e9f1ee24d8e14190d066b2633b2bfd96d9,1784074777,BUG: DatetimeIndex/TimedeltaIndex union(sort=False) dropped values past self (#66322),1,11,8,0
+f25055f4c794426753c8c65f47e9f46e57ce01be,1784069255,BUG: MultiIndex.get_locs wrong rows for list-like partial-string keys (#66230),1,15,2,0
+dce860fccdf9994809c16146eaa7354bff598cb3,1784067210,BUG: Period.to_timestamp wrong unit for normalized freq (GH#63760) (#66229),1,8,2,0
+7c655a93df11c42ab18b6907bee5f2370e8a746c,1784066511,BUG: DatetimeIndex/Timestamp + DateOffset sub-unit resolution (GH#64806) (#66331),1,1,1,0
+e167041f2c4c32e9768a9bf29eb80780c2ee1858,1784064731,BUG: bdate_range/date_range business-day fast path lost periods and boundaries (GH#64648) (#66254),1,22,2,0
+f45a2b13196100c72ee8dc26f998bdb8128a7877,1784064613,BUG: DatetimeIndex/TimedeltaIndex constructor pins a non-conforming freq (GH#65012) (#66174),1,13,3,0
+8d6855e71b94ea1ab827b27a8fb3a071119ca177,1784050711,BUG: select_dtypes with a subtype-only interval spec matched no columns (GH#40234) (#66325),1,2,1,0
+eba10d74e31126e72b0ca5124f42efb599a1639d,1784050627,BUG: read_hdf did not round-trip missing values in a string Index on table append or in a MultiIndex level (GH#9604) (#66330),1,12,5,0
+f60cea974d6ca8b74b558095558b96cdc48829f4,1784046108,"BUG: read_csv(engine=""pyarrow"") parse_dates does not parse numeric-looking dates (#66066)",1,4,4,0
+af8382991f462d920ecb5c7b033a89b251c40fa9,1784042189,BUG: HDFStore.select tz data-column filter + cryptic KeyError on coordinate reads (GH#12953) (#66326),1,11,2,0
+cf4e6e89367416784747671ebc6e2495701030d3,1784042138,BUG: array_equivalent wrong on native complex with NaN component (GH#66160) (#66323),1,8,2,0
+25358d932bc7796117ff98f34aa4ab16f40fc913,1783977797,BUG: Fix cummax/cummin on floating ArrowDtype returning sentinel values (#66258),1,0,0,1
+b277b510484d24a93d8a00fdde89ab820ff8f716,1783974472,"BUG: read_csv(engine=""pyarrow"") apply scalar dtype to index_col (#66063)",1,1,1,0
+1a3645d2bdad36b7a4e9f775f15e354b761fcf78,1783965414,"BUG: read_csv(engine=""pyarrow"") tuple names do not produce MultiIndex columns (#66062)",1,0,0,1
+203ddbf84d327459942984db668d302a89d3ab05,1783962536,"BUG: read_csv(engine=""pyarrow"") cryptic errors for invalid single-character options (#66317)",1,0,0,1
+deaf160c6fa5f8a9a4249e371883c10100482b64,1783960097,"BUG: read_csv(engine=""pyarrow"") ignores names passed with an integer header (#66058)",1,12,6,0
+d7e6318bf9d7ae5857f5485b205f34122df19963,1783958309,BUG: DataFrame.from_dict scalar-values error message pointed to a nonexistent index parameter (GH#25515) (#66312),1,0,0,1
+1c8e52ebcf66508b73ecdce0f9d8ab818fb6b430,1783903954,BUG: logical ops between uneven-length sparse Series raise (GH#32119) (#66306),1,1,1,0
+dfac9a7e1b03a424f4700ff478f3caca785551ab,1783903878,BUG: unstack placed values under wrong labels for unsorted-codes MultiIndex (GH#65107) (#66172),1,6,1,0
+819a0ad7c64720aabbff67a35da8e8b2624f0f60,1783903703,BUG: Clarify Series ndarray subclass assertion message (#65820),1,1,1,0
+4e0feaeccba264d22bcbe25df8b5e9bd0c5600f0,1783884275,"BUG: read_csv(engine=""pyarrow"") column-name dedup and unnamed-header handling (#66057)",3,33,6,0
+f2f8521f5369a1c1cad806b3d9aa00bd8d599ae4,1783883918,BUG: pd.eval silently parses Series/DataFrame repr (GH#16289) (#66305),1,0,0,1
+1a784b1180cfc4ddddb00dc310c2e3e105667702,1783883559,BUG: raise on timedelta64 multiplication / division / sum overflow (GH-43178) (#65515),2,4,3,0
+b778b7c8d8f41175d1dfa2127fd2b639494e4657,1783806572,BUG: Series.str.normalize NFC/NFKC returned decomposed output for ArrowDtype (GH#64359) (#66221),1,0,0,1
+b953b50847d08a2b199df71572755ccdb9567d9a,1783806290,BUG: DataFrame.loc setitem-with-expansion writes dict keys instead of aligned values (GH#42099) (#66166),1,0,0,1
+f013b4e4a4c36261fb5e26c32e12ce84a7409c9a,1783805873,BUG: date_range with end off-offset and periods dropped a period for anchored offsets (GH#64834) (#66246),1,0,0,1
+fd6170bbdf07b4514211349c8f12b19d9542cc4b,1783794314,BUG: PeriodIndex.from_fields silent corruption on mismatched lengths / NaN (GH#65921) (#66228),1,10,3,0
+263e401f367e5a9f537c9257675daa03a300fff3,1783794293,BUG: DataFrame.sum on overflowing timedelta64 silently saturates (GH#43178) (#66227),1,3,3,0
+dcb12e2d4461d67c5a1a4b7931327607d619a08d,1783789068,BUG: Arrow as_unit truncated toward zero and silenced overflow (#66218),1,2,2,0
+8ffc200aa88abb46393583726a372da76aec4fc6,1783787278,BUG: PeriodArray._from_sequence integer interpretation flipped by NA (GH#64227) (#66249),1,0,0,1
+10b841796c8d9f750d572bf59da33348923a7183,1783741406,BLD: fix build on Apple clang < 17 after GH#65801 (#66286),2,0,0,1
+e9495eb48811582e942fe28028e2426a24ae81ca,1783694225,BUG: read_hdf did not round-trip missing values in a string Index (GH#9604) (#66225),1,12,7,0
+cf662150e9a5dd2ab4829d93a7d3487b9b9a7b66,1783681054,BUG: read_excel with openpyxl engine sets sheet.max_row/max_column to… (#66214),1,9,5,0
+ead0d998c4672966991c0380ba7a65e522c16355,1783631150,Improve error message clarity in fillna for invalid value types (#65358),1,1,1,0
+513253fbb2803b78bd0fc8a32d92a493a9251823,1783618368,BUG: HDFStore min_itemsize={'index': N} rejected with MultiIndex columns (GH#12154) (#66217),1,3,3,0
+8efdde26a3b1e8dbfa2bdd40c658817e7057e2e4,1783618257,BUG: read_hdf left store open on errors other than ValueError/TypeError/LookupError (GH#28430) (#66216),1,4,4,0
+6671be56eff911091d86d1f10b206247f3894002,1783618165,BUG: warn when to_hdf complib is passed without complevel (GH#29310) (#66223),2,2,2,0
+de8848a62c3b031e365b44865c4f037bc51570b6,1783612304,BUG: select_dtypes support non-nanosecond dt64/td64 units (GH#40234) (#66122),1,3,1,0
+4c57b23e73b49a6502488830712b0b8a7e4e88c8,1783607181,BUG: apply into to nested mappings in to_dict index orient (#65806),1,7,3,0
+0014b9c5fac032ef9645e3024174234d9ad051b7,1783565988,"BUG: select_dtypes string form of an extension dtype matches exact dtype (GH#40234, GH#59888) (#66120)",1,1,1,0
+4caff9103b8b130e449802e92b8a16f446fb3bc2,1783562443,BUG: select_dtypes with an ExtensionDtype subclass (GH#65366) (#66118),1,2,1,0
+395753a3bc4b0605b9d65d7920f3aba577bf2ad7,1783557253,BUG: select_dtypes dtype instances match exactly (GH#40234) (#66119),1,9,1,0
+dc09b99f269fff32fa75744386e4ca26e038a482,1783557071,BUG: MaskedArray.__setitem__ list-like validation (#65510),1,1,1,0
+c42954fc42022375c772090c15bdde26e23bf8cd,1783556575,BUG: repr with 0-d ndarray in object column raises (GH#64638) (#66182),1,0,0,1
+2a550c019f969a464b0e878c066e092614c5cc16,1783556078,BUG: IntervalArray hashing nondeterministic across processes (GH#64605) (#66179),1,1,1,0
+b7d87b9ae251307ee4aaa5599feb451bb4f53c69,1783545272,BUG: union(sort=False) retained freq on non-monotonic datetimelike result (GH#65191) (#66171),1,1,1,0
+9acb9232e3935212483221617fabee9d9f3f4ffe,1783544932,BUG: Correct Formating of empty `frozenset` in object Series (#66200),1,1,1,0
+9270bfce9f85d760d48ba0379d1cbadf5f472ccb,1783544672,BUG: DataFrame.min/max axis=1 on dt64tz frames with NaT returning NaT or raising TypeError (GH-65500) (#65526),2,11,3,0
+5c70364862ecaa3815d94b0068afb675725a9f1e,1783536144,BUG: HDFStore.select drops data-column filter with iterator/chunksize (GH#12953) (#66161),1,0,0,1
+0e50c19de27e9f162785ced4be0505029c9fe889,1783533675,BUG: Fixes #62775 - DataFrame.from_dict() drops empty rows with orient='index' (#65615),1,0,0,1
+6a07695d3fefcc548d57e1f2638d647d681bb3d7,1783454995,BUG: Case not preserved for quoted string literals in CSS properties (#64153),1,2,2,0
+41805bf5955e148f38682ae842b37191ca931d4e,1783443370,"BUG: HDFStore.remove with combined large ""in"" filter and condition deleted wrong rows (GH#17567) (#66162)",1,2,2,0
+ecced3fc916c6325a0a632411885a1a653341d91,1783443339,BUG: read_hdf fails to round-trip CategoricalIndex edge cases (GH#65576) (#66165),1,6,3,0
+f8c1c3c8e1fae9701ad423069b3f61282bec9a45,1783442539,DOC: fix incorrect HDFStore.put/append parameter docs (GH#60920) (#66184),1,10,3,0
+2cd59ddcacc1fc1718efc7b0c5746c05513cbce9,1783440471,BUG: array_equivalent raising/wrong on float16 and byte-swapped dtypes (#66160),1,0,0,1
+a7bd1ae0bdfe9cc2b42963c3dee8c5fcaa3a88e7,1783372780,CI: Fix pyarrow-nightly job (stale nightly wheel + feather deprecations) (#66169),1,4,2,0
+f61290f0b0231e2cc07a00389496cffaff9d9acd,1783361764,BUG: to_datetime origin path silently ignored errors='coerce' (GH-63419) (#65529),1,16,3,0
+3c2fa404b8a0ca97c0c496b9e8f6967f1d59ca63,1783361564,"BUG: read_json(engine=""pyarrow"") now raises for silently-ignored options (#66144)",1,1,1,0
+84d7518bdc3320f5efee4d9949cd9d1ec2702473,1783186716,BUG: DataFrame.loc partial assignment upcasting dtype of untouched columns (#66106),1,0,0,1
+a1cd0f9786d4247ebb83706a94e3bb62e7c64c97,1783012566,BUG: fix length_of_indexer returning negative length for negative-ste… (#66101),1,17,2,0
+77aa567f265b96d99871970fbd4e608e180f76da,1782840434,BUG: resample on= pyarrow column dropping result index name (GH-59823) (#65937),1,2,2,0
+e86da67574aa2753c946be0d7d806acf5b40918e,1782838008,BUG: DataFrame constructor with a list-like dataclass (GH#41682) (#66003),1,1,1,0
+923969a14901503e19270a1174281ac126055f51,1782787194,BUG: MultiIndex.set_levels/set_codes raising IndexError on empty input (#65957),1,1,1,0
+3d7e9f06622294e5bc7f6379371555deaf1c2874,1782785466,BUG: Sparse min/max/sum ignore skipna=False on the Series path (#66049),1,9,4,0
+9b83dfa1652f32f1abd243394085fdd8ed822e0d,1782782961,BUG: replace with to_replace=Ellipsis raising TypeError (GH-50373) (#65946),1,0,0,1
+7307d4d654b08adae70c67dab741e9d77cff256a,1782782699,BUG: DataFrame.__setitem__ silently dropping columns of a 2D value (GH#46544) (#66001),1,0,0,1
+9d38953abfa172e8aca74204d5884812e5f69159,1782757062,BUG: fix _can_fast_intersect for non-anchored freqs (#64803),1,2,2,0
+d1f081becb46f9cea329a9608297772d008b44d3,1782750593,"BUG: to_json(orient=""table"") drops fixed-offset timezone (GH#39537) (#66016)",1,0,0,1
+03438144be2c5cb0e7f8b6484e97db3d6c1b2677,1782687140,"BUG: read_csv(engine=""pyarrow"") ignores an empty usecols (#66056)",1,0,0,1
+2194cf78722d16f581cdb8e7505dd344f15ad323,1782676462,"BUG: read_csv(engine=""pyarrow"") raise a helpful error for list-valued header (#66059)",1,4,1,0
+30ab24f553cef7803fb0e5e6d679bda73e696134,1782675935,"BUG: read_csv(engine=""pyarrow"") ignores a defaultdict dtype factory (#66055)",1,0,0,1
+4d941e6d357425f269604a549f8660b589136f23,1782672532,"BUG: read_csv(engine=""pyarrow"") silently ignored na_filter=False (#66053)",1,0,0,1
+ccdb00281f47c6d68ae2f639516953f6944df2b9,1782663484,BUG: improve error message for non-string dtype with DB-API connection (GH#61385) (#65893),1,1,1,0
+22fdaf5d4dbcba17765e2fad010016987624efbb,1782603972,BUG: fix regression in DataFrame setitem with MultiIndex columns being a silent no-op with object-dtype level (#66051),1,7,3,0
+3d52407132956f43cc8a03e7e257d2ec75cec397,1782603391,BUG: anchor whole alternation in Series.str.match for PyArrow string dtype (#66070),1,2,2,0
+4a1c7b57424248cb5cfcaf439457affeffeaed3e,1782601229,BUG(pandas 3.0 regression): drop(index=...) doesn't accept NA values when using arrow dtype in index (#65682),1,1,1,0
+29819cb8dfaba755e527b2c1f3e83825d318c164,1782599112,BUG: to_json not warning about deprecated epoch date_format for datetime index/columns (#65868) (#65869),1,1,1,0
+d41d1808ab17e14ae2d69f8d03b36f3495b2e939,1782597675,BUG: support for operations with custom objects / object dtype (#65677),2,19,2,0
+871d62770b0a471c98b31b28f545a72ee56c88ce,1782588509,BUG: escape SQL identifiers in ADBCDatabase to prevent injection (#65066),1,9,3,0
+c665ed22706a9f4e05737669da79ac3359addccb,1782586873,"BUG: refs not set in DataFrame constructor from Series/Index with dtype=""str"" (infer_string=False) (#65943)",1,0,0,1
+8ba36843b4a12383cd1eaa4591058b5148cfd32a,1782581123,BUG: track CoW references through Index.where (#65846),1,4,2,0
+f52d478baa4fba5e415d1b17346978b72594ca0d,1782576808,BUG: Fix MultiIndex.equals regression regarding code bit-width (#65700) (#65701),1,1,1,0
+ec7e85a053db2bda7114ef46e526ce7548922c86,1782576751,BUG: raise a proper exception when str.rsplit is passed a regex and clarify the docs (#62035),3,7,2,0
+3dbf5bc57987007ec465c5ab9313697936b2733a,1782520698,BUG: Add skipna argument to SparseArray.mean (#65494),1,8,4,0
+7e9183679f57274d470d1cabb024bd845c199884,1782519186,BUG: fix silent DataFrame.melt corruption on var_name collisions (#65655),1,0,0,1
+f0beae656124f76e2860b3857cdd6c1854c4e33a,1782514465,BUG: concat with overlapping IntervalIndex keys/index raised InvalidIndexError (#65942),1,3,2,0
+384729e06b17276256670c08418ef3522188b1d2,1782491537,BUG: clearer read_sql_table errors when SQLAlchemy unavailable (#65963),1,3,2,0
+c23f6ca02dcdb7c73bf8ad06886a55fe9bc6e258,1782421322,BUG: RangeIndex.nbytes/memory_usage raised TypeError on PyPy (GH-46176) (#65601),2,3,2,0
+c1c9e0729be769b8c9a2c204522d994c37320ad3,1782420751,BUG: Series.dt.isocalendar() not preserving index for pyarrow dtypes (#65902),1,1,1,0
+b9a5a83175e8fe6c17a9c3300334c211ab8d2746,1782245500,BUG: fix DataFrame.any/all(skipna=False) raising on nullable dtypes (#65711),2,3,2,0
+18068988802273a4a9eb2b43c737313cdde5c36b,1782239123,BUG: Series.sum on overflowing timedelta64 raises OutOfBoundsTimedelta (GH-43178) (#65926),1,1,1,0
+92c2760eb3c458a74c77f78114b207c5ca84630a,1781976015,BUG: to_hdf to a key deletes nested keys stored beneath it (GH-17267) (#65781),1,2,1,0
+caa6e2ce31745e9fb31ff8215b0308627100640b,1781975943,BUG: Round-trip CategoricalIndex through HDF5 (#65576),1,1,1,0
+9afbca6998d49e77690f7e1c410836ff2fae62bd,1781953162,BUG: Series.sort_values ignore_index has no effect on already sorted Series (#65833) (#65836),1,2,2,0
+5352df8f8764b3214cd46e96347fee3da7c8e4d2,1781903474,BUG: inplace where/mask corrupting multi-column 2D datetimelike blocks (#65750),1,0,0,1
+6783e8eb5b79c6594bfff101b5c0691cd1613697,1781731428,BUG: to_parquet (pyarrow) opens local path twice (#65811),1,12,3,0
+19c493548f0021a71961d7e4ca6b9ceac075d411,1781729811,WARN: read_hdf nested OR query may hit PyTables index bug (GH#50598) (#65789),1,0,0,1
+20e36c4913d9595db3d33e0e2c9b0be819a9c650,1781718571,"BUG: fix to_hdf with DateOffset freq, read_hdf with legacy freq bytes (#65577)",1,1,1,0
+3926b426f2e34d15b5acb383eeae2c16ba8590ab,1781593085,BUG: Fix pd.array with NumPy masked arrays (#65823),1,9,4,0
+e8c3dac6c08286381ee7e27c6d24effdfe4e4f6a,1781530280,BUG: iloc on DataFrame with reference is a silent no-op with unsorted indexes (#65864),2,3,1,0
+4566159aea6a36cd25f8a4d217efd16f77c63558,1781126171,TST: fix Numpy Nightly CI failure in test_dti_union_mixed (#65848),1,0,0,1
+04172af18099112beca6ec18cdee64c6c1185b1e,1781100456,ERR: fix missing spaces in cast error message (#65843),1,1,1,0
+4871a5784bbcfcb6982edcef6a378a71608497c2,1781079731,BUG: DataFrame.eval inconsistently handles duplicated columns (#65656),1,14,6,0
+ff1107066741e450dd1ed02693963d43f3b0d8f2,1781039970,BUG: read_hdf of categorical column with a category equal to nan_rep (#65783),1,1,1,0
+4733d544e9fb64f839549f4fa7e4e5a605b872eb,1781028197,BUG: unstack corrupting source DataFrame via Copy-on-Write aliasing (#65748),1,1,1,0
+874164b5af463f44015752954c45f3c089f03b07,1781028096,BUG: read_hdf fails on old files with freq=None on non-datetimelike indexes (GH-33186) (#65787),1,1,1,0
+261a7a39aab6bf3dd9ebc746d133219389473eb0,1781027068,"BUG: HDFStore.remove with large ""in"" where clause deleted all rows (GH-17567) (#65782)",1,7,4,0
+ad4695cf4a44c7f2d449854544274723bb0456ac,1781025203,BUG: HDFStore.select bus error on strict-alignment platforms (GH-54396) (#65780),1,0,0,1
+32a90c3092e5ea251a35c9cf53e35d2ece90cd4e,1780937876,BUG: DateOffset arithmetic not supported for date32[pyarrow] (GH#57168) (#65473),1,0,0,1
+19d4dc960d25246810a20e073e30c9eebbad611f,1780762195,BUG: HDFStore.select raises clear error for columns-in-where with iterator/chunksize (GH-12953) (#65785),1,0,0,1
+fcf19f012314812359ae2f879c54b28ade09ac8f,1780605178,BUG: HDFStore.select where query on categorical column matched NaN rows (GH-22977) (#65793),1,1,1,0
+4153ff6a76c6d96102c38eb6151de22ea6d78ef4,1780593116,BUG: clearer error for over-complex HDFStore.select where (GH-39752) (#65791),1,3,1,0
+e538d21363d9ff4cc37c824659e86549e89e719a,1780593040,BUG: to_hdf PerformanceWarning names columns that are not mixed (GH-28460) (#65792),1,0,0,1
+4199fac217855818f8770d269b4b1f3db9897c2c,1780518365,Fix doc alignment (#64118),1,6,2,0
+21d6f418a901cbff3ad1d4bbf771bd7b684f4af6,1780506160,BUG: clearer error for HDFStore data column named 'index' (GH-41437) (#65788),1,0,0,1
+fe031d3254590ddb6d5432330149a0ecbe6d00e0,1780506083,BUG: clear error for arithmetic HDFStore.select where-clauses (#65790),1,1,1,0
+5def5a7ed2f0e7e5e26566ed7f1298c6fd063d12,1780505485,BUG: HDF5 pandas_version attr now reflects actual pandas version (GH-62792) (#65606),1,65,28,0
+c6d6c5c587e3aaa1992aafbf4544674e6391f651,1780350013,BUG: add `_str_getitem` to `ArrowStringArrayMixin` (#65113),2,0,0,1
+e3b9ce811ee72c6491149b72d97a7c2c3569214a,1780349841,PERF: Fix regression in DatetimeIndex.normalize (#65757),2,5,4,0
+921289b42202a55dbf421af8b3e830679a8c6a05,1780090015,CLN: Fix missing blank in error message in astype.py (#65674),1,1,1,0
+9179d8e426dd71fe4443c2dbd38a403c6467f8b8,1780072448,BUG: clearer HDFStore error for min_itemsize on MultiIndex columns (GH-12154) (#65602),1,5,2,0
+e0eec6e07c0e71d1e1d65d1bcdbb4052ff671326,1780072377,BUG: read_hdf converting literal 'nan' string in Index to NaN (GH-9604) (#65603),1,5,5,0
+f5dedc407bcea8ffd91b8734f98c18db1ae0e0ae,1780072243,"BUG: bdate_range(end, periods, freq=nB) anchors stride at buffer start (#65604)",1,1,1,0
+6fd984feaf09a23d692aba09ff4221ac1dbe5d75,1780071209,BUG: DataFrame(list_of_arrays) with ragged same-dtype rows (#65749),1,1,1,0
+bb01a485f6f0bdc98bbb2bf082abbc31a69b006c,1780070816,BUG: window corr and cov numerical instability (#65739),1,30,2,0
+8b42cee6b9df41755595bccbbb195f9737392465,1779968725,PERF: Fix performance regression in DatetimeIndex.equals (#65698),1,1,1,0
+3074c5fe262ce528fdba81b58bb70f763ac5d603,1779374071,BUG: Fix Index.where raising AssertionError when other is a RangeIndex (#65686),1,2,2,0
+68b9444c90a999d27ad48a5e45651f3265e3a1d7,1778889126,BUG: Preserve dtype in Index.where (#65653),1,1,1,0
+5e53d27290368fae75f41064820a659930ca2e11,1778844810,BUG: fix `groupby` cumprod/cummin/cummax dropping nullable int dtype when group key has `NA` (#65551),1,3,2,0
+da2a60f80a09ac19dc2a6c0d73ce39acedb837f2,1778780805,Bug/57962 loc iterable assignment (#65396),1,4,3,0
+057cdb579eb1092cad7048324bc6a7be6c58835e,1778718831,BUG: fix is_monotonic_increasing/decreasing properties for ExtensionArrays (#65585),2,2,1,0
+c70a3b8f00a5f2043870706ef62c16719ffaab0a,1778692645,BUG: AreaPlot ymin baseline pin defeated by unrelated sharey'd axes (#65628),1,1,1,0
+ba047daeadad347cf6a6e92393707b56d1ce1e85,1778603597,BUG: clearer error for HDFStore MultiIndex level named 'index' (GH-6208) (#65582),1,0,0,1
+9d876a6794cd32b63a43513ea44c549f0b91c394,1778603489,BUG: avoid materializing full arange in HDFStore chunked iteration (GH-15937) (#65598),1,4,3,0
+6b14c4de38f03f243fee3742fca2f8a2f2bad5ab,1778534242,ENH: Suggest alternative package managers in optional dependency error (#65335),1,1,1,0
+7859a510eeef09e269ab0fdd6fe7d5e16df2f443,1778514023,"BUG: clearer error for read_csv(BytesIO, memory_map=True) (GH-45630) (#65562)",1,0,0,1
+0095d763ca5ddaa09b9d9d8128791f5a1b638288,1778513709,BUG: clearer error for unsupported dtypes in HDFStore (#65578),1,1,1,0
+df3aa3acb513c829e916f3228b6713da44920edf,1778512957,BUG: support PeriodDtype values in HDFStore (GH-41978) (#65566),1,1,1,0
+baeade55c951b44515eabe4b089f9cd08cc67ed6,1778267515,BUG:to_datetime with origin (#63915),1,8,5,0
+666ab872dfa65d87c52073d66aedac8c3680ae16,1778267045,BUG: Series.transform now raises SpecificationError for duplicate function names (GH#54929) (#65156),1,0,0,1
+6a220b8897d1af0ce2fb723f443c76bf544da3ee,1778262735,BUG: to_julian_date ignored timezone (GH-54763) (#65508),1,0,0,1
+610029cd0b38d9a0b7a295779e009434e3fb63e9,1778262033,BUG: groupby(as_index=False).resample().agg(dict) raises (GH-52397) (#65506),1,3,1,0
+30e401610a8d5c739db25f4cb5b09c536df8e664,1778175261,BUG: pivot_table margins with EA dtype that cannot hold NA (GH#55484) (#65301),1,6,4,0
+30e99ec2dfe63b996df5c504bd1ce99e24b51a89,1778170233,BUG: fix check if pyarrow is installed in cython lib - use existing constant (#65499),2,0,0,1
+a91c010c2db6fe5b67daf134530bf53323e7f680,1778158992,BUG: restore array-level state and avoid object roundtrip in DataFrame._append_internal (#65431),1,0,0,1
+26f6d47c2716d6dd4b292251f7f838710336c315,1778090696,BUG: DataFrame.loc setitem-with-expansion preserves dtype for list-like values (GH-42099) (#65418),1,3,3,0
+8e6fb20bed9bf69042e0616897ca696de6a7bf55,1778028377,BUG: Categorical.map with defaultdict replaces NA with NaN (#65413),1,1,1,0
+819a0a0fdd7bafa8c8354bfeac261da044457d36,1778016863,"BUG: fix empty groupby(..., as_index=False).apply(...) index name inconsistency (#65332)",1,1,1,0
+a6908677ffb7e4e1e8967d9d754ac44b1279c211,1777998970,BUG: keep fsspec OpenFile alive for chained URL reads (#65470),1,4,2,0
+12303a5cea9a8ebf4a8e5813804bfa8a12328e8c,1777816252,BUG: Fix df.query() with 'in' operator and column references (#65360),1,0,0,1
+ce583067f51f0cfc4c0f7cdfaca23d06578a936a,1777814544,BUG: fix Series.combine_first crash when names are Timestamps (#65342),1,1,1,0
+0c90bcc87208fc095225b749dd86168470f6c159,1777652056,BUG: DataFrame repr raising TypeError for structured-dtype column (GH-55011) (#65437),1,2,2,0
+cec3575add379f1f42b2937377c3920fc22e3494,1777634805,CI: lowercase types-pymysql/types-pyyaml to fix mamba 2.6.0 shard lookup (#65430),1,2,1,0
+3d131ad2cbbe36047ef1b8beb47a038ec6a5262c,1777538358,DOC: fix source link for classes in the reference docs (#65399),1,1,1,0
+660c0728dcf0c5f2d1c9e6fc13c828d38a2de6b7,1777538046,BUG: fix numpy ufuncs (e.g. np.isnan) raising TypeError on pyarrow dtypes with distinguish_nan_and_na enabled (#65041),1,0,0,1
+68ddc67b2fe0a4c9f71e156cf4a100ee22ad7a81,1777512934,BUG: `DataFrame.agg` with list-like funcs reintroduces filtered columns as `NaN` with `numeric_only=True` (#65219),1,0,0,1
+16cdddea44f0b85d2a0af26aca4ff5c660a559fa,1777451395,BUG: Preserve nullable index dtype in `_transform_index` (#65316),1,1,1,0
+6401071f926a321e30c74e4ff7d699f0063fa931,1777398637,BUG: prevent using numexpr 2.10 with newer numpy to avoid silent wrong results (#65400),2,1,1,0
+a5d7172f4a1f6cfdb3cec0bed6fbc32963be4231,1777389127,"BUG: fix `str.replace("""", ..)` with empty pattern hanging when using pyarrow (#65147)",1,0,0,1
+4c8c0fb45df158a6902270e76ad489158890994e,1777323256,BUG: Index.take respects fill_value and allows fills on integer dtypes (#65268),9,100,29,0
+501e319b0bbc24c4d3fac644d9de1324277dad53,1777208828,BUG: Fix `read_html` parsing a nested inner table incorrectly with html5lib/bs4 (#64571),1,3,1,0
+0fca9048632f5318b0e833ceef37603d6fdc8695,1777124900,BUG: reject unhashable elements in Index constructor (#64798),3,6,3,0
+8985f92c1a17ec831b4815715b69de8ea0a8f624,1776963192,CI: fix numpy nightly DeprecationWarning for generic-unit datetime64/timedelta64 (#65340),1,1,1,0
+3022f5e64756be20f59036b2ecb0ca7c07246008,1776875301,BUG: DataFrame.loc setitem expands index when no columns (#65235),1,1,1,0
+d7645941071ad14c1079f24b70dbfb0d2dcafa55,1776796901,BUG: MultiIndex.get_loc returns scalar for unique key in non-unique index (#65234),1,4,3,0
+c818cc097a920402b7650bc750a0c5f3a20e7f1a,1776794142,BUG/TST: add test for _cast_pointwise_result robustness + fix some cases (#65318),4,5,3,0
+af4c3f03f59d53795ebba62eb9e0c5d0775de2d0,1776792968,BUG: fix .loc with tuple key on MultiIndex with IntervalIndex level (#65239),1,9,3,0
+f390ced77a1d932bfcc6a462e9da7e46d21dd0b6,1776792739,BUG: permit building from source with mingw (#64849),4,20,5,0
+5fef3cdd616722e14661cf9c1c71e1211bcd3312,1776792203,BUG: DataFrame.loc setitem with list-like value on single-column EA DataFrame (#65241),1,0,0,1
+1596557e60b7fce0c4939bab1ffcd945162e9a76,1776786666,BUG: fix FloatingArray.astype(str) crash with distinguish_nan_and_na=True (#65038),2,2,2,0
+42a8b615db62913ad9901b087cd41dcb61d73c8e,1776716415,BUG: DataFrame.loc preserves original index name when key is an Index (#65229),2,14,3,0
+8d6da1658c1babaff95aec5a334241c3c1ef18f6,1776697968,BUG: Fix formatters applied to wrong columns in truncated DataFrame.to_string (GH#35410) (#65288),1,2,1,0
+b0a82fc66cc318b03958094870634bb378b0115a,1776546514,BUG: fix segfault in Rolling method='table' sum/mean/median/min/max (#65273),1,1,1,0
+38caf90b3b3b8d82c6b89aa11244b2ad8e2fff48,1776441732,BUG: fix loc setitem with list of tuples on object-dtype column (#65264),2,1,1,0
+66cf658179b895dc098daa08310d8e9b7669eb75,1776368112,BUG: fix addition of ArrowDtype with string vs large_large types (#65255),1,4,2,0
+548ed07deec4fad62ab3cc472c96a544f45bdc3a,1776361655,BUG: DataFrame.at raises TypeError with partial date string on MultiIndex (#65221),1,1,1,0
+18a84ca5af0ce698cdfa4cc5d31f27e6a73ee1b9,1776361306,BUG: MultiIndex.loc raises KeyError for string keys on numeric levels (#65230),1,0,0,1
+7b5aab02cba9ff924d85733f0697e25d2b9aec54,1776344339,BUG: Fix pyarrow-backed string dtype addition with missing values (#64988),1,0,0,1
+4d6f97f1bf55f02cca4f582ef38cbf0ce651c6c5,1776203540,BUG: loc setitem with duplicate columns and new columns corrupts Data… (#65208),1,2,1,0
+cd8fb81479ac225437f66b2c736c869733a07ff6,1776184187,BUG: DataFrame.duplicated() loses index when DataFrame has no columns (#65217),1,1,1,0
+c10a47375673a7b227bdf18ce827655e7848e9e2,1776095590,CI: Fix numpy nightly build (#65197),1,0,0,1
+13ce5fab66ac5ea60c7a4bf33a10d21c78ea653f,1776019912,PERF: fix regression in NumericSeriesIndexing.time_loc_array (#65180),1,1,1,0
+04b197ae6b7451342e9d464a80edfa9547c89f1e,1776019709,BUG: fix TimedeltaIndex.resolution raising when freq is not set (#65186),4,8,4,0
+81c9510cc61e463144b53b68c0f6367f85f55a34,1776019562,BUG: IntervalArray/IntervalIndex constructors upcast sub-64-bit dtypes (#65188),1,6,1,0
+1d05da1a84b3581ee861a73623c44a1e12346f18,1775927419,BUG: raise clear TypeError for ExtensionArray.fillna with dict value (#65157),4,0,0,1
+80743cde0db11c273fe354b618be6bb2f42d010a,1775860399,BUG : update `SeriesGroupBy.ohlc()` to honor `as_index=False` (#65141),1,0,0,1
+c833aec48cd248bf76bd493c3d4e39b3d6069ca0,1775842656,BUG: Raise ValueError for non-boolean numeric_only in DataFrame/Series reductions (GH#53098) (#65131),1,0,0,1
+398e59c04ac30f4930bdbcdb0208e93e71d5a25a,1775840177,BUG: read parquet files with older pytz (DEP: keep lower pytz minimum version) (#65133),1,1,1,0
+427d6bd2c76219f1896848f243936e919f67972b,1775568571, BUG: `GroupBy.any()`/`all()` returns `NaN` for unobserved categorical groups on bool dtype (#65101),1,1,1,0
+5c4177adad326483cadae6b77422bef66a98545c,1775567699,BUG/DEPR: groupby with duplicate index level names (#64721),1,1,1,0
+46478485f6f1cac9db790e6f81e1031e311203f2,1775494360,BUG: fix DataFrame.__getitem__ with slice in tuple on MultiIndex columns (#64852),2,9,2,0
+2cbba8e6d4158084466b68a4b254ef36e8670a0c,1775494237,BUG: DatetimeIndex constructor raises for equivalent freqs (#65012),1,1,1,0
+6e0f39101e109504859fd7e35656df615cb3f49d,1775329504,BUG: Categorical repr values line now respects display.width (#65024),1,14,2,0
+1e57b38d62f0bbb1d0f471b615aa5761eca5b596,1775329237,BUG: Index repr attributes now wrap to respect display.width (#65022),1,2,2,0
+ea16919e775ca258e0ab541fd186a3d9f67e406e,1775328027,"BUG: .loc with (scalar, list) on MultiIndex not dropping scalar level (#64792)",1,1,1,0
+635936b0165a98c99ab1f04667bf2cda73f995c7,1775254494,"BUG: exclude RangeIndex from _can_use_libjoin, fix _union sorting (#64797)",2,14,10,0
+e74cb0eaf7e8d12100ceb8c421e32fdb79267195,1775248684,"BUG: date_range with start==end and inclusive=""left""/""right"" returns empty (#65014)",1,1,1,0
+b221f52da581133c6ae7a39abe1ac0e88d2d4bef,1775240155,BUG: DatetimeIndex._is_comparable_dtype raises AttributeError on Arrow date types (#64953),1,0,0,1
+d2f3fcc2544f5c1e073045e382a689e7bb952f4a,1775235299,BUG: Fix AssertionError in replace with out-of-bounds datetime (#65009),1,0,0,1
+2cfc1f577baadb3bb1d19b23be37779f9fcc032d,1775175912,BUG: date_range with periods=1 raises for offsets that disallow n=0 (#65011),1,2,1,0
+6598bb7e67a42ac64c0edfce1268d936b28c38aa,1775150297,BUG: fix is_subperiod/is_superperiod identity for M/Q/Y frequencies (#64804),1,2,1,0
+afd515e7fb376206efc99b003a861d02bc733745,1775148995,BUG: Index.get_indexer with method and NaT/NaN target returns -1 (#64796),1,0,0,1
+dbdf5319009b0be6fd96e585309fc33fb4d279b9,1775148059,BUG: NumpyExtensionArray._validate_setitem_value fails to raise for incompatible values (#64952),2,1,1,0
+1146fcbec0a92030cc3b96ff7eceef0174d92a8d,1775148027,BUG: fix CategoricalIndex.union/intersection with mismatched category order (#64951),1,0,0,1
+9f9c17c05b117b7a4a822ced6d969935dba9b9a0,1775147281,BUG: fix DataFrame repr exceeding terminal width after horizontal truncation (#64972),1,0,0,1
+cfb274981ac26e48fe380d9b3ab8cb4f7213eee4,1775146175,CI: Fix numpy nightly failures from generic timedelta64 deprecation (#64993),5,10,7,0
+c01c208eed5d8e8f773060828a13d028164de2ce,1775074616,BUG: Fix _replace_regex mutating StringArray in-place for non-inplace replace (#64752),1,0,0,1
+d8dbe3705adf2dc17d3888425e2805eeac8c790d,1775068079,BUG: groupby with Grouper(freq=...) raises when all keys are NaT (#64789),1,4,3,0
+ff8dac94dcc6964255a6b44048a80bfd0d015ce3,1775062164,BUG: pd.array raises IntCastingNaNError for float-with-NaN to integer dtype (#64956),2,3,2,0
+ee5f15586ab33c8916596bce5ed8a3eea47eaefa,1775058583,"BUG: hexbin plot now respects rcParams[""image.cmap""] (#64936)",1,2,2,0
+00952942491524c8b5d09ca016c97dc8946584d7,1775004311,BUG: Fix return type of `loc` when `key` is `slice` (#63413),1,1,1,0
+45b02abf9c699bbfe3dc22452fe8ab6343577ac0,1774999570,BUG: Dataframe arithmatic operators don't work with Series using fill_value (#61828),1,18,4,0
+bc7a78bb525cc056d832c4c1461bbd1fbf42ff3f,1774996033,"BUG: SparseArray.astype(""Sparse[int64]"") silently replaced NaT fill_value with 0 (#64955)",1,0,0,1
+310fea147f25492b9bf2582e944d931a25b095a2,1774995603,BUG: Index.fillna with tuple fill value (#64957),1,1,1,0
+8b39cddb67c42ee713eb66c89eb5c9e312bdbff8,1774977983,REGR: fix plotting DataFrame with descending DatetimeIndex (#64946),1,0,0,1
+1566c1053d80dd7815c536b995f5d3f72a715d8a,1774884106,BUG: fix HDFStore.select scope resolution with list-of-conditions on Python 3.12+ (#64881),1,2,2,0
+423f8793b52505fd18d4b5ffe77978aef8553f87,1774882480,BUG: DataFrame.sum() crashes on empty DataFrame with string + numeric columns (#64664),1,2,2,0
+3719e7029543e52da7cdcb29f79699b4fa9fcaa3,1774877982,PERF: fix slow python loop in validation for ArrowStringArray setitem value (_maybe_convert_setitem_value) (#64530),3,9,4,0
+8f59542091ce743e30293bd298bb9bcf879ffbbe,1774877851,BUG: str.find returns byte offset instead of character offset with str dtype (#64133),2,2,1,0
+5e02e42a3b2eb3e6ea960679fed596d1ab3a0471,1774807930,BUG: date_range excludes last offset boundary when end time < start time (#64790),1,0,0,1
+cbdfc5858c695584adf9de3c547896dc05357672,1774807285,BUG: Fix KeyError in DataFrame.to_stata with convert_dates and invalid column names (#64896),1,1,1,0
+c650acfc45fbae6bbb63b816e215642b7efe0622,1774627218,BUG: fix RecursionError in fillna with dict and duplicate MultiIndex columns (#64856),1,3,2,0
+d74b30ef3b4bd2e407a56ba9710d56412debf375,1774565906,BUG: Compute Variance of Complex Numbers Correctly (#64886),1,6,4,0
+dbabe00b049b99ecb065b0b46fc69856105e35c4,1774553442,BUG: Fix HDFStore.put with StringDtype columns and compression (#64180) (#64569),1,42,22,0
+0c49ed756e64641da008b3263c300f6ff071dbc1,1774543865,BUG: fix sort_index AssertionError with RangeIndex and level parameter (#64386),1,7,3,0
+bb143fe22da727322d60675c45cc1c0fd13c6447,1774537000,BUG: fix mask() inplace with EA Series double negation in _where (#64652),1,2,1,0
+40c3159661e416fa7c514b97bd94d4f0a373a2ff,1774468739,BUG: fix date_range inclusive filtering with periods (#64788),1,2,1,0
+7228fdd6736864734da9fd821b33cbb9cd0bc330,1774461208,BUG: fix dt64[non_nano] + offsets with sub-unit offset parameter (#64809),1,5,2,0
+fcf4972ee9ca85872490a1c6a523c3128647289d,1774456330,BUG: fix DatetimeIndex + DateOffset near DST transitions (#64806),1,1,1,0
+ca158f1150517ad2564714cbea71bca4fd0b75ea,1774455468,BUG: fix iloc setitem with nullable EA dtype Series/Index (#47776) (#64830),1,4,2,0
+b2965241aabf26addbaaa5680a8ebd9697df89be,1774429421,BUG: normalize_json no longer supports top-level missing entries (#64235),1,3,1,0
+039a339e8a1f87ea1ff354580e4d29ee60680677,1774398629,BUG: honor drop_level=False in DataFrame.xs for fully specified MultiIndex keys (#64814),1,0,0,1
+51d568083b24ac6a44d47a0a7d5714f3082ef099,1774370732,BUG: Fix float16 overflow in nanmean/nansum by upcasting to float64 (#64791),1,2,2,0
+a4224b58daf1cffd67f16312070d01da205b9951,1774370206,BUG: fix DataFrame.where/mask with Series cond and axis=1 (#64816),1,7,3,0
+e6c1f08512db40a12ab8abc98e0aab21b3e13a9d,1774369783,ERR: clarify error message for multi-char separators with pyarrow engine (#64812),1,2,1,0
+dc008e6c8aff68bdeb774c32e09656a5a8fe7536,1774369325,BUG: Index.insert silently casts bool to numeric for masked dtypes (#64818),1,0,0,1
+3689c7298fec5ce9f77a33bbecbd9fb466a46ba9,1774298328,PERF: fix catastrophic regex backtracking in read_html with thousands separator (#64672),1,2,1,0
+d19b0db3ff2f111784657c3ed1600663145ca29c,1774285939,BUG: MultiIndex.sortlevel raises TypeError for incomparable types (#64767),1,0,0,1
+2b4bfccb1032505533c571b112c5ab67681d9140,1774230735,BUG: fix MultiIndex loc with np.datetime64 on datetime.date level (#55969) (#64689),1,0,0,1
+86fb09c0d33ba31f7b6bfddfcaf2787a1bc0d83c,1774224296,PERF: fix slow DatetimeIndex plotting for multiplied frequencies (#64376),3,2,2,0
+8d1f9c941400dba54820c1ab4c9776c1089fec7a,1774220922,BUG: raise on uint64 overflow in to_datetime and to_timedelta (#64755),2,1,1,0
+34bad369daddd00eca15c7d4524bf592e0fdec24,1774204866,BUG: raising clear error for hist/box with duplicate column names (#64567),1,0,0,1
+17311a64933d575a2e0e976f0b967efe2cf80101,1774189221,Fix doubled words and grammar errors in comments and docs (#64772),5,1,1,0
+497fe85391793659986641261ad25df0e7fa6b4b,1774061731,BUG: fix convert_dtypes dropping values from sliced mixed-dtype DataFrames (#64712),1,2,2,0
+346ce92746c29ec0448a570ebadb64f13822e2df,1774055314,"BUG: Fix get_level_values for boolean, NA-like, and integer index names (#63514)",1,1,1,0
+f72db6da88b00a24dfa44ba33996c6d5bff3bb86,1774049214,BUG: Fix 2D ExtensionArray handling in construction and CSV serialization (#64634),2,1,1,0
+78760ed7c506ad055106ddb29aedfdb8f7e8782a,1774046329,BUG: fix float-to-int64 OOB handling on ARM in to_datetime/to_timedelta (#64643),2,15,3,0
+8c0c7b018ea3ba699049fc7e446af94c324119dd,1774027173,DOC: Fix numpydoc validation warnings for DataFrame.plot.__call__ (#64736),1,1,1,0
+5524386c5235e746a6ec52a6b5f449ebf314712f,1773874246,BUG: fix sum of empty series for python-backed str dtype and account for min_count (#64683),2,6,3,0
+2b5d9fa2afc89dc0830c9b8a38318cf1b8639ad2,1773865491,ERR: Fix NameError when pyarrow is not installed (#63761),1,2,2,0
+3395753f6d0dffc099b59da8ec377cc55e542252,1773780634,PERF: fix slow repr for Series/DataFrame with third-party array-like objects (#64638),1,2,2,0
+f9e10eebf46fcf038079bdf28898bb07be005315,1773699632,BUG: add out of bounds time checks for float inputs exceeding int64 limits (#64619),1,1,1,0
+ec30af13057b4e6a66fe2b8ba66b4265cbd94493,1773660055,BUG: DataFrame.div ignores axis when level is used (#64448),1,0,0,1
+6acf9e56d2192549b97ef861192dffe077062faa,1773576417,BUG: fix merge with MultiIndex containing NaN values (#64492),1,8,2,0
+b935209dd00f9fc3fb845a5f5bfa1efa7f98f51d,1773433973,BUG: combine all implementations of kurtosis and skewness computations and align results with SciPy (#64366),3,92,19,0
+277a68e70d1d94f4c089a2ee9633943d55dfbe9f,1773359632,BUG: Rename vendored ujson module from json to _ujson (#64564),2,2,2,0
+2fec43be8f39f6c40f0e285ace49eb355e2e98e0,1773345886,CI: fix 113 pyright warnings in code checks build (#64563),1,3,2,0
+878a6fb46fc2838fed45fe3600c0020ae331dc58,1773341960,BUG: fix false matches in DatetimeArray/TimedeltaArray.isin with mismatched resolutions (#64545),1,1,1,0
+996ce31bc61772b97d83f944397c91fe88954e62,1773332047,BUG: fix indexing a SparseArray with len(arr) index returning fill value instead of raising (#64183),1,2,2,0
+f632beaaf087c70704eafe72604a086478a2acc7,1773331217,DOC: Fix ES01 for pandas methods (#64538),4,0,0,1
+bc8d56086625f86045b3f9f010f8fe6cc5112e92,1773245697,BUG: Fix broken error message in ExcelFormatter for missing columns (#64520),1,1,1,0
+5a65587e5f6a27729887385123a47177beb96315,1773245602,DOC: Fix subject-verb agreement in error messages (#64521),2,2,2,0
+d54c1de195e1621b1f70e4ca2350e32b90ada38c,1773244200,DOC: Fix ES01 for pandas.IntervalDtype (#64519),3,0,0,1
+ed9ce594f796f22a2a7756620341bbabdace764e,1773244153,DOC: Fix GL08 for pandas.DatetimeIndex.unit (#64518),1,0,0,1
+8d005c204990c01d6a127ae63113dcc3f0580410,1773244043,BUG: honor exclude in DataFrame.from_records with iterator nrows=0 (#64417),1,0,0,1
+84c7b1967005c7a9849ecc96221a81390df61b85,1773223952,BUG: Assigning pd.NA to StringDtype column causes data corruption and pyarrow error (#64339),1,4,1,0
+a5bce9b7757b4296990521826c6f12c90ba5cdb8,1773165184,DOC: Fix ES01 for pandas.api.indexers (#64509),1,0,0,1
+fb8711155cca05cfe86ae5c23a55d73dfb3a71d9,1773165114,DOC: Fix GL08 for pandas.DatetimeIndex.asi8 (#64502),1,0,0,1
+53836572e8e05c631d2d9b6fbb89f81d18743875,1773159670,"DOC: Fix grammar in deprecation warning ""Operation with X are"" to ""Operation with X is""  (#64504)",8,10,1,0
+0b1ef575e68b6509122a96266654dc071ac29357,1773159573,BUG: Use compression_method instead of dict in warning message (#64505),1,1,1,0
+fd1ee113ea406ad8d8b5b318296b32cdda0c62c5,1773159112,DOC: Fix ES01 for pandas.Index (#64498),1,0,0,1
+062863f8a679bb044781237d8a19c8ca7fa11c67,1773078496,PERF/BUG: fix cast_from_unit_vectorized regression and near-bounds float overflow (GH#57366) (#64438),2,1,1,0
+2ac9d1299acffccabcaa99fb1f2ed20e770a811c,1773075094,DOC: Fix ES01 for pandas.DatetimeTZDtype (#64470),1,0,0,1
+9fe6ee5d631b85869b27277607320a8bd467bfcd,1773074985,DOC: Fix ES01 for pandas.PeriodIndex (#64467),2,0,0,1
+2c9c742c137ecc9b87deeae329b5ed97afe3f335,1773074941,DOC: Fix ES01 for pandas.HDFStore (#64466),1,0,0,1
+5273c347114c03004011c0de92f9561999a99ba3,1773073969,COMPAT: Fix OverflowError in nanops with numpy 2.5 (#64478),1,2,2,0
+39320db1944b218dfa299868202a4e4d1d0f92e1,1772906380,BUG/PERF: Fix wrong keys in _take_1d_dict for uint16/uint32/uint64 (#64437),1,3,1,0
+90faad03c279b2befa57307db4a8a7a6c6021555,1772904596,DOC: Fix ES01 for pandas.api.extensions (#64444),2,0,0,1
+4304d3ab262e2ace36d3132909298d4a3314186b,1772904554,DOC: Fix ES01 for pandas.Index (#64445),1,0,0,1
+86a6a967553d4eefab975a3397041679a5704e2d,1772904414,DOC: Fix ES01 for pandas.PeriodIndex (#64441),2,0,0,1
+dd0d711f38506e38350b56ce7754c303a7c1f731,1772904284,DOC: Fix ES01 for pandas.CategoricalDtype (#64440),1,0,0,1
+be78ffe8eaf153294be3566ea42df59932e0d4fe,1772835069,BUG: Suppress unnecessary RuntimeWarning in to_datetime with missing componentsFix runtime warning (#64292),1,1,1,0
+24447f4f1be91dc6c570201dd92aba50eadda658,1772831470,IO/Stata: clarify unsupported-version error message (text-only change) (#63082),1,4,2,0
+fbcd43bd0a9799f295d7f583715ebc9522ebf171,1772817846,REGR/PERF: Fix perf regression in _LocationIndexer._post_expansion_casting (#64388),1,8,1,0
+104056ba354f9607c1f22b4320e7483073441db7,1772807509,"BUG: Regression with interpolate: ""ValueError: window shape cannot be larger than input array shape"" (#64332)",1,1,1,0
+9f5746ff515e1dd5fcf067fb96df46f2cbe7fc09,1772807257,DOC: fix dtype dict examples in read_csv/read_table (#64412),1,2,1,0
+9c46a0a705e442cc7568ad2c4f5bd7ae7732add3,1772674689,DOC: Fix outdated docs for pandas 3.0 (#64128),2,2,1,0
+107b22a152a445ae0e16f082f4e8fca65c47383b,1772559802,DOC: Fix ES01 for pandas.api.types (#64378),2,0,0,1
+247c8c9dfaa191a02e0194140752522dae7699d4,1772559770,DOC: Fix ES01 for pandas.io.formats.style.Styler (#64382),1,0,0,1
+a2da14032c50a221503138dfc7ef1ccc6d232785,1772559739,DOC: Fix ES01 for pandas.IntervalIndex (#64380),1,0,0,1
+dd8fd485bdbbe5e314dd360abe60c15565aa69d1,1772559693,DOC: Fix ES01 for pandas.testing (#64369),1,0,0,1
+db3247d9e94e58e07fda4de9fd39a9d1930d8264,1772481409,BUG: fix read_sas large datetimes off by 2 days (GH#56014) (#64344),1,3,1,0
+0b9d62e28919a820a3521e29d1b221e621738a78,1772472272,DOC: Fix ES01 for pandas.DataFrame (#64362),1,0,0,1
+2f32a3104cbe3478c562dc290c8a8e6862a59a1f,1772298109,DOC: Fix ES01 for pandas.Index (#64340),1,0,0,1
+12e42d91d43026ab6f41ea066393118ff5e1d199,1772203208,BUG: HDFStore.select(where=...) silently returns empty DataFrame with datetime64[us] index (#64318),1,1,1,0
+c8e8651a1b9d45eb45a3f6cf7fad4c0152cc84bb,1771969184,DOC: Fix ES01 for pandas.Series (#64295),3,0,0,1
+228ae0b277a65cfd2c6c283ff1175cf6443d073c,1771868330,DOC: Fix ES01 for pandas.DataFrame (#64268),1,0,0,1
+8130978f1babeb6c87382ae1698f96706c71c532,1771697607,DOC: Fix ES01 for pandas.Index (#64262),1,0,0,1
+8799906b974deff55a7e01e71c08d7b0b4c2a2f0,1771697576,DOC: Fix ES01 for pandas.api.types (#64261),1,0,0,1
+955668eeb613729f6a83b8e3eeaf916d00c6e6d8,1771697535,DOC: Fix ES01 for pandas.Series (#64259),4,0,0,1
+0e37a9f19bf7952a88e00671f071005550e4c1b8,1771608488,BUG: Consistent PeriodIndex/PeriodArray behavior with datetime64 data (#64245),1,3,3,0
+0583f25f0f5831004a88f0177e4a7b225349adc7,1771606348,DOC: Fix ES01 for pandas methods (#64248),8,0,0,1
+374ec4ab3e1761df5d7e848248dfe32ddf42a4b1,1771606266,DOC: Fix ES01 for pandas.Series (#64246),4,0,0,1
+00aa077f48c4d97656a1ad4bb2508f21b00311b6,1771606223,BUG: setitem-with-expansion unwanted casting (#62523),6,19,9,0
+d2cde1425f0a428bacec3e1ac0840a76efddc05f,1771542298,BUG: inconsistent PeriodArray/PeriodIndex construction casting behavior (#64242),2,21,13,0
+b266cc7437da267f38191faa99c25136bb1f65d9,1771441053,DOC: Fix ES01 for pandas.Series (#64182),3,0,0,1
+214ef331e51ca300c441bee7bea80fe65fb2e53b,1771423980,DOC: fix Index.to_frame name parameter description (#64105),1,1,1,0
+1150e8bf75f7a777a8ac1e34a417bd75bf720873,1771342967,BUG: Fix read_hdf failing on generic datetime64 dtype (#64008),1,0,0,1
+718019c9fc2c50b384c7f4e10db817cef2b260aa,1771339030,"BUG: use fill_null fallback for bug in pyarrow 21 on Windows (fixes join, fillna, duplicated, etc with pyarrow-backed arrays) (#64081)",3,6,5,0
+39ffc454f49d79d6cd7bef2181d7cd207ec9adeb,1771280179,"BUG: Pandas converts nullable int to float, even when this loses data (#63925)",1,1,1,0
+caa6a62b7cf16a8515b14cf936afcefa8ab495a7,1771280042,BUG: Conversion from numpy masked arrays to pandas array does not preserve missing values (#63887),1,0,0,1
+04ab18a5957930231cba22fe5d9831b2871e45c8,1771279915,BUG: Fix JsonReader to handle nrows more robustly (#64025),1,7,4,0
+07c01b4af30557571b6bb1d729b8667c1af8743d,1771269335,DOC: Fix ES01 for pandas.MultiIndex (#64162),1,0,0,1
+32b1bc4e0615233b0811665d765d4f216a80cf13,1771235650,BUG: DataFrame.loc fills b'' instead of NaN when adding new row and columns simultaneously (#64092),1,10,2,0
+65f88ea9e43670928bc18ffd1d0ed1f295adcf96,1771184781,DOC: Fix ES01 for pandas.DatetimeIndex (#64156),4,0,0,1
+585ac0d08828c4b77fff8ef7a8f6313a39c94ffb,1771174785,DOC: Fix ES01 for pandas.io.formats.style (#64151),2,0,0,1
+1fd91e13c56c64be5bd42aa31e9d2adad9935f58,1771174679,DOC: Fix ES01 for pandas.Series (#64154),2,0,0,1
+fde14399126a9cbee4b3f2623040af677a6ff804,1771003443,BUG: groupby.agg behavior changes in the present of args/kwargs (#64113),1,28,17,0
+4728afbb2bbbefa09f2f34d5f2571dbb998a097f,1770926809,DOC: Fix ES01 for pandas.DataFrame (#64125),2,0,0,1
+070799513bf3a1aceabacedccb0a095a2485be21,1770912385,DOC: Fix ES01 for pandas.Series (#64124),2,0,0,1
+2f0245cdc62ea046a87f3e810a634a8c84ad704e,1770805599,BUG: fix dataframe reindex with string fill_value (#63994),1,5,2,0
+17e2d7d82cd6e3c3d14d0c26a0e2728d3a05f1ba,1770760912,BUG: Fix `read_excel` infinite loop on callable `skiprows` all True (#64027),1,1,1,0
+196417f53f120e560fdaf9b04b07760c8a9f46e9,1770745732,BUG: prevent segfault with mismatching lengths in variable rolling window correlation and covariance (#64101),1,1,1,0
+012306ee5bb7c233eb4eac8165663885b693c39f,1770745522,BUG: fix regression in DataFrame construction from list of dicts with missing value as key (#64104),1,3,3,0
+b7f40772c8fb22d64dea7af4bf5546f52aa1e13b,1770656887,BUG: don't mark pyarrow-string to numpy array as read-only unnecessarily (#64035),1,0,0,1
+8cfd376b58a9f7346825238c33be070760586d5e,1770574393,BUG: Fix data races in block internals (#63783),2,0,0,1
+52de072c63bbb4b2cca2952af231ded00318cd6e,1770322369,DOC: Fix ES01 for pandas.arrays (#64042),1,0,0,1
+56b61eaf12b63ff0804390323112b1d7b9567066,1770316205,"BUG: groupby.agg with no groups, multiple keys, and group_keys=False (#63975)",2,15,4,0
+a9aa29ebfc518608211467e6988c1e627e9323ac,1770310727,DOC: Fix ES01 for pandas.DataFrame (#64034),3,0,0,1
+48fbf93beca034acd092dd6213a938553b9fb40a,1770237842,DOC: Fix ES01 for pandas.errors (#64020),1,0,0,1
+5fa2547547c2ef4fa95a59f8586a676450fd762e,1770237003,DOC: Fix ES01 for pandas.Categorical (#64021),1,0,0,1
+62bf264f85708edb2fa3c866fcd13822074fc149,1770154500,BUG: Fix clip failing with scalar numpy array (GH-59053) (#63974),1,1,1,0
+bdb3d7262f333eb31bcf39da94eb1fbfc467de0f,1770140460,DOC: Fix ES01 for pandas.Series.dt (#64000),4,0,0,1
+e3e2b1f2454a6e2f7b61d035cfc8dae71c5df3f2,1770056166,DOC: Fix ES01 for pandas.api.extensions.ExtensionArray (#63986),1,0,0,1
+c76570c646505a06a9172c314e70417441be72ec,1769998609,BUG: Fix comparison_op for zerodim ndarray subclasses (#63659),1,2,2,0
+db04e7f33b990b6bafd68f3041652d522f5f4b97,1769975885,DOC: fix to_string defaults (#63976),1,4,2,0
+97aec4777843cfdfe12e1226b2f6c54c83c3e82a,1769884832,BUG: NotImplementedError: eq not implemented for <class 'range'> when comparing columns and range in pandas 3.0.0rc0 with pyarrow (#63802),2,4,2,0
+a4523484f6267501ae0bc240c5baf2108c622373,1769865704,BUG: Allow ExtensionArray to use void dtype (#61637),1,1,1,0
+0cedc9f90fef1671404815e3b033d219d55e8409,1769677951,BUG: still use object dtype for pyarrow-backed IO methods with infer_strings disabled (#63900),2,1,1,0
+654a8105b71de6a9caa49322c7abd3e60bf68743,1769639788,BUG: Correct length_of_indexer for range objects (#63872),1,1,1,0
+a45060f771d7d8597142d5db9ba4dcbcedf217bd,1769634266,BUG: fix CoW handling of DataFrame(index/series) constructor (#63908),1,4,3,0
+3a9028f354be7200e9bf03f3225d0b1a4e8b45cc,1769191794,DOC: Fix GL08 for pandas.Series.dt (#63828),1,0,0,1
+c9b51fae32dbff354663dc25e79fbd22a7afd59f,1768990903,BUG: .str methods failing on PyArrow using regex with \Z (#63705),2,16,3,0
+5521808dda899289b71efd25f585d39f0016c8a3,1768983424,BUG: fix to_json with non-nano timedelta index + avoid casting to ns for datetime-like (#63666),3,3,2,0
+0a5516fab9a1df9242edf57b47e695651c774a75,1768945938,BUG: str methods failing on PyArrow data with regex using backreferences (#63775),2,11,1,0
+50199dd799742c3d50b0d55197acaa87e2a38f96,1768845065,DOC: Fix ES01 for pandas.DataFrame.where (#63752),1,0,0,1
+77c1c692dc84e9f3cc205bab4d847237f177cd8b,1768780468,BUG: str methods failing on PyArrow data with lookaround regexes (#63613),2,3,2,0
+b0e090bca8f83be5d8de76edfa26ab874b6be599,1768673508,DOC: Fix ES01 for pandas.DataFrame.bfill (#63718),1,0,0,1
+b5b65d1cf595f35763d634ecd80154f463cf30d1,1768325179,DOC: Fix the example of `Expanding.aggregate` (#63669),1,5,2,0
+cd34be5f744016a34682c2849f89a66a5b5521b3,1768242838,BUG/API: Series constructor to honor unit of specified timedelta64 dtype (#63499),1,1,1,0
+8c71410970ad11a81dfb4613d1b16ca23e26d95c,1768162602,"DOC: Fix EX01,RT03,SA01 for pandas.api.extensions.ExtensionArray.value_counts (#63634)",1,0,0,1
+5e4a0c78202a8f74d4acdfa0c0aeb22a9685ed6d,1768069063,DOC: Fix SA01 for pandas.errors.ChainedAssignmentError (#63628),1,0,0,1
+1d331c51a7516fd91931d09a5d82767c507be846,1767980929,DOC: Fix SA01 for pandas.StringDtype.storage (#63614),1,0,0,1
+568a075898acf4dcc02dedfeedbb439f20975348,1767721609,"DOC: Fix SA01,EX01 for pandas.Series.from_arrow (#63583)",1,0,0,1
+ea09cf6c14253759842cd6fb65d9bd82ca022f78,1767652091,BUG: setitem with list of NaT (#63576),2,1,1,0
+25af7d590ebaae2498e86eb9ace576e94fb31774,1767641950,BUG: Arrow-backed duration/timestamp reductions return stdlib types for non-nanosecond units (#63560),1,1,1,0
+8e36ce29a16d5db5ec783863928edc608f411eb1,1767634961,DOC: Fix SA01 for pandas.StringDtype.na_value (#63556),1,0,0,1
+63ea942c90b09b952531c2585b42b7099f8814f8,1767634880,"DOC: Fix SA01,ES01,PR07 for pandas.util.hash_pandas_object (#63554)",1,0,0,1
+807e6bb77b0e1a06a1f5f36b2ad97aa02b3ea7a6,1767634128,"DOC: Fix SA01,EX01 for pandas.DataFrame.from_arrow (#63541)",1,0,0,1
+c7e70bb8b58d960c5819c32f8b04dfe7f1b45490,1767341150,BUG: Always raise TypeError in `pandas_dtype` when `np.dtype(dtype)` fails (#63481),1,1,1,0
+e173c78b37b3b8d367a4beb154f426e9ae5d5520,1767295704,BUG: pd.Grouper does not retain PyArrow index dtype (#63522),1,0,0,1
+52b334353d368d25b74bb0d9f37d6132d5b417df,1767123044,DOC: Fix meta_prefix and record_prefix parameter descriptions in json_normalize (#63488),1,2,1,0
+6bd710be4c15afb9ae83704f80002be7f505659d,1767049280,BUG: Inconsistent behavior of Groupby with None values with filter (#… (#63178),2,20,8,0
+554f9c61deef5d32dd07b6274bac9838d0f308c8,1766429460,BUG: Allow empty interesection in DataFrame.update (#63452),1,4,1,0
+e3d49b78183ad5a8246a2002d11cea754907361f,1766408906,DOC: Fix default value for engine in pandas.eval (#63382),1,3,3,0
+d049ddf180a1c6c3bbb9f15b084e7aed33a5d3ed,1766160189,BUG: ensure to always return new objects in Index set operations (avoid metadata mutation) (#63174),2,6,2,0
+9ee361b948f56663c7d4ba01c12015d7fbf182e3,1766099908,BUG: .quantile with empty temporal data (#63407),2,2,1,0
+b95f65bce20976de11c8ae8ebc4abe4b6f8ac221,1766082916,BUG: Fix regression in to_hdf with MultiIndex and StringDtype (GH#63412) (#63414),1,1,1,0
+9694eb1f0f5e553b16fa125a13705c332e7adb94,1766079348,ENH: clarify error message when getting slice bounds for a non-monotonic index without specifying the label (#63397),1,2,2,0
+5a182b3522ade2e5b8568c9cf538b80eae25382b,1766067166,BUG: fix empty suffix and prefix handling in pyarrow string methods (#63395),1,0,0,1
+ec63444742558838a194889da6828f7e3e4e371e,1766012152,BUG: Allow is_bool_indexer to recognize NumpyExtensionArray (#63402),1,1,1,0
+b43b95d2b4ef015903f45c9b34e2030bb582d70a,1765919453,BUG: copy np.ndarray inputs to Index constructor by default (#63370),1,5,4,0
+f2ca05602521cc6ec7621d3367de1d49fda13bd2,1765834672,BUG: ensure we still honor copy=True in Series constructor in all cases (#63342),1,4,4,0
+447249a5c56cbc791c03237238ffa011f59a81d0,1765411457,BUG: Fix inconsistent datetime types between calamine and openpyxl readers (#59186) (#63318),1,4,1,0
+4fffe4050311df74da0b332af60ef291f7dc137a,1765218320,BUG: slicing with Timestamp with mismatched unit (#63292),1,1,1,0
+03c3239d1502cc2330b4de7907eea4719ff44bad,1764956124,REGR: Fix IntervalArray.nunique with infinity (#63267),1,3,1,0
+774172b99ff9b3188307c0afccb38e81c811fab5,1764938952,BUG: MergeError not raised when both right_on and right_index are specified (#63248),1,0,0,1
+6a0082e2e5233abdf386a7411120ffdb90712d9c,1764871062,BUG: Inconsistent behavior with groupby and copy-on-write (#63232),1,0,0,1
+92a97b9e74a30b5be91493ded7dfb0554cba9ac3,1764682505,BUG: pytables with non-nano timedelta64 (#63239),2,11,7,0
+501478f6d8eec2e0c8e632aa16ff0894f75cfd86,1764682449,BUG: plotting with non-nano TimedeltaIndex (#63237),1,1,1,0
+1b5b02c08bef32dd93c2ee3553c9d93be1a71818,1764238958,BUG: Fix json_normalize 'meta' validation (#63136),1,0,0,1
+27fdae8f461e16fd46484f89f8b42390e1a8840d,1764237787,DOC: Correct many grammatical issues (#63217),22,29,23,0
+bb2e215dcba10595c7b751d6b914e9eec96e9339,1764105002,BUG: IntervalIndex.unique() only contains the first interval if all interval borders are negative (#61920),1,12,5,0
+0c52e2556fd07ea11a1f2322ce2414cc4ae08fe2,1764095518,BUG: fix computation for `Rolling.sem` (#63181),1,8,3,0
+4b566e79a47d96b6d445df64cd9457a7385657d5,1764094534,DOC: fix axis parameter description in Index.take (#63199),2,6,3,0
+abeba1b358be885db00a1677fcec72e00435a531,1763931138,BUG/API: cast to nanos before writing datetimes to JSON (#63100),1,0,0,1
+adb39e44cfe45e70f8be65ac27201e0c50722865,1763504861,BUG: ser.str.match with mismatched case/pat/flags (#63108),2,2,2,0
+c6ca221bbf9900759737ac73c670a4d00aaed1ef,1763475489,Fix: interval_range infers incorrect integer dtype for np.float32 input (#63052),1,6,1,0
+a2f2862e5c560ef84fac974f0987c2b20c634651,1763435436,BUG: Fix convert_dtype complex (#62960),1,4,2,0
+2d73d629552cfc5c6ecc1a73f753f383fc7966c1,1763318387,BUG: Take method of NumpyExtensionArray now returns another extension array with the correct dtype. (#62502),1,0,0,1
+bc458ec2b1ec97ca993b05bb8f910d49eb016f5e,1763035451,"BUG: Fix Categorical displays string categories without quotes when dtype is ""string"" (#63070)",1,1,1,0
+d329bc555d63288351eead4e9d124bd24027194f,1762884108,CLN: move away from numpy.fix in favor of numpy.trunc (#63074),1,1,1,0
+2498bd14454f6bcd7431b55deeb7980b451efc72,1762615141,DOC: Correct grammar issues about a/an usage (#63042),9,8,7,0
+65a2a749773a4ee11b07048143ab03bc4846fd72,1762387478,BUG: empty_frame[tuple] = values corrupting frame (#63002),1,0,0,1
+50d8d1eb4440b0819dde5ae15cbd5bef9c8bf2d4,1762367511,DEPR/BUG: Do not ignore sort in concat for DatetimeIndex (#62843),5,19,12,0
+5ba3d628226d40c0b72bd95779f3a68e3c02fad2,1762294110,BUG: td64 * masked_dtype raising (#62986),1,1,1,0
+f0d73591e28882178cad0af098a3f62d962094cc,1762286632,BUG: Fix sorting behavior of DataFrame.join on list arguments (#62954),1,2,2,0
+efe1a5c6280c6294022cca3e232dce8078695d42,1762279397,BUG: Handle non-dict items in json_normalize with max_level (#62848),1,0,0,1
+a3c208d35565dfa82305a1399921d41b2343c248,1762276307,BUG: resample with asfreq ignores origin if the dataframe has a fixed frequency #62725 (#62763),1,0,0,1
+f918172b340a00c947a36008eeebb3c635da229e,1762271864,BUG: copy.copy returning deep instead of shallow copy (#62971),2,4,3,0
+f33207b9672daaac1d5243ee0aec6300e2098c75,1762261230,BUG: read_csv skipping a line with double quotes (#62855),1,0,0,1
+4075feaa134054121b911b45567f6116d9e5302b,1762184537,"BUG: bdate_range with ""cbh"" fails (#62873)",1,2,2,0
+82fa27153e5b646ecdb78cfc6ecf3e1750443892,1761948982,BUG: DatetimeIndex asof with string key (#62943),1,1,1,0
+9be7f0660a60ed7f630836c074ea9a268f1b6801,1761942456,BUG: infer_freq with Series[pyarrow[timestamp]] (#62942),1,0,0,1
+8226043690dd937c16363b4a619215e099e2bb00,1761942409,"BUG: DataFrame.combine_first, combine with non-unique columns (#62941)",1,8,7,0
+f59cbcb15d3d709ee827cb5a9fc7779b9ba6c131,1761929654,BUG: Series.combine_first with reindex None->Nan (#62932),1,4,1,0
+46ed6b1c22d78619bb50bc3dee39b9bf718a21d9,1761843421,API/BUG: freq retention in value_counts (#62532),1,0,0,1
+09278ed51aad2b5b23826e5c226524c93570803f,1761779009,BUG: retain NAs in ufunc on ArrowEA (#62908),1,0,0,1
+36f5e2572e25234ddb0e7a95903dc08ccdaed94d,1761771067,BUG: Raise TypeError for mismatched signed/unsigned dtypes in IntervalIndex.from_arrays (#62376),1,0,0,1
+22e251201035833cb2f037b6cb541292db63747f,1761763153,BUG: rename with Series with non-unique index (#62906),1,0,0,1
+c253856fbbb17da449065c910aeddf1f1f80a3e3,1761757926,DOC: Correct grammatical issues with a/an usage (#62904),11,11,8,0
+ce3298b948b8536f37a8d0c44da079cbf4a32533,1761671983,"BUG: concat([ints, bools]) incorrect casting (#62889)",1,0,0,1
+0350b56dd5d7178bb2347a03f7bd3f8c44c1a90b,1761598579,BUG: make `maybe_convert_numeric` be able to convert to python integers (#62813),1,1,1,0
+8d48f02dfe7b925ad34de4b4a73064358dbe93b9,1761598154,BUG: freq invalidation in DatetimeIndex.where (#62850),1,3,3,0
+332f0dfb4bc3bf656c4cc1f818f0640de828ceec,1761596856,BUG: Validate numeric_only parameter in groupby aggregations (#62842),1,3,1,0
+29193c9a0a3629fc082d1f6010a4d2d0c3bff60b,1761587575,BUG: Arithmetic operation on ExtensionArray  (#62471),1,1,1,0
+a947b5593476d653a0caf612c5ea0e32583ad39e,1761586600,BUG: use arrow backend for digits references in `str.replace` (#62872),2,7,1,0
+24d90e058a6e7d7fca957d31f1ec8c052ab0c873,1761414051,Improve error reporting when merge validation fails (#62837),1,5,2,0
+4cc834f26cc8927158955687a8a121e48362cbbf,1761348730,BUG: IntervalIndex.get_indexer with non-unique side (#62825),1,1,1,0
+dd00e0fc27afe87682f5ec71675e2b9d1d4e2934,1761339826,BUG: Fix precision loss in DataFrame.combine_first (#62814),1,7,4,0
+9991295d5ff57e485ecb265e9edbe39bb387af85,1761326004,BUG: Categorical(Series[object]) not preserving categories.dtype as object (#62757),1,0,0,1
+81f8d5d3199d0ec3f94ad7eb8015e183b1681275,1761155756,Raise on SQLAlchemy minimal version violation Issue #57178 (#62751),1,2,2,0
+b015a3bfb49ec98eec2635d93ce3ebb8d5dad0c2,1760981478,Fix Index.get_indexer for new string dtype and missing value (#62756),1,0,0,1
+a329dc353adf9fea2a85ef57dce7201ddf5ef684,1760834356,BUG: arithmetic with numpy-nullable vs pyarrow (#62647),1,2,2,0
+5b10ba2dcbc2091ae7b6bc83cd6704e94dffca7f,1760811360,FIX: itemsize wrong for date32[day][pyarrow] dtype #57948 (#62657),1,1,1,0
+e211883718ef22a956d93502d738646b152bc954,1760810684,Fix MultiIndex.union with duplicates and differing names (#62738),1,1,1,0
+f7447cc05e285db78335a1c8cebf61a2e721939f,1760741563,BUG: option_context with invalid option (#62726),1,0,0,1
+79eb3778afd91fcc48db1f289f50f2fe13b7a0a7,1760649238,BUG: _cast_pointwise_result([decimal_na]) (#62639),1,0,0,1
+59a977b416d0ee54a6f276648440f2209f0a26ce,1760626805,BUG: Fix ValueError in Series.info(show_counts=False) (#62699),1,1,1,0
+641ebf417d26906599d66c280d88a3fe1afd7eb3,1760574343,BUG: StringArray * bools (#62706),1,0,0,1
+ff8ac64cee64ea83a716b1aae8aa14f7b4f84b11,1759702946,BUG FIX: None of the included dtypes present in df will raise ValueError with clear error message. (#61871),1,0,0,1
+ad0ec2191f8b1422f23aa1511c0abf70c27cfc4d,1759702898,BUG: Fix Series.str.zfill for ArrowDtype string arrays #61485 (#61533),4,2,1,0
+ac82414320819735b81c95cdcb0d3f5342c3dd51,1759696723,BUG: setitem with Series[pyarrow] values (#62465),1,0,0,1
+38a16a78a59735574e7b10f40b23bb20ff95ce25,1759694162,BUG: Fixes regression in Series.pow with all-NA double[pyarrow] values in in pandas 3.x (#62572),1,1,1,0
+10287919562d0d452a8eb9efb376de8f7aebdd73,1759511857,BUG: Fix TypeError in assert_index_equal when comparing CategoricalIndex with check_categorical=True and exact=False (#61941),1,1,1,0
+bd88fa08cbe5512f01d98b8a5f5b57daed77acd4,1759334949,BUG: honor ambiguous/nonexistent for tz-aware endpoints in date_range (#62493),1,3,1,0
+009e548b3893e11384a5a71e6bf6faf3304617dc,1759179580,BUG: Series.replace NA->NaN (#62487),2,2,2,0
+986b4e5d2ff4c71414afb4eefb30001be9c64320,1759178407,BUG: always warn when on_bad_lines callable returns extra fields with index_col in read_csv (Python engine) (GH#61837) (#62297),1,6,4,0
+52f1aec9fac2f88119b5733acafcbb3efd1570a3,1759162934,BUG: avoid validation error for ufunc with string[python] array (#62498),1,0,0,1
+4ee17b39893e20483b6f778ec83384faa39bdd88,1759145766,BUG: String[pyarrow] comparison with mixed object (#62424),1,10,2,0
+f14f131805aa07f3f2e2a4b8185520e916f01be4,1758817686,BUG: fix .str.isdigit to honor unicode superscript for older pyarrow (#61962),2,4,3,0
+22bae73689e10bcdf11a1ad6056bac8aeaeaf57f,1758675000,BUG: date-vs-datetime comparison with pyarrow dtypes (#62426),2,14,6,0
+88affc381efd2ca67c7705c647c3f81b6ef09c83,1758572323,BUG: limit select_dtypes(object) back compat fix to default str dtype (#62402),1,1,1,0
+104a91445fc64d1647494f7e16619c7cc742fa27,1758562167,BUG: Fix groupby.apply() dropping metadata from subclassed DataFrames (#62134) (#62408),2,4,3,0
+4e92c631cd8248cb3e76223259a8cca3060d80ce,1758562033,BUG: zero result in `Series.kurt` for low variance arrays (#62405),1,7,4,0
+85e9049ff519dd668bb1ba9a13e9eb338d911ac0,1758559276,BUG: fix bug in str.match for Arrow backend with optional groups (#62410),1,1,1,0
+16f57f4900e0f941fb5f3ad002970751a2f1cdac,1758550671,BUG: Fix cast_pointwise_result with all-NA values (#62352),1,0,0,1
+e79f1565e6e8598a9381db44b8d284d1e11dff2e,1758508411,BUG: Fixed assign failure when with Copy-on-Write (#60941),1,1,1,0
+08d21d756927497cb34cff2eee9e6a9a8823cb77,1758463343,BUG: fix bug in str.fullmatch for Arrow backend with optional groups (#61073),1,2,2,0
+bc500f7b440b486540c1159b9159c009c9210010,1758045202,BUG: adding row to DataFrame with EADtype index loses dtype (#62345),3,12,7,0
+4f4b10892b3e9727d8fece32b62a9ef65c84a9df,1757963980,BUG: fix error when unstacking with `sort=False` when indexes contains `NA` (#62334),1,7,6,0
+88f299dda2b7894fe8ea4b4dc05beec8d3f0dfd8,1757957400,BUG: fix to #62205 (#62320),1,1,1,0
+4afee5546f6213e0ae3b04619266d1884d417e61,1757709380,BUG: fix pyarrow string regex replacement (#62283),2,3,2,0
+0bc7ea3bfb47ddba35f473577cbc7e545522e247,1757364782,BUG: Series.map with pyarrow timestamp/duration (#62278),3,1,1,0
+46ede92583af3a053a25290d05387cfb956f6ee7,1757361134,FIX: _chk_pyarrow_available (#62298),1,2,1,0
+3168604690b9453beb8e6b08c9981bccf41c75ae,1757350343,BUG: merge with CategoricalDtype RecursionError (#62282),2,0,0,1
+10574df56ae331d52858e1acda1140326435f987,1757350222,BUG: MultiIndex.factorize raising with length-0 (#62281),1,1,1,0
+cc8ffb3bf2a43a23171bb6c0165867f604de814d,1757349799,BUG: Index.union with timestamp[s][pyarrow] (#62276),1,1,1,0
+c3a4ffc0ad95662eb71156192a12f1b938af69ad,1757263611,BUG FIX: pandas.arrays.IntervalArray.overlaps() incorrectly documents that it accepts IntervalArray. (#62009),1,1,1,0
+2891172d2004f029e948d92031def8aa4c29be36,1757088416,REGR: fix string contains/match methods with compiled regex with flags (#62251),3,16,4,0
+f1aaa399d662bb84ef52f17ab184ec358f0e6b48,1757023268,BUG: df.loc[i] with Categorical column containing NaN (#62255),1,1,1,0
+1feacde3b686f9fea02c440528fee1d8fb907da8,1756943197,BUG: to_datetime(None) inconsistent with other conversions (#62249),3,5,4,0
+ade778e90584065d9d83783869a7571b30fb3752,1756937439,BUG: timedelta64 * bool failing to raise (#62248),1,0,0,1
+4e474f4064b45a11bd7f578b7dba72306f1449e3,1756925285,BUG: divmod with bool dtype failing to raise (#62247),1,0,0,1
+0ee266c4a1af40e92407c558f8e0eeb0c60c782f,1756924233,BUG: divmod with pd.NA (#62246),1,0,0,1
+7bfef3b1cba58a6c3aa62493e0b0905bc59e6443,1756491580,BUG: Index.__getitem__ with 0d ndarray key (#62216),3,0,0,1
+23aae9f6c6593c972a63eef4255058d8e8ca9dbf,1755211141,BUG: Fix ExtensionArray binary op protocol (#61990),1,1,1,0
+1d2233185083423b8ecb27986f11175b2d6e8fa6,1755160030,BUG: Fix Series.str.contains with compiled regex on Arrow string dtype (#61946),1,0,0,1
+3cefa1ee6b30843a24065fa67392fbfa63d0769b,1755152427,BUG: fix Series.str.fullmatch() and Series.str.match() with a compiled regex failing with arrow strings  (#61964),3,7,4,0
+d42575f65002f97e88e781e551e88767a8e80c25,1755020546,BUG: read_csv with engine=pyarrow and numpy-nullable dtype (#62053),2,15,7,0
+0366ddb19714464130e6fff12cdb0318af51d6d5,1754945624,BUG: Preserve column names in DataFrame.from_records when nrows=0 (#62085),1,1,1,0
+712b2f62a84c2d712bc60e07a2a0bd70e6fea2c5,1754929768,BUG: Fix tz_localize(None) with Arrow timestamp (#62076),1,1,1,0
+b84ac0ec647902b9dd0c1bcda790b289f577b617,1754671368,BUG(CoW): also raise for chained assignment for .at / .iat (#62074),1,0,0,1
+4257ad67b1c056699b54d03142ebb25fb14faf46,1754581142,BUG: Fix Series.reindex losing values when reindexing to MultiIndex (#61969),1,0,0,1
+eb489f26e8db3531d191000d1f341da495f49e08,1754420141,BUG: groupby.idxmin/idxmax with all NA values should raise (#62026),4,9,6,0
+618de88193da904fc6b4d01eea54420c2e5f8119,1754414507,BUG: Add min/max methods to ArrowExtensionArray GH#61311 (#61924),1,2,1,0
+364ca58fcccc23ea5ab308f4b7a0a9a330798f80,1754167945,BUG: Change default of observed in Series.groupby (#62025),1,1,1,0
+9ff14a3ec4259b04b25aa9ce5b23185574c2c771,1754067520,BUG: Avoid copying categorical codes if `copy=False` (#62000),1,3,3,0
+36b8f20e06d3a322890173e6f520ed108825ea02,1753822324,BUG/DEPR: logical operation with bool and string (#61995),2,0,0,1
+b004478a1c9b8a47a4352fb55d983e8e9bb99ace,1753805631,BUG: groupby.agg with UDF changing pyarrow dtypes (#59601),1,5,4,0
+8759c5dcfb050d74ca73fcee8d6feeb76085e7b2,1753719847,BUG: Series.replace with CoW when made from an Index (#61972),1,5,1,0
+e4a03b6e47a8ef9cd045902916289cbc976d3d33,1753550061,CI: enable doctest errors again + fixup categorical examples (#61947),11,74,16,0
+a067fff92540118cd784349b6e79021087347768,1753529256,BUG: fix to_json() with JSON Table Schema work correctly with string dtype (#61900),1,3,3,0
+e954f19a0b68414107c3847f0af9bb76051a719b,1753450138,DOC: fix doctests for pandas/core/strings/accessor.py for new string dtype (#61908),1,82,6,0
+faf3bbb1d7831f7db8fc72b36f3e83e7179bb3f9,1753224927,DOC: fix doctests for pandas/core/base.py for new string dtype (#61905),2,12,4,0
+27928edc61f5b01e933036a99549636425e5a557,1753168802,BUG: fix fill value for gouped sum in case of unobserved categories for string dtype (empty string instead of 0) (#61909),2,0,0,1
+13f7b8b7e3dc6695c4e4b00afd0cccbd754210bd,1753096244,DOC: fix doctests for pandas/core/generic.py for new string dtype (#61907),1,6,6,0
+930c8a479d3e4644cb71de34770271f49f4862ff,1753009394,DOC: fix doctests for datetimelike.py files for the new string dtype (#61911),3,11,6,0
+8de38e88fdfc85b04179b9993ef49ff21278d743,1752921267,BUG: fix padding for string categories in CategoricalIndex repr (#61894),1,1,1,0
+6a6a1bab4e0dccddf0c2e241c0add138e75d4a84,1752805096,"BUG: If both index and axis are passed to DataFrame.drop, raise a clear error (#61855)",1,0,0,1
+6537afe3701f832a0d29e1598a05c471d789f172,1752764343,DOC: fix doctests for string dtype changes (top-level) (#61887),8,29,12,0
+1d153bb1a4c6549958a20e04508967e2ed45159f,1752597291,TST(string dtype): Resolve xfails in test_from_dummies (#60694),1,1,1,0
+a2315af1df30ec3648786502457eb544d002c71d,1752408605,BUG: Fix pivot_table margins to include NaN groups when dropna=False (#61524),1,7,2,0
+e83b820a69bf724276feb94d033c95df37d6f620,1752274219,DOC: Correct error message in AbstractMethodError for methodtype argument (#61827),1,1,1,0
+fd7bfaa75072f3d8ff7d746c182dbb338e92a7c2,1752260936,BUG: Fix infer_dtype result for float with embedded pd.NA (#61624),1,4,2,0
+e1328fc8eca543bcdd75e39e017d6bf9d61640ef,1752252118,"TST: enable 2D tests for MaskedArrays, fix+test shift (#61826)",1,0,0,1
+9da2c8f69da707eaec10a85e78a9889a79d8d344,1752200834,BUG: Require sample weights to sum to less than 1 when replace = True (#61582),2,0,0,1
+b876c676e792d2dc98e48d5ce82d336d2f977141,1752181123,BUG: Fix Index.equals between object and string (#61541),1,5,2,0
+b5e441eb728d46d040cc268e083b79098c20c25f,1751907270,BUG: Decimal(NaN) incorrectly allowed in ArrowEA constructor with tim… (#61773),1,0,0,1
+cf1a11c1b49d040f7827f30a1a16154c80c552a7,1751894103,BUG[string]: incorrect index downcast in DataFrame.join (#61771),1,3,2,0
+e5a1c102237947450871433c1d7ebd0bb607cd64,1751874082,BUG: Fix unpickling of string dtypes of legacy pandas versions (#61770),1,0,0,1
+1c8614d617c43df8d69e577241519162466fa5ed,1751392032,BUG: Assigning boolean series with boolean indexer (#61743),1,0,0,1
+0490e1b27cdbf7f5fbed8f6bf37300419b6f3490,1751307943,BUG: Fix return type of loc/iloc (#61054),1,2,2,0
+eaa6aaf8a36941f58c29d6ee30b65f9b5198ab0b,1751307711,BUG: Copy attrs on pd.merge() (#60357),3,9,5,0
+52e00a34a278d376340489020ed12f61d9c4ccd9,1751307374,ENH: improve optional import error message (#61597),1,2,1,0
+acccdac0d9ec342c5721d0a8b5bcccab17d2bd0e,1751307268,BUG: to_stata erroring when encoded text and normal text have mismatched length (#61629),1,4,3,0
+73db25d585a12e587beffef83449dbdd5d16d0f6,1750750549,BUG: DataFrame.explode fails with str dtype (#61623),1,3,1,0
+8a1d5a06f9fb3c232249e3ed301932053efb06d8,1750179187,DOC/ENH: Holiday days_of_week value error (#61658),1,2,2,0
+ea9c2473c009132cb6165317465631c85c4570ca,1750094006,fix std/var with complex array (#61646),1,1,1,0
+297bec4fc785d2ac74e909b2ee83f5c10c45bc80,1749219140,BUG: Raise MergeError when suffixes result in duplicate column names (#61422),1,2,2,0
+279f597b9427c91edb29322c60e0533ee903c943,1748882744,BUG: Fix sorting by column named None in DataFrame.sort_values (GH#61512) (#61517),1,5,1,0
+906924781027a65411ec044188bf07dcec04acd4,1748882235,DOC: fix ES01 for pandas.plotting.autocorrelation_plot (#61526),1,0,0,1
+3555dbc7087da09912c0f55cd5b633cd12daa2d6,1748629313,BUG: Fix DatetimeIndex timezone preservation when joining indexes with same timezone but different units (#61234),1,3,1,0
+8981a0fb32a5653d58a9cf4d1b044e5e08f8fe2f,1748623435,BUG: Raise clear error for duplicate id_vars in melt (GH61475) (#61484),1,0,0,1
+2378141442fce73cb047f083236c2db1c95bdc34,1748623242,BUG: Fix inconsistent returned objects when applying groupby aggregations (#61508),1,5,2,0
+f31a4b188c5bc84f77162dae04c22f25b78219f8,1748623002,BUGFIX: escape `quotechar` when `escapechar` is not None (even if quoting=csv.QUOTE_NONE) (#61514),1,2,2,0
+cfe54bd5da48095f4c599a58a1ce8ccc0906b668,1748021125,Bug cov nat (#60898),2,0,0,1
+6a2da7ad16cff82f0eadbec04e921baf6c0ae8fb,1747787613,BUG: round on object columns no longer raises a TypeError (#61399),1,0,0,1
+fe60f43cd38944a46388acd21458e619c48cf85f,1747777231,DOC: Fix pivot_table and index.name descriptions (#61455),3,10,6,0
+c75171ae4def316a2c372a412b09d95cc8d19b17,1747756654,BUG: Fix #57608: queries on categorical string columns in HDFStore.select() return unexpected results. (#61225),1,1,1,0
+ae8ea3e017481a47ab2635b6fe18572b280e3824,1747670089,BUG: Fix DataFrame constructor misclassification of array-like with 'name' attribute (#61443) (#61451),1,2,2,0
+2e141aaf9906cb5ef5539bf1c0ef108176037ddb,1746634278,Subplot title count fix + fix for issue introduced in earlier PR  (#61393),1,8,2,0
+cf6de581e1c27f06107b5be9e7f2923d7bbc98a6,1745943640,BUG: Series.dot for arrow and nullable dtypes returns object-dtyped series (#61376),1,1,1,0
+65bf9cde577c27b76a97d24014f16b63f40b4882,1745871027,BUG: Fixed issue with bar plots not stacking correctly when 'stacked' and 'subplots' are used together (#61340),1,1,1,0
+b519aa703d6934194249b5c19cfa0324e5fa5d8e,1745858830,BUG: groupby.groups with NA categories fails (#61364),1,3,3,0
+0e0bafb39d080a05ca44c501d5af3c553ef89b14,1745612899,BUG: Wrong result with varying window size min/max rolling calc. (#61288),1,35,3,0
+20d5b1c00423eca5054875a8c1f82640a6905b2b,1745444837,BUG: pivot_table with overlapping values (#61293),1,0,0,1
+a811388727bb0640528962191b0f4e50d8235cfd,1745076157,BUG(string dtype): groupby/resampler.min/max returns float on all NA strings (#60985),1,1,1,0
+5f354ca51f24cfb3e6a11c0c3367d0abf8676637,1744992766,BUG: Handle overlapping line and bar on the same plot (#61173),2,12,6,0
+d739c92dd476196bd750c2ac1680aa2d2235f410,1744678763,Bug: Save original index and remap after function completes (#61116),1,9,2,0
+24d31b7d0d1bb769425dbb09ec65faa521a971fb,1744650004,BUG: Fix pyarrow categoricals not working for pivot and multiindex (#61193),1,1,1,0
+80795dfe5db3a6c089a2ffc31df5b8a324f8dd53,1744649938,BUG: OverflowError when fillna on DataFrame with a pd.Timestamp (#61208)  (#61216),1,0,0,1
+f8d629600674ac5b53fa2aca01b8a949afa83d00,1744648758,BUG: Improve ImportError message to suggest importing dependencies directly for full error details (#61084),1,7,3,0
+920f996298e2c83000f0d3833366550715ae3085,1744216131,BUG: Handle overlapping line and scatter on the same plot (#61244),2,27,13,0
+9df1430d7796586e58b8d8351ab7c412a4c4fdf2,1744044909,BUG: Fix #61222: Keep index name when resampling with pyarrow dtype (#61229),1,0,0,1
+04356be7d385dcb99d3040e37a85e1030afb259b,1743706766,Fix binary operations on attrs for Series and DataFrame (#59636),5,19,8,0
+d4045f08751cd9de287d3783266e61838bdb422f,1743610354,DOC: Fix ES01 for pandas.api.extensions.ExtensionDtype (#61215),1,0,0,1
+4c5f4ca89dc74727c846d2707df84d00f0a39883,1743526215,Fix #60494: query doesn't work on DataFrame integer column names (#61207),1,1,1,0
+a82307f15630690fc288afeed27c549a028d94e9,1743439955,BUG: Fix AttributeError in pd.eval for method calls on binary operations (#61198),1,1,1,0
+78acf9499da4d5b6a929b16f9dca8c2db54d90f1,1742843610,BUG: DataFrame.resample is changing the index type to MultiIndex when the dataframe is empty (#61174),1,9,2,0
+dc8401afea462c38cbe4ffd8749aa78330993cf0,1742591584,Fix bug in `Series.describe` where the median is included any time the `percentiles` argument is not None (#61158),3,6,3,0
+c0371cedf3a9682596481dab87b43653a48da186,1742416642,Fix #61123 with simple doc change (#61146),1,1,1,0
+64e8f2c4d0287a95a524739883365741f03a1d53,1742407972,BUG: fix read_json ignoring the dtype with the pyarrow engine (#60997),1,22,9,0
+882fa9cd7005ccf2249f04f38a2f2fd661d4e62a,1742240661,BUG: Fix inconsistency of converting empty categorical with dtype_backend='pyarrow' (#61131),1,0,0,1
+71e6166fd49346973ec3a2e217500aa9860d8b3f,1742230531,BUG: Fix bug in reindexing of period columns after unstack (#61114),1,5,1,0
+1e899afbd9ca20f4ce9d6f93e1f62c072be0ed23,1742229220,BUG: .mode(dropna=False) doesn't work with nullable integers (#61132),6,15,4,0
+cdc9e952f139746c2e6816997d82b389f605ec58,1741731633,BUG: DataFrame.explode doesn't work for pyarrow.large_list type (#61105),1,1,1,0
+dab1b881da2d7d49200808f45942868f1953effa,1741622813,BUG(string dtype): Empty sum produces incorrect result (#60936),1,1,1,0
+f1b00b8e373aad54c83585b94076f53ae8e89da9,1741391505,BUG: Fix MultiIndex from_tuples on tuples with NaNs (#60944),2,1,1,0
+bc24e84c9feeecdd04481505a9327bdb04143410,1741309458,BUG: Fix concat DataFrame and Series with ignore_index=True (#60983),1,4,3,0
+95280573e15be59036f98d82a8792599c10c6603,1741212730,BUG: Recognize chained fsspec URLs (#61041),1,2,1,0
+72839535bc0222686a97437457adb48edc531acb,1741042582,CI/TST: Fix xfail in test_columns_dtypes_not_invalid for pyarrow nightly (#61042),1,0,0,1
+bc34e2497f1471409f144fde89330a71bb8ba892,1740856639,BUG: Fix incosistent behavior of 2d-indexed loc-set to Series #59933 (#60052),1,2,1,0
+c28c5896b8f7bccf276758ec886194738dace890,1740767220,BUG: Fix MultiIndex alignment issue in Dataframe-Series binary operat… (#61017),1,4,3,0
+d246fe79358f6eb5e7e509991e0f866fb6518635,1740505467,DOC: fix ES01 for pandas.DataFrame.astype (#61002),1,0,0,1
+840cb1fadbe40bac50090d78cc777f32503e3852,1740439779,Fix arrow groupby na (#60777),1,1,1,0
+1d8bbb7a39cdab23a1ea4eeec93de79e56d22489,1740071927,BUG: fix error message for multiindex.fillna (#60974),1,1,1,0
+e2e37913f7020d9fcff4a7755b78dd89cea31590,1739985229,Fix error `value_counts` result with pyarrow categorical columns (#60949),1,1,1,0
+d4dff29713faeb74931407ebd3e441253f883708,1739910958,Bug: Fix convert_dtypes not preserving timezone details for ArrowDtype (#60952),1,1,1,0
+0ec5f2668e9568d90595180d5ee925305ec7182e,1739842260,BUG(string dtype): Resolve pytables xfail when reading with condition (#60943),1,2,2,0
+5e5da07104e710137bc73d9c0bf42078260e1b1c,1739211951,BUG: Fix frozenset display in pprint (#60867),1,1,1,0
+11e3dc2738befa5803aea676f1b68082a8b24a8b,1739211893,PERF: Fix groupby skipna performance (#60871),1,1,1,0
+8f802cd01fd7cf83624d13e45a65c11dd2d221e2,1739211807,BUG: Fix bug in DataFrame binary op not respecting fill_value in case… (#60906),1,3,1,0
+d14f7cf535a665f668f43fafc3fbeca6d28c4d11,1739211732,DOC: fix ES01 for pandas.io.formats.style.Styler (#60893),1,0,0,1
+4cccb7353786e7e9850c52ade00d66862c8e2e8a,1739211699,DOC: fix ES01 for pandas.HDFStore.put (#60899),1,0,0,1
+a9a3047b6091114254250fa1f9120f4f925756cd,1739211657,DOC: fix ES01 for pandas.read_json (#60900),1,0,0,1
+859b8730a97b9d5a91e050609b1701bc1ad6f3cb,1739211613,DOC: fix ES01 for pandas.DataFrame.sparse (#60892),1,0,0,1
+ea3ff69042219a08adea3f26f78f9f7a9bd208f9,1739211570,DOC: fix ES01 for pandas.CategoricalDtype (#60902),1,0,0,1
+d589aba2fc0227f59a9a99404ba50869ed2e5355,1739211455,DOC: fix ES01 for pandas.DataFrame.set_flags and pandas.Series.set_flags (#60891),1,0,0,1
+4511251ccf409f2ba71cab0283bdf751697ee539,1739197432,TST(string dtype): Resolve xfails in pytables (#60795),1,0,0,1
+e557039fda7d4325184cf76520892b3a635ec2dd,1739041213,BUG: Don't ignore errors when casting dtype in Series constructor (#60882),1,1,1,0
+6309d04d0397953732faa11a8ab5d6104a913b82,1739040929,DOC: fix ES01 for pandas.array (#60889),1,0,0,1
+9001cb2f080fded5af773d2f7e46c37a74c37cd0,1739040893,DOC: fix ES01 for pandas.DataFrame.shape (#60888),1,0,0,1
+deafcf7ff3c7392f2153e7ed5faded5888131d4f,1739040853,DOC: fix ES01 for pandas.option_context (#60887),1,0,0,1
+d67055fee6654566d4ecb7cce66a8123f02c8323,1738952822,DOC: fix ES01 for pandas.get_option (#60868),1,0,0,1
+57340ecd08580f26ee4a976c1f68b2f563c41569,1738777736,ENH: Improved error message and raise new error for small-string NaN edge case in HDFStore.append (#60829),1,0,0,1
+51b12e8d5fd67b22904aefda7cbadd4b83ef8970,1738777606,BUG: Avoid casting to float for datetimelike in min/max reductions (#60850),1,2,2,0
+aeb634aeb28b05c96c1fac3a8a33825e6227b7d9,1738777320,DOC: fix ES01 for pandas.plotting.table (#60852),1,0,0,1
+348fd11b3c89fb7c91c35cb7cdfd302ba7b3d041,1738777281,DOC: fix ES01 for pandas.read_orc (#60851),1,0,0,1
+1f106e06fd4829f6775dc90511dcbb6e7ab9f9c6,1738777243,DOC: fix ES01 for pandas.DataFrame.select_dtypes (#60855),1,0,0,1
+e8306037a3a5782b18d3f8db81ae1dbde8ec21bf,1738639652,BUG: stack with empty level list (#60826),1,0,0,1
+3866b98121e84b6fd01ed08de008372aa50e0841,1738620469,DOC: Fix description of skipna parameter in groupby reductions (#60842),1,18,4,0
+4f664f156badac017c3775242559953a4da50b40,1738604830,DOC: fix ES01 for pandas.Series.array (#60837),1,0,0,1
+569f94da9ecf0cd7c5eb565f5041b883726f6d3a,1738604796,DOC: fix ES01 for pandas.DataFrame.columns (#60836),1,0,0,1
+2a49a4f218c3819e128cd1c8ea7fc9c1f2bdf92b,1738604768,DOC: fix ES01 for pandas.core.resample.Resampler.indices (#60835),1,0,0,1
+e4f6270a7b9338c439a6352fca8029be26d8e211,1738604734,DOC: fix ES01 for pandas.reset_option (#60834),1,0,0,1
+dec6eb29b35c884e78c82525e1bb30280208714c,1738087914,"DOC: fix PR01,RT03,SA01 for pandas.core.resample.Resampler.transform (#60805)",1,0,0,1
+e36b00035665d416fe10a3950880a6532eaf6131,1738011265,BUG: fix combine_first reorders columns (#60791),1,1,1,0
+84bf1ef82912ebf497a304b0ffd90914bfc41ea9,1737890965,"BUG: fix construction of Series / Index from dict keys when ""str"" dtype is specified explicitly (#60436)",1,0,0,1
+e3b2de852a87dc7b530302e0039730e7745b2fcf,1737760578,TST(string_dtype): Fix minor issue with CSV parser and column dtype (#60784),1,1,1,0
+1d33e4cedbb21b16917048358659bd96d1b8c8b6,1737581309,BUG: Fixed TypeError for Series.isin() when large series and values contains NA (#60678) (#60736),1,0,0,1
+1039bd9aa2f090c5db5608843ce62807ed6e1e29,1737567575,"DOC: fix RT03,SA01 for pandas.plotting.andrews_curves (#60759)",1,0,0,1
+f95558fab024a3b2da7d7111a9bd75079287b385,1737567537,"DOC: fix PR07,SA01 for pandas.arrays.TimedeltaArray (#60757)",1,0,0,1
+27baf4887a1b7d4f4a378c2f951cdc95fb1ab2b8,1737479938,DOC: fix ES01 for pandas.read_feather (#60746),1,0,0,1
+8ea7c5609b537a864626f415fecda17537e6748d,1737062529,"DOC: fix PR07,SA01 for pandas.arrays.ArrowExtensionArray (#60724)",1,0,0,1
+a15a4b5e6f0397906f619ce8888670eadcf3af55,1736985658,"DOC: fix PR01,SA01,ES01 for pandas.RangeIndex.from_range (#60720)",1,0,0,1
+5c9b6718dea589be6fafab04adbd22dd0550a061,1736957977,BUG: Fix DataFrame binary arithmatic operation handling of unaligned … (#60538),1,0,0,1
+8bc8c0a6119b053e520f5018dc1350863f7277e4,1736865280,TST(string dtype): Resolve xfail in test_base.py (#60713),1,0,0,1
+8f9039d3ae9daa86de0b59ee13e8b97ccf92478b,1736529440,BUG: Fix ValueError in DataFrame/Series regex replace for all-NA values (#60691),1,1,1,0
+1be26374dd7ef43bc709c4bc6db2daf7bfd606c8,1735929976,"DOC: fix SA01,ES01 for pandas.errors.ValueLabelTypeMismatch (#60650)",1,0,0,1
+5e50d3f3d2b0ee65f0d5bfda0c6da47ffd39dcfe,1735862614,BUG/TST (string dtype): raise proper TypeError in interpolate (#60637),2,1,1,0
+228627a576c2d78e2bd084814c46b851c3895c52,1735854452,ENH: Added isascii() string method fixing issue #59091 (#60532),4,0,0,1
+76a20bd7af91f66c965f4f8f1d952a6515a58448,1735846073,DOC: fix SA01 for pandas.arrays.NumpyExtensionArray (#60513),1,0,0,1
+a8a84c8b8717a3cd8e56272c22c5d75c55568876,1735599034,DOC: Fix numpydoc section underlines (#60630),1,1,1,0
+2edc7c9ad9a8b2e1f8df981def5b5b0c434d9ab0,1735500734,TST(string dtype): Resolve some HDF5 xfails (#60615),1,0,0,1
+82f4354b94ad95790d8f67323929ae6871c04b1b,1735500596,TST(string dtype): Resolve to_latex xfail (#60614),1,1,1,0
+602ae10f3d0d599ebbdd151e8a09f0baf20b4637,1734553871,"DOC: Fix ""kwargs"" description for .assign() (#60588)",1,0,0,1
+1e530b660c0eb3d37bfae326c5e5ded5a15a437e,1734400311,DOC: fix deprecation message for `is_period_dtype` (#60543),1,1,1,0
+659eecf22a2e4c4a8f023c655a75a7135614a409,1734375896,"DOC: fix PR01,SA01 for pandas.errors.UndefinedVariableError (#60570)",1,0,0,1
+57981d2c5b0347a16c7546f1b179a845d17a362e,1734375857,"DOC: fix PR07,RT03,SA01,ES01 for pandas.io.json.build_table_schema (#60571)",1,1,1,0
+43ed81fa132cd49a2f51722e1144ea4dc81e9c51,1734375827,"DOC: fix PR07,SA01,ES01 for pandas.plotting.scatter_matrix (#60572)",1,0,0,1
+8e119a79b54fb1d238e718d7f6143ea7b7ea2d55,1734375788,BUG: fix ValueError when printing a Series with DataFrame in its attrs (#60574),1,2,2,0
+d41884b2dd0823dc6288ab65d06650302e903c6b,1734295542,BUG: Fixed type annotations for read_sql_* functions. (#60577),1,6,1,0
+069253de4de91a8d73434ea1d5954ad20abb027a,1734116840,"DOC: fix SA01,ES01 for pandas.arrays.IntervalArray.length (#60556)",1,0,0,1
+6cbe941c4512b86156eb06a26d253f4aa30b0304,1733769974,BUG: Fix float32 precision issues in pd.to_datetime (#60510),1,0,0,1
+2d774e7f3e54ff94b03c7500c5ec756b16e47d10,1733769477,DOC: fix broken link in Resampler.bfill (#60524),1,1,1,0
+05f7ef9a2128ca04939f30840e86b38ec490c617,1733769322,BUG: Fix `ListAccessor` methods to preserve original name (#60527),1,4,1,0
+29d7e0897aa2877a73af173127397e841207e16c,1733666671,DOC: Fix hyperlinks to NumPy methods in DataFrame.shape / DataFrame.ndim (#60516),2,2,2,0
+8a286fa16f3160e939b192cbe8e218992a84e6fc,1733508825,BUG: Fix bug in GroupBy that ignores group_keys arg for empty datafra… (#60505),1,0,0,1
+89112387d8e56a7c8f1c71259697a6fe7f701864,1733257935,BUG: ValueError when printing a DataFrame with DataFrame in its attrs (#60459),1,4,2,0
+d067e0839ed8fe5379c180a05fc8dc98771c5602,1733197746,BUG: Fix stata bug post pre-commit update (#60476),1,3,1,0
+d9dfaa9d1d7d5bb1c81b3c32628c81693edfd9dd,1733184993,BUG: Fix pd.read_html handling of rowspan in table header (#60464),1,18,4,0
+e631442400b0417c638d394d9d9af0e018cf366b,1733184957,BUG: Maintain column order in table method rolling (#60465),1,1,1,0
+a6f721efc14a88cfd6422f63e1ac06ad643e8fbc,1733184897,BUG: Fix keyerror bug when indexing multiindex columns with NaT values (#60463),1,4,2,0
+45f27c81a408ada692ef51e2ce73408aee4d6c53,1733166649,"DOC: fix SA01,ES01 for pandas.infer_freq (#60441)",1,0,0,1
+bf846d30e59140281cf51d3f3cabfd12e5fcf8fb,1733166612,"DOC: fix SA01,ES01 for pandas.errors.IntCastingNaNError (#60442)",1,0,0,1
+b22f2350de8db0e6919016de79f6628e89949b6f,1733166409,"DOC: fix SA01,ES01 for pandas.arrays.IntegerArray (#60447)",1,0,0,1
+335f600a5ad7152e9572e03f8ed9760e0dfa6f0e,1733166369,"DOC: fix SA01,ES01 for pandas.io.stata.StataWriter.write_file (#60449)",1,0,0,1
+fef205a70c3e28a10af5a5508eea53e9a4701e3a,1733166191,DOC: fix ES01 for pandas.set_option (#60452),1,0,0,1
+a4fc97e92ed938260728e3f6c2b92df5ffb57b7f,1732888304,BUG: escape single quotes in index names when printing (#60251),2,2,2,0
+1d809c3c45c5cd0b32211790fa84172e7f48b270,1732733202,"BUG: fix NameError raised when specifying dtype with string having ""[pyarrow]"" while PyArrow is not installed (#60413)",1,0,0,1
+39dcbb4a06beaee7dd584a28958db72b9bba7531,1732560615,DOC: fix SA01 for pandas.errors.NumExprClobberingError (#60401),1,0,0,1
+00c2207cbe8e429d11db5973794b604041cd74b2,1732560175,"DOC: fix SA01,ES01 for pandas.errors.InvalidIndexError (#60400)",1,0,0,1
+9fab4eb5fb0132731a360fdd8ea3b31d95de187f,1732560143,"DOC: fix SA01,ES01 for pandas.errors.DuplicateLabelError (#60399)",1,0,0,1
+bca4b1c0ccb3fe5a74bb945d01bc372a90cc0e11,1732560078,"DOC: fix SA01,ES01 for pandas.errors.PossibleDataLossError (#60403)",1,0,0,1
+cbd90ba5c403dc5449ac3b3a821ddc442c5ddc7d,1732560037,Fix BUG: Cannot shift Intervals that are not closed='right' (the default) (#60407),1,1,1,0
+e78df6f8f2ed2ca892e4caff61d8edfdfce2e981,1732559971,DOC: fix SA01 for pandas.errors.UnsortedIndexError (#60404),1,0,0,1
+ee0902a832b7fa3e5821ada176566301791e09ec,1732306839,BUG: Convert output type in Excel for MultiIndex with period levels (#60182),1,0,0,1
+eaa8b47ea5c0ce04f48557570574d42effd8fff2,1732306504,DOC: Fixed spelling of 'behaviour' to 'behavior' (#60398),1,4,4,0
+e62fcb15a70dfb6f4c408cf801f83b216578335b,1732217381,DOC: fix SA01 for pandas.errors.ChainedAssignmentError (#60390),1,0,0,1
+38a86f76551d843f6694743028553c53e9e21505,1732206338,DOC: Fix doc string for column C&C (#60386),1,1,1,0
+ff53ca1486dd10b0f2883987f082a79f3a55c409,1732128690,DOC: fix SA01 for pandas.errors.AttributeConflictWarning (#60367),1,0,0,1
+720a6e7f9b4436d8ee88a6fb02ea31484d59e381,1731840588,BUG (string dtype): fix handling of string dtype in interchange protocol (#60333),1,1,1,0
+54c88a2d9004ee8e5b45643ff108f7425e98aeb3,1731784882,BUG: get_indexer rountripping through string dtype (#56013),1,1,1,0
+fae3e8034faf66eb8ef00bcbed73d48e4ef791d3,1731696649,TST (string dtype): resolve xfails for frame fillna and replace tests + fix bug in replace for string (#60295),2,0,0,1
+fba5f08f048215a6e0a578f8bad7b7f2c9ee8eef,1731685995,TST (string dtype): resolve xfails in pandas/tests/apply + raise TypeError for ArrowArray accumulate (#60312),1,1,1,0
+34c39e9078ea8af12871a92bdcea2058553c9869,1731604877,BUG (string dtype): let fillna with invalid value upcast to object dtype (#60296),1,4,3,0
+3c25c8c5b77294f267206ced22f85bc0a35d52b6,1731604578,BUG: Disabling pandas option `display.html.use_mathjax` has no effect; add `mathjax_ignore` to fix (#60311),2,2,1,0
+ba4d1cfdda14bf521ff91d6ad432b21095c417fd,1731591733,String dtype: enable in SQL IO + resolve all xfails (#60255),3,3,3,0
+994cab4a10957b066de8d9582a41b77e3697dfd7,1731531747,BUG: Don't merge Excel cells to a single row with merge_cells=False (#60293),1,39,9,0
+938832ba325c6efc1710e002c0d3d4d9b3a6c8ba,1731447706,BUG (string dtype): replace with non-string to fall back to object dtype (#60285),3,19,9,0
+22df68eb1c3a5ab3b75b8e23531d9181798374fe,1731359760,"BUG: `read_csv` with chained fsspec TAR file and `compression=""infer""` (#60100)",1,0,0,1
+f9f72d144c38c385f97b27455366d19e25137be2,1731359634,"DOC: fix SA01,ES01 for groups method of groupby and resampler (#60252)",1,0,0,1
+cccf1e6704de3fe0455b4aa5b7226d98f51de37d,1731354071,DOC: fix SA01 for pandas.errors.DataError (#60279),1,0,0,1
+084b1999cffde35bf9e49e5e5b8a5a0482bf927d,1731102427,TST (string dtype): resolve xfails in pandas/tests/copy_view (#60245),1,17,5,0
+7740c4e2c33ba855d36db93d3028164d08e8263c,1731095352,"DOC: fix PR07,SA01,ES01 for pandas.arrays.SparseArray (#60250)",1,0,0,1
+2e3e6946f42770d1a4a3218655a2fe2c9a084e2e,1731095314,"DOC: fix SA01,ES01 for pandas.arrays.IntervalArray.right (#60249)",1,0,0,1
+754d09163ae08f2b87daa41f2263556dbb809616,1731085983,BUG (string dtype): correctly enable idxmin/max for python-storage strings (#60242),1,1,1,0
+e5dd89d4d74d8e2a06256023717880788f2b10ed,1731072860,TST (string dtype): fix groupby xfails with using_infer_string + update error message (#59430),3,2,2,0
+b5e62ef2dc5dfcc23df5cf8b9dfd65733d9c8886,1731015174,BUG: Fix #59429 stacked bar label position (#60211),1,1,1,0
+04432f57145a4681c323f555e69fceb804b4c32e,1731015024,"BUG: fix DataFrame(data=[None, 1], dtype='timedelta64[ns]') raising ValueError (#60081)",2,1,1,0
+feaa9638a53077218fd9df42dfaa1cd150574bb2,1731009592,BUG: Fix to_excel storing decimals as strings instead of numbers (issue #49598) (#60230),1,0,0,1
+692ea6f9d4b05187a05f0811d3241211855d6efb,1730991860,ERR (string dtype): harmonize setitem error message for python and pyarrow storage (#60219),4,9,6,0
+0937c95777d44462d67fd5b299d4563984e78332,1730991781,BUG (string dtype): fix qualifier in memory usage info (#60221),2,4,4,0
+5929ae9f1e1d926b848242d61107075f2a5a363b,1730923440,BUG (string dtype): fix escaping of newline/tab characters in the repr (#60215),1,0,0,1
+6631202e8a499a943ed1cbb47033a403725b090b,1730833228,BUG: fix #59950 handle duplicate column names in dataframe queries (#59971),1,2,2,0
+cf52dec71329797b2af84053d091bd7cfc787486,1730832924,BUG (string dtype): fix where() for string dtype with python storage (#60195),1,0,0,1
+169b00e1eaf06924aee585d8e5469dc284992382,1730832862,BUG: fix inspect usage when pyarrow or jinja2 is not installed (#60196),2,1,1,0
+e449b49716203bbf04d20bc867fda7ea6d562ef5,1730832721,TYP/COMPAT: don't use Literal for Series.ndim to avoid tab completion bug in IPython (#60197),1,1,1,0
+b84e0c81ee424444760a4587d30a7cb8662fa4d9,1730832099,BUG: Frequency shift on empty DataFrame (#60172),1,1,1,0
+eacf0326efb709169ebc49f040834670dfe4beb3,1730751595,BUG: Fix copy semantics in ``__array__`` (#60046),13,22,16,0
+9ec4a9150ef6dbf6da1248b7252141d48203d941,1730743885,TST (string dtype): fix invalid comparison error message and update test (#60176),1,1,1,0
+988a7c83183912e56db8ec92736d85ece7f4fdc2,1730711952,TST (string dtype): remove xfails in extension tests + fix categorical/string dispatch (#60134),1,1,1,0
+d11ed2f1193c7a45446a702170b8ca0368bc07d3,1730486846,"DOC: fix SA01,ES01 for pandas.arrays.IntervalArray.left (#60168)",1,0,0,1
+a3f14bfa373c6fb4e3470a1f3bd8fed1657e09e1,1730480160,BUG: Fixes pd.merge issue with columns of dtype numpy.uintc on windows (#60145),1,1,1,0
+13926e5e298acf328b0c1347f008ef3f9c4eb078,1730391163,BUG: preserve (object) dtype in factorize (#60118),1,2,1,0
+e26e3eec231c2864691a21b5c16265cf3a54b9f3,1730390215,BUG: Remove incorrect check on value label length (#60156),1,5,3,0
+e7d54a54da8a179fbde5878dfb4e6440d0cfbac8,1730315190,BUG/TST (string dtype): fix and update tests for Stata IO (#60130),1,0,0,1
+d25b3c294f6ea8ae2b1cc52d037e60951bfae543,1730313258,"DOC: fix RT03,SA01,ES01 for pandas.set_eng_float_format (#60135)",1,0,0,1
+fc3aff432f6bd28d8f9ccacac94b202ddc6040b1,1730233169,"DOC: fix RT03,SA01,ES01 for pandas.json_normalize (#60032)",1,2,2,0
+824750a6df1664ebd6ccb7d25fd2e74188845d02,1730233061,DOC: fix SA01 for pandas.errors.UnsupportedFunctionCall (#60072),1,0,0,1
+b9c6fa81ed9ed1247412a5e23e4e88feb3bb0427,1730232723,"DOC: fix SA01,ES01 for pandas.core.resample.Resampler.sum (#60037)",1,0,0,1
+0bbca468ab2f35797494c1a6ec9cfd89e10464db,1730232621,DOC: fix SA01 for pandas.errors.CSSWarning (#60030),1,0,0,1
+85c93d0521d51eb4f7083e7f5ab580ab1041b857,1730232584,DOC: fix SA01 for pandas.errors.OptionError (#60031),1,0,0,1
+e3a3a4a5fbc6451006822e08d1d54d991f6d2c3f,1730149518,ENH: Improve error mesage verbosity in string accessor (#59900),1,1,1,0
+e3e198f3cf0b7baac52ee9c5b45b54d997786d7c,1730135208,DOC: fix SA01 for pandas.errors.PossiblePrecisionLoss (#60061),1,0,0,1
+8d2ca0bf84bcf44a800ac19bdb4ed7ec88c555e2,1730034830,"DOC: fix RT03,SA01,ES01 for pandas.core.resample.Resampler.__iter__ (#60033)",1,2,2,0
+68d9dcab5b543adb3bfe5b83563c61a9b8afae77,1729541627,DOC: fix SA01 for pandas.core.resample.Resampler.ohlc (#60036),1,0,0,1
+f1bdd0fa571e8689274c8dc7ba62ae503d74a568,1728667184,DOC: Fix `GroupBy.ffill()` doc reference to rows (#60019),1,1,1,0
+4f328f08df90906198b3a3f955ab321018964f0a,1728566395,TST (string dtype): resolve all infer_string TODO/xfails in pandas/tests/arrays (#59686),1,1,1,0
+8303af3fd0e8d947c7d0722497f36a8e479be14d,1728500698,"DOC: fix SA01,ES01 for pandas.errors.CategoricalConversionWarning (#60011)",1,0,0,1
+3f423cd12efa69bebf43e0fda397952339a2ad79,1728494051,"DOC: fix RT03,SA01,ES01 for pandas.io.stata.StataReader.variable_labels (#60008)",1,0,0,1
+b3d0b9622bcd5bdf9733100407bd8b2695bc9af6,1728321335,"DOC: fix RT03,SA01,ES01 for pandas.plotting.lag_plot (#59990)",1,0,0,1
+e5dc0646bb4b945cec03cc328ac0989cfe0fa60a,1728321259,"DOC: fix RT03,SA01,ES01 for pandas.io.stata.StataReader.value_labels (#59991)",1,0,0,1
+3c2c5f425ba03508d323f793c933c14bebd39dce,1728236402,DOC: fix SA01 for pandas.errors.InvalidVersion (#59984),1,0,0,1
+4c9620545dcfdf69cc995cf14313e46b75385816,1728236370,DOC: fix SA01 for pandas.errors.SpecificationError (#59983),1,0,0,1
+8c0777ed0d00cafe32fbb1b37e40396898601490,1728236329,DOC: fix SA01 for pandas.arrays.DatetimeArray (#59982),1,0,0,1
+febfc0b32c92326a6ca3a4a0aa25dd4d88ab19ad,1728236244,"DOC: fix PR07,SA01,ES01 for pandas.Series.sparse.from_coo (#59980)",1,0,0,1
+05fa9583f7bc22796076b7e2a7b94058bebca511,1728148403,"DOC: fix SA01, ES01 for pandas.testing.assert_extension_array_equal (#59975)",1,0,0,1
+e740857e6399c589e2704da5376a0a28cc251a38,1728148329,BUG: fix to_numeric raises TypeError for Timedelta and Timestamp scalar (#59974),1,0,0,1
+b63c7954d5195b3999cd867b788758e412bf30e1,1728148204,"DOC: fix SA01, ES01 for pandas.io.stata.StataReader.data_label (#59962)",1,0,0,1
+24190fdb0efd781be9f0a886256edc595587c20f,1728148100,"DOC: fix RT03,SA01 for pandas.period_range (#59958)",1,0,0,1
+aea1643c6428cbf52abfa07b068c445149b98827,1728079836,"BUG: CSS strings truncated at "":"" (#59720)",1,12,3,0
+7f54bec678694b1bb8e91ab4dc8944431d1c7ae1,1728079792,BUG: Fix SparseFrameAccessor.to_dense return type (#59967),1,2,1,0
+58de332785ecac78dbea2d19b5a25253eecf78a0,1728076797,BUG: fix treatment of NaNs when .apply() function is used on categorical columns. (#59966),1,6,2,0
+139def2145b83d40364235c6297e1833eab7bb05,1727986186,BUG: fix html float display (#59930),1,1,1,0
+198ed865420c2a206dc062a32be47c7cc5e76bc0,1727971729,"BUG: pd.eval with engine=""numexpr"" fails with float division (#59907)",1,1,1,0
+f598670353311a6fff4e6e1e96074ccf0737e6b7,1727814822,BUG: groupby().any() returns true for groups with timedelta all NaT (#59782),1,3,1,0
+111ff84bb958cc7b13a060d9539f83b67ced8f02,1727711989,"DOC: fix SA01, ES01 for pandas.errors.ClosedFileError (#59924)",1,0,0,1
+d66d5823607ecf4c6d1f8eac9ae679863218f2ba,1727711949,"DOC: fix pandas.TimedeltaIndex.to_pytimedelta RT03,SA01 (#59914)",1,0,0,1
+d538a1cd1ad5d1e506c2dc36144e4cac5534858a,1727552312,"DOC: fix RT03, ES01 for pandas.core.groupby.SeriesGroupBy.agg and pandas.core.groupby.SeriesGroupBy.aggregate (#59898)",2,58,8,0
+cf12e6722cfaba646e7f0a1e5e8db88be8d076cd,1727548735,"DOC: fix RT03, ES01 for pandas.core.groupby.DataFrameGroupBy.agg and pandas.core.groupby.DataFrameGroupBy.aggregate (#59869)",2,56,10,0
+96de1f13103cd21417101de9d555f203cf93867a,1727548654,"DOC: fix SA01, ES01 for pandas.Series.sparse.npoints (#59896)",1,0,0,1
+7e5282f5f125406cff7fdf80b452e114adfa4c26,1727291689,DOC: Fix inconsistent and incomplete documentation of `pandas.eval` (#59855),2,22,11,0
+c5cfe5d32c7fef4d42e1b22e188a438b5607b804,1727289763,"DOC: fix SA01, ES01 for pandas.errors.EmptyDataError (#59872)",1,0,0,1
+22055e4d3d42c297b1c86306d77f7a27fad8dcf8,1727289539,"DOC: fix SA01, ES01 for pandas.RangeIndex.step (#59857)",1,0,0,1
+1ddf028c9469a9d6264171c4c79ef1691fe2c680,1727289498,"DOC: fix SA01, ES01 for pandas.arrays.IntervalArray.mid (#59867)",1,0,0,1
+cf79ac87545744d7c7af7e49b443b2ed0b3ed047,1727288553,"DOC: fix RT03, ES01 for pandas.core.resample.Resampler.ffill (#59871)",1,1,1,0
+e221fa48a5d5e61f9adc830ed33562548bea9dd4,1727288518,DOC: fix RT03 for pandas.date_range (#59868),1,0,0,1
+f049159d8245959bf313e05d1109ed33f778a077,1727288396,"DOC: fix SA01, ES01 for pandas.api.types.is_object_dtype (#59865)",1,0,0,1
+e38409c304f8da88efd7cf074819a1cf7d12be31,1727288340,DOC: fix SA01 for pandas.arrays.BooleanArray (#59866),1,0,0,1
+7543426cdf2728635e92b59585203963035ae536,1727288277,"BUG: Fix from_records() column reorder issue, if columns!=None use passed param (#59717) (#59809)",1,1,1,0
+0962007726634e55f75150db82aadb754bea9752,1727287156,DOC: fix SA01 for pandas.api.types.is_interval_dtype (#59863),1,0,0,1
+7cebd7822ba0598f53fdd6dd8141c66b949c9023,1727286731,DOC: fix SA01 for pandas.Series.sparse.fill_value (#59858),1,0,0,1
+b81ed16389385ad1272e94d2796db31ce8ccbafd,1727286574,"DOC: fix SA01, ES01 for pandas.Series.sparse.sp_values (#59859)",1,0,0,1
+b91be12f8854d87e0f1c6cf9e2db7a5e68983be1,1727286363,"DOC: fix SA01, ES01 for pandas.api.types.is_float_dtype (#59861)",1,0,0,1
+dc24410c0fbbfff2b191247dc7dc963cc92c0321,1727286306,DOC: fix SA01 for pandas.api.types.is_int64_dtype (#59862),1,0,0,1
+2cdb97e2f806d83965c7dee8fb5fcf164a340379,1727139099,BUG: Fix precision loss in read_json (#59284),1,1,1,0
+71b395f2cf513f7c4ef8b50c608072bf3950e596,1727013448,DOC: fix RT03 for pandas.core.groupby.DataFrameGroupBy.hist (#59870),1,1,1,0

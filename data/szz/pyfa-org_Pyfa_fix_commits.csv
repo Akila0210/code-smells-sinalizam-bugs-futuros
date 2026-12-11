@@ -1,0 +1,27 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+2c68a38e07ab50799f0fc03b4d3b60c759fe351e,1785095493,Fix update dialog crashing the app when the WebView backend is unusable,2,29,7,0
+cd33f9c8536268eb037fde64ddadb090aa55de2d,1783541992,"Added Dynamic Resolution for Application Profile Graph Fixed bug in attribute min/max caching not storing none, causing excess queries. Added helper getAttrNameById function.",1,13,4,0
+3430074631fd9955703761841579d94ecebc2911,1783446137,Fix one of mining rigs,1,4,3,0
+5924c97d258346d6445670a63ecde86e38ac86f7,1781517326,fix: Change export lines to use typeName for mutants,1,2,1,0
+17721f16e5a6327c02c4a2e089d1f217d6079f09,1781014482,Fix EM ability stacking penalty,1,1,1,0
+467b2c2739dfda204d9ceeee17755ee53041aae4,1779713023,"[FIX] fixed an issue that Chinese, Japanese and Korean characters dont display correctly on graph",1,0,0,1
+c07f8d8d1a746248785a8167d888e559c96c9e7e,1779392371,Fix web drone rig effect,1,1,1,0
+05fb350d4f7af1d0b21b02aceca80bcd69fb889d,1776095968,fix calibration points overflow text styling,1,1,1,0
+84f532284e1e81b25eafa6529ad0c9bc8dd3ef4e,1765992665,fix: remove debug statement,1,1,1,0
+ccbe88d3bfecd33bb86f1335043ad8dc33d2ef82,1765992396,"fix: Fixed clipboard issues on Wayland, using pyclip instead of wx",2,44,3,0
+84fbc0a46ca8a94491132ba931d97a7af4d3573f,1765289318,Fix clipboard on my wayland installation,1,3,1,0
+b92913cbf96be2973d83c89cb71ba33859109e78,1763837875,Fixed bug with Clipboard on Wayland,1,13,1,0
+e0e1c1ce03ddcebc0288f5a0cd03014daa1cf9f8,1757582235,Fix BCS group name,1,2,2,0
+b24a3c7220a6552e07421b4deb3f7ab8059bd252,1748441198,Transfer today's komodo/nharb fixes,1,1,1,0
+b0fa8f1b8cd0ab735d7782ac9dc719d65dd50f7d,1748047108,Fix civilian missile launcher in graph,1,1,1,0
+b6d8582867777eb4ae9371bd119f946435da1530,1736807246,Fix standup fighter export,1,1,1,0
+59847c375606b7d2706c61580d2946896a79d9c9,1733401016,Update for today's patch,1,0,0,1
+08d4e852d368978e344adf2cbdaad7cb5ffb612a,1732746349,Fix comparison issue which broke graphs in some cases,1,1,1,0
+da1d42b57875aef659b7afa822ad1df85e2cb932,1732645004,Fix drone sorter for EFT export,1,1,1,0
+219173c43e63a1e0760d13c496c02fec779c893b,1731471217,A few fixes for breachers on graphs,2,7,3,0
+c660e4058c7ddd20a2fafde0ef5580c2211dc8fd,1731419392,Fix graphs,2,4,2,0
+7664b00b59ea2310c56b3f97e4270b6ba0bb63bd,1731419141,Minor fixes,3,6,4,0
+401fc671d400dd0fb9ea2abdeb0695c6d8b02139,1731138055,Fix a few regex warnings,2,2,2,0
+229dd0ddaeae1346a313ccca38e8e11c3680fb2c,1730531721,Fix sorter for structure fighters,1,1,1,0
+3892dfc78cb5d100c04ecb864734b9d4485ef513,1727355146,fix arbitrary content being dragged and dropped causing errors,8,0,0,1
+32fd38ad7ce87d1f9eeaca1519e215df0cf46727,1723715441,Fix wxWidget crash caused by GDI id limit,1,0,0,1

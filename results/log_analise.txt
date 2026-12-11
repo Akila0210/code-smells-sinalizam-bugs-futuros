@@ -1,0 +1,14 @@
+Input: ../data/dataset_arquivos.csv  included rows: 35160  RQ1/RQ3 base: 32462 
+RQ1 done 
+RQ2 done 
+RQ3 done 
+S1 no DPy errors done 
+S2 no networkx and Flexget done 
+S5 latent bugs (buggy_ate_T) done 
+S6 no projects with <10 fixes done 
+S7 funnel projects only done 
+S4 cut-off >0 done 
+S4 cut-off >5 done 
+S4 cut-off >20 done 
+S3 done 
+Total time: 10.6 min 

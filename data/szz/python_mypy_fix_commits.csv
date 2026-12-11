@@ -1,0 +1,378 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+cd677205658299a81c7052a96d5c83349cb2aed1,1789507010,[mypyc] Fix name conflict when creating CPyFunction variable (#21992),3,3,1,0
+0331d0480fd65528c3ee98e3beff0eb9a0bcdc0e,1789460582,[mypyc] Fix compiler crash for empty async with body (#21984),1,0,0,1
+75b6d3c3c316d4d6c7b844da59bb0b443290a2eb,1789294184,Don't error unnecessarily about new syntax in dependencies where we ignore errors anyways (#21883),1,3,2,0
+cb02891231177c1230ca017bc65a8206804db8d5,1788910084,fix callable enum narrowing (#21946),1,0,0,1
+fbb46ae2a39ee94fd4168a788aadf7f4a5196bb5,1788782031,Error on unicode surrogates in mypyc (#21936),3,2,2,0
+451533639de7782ee9d4d0abc46a42a65ce95962,1788777900,[mypyc] Fix error handling when unboxing tuples (#21952),1,5,2,0
+3ad6157f9b66e71738bf39cae939aef7c3fd7ea8,1788286686,Fix match statement narrowing for self-matching class patterns with literal arguments (#21918),1,1,1,0
+754edc3d260edfd31e5be6e9ae61b461e6a7c92a,1788263582,A proper fix for sentinel problmes (#21919),5,24,2,0
+44c0d9f1efc39af78da28fced51261b022252fec,1787812704,Fix sentinel identity loss through generic substitution and inference (#21888),3,0,0,1
+d1173b8f4c7d53552c5529ecb893528242214a5b,1787247712,[mypyc] Fix handling of failed cast in non-native attr setter (#21877),1,7,5,0
+ed90eafe48f0c21cb578a93f4ec2838c407707dd,1786372066,[mypyc] Fix crash on double yielding Iterators (#21826),1,0,0,1
+0221c8018430c27607ff5e41d3127bd48a3e6170,1786368157,Fix crash when unpacking return value from overload (#21830),1,2,1,0
+20a49fa20e409b175ec33fef48853f480503722d,1786012406,[mypyc] Fix `default_factory` for inherited dataclass (#21785),1,2,1,0
+d79a9e684c86c1e8265d673c01b28ce9072f06e0,1786011416,[mypyc] Fix function wrapper descriptor for static/class methods (#21811),2,5,4,0
+82dd3af3e03bb71a966d1266d1fe1ca2d6c23a4c,1786006733,[mypyc] Fix inconsistent vtable method prefix (#21812),1,3,2,0
+60fa82e5d8984020cb741a62020671dacdfc482c,1785374912,Fix strict optional with generic defaults (#21788),1,1,1,0
+67eecf07fea3fa4bbaab9d46cd28372a8ded330b,1784162923,Fix another variance issue with `__replace__` (#21737),1,1,1,0
+82e8498c19494edebee08dd615470443ec53fffc,1784110973,[mypyc] Fix memory leak in `Exception` subclasses with instance attributes (#21719),2,17,5,0
+77ccc7a4d0e15aa0b7f905e348e1c66e37c5d646,1783536513,Fix custom equality handling for membership narrowing in static containers (#21706),1,3,1,0
+f5163c011078ef66753cdf706b7b2dd14da401ab,1783457551,Fix variance inference issues caused by dataclass replace (#21694),1,1,1,0
+b6d93f5a26abcb8554d9938b162ce3eda74b4ea8,1783454041,Fix regression in dataclass narrowing for Python >= 3.13 (#21675),1,1,1,0
+cfc07346408d92ac91c18e3698c74b9c0d3a4a65,1783424350,[mypyc] Fix unsafe borrowing of instance attributes with free-threading (#21688),2,2,2,0
+1462b4ec41ea12514b89e919ab15587378eb04c2,1782993931,Fix error code of note about unbound type variable (#21668),1,0,0,1
+79a769ac7834aeada0a9af516f8bd8cdacd28542,1782817588,[mypyc] Fix reference leak when setting unboxed refcounted attrs (#21657),1,1,1,0
+24335663f560c3e2b1311464f0edd80e88ea5ff8,1782313470,Fix skipped imports considered stale (#21639),3,29,15,0
+3179030edcee070153b29cf21e06a0966beb088c,1782151610,[mypyc] Fix handling of invalid codepoint values in librt.strings (#21634),1,1,1,0
+9d5e32c76ef28862cb373ee1a33db9268406b83f,1782131942,[mypyc] Fix non-deterministic compiler output due to frozensets (#21631),2,20,5,0
+5ef090270579013c337a9bcc79e2c58417f09538,1781889414,Fix the exportjson tool (.ff cache to .json conversion) (#21628),1,0,0,1
+0f9676e3999afdf17ccdb67f2a8c26062fb44407,1781516212,Add function definition notes for `too_many_positional_arguments` errors (#21410),2,3,3,0
+e15a6d58da79c9703812b9102e6c18e09351b830,1780660896,[mypyc] Fix name lookup when class var and module var have the same name (#21594),3,3,1,0
+363be141eb198ab4526ae9d6dedb02b7aa462475,1780482133,Fix crash on invalid recursive variadic alias (#21572),6,13,8,0
+4c8f9944ead815e264bcb71cd5f0e8eeb2a75689,1780332920,Fix constructor calls for union-bounded TypeVars (#21571),1,6,3,0
+49ccd26eb29e8937b70e4991cd2fe41835dc2ad7,1780078633,Fix crashes on variadic unpacking in synthetic types (#21555),2,9,2,0
+94838b0f9c3b37af02e1924b60254a49bb138eb7,1780053571,Fix TypedDict indexing with literal keys in comprehensions (#21556),1,1,1,0
+c2fd9d333127b3f39cdb9ef53288b97bb24d58c4,1780015121,Fix crash on unhandled meet variadic tuple vs indtance (#21558),1,1,1,0
+5f9371e7bd79428c1565f5841aa4859cb148fe24,1780012372,Fix crash on deferred generic class nested in function (#21557),1,1,1,0
+1d6905a7ddec3ad3d0d947f3ed8736587e0297e4,1779982740,Fix various bugs in TypeVarTuples with defaults (#21544),3,23,5,0
+8f4c84052cbb4cda3042287da0039754436eb49f,1779930137,Fix crash in new-style type alias with variadic unpack (#21551),1,1,1,0
+47ca4c247c38b77a1267b12127db1eee6c89487a,1779797469,Fix various crashes on recursive type variable defaults (#21491),9,101,24,0
+55ee0bd397e22361aae5fa6d8feb1f2bc140ba5e,1779382548,Fix type variable defaults depending on previous variables (#21526),6,87,12,0
+cde4779e2347e7fc665717d288591b03138467fd,1779379157,[mypyc] Fix non-deterministic class struct layout under `separate=True` (#21530),1,4,2,0
+ab8e4bf1305416372ea70076193a766800f26410,1779295776,[mypyc] Fix missing cross-group header deps in incremental builds (#21490),1,14,5,0
+9b96cbe2a81e2844be5fc329f28afaf863680810,1779270902,Fix edge cases in variadic tuple subclasses (#21518),2,11,4,0
+3a969d1af84cdda459f5403e15a978d4ed67b46c,1779238023,Fix crash for empty Annotated type application (#21503),1,1,1,0
+d23f5f0026eecbdb3fda97ebe3155867e78f0924,1779225731,"Fix false positive ""Expected TypedDict key to be string literal"" for Union[TypedDict, dict[K, V]] (#21511)",1,1,1,0
+5e0c27498cad785997588579d819a3885608a7eb,1779200850,[mypyc] Fix cross-group call to inherited __mypyc_defaults_setup (#21481),1,2,1,0
+db331b44ac2b4ef35b138cd5ecba7731c656ca4c,1778654436,[mypyc] Fix reference leak in mypyc bytes concatenation (#21469),1,1,1,0
+d62a508bd9730ac12f6a2e4c2e2c6eb701eed22f,1778620764,Fix crash on Unpack used without arguments in class bases (#21470),1,0,0,1
+010f0a2c4a5e4b7ac4e9fd1388ac072ffd2e8e5d,1778396898,Fix nondeterminism from nonassociativity of overload joins (#21455),1,0,0,1
+38b1bdfd6cd0f9b89500eda40836b74826b7123e,1778395801,Fix function call message change for small number of args (#21432),1,0,0,1
+675b6bfe780cb8188f643c6b15bc2be43b5974ed,1778235304,Fix broken refactor of awaitable generator patching (#21435),2,6,2,0
+d0b3fb3c89851f10edce10bb425676f400898e00,1778160419,Fix type variable with values as a supertype (#21431),1,0,0,1
+3f0c355b7b5fbce50fc192a697bbe4f214e01253,1778151545,"Fix crash on partial type, --allow-redefinition, and global declaration (#21428)",1,1,1,0
+bb3e49794d0581b1454b487b845c93efae4a9753,1777997300,[mypyc] Fix crash on accessing StopAsyncIteration (#21406),8,18,8,0
+b7a8bab4e5385adf2457f6644aa70a8fceab9113,1777961371,Fix negative narrowing for containers (#21411),1,0,0,1
+eb0caa1f6cf7526cebc4846ebcd5442baceb0896,1777619285,Respect JSON output mode for syntax errors (#21386),2,3,3,0
+c3571fadbead12b3ae5c130805d5c02ebdddf48a,1777387561,[mypyc] Fix incremental compilation with `separate` flag (1/3) (#21299),6,63,14,0
+c4b9a29505430433a6d8b4853bb3c02b42740017,1777378277,Fix narrowing for AbstractSet and Mapping (#21352),1,12,2,0
+680c1ac3fa274b757a5f55a77f6b0b99e9e1e82c,1777116223,[mypyc] Fix capsule deps of librt.internal.(Write|Read)Buffer (#21329),1,6,3,0
+cf845c1ba897b11ac583da31de5417aa28b9ce5c,1777072010,Minor fixes in parallel checking (#21319),1,2,1,0
+3b2b1dda51ddc43d4f81be7877ba3b0e3908f0da,1776943720,Fix pathspec error (#21296),1,4,3,0
+781f1e644ccfb9e7a5a3890449edc23a22f11dac,1776877284,Fix sequential bottleneck in parallel parsing (#21291),3,35,6,0
+3bf45e6c793821a3506f973977aba317fdf0f425,1776874787,Fix #20958: Support .git/info/exclude for --exclude-gitignore (#21286),1,0,0,1
+2dc89dc78007989614200ef81e739f87b94008e6,1776772278,Fix slicing with nonstrict optional (#21282),1,1,1,0
+3c3065cb106e22205365b7f0e74b6c77c95bf4ae,1776441777,Improve error messages for unexpected keyword arguments in overloaded functions (#20592),2,1,1,0
+410f9339916d836b10a286adc1dae43d9f12d251,1776403250,Fix stubtest false positive for properties with a deleter (#21259),1,1,1,0
+d779750db937ade369e273da5c6779357782b76e,1776382096,Fix plugins logic in split type checking (#21252),4,9,4,0
+aac73607235d26860c7417bd073d4bfae6c2ec83,1776334223,[mypyc] Fix `@property` getter memory leak (#21230),1,2,2,0
+fc410cb7c06c72e576a76e8a75e8bab4f3f15186,1776333827,[mypyc] Fix semantics for walrus expression in tuple (#21249),1,1,1,0
+a475a9aee837139c293bfd987c3ab25876fc62b5,1776269673,[mypyc] Resolve type aliases in function specialization  (#21233),1,2,2,0
+d0f55505ed6ac60e5917b5943534228f864fb6a6,1776252829,[mypyc] Report an error if an acyclic class inherits from non-acyclic (#21227),1,0,0,1
+f1ff74d8b4d78ea2d724fbe5ca83cb80bf62eb80,1776246803,Fix various test flakiness on Windows (#21220),2,9,4,0
+19cf4d95546f2f6bf1004b2575465df11e738e20,1776185454,Fix Windows IPC race condition when using parallel checking (#21228),1,4,1,0
+8f2e6ad835c6499b42492bcd45265f83679a4bc9,1776109228,Fix is_overlapping_types for generic callables (#21208),1,0,0,1
+f854e357e07f5da7f486f9f6a11d984cef443e5b,1776094756,Fix self check on macOS (#21214),1,1,1,0
+289f408f5766438017adf48de08fb43725de1fdf,1776088944,"Fix match statement semantics for ""or"" pattern (#21156)",1,4,1,0
+5666c91dc1f3458ac61fd5aaad20eaa03f7eeb92,1776041019,"Use WAL with SQLite cache, fix close (#21154)",2,3,3,0
+fed35934e09d2c3667be3ea072f63afb2ab40520,1775856959,Fix parallel worker crash on syntax error (#21202),1,10,2,0
+f39494647808588b2be3d76eea00620d813c472c,1775760964,Fix narrowing for match case with variadic tuples (#21192),1,2,1,0
+1c815c21ed09e99c99adf5aa04d9233772bef7bd,1775249469,Fix narrowing with chained comparison (#21150),1,2,2,0
+e70166a34c9b3ddd2aab46f4ec8799fa484cc6ad,1775248377,Fix regression for catching empty tuple in except (#21153),1,0,0,1
+bdb0dd499453584911c3d10dfb8a618ea53c699f,1775246416,Fix reachability for frozenset and dict view narrowing (#21151),2,3,2,0
+ef7e8a6bf68f897ef6d42cd46322d2318f206d08,1774889844,Improve error messages when positional argument is missing (#20591),1,13,3,0
+620af7057dc25f3ef856ee885237609be8526852,1774885821,"Improve ""Name is not defined"" errors with fuzzy matching (#20693)",1,0,0,1
+978b711c21adadf5dae4db80127ddf270d79af5f,1774487557,[mypyc] Fix range loop variable off-by-one after loop exit (#21098),1,1,1,0
+abbeb7305c873866b901af2faf7b58b8c4acaf29,1774370761,[mypyc] Fix memory leak on property setter call (#21095),2,2,2,0
+e7045784c33597d278fe386b7891d18d08fe2063,1774285238,[mypyc] Adjust gcc flags to fix librt.vecs compile error when using -O3 (#21093),1,0,0,1
+3cf57e1152411544429d19d46bfa8022e8e02dd2,1774281997,[mypyc] Fix undefined behavior related to empty vecs (#21094),1,2,1,0
+c73021f5657ced951370d34d1d1446ff47b7191e,1774263222,[mypyc] Fix `ClassVar` self-references in class bodies (#21011),3,0,0,1
+ac071665b3055bac6748194f267550eff7a78877,1774028583,[mypyc] Fix cross-module class attribute defaults causing KeyError (#21012),3,8,4,0
+87576c604602a006370b524c82dc07419ff46b8a,1773913212,[mypyc] Fix shadow vtable misalignment for `@property` getters/setters (#21010),1,3,2,0
+72a24313a069397ffc24f3a87e99f9a96e3c81eb,1773844335,[mypyc] Fix lambda inside comprehension (#21009),6,13,6,0
+7ff36effcdbc01e6786424278b56037eb5cbc163,1773786281,Write errors to a separate cache file (#21022),1,25,12,0
+33bc7126082594208e98b45d37f33ec857577569,1773159329,[mypyc] Fix vtable construction for deep trait inheritance (#20917),1,1,1,0
+656b09ab6708b103738d24202bd01bca3029f5fd,1773109337,"Use ""parameter"" instead of ""argument"" in overload error (#20994)",2,3,3,0
+f3e2a9773212ce894601e7be9a9ccd155112351e,1772815469,[mypyc] Fix `__init_subclass__` running before `ClassVar` instantiations (#20916),3,1,1,0
+1952636005118e41eb0a78a689e4dae39f84339a,1772663941,Fix match statement semantic reachability (#20968),1,4,1,0
+5c78458b58676ffaf9c4a3a2c652a145bffa9712,1772612858,"Correct `check_default_args()`, its relates and error messages (#20964)",2,16,6,0
+ea8c8f9ebb3971e3fbe00c89d136217b83557589,1772612674,Update error message for parameter overlap in TypedDict (#20956),1,1,1,0
+e90092377447d61f0a166580315711d36d604680,1772612126,stubtest: attempt to resolve decorators from their type (#20867),1,3,3,0
+c32b3924754d2c87663e711c9614dbfdde904b31,1772535410,"Correct ""Duplicate argument"" error messages (#20957)",3,6,4,0
+c4c97647578e015acaade3e98e638a601ddf3297,1772502780,Fix error code handling in native parser (#20952),1,0,0,1
+8cd6d898bf0797da085dacae4e5f9e803dd23e80,1772495325,Show an error when old and new redefinion are enabled in a file (#20920),2,0,0,1
+1d8ddd5949c3ce1af6ba5ef7adee841740a1691c,1772292795,[stubtest] Fix crash on instances with redefined `__class__` (#20926),1,0,0,1
+0cf9c02ec550bea35363ec050257439388968dc6,1772199711,Fix binder special-casing to apply to nested unions (#20912),1,12,4,0
+afb99ebbc180153ee7e6acd052797f38469493b1,1772193993,Fix union edge case in function argument redefinition (#20908),1,1,1,0
+a20e897b946295b88cf02ee4289744d12b0e757a,1772127240,Fix match statement narrowing reachability for tuples (#20896),1,17,5,0
+a9289d6371da0727c904f3fde9a5c094f05f360f,1772037650,Generate error in mypyc if using Python 3.14 t-string (#20899),1,1,1,0
+6d723a82604ddab246e07c47e66927d23e70ec0c,1771938894,Fix changed on pop with multiple variables in binder (#20892),1,1,1,0
+1e0ee99ced387cd7ef3f8e18cbb886b73f68d84f,1771894454,Fix regression on redefinition in deferred loop (#20879),1,0,0,1
+270a01d44cdf5f27b8e8328e94452b2a5332a5a2,1771875348,Fix loop convergence with redefinitions (#20865),1,4,3,0
+a57d3b0959a572dc521047985b597bc2c2c2eefd,1771858950,Fix incorrect fast path in is_same_type() (#20874),1,1,1,0
+837052e9f853026077c88276a11fad1bae2ad506,1771808042,Add function definition notes for `missing_named_argument` errors (#20794),1,0,0,1
+6d30d75a36eded7260dd967ac56464e1e8920a2b,1771595364,Invalidate cache when --enable-incomplete-feature changes (fixes #20845) (#20849),1,0,0,1
+70de10e410bd0f72de814533f703d150d57ec1a8,1771324948,Send early errors to workers (#20822),5,53,23,0
+1102e913d559eccd3caca78c0d850359aa196ecd,1771246704,Refactor/cleanup error handling code (#20814),6,334,49,0
+92a78583b1cd0c9d0cc3966dfc534020128888ca,1770916122,Fix undetected submodule deletion on warm run (#20784),1,4,3,0
+fe6fe1d047a88f4dee097b3e421da39ed6787246,1770912149,Fix staleness on changed follow imports options (#20773),2,2,2,0
+fbd4cb6750f78fdd57ddc1ef1ff81884c8c4b32a,1770832547,Fix narrowing with final type objects (#20743),1,3,1,0
+c8c9d572d011fef575014f1a0ef85d1a89678e2b,1770652592,Fix crash in vec len() plugin (#20774),1,1,1,0
+79e9c78d6b142a7b8bba4609f079c30843536654,1770413804,Fix narrowing for unions (#20728),1,9,3,0
+1d18566919ab18ea53e38283bf9516fe2e33548f,1770386871,Fix crash on partially typed namespace package (#20742),2,2,2,0
+525c6d16e470ad2a2ff38afaf936bdc32528d50d,1770371716,Fix bug when narrowing union containing custom eq against custom eq (#20754),1,0,0,1
+62575badd8000fb0a4d68f090398ecc4cc5bbf6e,1770371147,Fix indirect dependencies for protocols (#20752),1,0,0,1
+7fdbed08d130962125ad206f50ffd4b0cc49f0be,1770275211,Fix matching against union of tuples (#19600),1,39,5,0
+ec4c463861fd8683f85fa0c34929e8fca499530f,1770047984,Short term fix for bytes narrowing (#20704),1,1,1,0
+9542fd41b22ba0a9142cb6cf0d515530c0b56b42,1769951039,Fix: internal error caused by the generic type alias with an unpacked list  (#20689),1,1,1,0
+185b2c955cedfb0200dc79a7f0ab74ba87631774,1769724454,"Use ""parameter"" instead of ""argument"" in unpacking error (#20683)",1,1,1,0
+5917b80053e58c585ad2854af288e9c797edce48,1769715364,Fix regression to chained containment (#20688),1,1,1,0
+e858d5d85e4face5f665ca22d9428b5ed549f282,1769712782,Fix isinstance with unions of tuples (#20677),1,2,1,0
+956e3abc56246908b36aa8a133a7cc3698c6a5dc,1769712773,Fix narrowing related code for types with overloaded __new__ (#20676),2,2,2,0
+375ad43c92dd52d3248b7882014e992e94ca2f61,1769705966,[mypyc] Internal: use emojis to highlight IR errors in tests (#20684),1,2,1,0
+7029712ac6e6ef3b0dc665976d36afd4f32d083d,1769692233,Fix deferral logic for special types (#20678),3,3,1,0
+bfe5024c0b880b6c77e89b907cef25659ee4f18f,1769692157,[mypyc] Fix crash on multiple nested decorated functions with same name (#20666),1,2,2,0
+e711be31486b0ef008d5dec503b86dc0db9183e1,1769523955,[mypyc] Fix undefined attribute in nested coroutines (#20654),2,3,3,0
+d4756593cfc8c55413052c598d043ff532c9a15f,1769451947,Show error locations in other modules on warm runs (#20635),8,18,9,0
+3703273d2e8e8d51ddf4cda27efc61f9e0c4f2f7,1769103734,[mypyc] fix: Final load in unreachable branches (#20617),1,8,3,0
+32897bf669b071b7b84b92561edfc24617c8daf8,1768912218,Fix false negatives in walrus vs inference fallback logic (#20622),2,32,6,0
+cf508c201065f5ba0d4a7f49d58993fd603abb06,1768721108,Fix spurious possibly-undefined errors in for-else with break (#19696),1,0,0,1
+269e7ee9dafc4f591f921d253cbce96c4dc86f8b,1768711923,Avoid false `possibly-undefined` errors due to omitted unrequired else statements. (#20149),3,6,4,0
+041aa5d603b24c2b6293a186d64e5d5d9b0b876c,1768711876,Document undesirable generator expression behavior in test and fix one case (#20594),1,1,1,0
+af1096450cb3f05ce58db4895e256aca6183a4c6,1768710812,Fix enum value inference with user-defined data type mixin (#16320),1,6,3,0
+d87132f7de9e6dee57fa7c15171d58d5ecb0786c,1768489623,[mypyc] Fix coercion from short tagged int to fixed-width int (#20587),1,31,4,0
+d308c0b980673244b999a9b6c19d5665b3ea5471,1768474793,[mypyc] Fix generation of function wrappers for decorated functions (#20584),1,0,0,1
+c3c7eb1f065f3dffc42f574422ee895d63e1e65c,1768383709,Fix librt compilation on platforms with OpenMP (#20583),1,0,0,1
+458fb3620391e2bccdae9135c75f566b2412f458,1768359577,Fix slots issue with deferred base (#20573),1,5,3,0
+2f86b1c7e48082545bab617f5633b9f869a77062,1768351596,[stubtest] fix duplicate errors with invalid line numbers (#20417),1,0,0,1
+1b8e1a8847d3dfc6e038e19c5f67c1045f8a190e,1768289871,Fix crash in split_for_callable when passing values to variadic generics (#20543),1,3,2,0
+4ac35baa2e3f4720efafc58dfd06b1402a82edfd,1768006038,Make overloaded constructors consistent in error messages (#20483),1,15,6,0
+37f35dbfd4a9c7f3a83d810728685ed64c9ca376,1767978167,[mypyc] Enable assertions in tests and fix failures (#20553),1,0,0,1
+5f90caf9c21d7af855bf83857793b44872c8c119,1767895018,[mypyc] Fix and clean up bytearray support in primitives (#20550),1,1,1,0
+c71fdb0bf97ca6a0aa3c0709d695c8ff9b778468,1767647713,gh-20512: Fix specialization leak in generic TypedDict.update() (#20517),4,10,7,0
+56c33f251cb6b3791297fdaa57453d4afaa8c4dc,1767602010,Fix conditional_types remainder for structural types (#20450),1,26,7,0
+e7f461988b6dbcad6853002c1a18af4c9f5a1ec6,1767384283,Fix crash on circular star import in incremental mode (#20511),1,0,0,1
+525e54a82a818b174c5577da2856a0e23aaab769,1767299788,Don't read errors from cache on silent import (#20508) (#20509),1,1,1,0
+da4796a1aafcbbcc9b368461cf49e933307e107f,1767055719,More robust fix for re-export of __all__ (#20487),1,2,2,0
+29766b2fb0365defde18e7ea711907eb7b54c9d8,1767053373,[mypyc] Fix unsupported imports for type annotations (#20390),1,18,2,0
+0a6f9ab5ef05b2194022e99a78522931b2e9c01c,1766876053,Improve error message for invalid Python package (#20482),1,1,1,0
+1c866bf0e7ae7570c476a58db515d71752804489,1766867984,Fix whether `MemberExpr.expr` represent `self`/`cls` inside methods (#20480),1,4,2,0
+04efeb2c0e4b75761789143df44a65a2089a7fc3,1766531146,Fix crash with tuple unpack inside TypeVar default (#20456),1,0,0,1
+d06d3d9cfd6611c0e64c0df59fc0449754e47ed8,1765838436,Fix `--strict-equality` for iteratively visited code (#19635),2,5,1,0
+65f35f999ff2e4b17bf43568d03dfdeb2dd2ac10,1765760271,Error for invalid varargs and varkwargs to Any call (#20324),1,12,3,0
+319d2a5d08ad6853f5c39511c71d3044144146e4,1765754223,Patch `check_op_reversible` to support `tuple` subclasses. (#19046),1,7,3,0
+bc2481a9b9dc2ffc856dbdff1fb619dbc8ebd7dd,1765753681,refactor `visit_conditional_expr` to fix ternary behavior (#19563),2,26,8,0
+a08b6234ba543fc121005492d1881d9994fea3b8,1765664660,Fix noncommutative joins with bounded TypeVars (#20345),1,4,3,0
+6adb7a4a250d0fe11c3bc08859d6fd448a7dc7e4,1765449663,[mypyc] Fix calling async methods through vectorcall (#20393),1,2,1,0
+9526211b40c3c1a1f52cef7bd4e41ce1da19c149,1765327864,Serialize raw errors in cache metas (#20372),2,17,8,0
+488f3c7a6e433debcba0ab1a30f234dd3fb3ac43,1765265245,[mypyc] fix generator regression with empty tuple (#20371),2,12,4,0
+88cf8e08f3e04f797d216869df0f8d5e030aa07c,1765206130,fix: optimize overloaded signatures check (#20378),1,1,1,0
+5e2f65b02ede34ddb1f4229d6915f7905f365eb2,1765036260,Fix lib-rt/setup.py so it can be run by build (#20369),1,0,0,1
+c2a9642cf3b23fa5d7c0a895aef90f476adf364b,1764640201,"Fix str unpack type propagation, use dedicated error code (#20325)",3,3,2,0
+25cf74b1f3a54009a30a069150bce8e23cc9a613,1764597969,Fix crash on typevar with forward ref used in other module (#20334),4,4,1,0
+67df1163e5e2d197795811d8083da6afd13fb4f3,1764520201,Fix crash on star import of redefinition (#20333),1,0,0,1
+66bfe8cb48451c3b61bc404206b1e04d67fe2c98,1764427323,Fix crash involving Unpack-ed TypeVarTuple (#20323),1,0,0,1
+ece4d41e2c1b8e67fd099291c54562020d24ae7e,1764373422,fix: unpack unions inside tuples in except handlers (#17762),2,4,3,0
+4f5425e9059965de737a417bea277796e6c04c3e,1764370401,fix: Ignore empty error codes from 'type: ignore' (#20052),1,1,1,0
+a7e477ff046b4b83d7e106f28fd32cca413b2249,1764363904,Make NoneType annotation error a new code (#20222),2,1,1,0
+03b12a1309b22f2aa5aa4c4fe1089b796b48adca,1764267670,[mypyc] Fix vtable pointer with inherited dunder new (#20302),3,4,4,0
+eb49662e0c6aaf164626d27ce01b638f4c164f57,1763938148,Fix possibly-undefined false-positive with nesting (#20276),1,1,1,0
+9a03b8135d53d8b015a6b1db763ea558bdc80a67,1763883201,Fix error on instance property and init-only variable with the same name in a dataclass (#17219),2,7,5,0
+b05fd6314ee741dd906713550c722e61ac126fa6,1763881810,[mypyc] Fix crash on super in generator (#20291),1,1,1,0
+a749368dc3bf18a4589b2865e47e562383eddba7,1763842018,"stubgen: Fix mis-parsing of double colon (""::"") (#20285)",1,0,0,1
+f24678faacf26966daef558f9c94f552b9f809bf,1763641046,Fix crashes caused by typevarlikes defaults in-place modifications (#20139),3,28,8,0
+66797fcdac4ac63b1c7f90ef31cfd104afb0a99b,1763474122,[mypyc] Fix calling base class async method using super() (#20254),1,1,1,0
+0c6593b117ae3be29d9549c7baa81f591953836c,1763462854,[mypyc] Fix async or generator methods in traits (#20246),1,0,0,1
+8e2ce962dba5a83128c9ee8f55fc001a8fd4d28d,1763059879,Fix annotated with function as type keyword list parameter (#20094),1,12,6,0
+568b945c299cb921e937fa21c847004a39993c2e,1763034370,Fix crash on recursive tuple with Hashable (#20232),2,5,2,0
+3c30736847141e6212701647de95bc0da2728a7f,1762225017,Fix errors for raise NotImplemented (#20168),2,5,1,0
+5bdfe7ef86ea45dc7da0d618104ae93537bc7c6c,1762191011,Respect force-union-syntax flag in error hint (#20165),3,14,6,0
+62770f484007a8f7a3ea4dbab0959772b3cf2267,1762174457,Fix type checking of dict type aliases (#20170),1,1,1,0
+40821bfaac5e42a5f569758b2fc4ea25e563162a,1762173962,Use the fallback for `ModuleSpec` early if it can never be resolved (#20167),1,1,1,0
+842a8fdcaa711c92c1067d373098844eb7d1ab57,1761588975,"Add a regression test for #15979, and fix linecount-report for Windows (#20111)",1,2,1,0
+28536b5338df20465a8bc98fd34859e0714cba46,1761587180,Fix IsADirectoryError for namespace packages when using --linecoverage-report (#20109),1,0,0,1
+00df9a65e196f775d98947a2ca0c377afa4cb236,1761585101,Fix an INTERNAL ERROR when creating cobertura output for namespace package (#20112),1,3,1,0
+0ece662da24111c25345fdba5e69346bbd5c287f,1761583306,[PEP 696] Fix swapping TypeVars with defaults. (#19449),1,3,1,0
+fb16e938d12f6b24b5edf8023d4adf8e0e36abb4,1761258108,[match-case] Fix narrowing of class pattern with union-argument. (#19517),1,42,11,0
+37333c7741fecc2980e7ec6c983d3f7ce9186cb2,1760724965,Make metas more compact; fix indirect suppression (#20075),2,50,19,0
+2c6c3959356674262d9b2c2dc43a33486e807a9c,1760484741,Make --pretty work better on multi-line issues (#20056),1,0,0,1
+b3e26e7d68a792eeb207aeb8dd1e903593bfc097,1760435117,[mypyc] Fix inheritance of async defs (#20044),7,21,11,0
+04a586c6dbe9a29c8b2f38f037828c437682fc45,1760147117,stubgenc: small fix in get_default_function_sig (#19822),1,1,1,0
+5b7279b7dc554e8ba21a159be584da0ddf7f0010,1760103432,Do not sort unused error codes in unused error codes warning (#20036),1,3,1,0
+77b4cfb167b2ef837eddccaf338b3b52e6cf4ba5,1759962218,"Fix `[name-defined]` false-positive in `class A[X, Y=X]:` case (#20021)",1,4,2,0
+59e9e7d0bb4e40e41c002f6fb399609991beccd9,1759924487,Fix infinite loop on empty Buffer (#20024),1,1,1,0
+d2a8800e314fb3aa8c88a5fe9d6000d839ca6254,1759838231,[mypyc] fix: reject invalid `mypyc_attr` args [1/1] (#19963),2,12,4,0
+fe313349ee9895d49e7b63ec096e3c7f76d96f2e,1759543641,Support error codes from plugins in options (#19719),3,13,3,0
+053c0545dfe48126b66af8ece091af3c0c29bddc,1759320485,Fix crash on invalid unpack in base class (#19962),2,2,2,0
+df4ae6a6b64d49f9f930bbdaf82ed5294dd0f2bc,1759154214,[mypyc] Fix broken exception/cancellation handling in async def (#19951),3,4,4,0
+89f7223b57db2a7a6188767988481dd81b58e14c,1758953981,"[docs] Fix a common and harmless grammatical error, 'allows to' (#19900)",1,0,0,1
+19697af9051707b4db55bc2d5301436d872f452c,1758827190,fix: something Shantanu found (#19859),1,1,1,0
+d96b9dcb1dcd0c642e920e46e9f077ca9c7e88c2,1758633134,Fix generation of incorrect indirect deps from locals (#19906),1,8,1,0
+dce8e1c407ccaa9effebbb1ed09fbf0e7070636d,1757986063,[mypyc] fix: inappropriate `None`s in f-strings (#19846),1,1,1,0
+530bdc5063f2309702ec08797388d635cad4b634,1757786162,stubtest: additional guidance on errors when runtime is object.__init__ (#19733),1,4,2,0
+8bfecd4e9fbbcb26390b4b851bf2c6f9e9e34e00,1757686935,Write cache for modules with errors (#19820),1,26,12,0
+4939b116adbd8550342ca79c87bb01a3c15c044f,1757677625,[mypyc] Fix crash with NewType and other non-class types in incremental builds (#19837),1,1,1,0
+39427835ea4ab9e5735e7e5956063026d1bcc4bb,1756915092,[mypyc] Fix subclass processing in detect_undefined_bitmap (#19787),1,1,1,0
+7e7d7a7a3e09350f7e2beff0cde10d997539ef6e,1756827675,[mypyc] Fix object finalization (#19749),1,14,1,0
+1660a392a79a8e36b82e2f572d2af3af468d7874,1756593875,Try fixing test times after GC hack (#19766),1,2,1,0
+06f97b256e760d68b067510d6213db7af372ab73,1756545805,Do not display import-related errors after module-level always false assert (#19347),1,0,0,1
+4847ec8fcd98b041125a0a08f72b2f02a9e5be71,1756510684,Fix forward references in type parameters of overparameterized PEP 695 type aliases (#19725),1,1,1,0
+dcc76ea2ef7bc56ab185ab5832583be998ad6a12,1756418172,Fix crash with variadic tuple arguments to generic type (#19705),2,2,1,0
+de1247d76119c91ab36fa687b98dc9aabb261a6e,1756253435,Fix unwrapping assignment expressions in match subject (#19742),1,3,1,0
+50fc847a976484d02cf6132cec9dbce2d0e545d2,1756168676,Omit errors for class pattern matches against object (#19709),1,6,2,0
+15b8ca967cc6187effcab23e6613da2db4546584,1755915478,Remove unnecessary error message for match class patterns (#19708),1,4,3,0
+35a15b1302f3ca97492d5eda1c53b5034c0ba2f4,1755835442,"stubtest: correct ""argument"" → ""parameter"" terminology in error messages (#19707)",1,26,6,0
+1f9505c13657c6028553e2628b8194b8e8d247d2,1755526284,"[mypyc] Speed up ""in"" against final fixed-length tuple (#19682)",1,20,6,0
+e30128b1b649bba3c4aab198fe9d35c138c5eeb1,1755273105,Sort arguments in TypedDict overlap error message (#19666),1,1,1,0
+8e66cf2f56ea3892e8d56fc6f7f8f97d81734c8e,1755252961,"fix: prevent false positive ""untyped after decorator transformation"" after deferral (#19591)",1,1,1,0
+94eb6b75388e48f3beb0691f27d3d16cee149a93,1754839088,[mypyc] Fix seg fault due to heap type objects with static tp_doc (#19636),2,3,1,0
+186515f66fc47d8afc0c9d43482265f295c83a08,1754712961,Further fix overload diagnostic for vararg and varkwarg (#19619),1,5,2,0
+04f38f5862547a3f695da0dc6a8843de5370574e,1754679719,Fix crash on settable property alias (#19615),7,19,10,0
+a3eb219fb9a1c4d700b897ebd5e0ba95d2846c35,1754660325,Fix overload diagnostic when vararg and varkwarg can match (#19614),1,3,2,0
+de6e7426ab3e7fac87ca5afc575846dc05763ea7,1754629612,Fix TypeGuard with call on temporary object  (#19577),1,16,5,0
+a6bfb2eed74e156f48daa8266945708c0a50366d,1754629557,Fix crash when using enable_error_code value of wrong type in pyproject.toml (#19494),1,5,4,0
+3387d6fd9761cb39c952abe5251ee538bcdea598,1754353425,Fix dict assignment to a wider context containing an incompatible typeddict of the same shape (#19592),1,8,1,0
+64dff4273d7b7140d66fe947b598005be3fd0a9c,1754322029,[mypyc] Fix async mypyc tests on Windows (#19578),1,1,1,0
+8f48f1baf5dcdd0c08f2a3de2235ad587a677ef5,1754321693,Fix `--package-root` tests for Windows and Python 3.13+ (#19583),1,1,1,0
+813b4d11152e77bf3c96e7f762df2dcd041667db,1754172106,Fix a bug where inline configurations of error codes would lose their values if accompanied by another inline configuration. (#19075),3,1,1,0
+45ee5a34a025e7b10be458bb6b6271e4b03c1138,1754094421,fix: prevent crash on dataclass with PEP695 TypeVarTuple on py3.13 (#19565),1,2,1,0
+e40c36c014710d76a13c90b5e40a828b92296f39,1753719468,[mypyc] Fix list.pop primitive on free-threaded builds (#19522),1,1,1,0
+d5287070fc60c9a30b305372bd12ce3c1985bf28,1753122710,Fix decorated methods with self-types in protocols (#19484),2,2,2,0
+a0665e1645ec7ff646d08e78f39113f2a5e4387d,1752849701,"Fix ""ignored exception in `hasattr`"" in dmypy (#19428)",1,4,3,0
+eb07c060cd334ea2e6d9049c214153c5236d741e,1752657289,[mypyc] Report error when registering a nested function (#19450),2,0,0,1
+7ea925d38657f8c2a81975f8cfc71eb8455ade61,1752141537,[mypyc] Fix exception swallowing in async try/finally blocks with await (#19353),1,2,2,0
+35d8c697f7021a1dc5677fe9d507962f4f00ec84,1752053410,[mypyc] Report error on reserved method name (#19407),4,4,2,0
+fa5d94284600a8e6e48dcc37f1aa050e7a593617,1751894168,[mypyc] Fix error value check for GetAttr that allows nullable values (#19378),3,17,6,0
+1a99ce22832ada034c8ca61337fd8e87678ab758,1751625198,[mypyc] Fix comparison of tuples with different lengths (#19372),1,0,0,1
+cbe28b23240f0091614594b05ef79708d01b5454,1751456298,[mypyc] Fix AttributeError in async try/finally with mixed return paths (#19361),4,4,3,0
+5e9d657e397cf3e4d43c491525d70144be35d0d8,1750881045,Fix for overloaded type object erasure (#19338),1,1,1,0
+b17027e1b3c034e0a39451d4bcbc4514d0a8429c,1750569975,Fix `TypeGuard`/`TypeIs` being forgotten when semanal defers (#19325),1,2,1,0
+b678d9ff5b1b411a18ac6edc400f7f59961d2546,1750532696,Fix incorrect signature suggestion from `dmypy suggest` when type name matches imported module name (#18937),1,1,1,0
+6886b7a17f586e3da881be1b23c41e48916c57e4,1750532266,Fix `TypeIs` negative narrowing of union of generics (#18193),2,12,6,0
+b18d3f82a300b28273a030e619f2fc2a8eb7a9a0,1750441488,Fix metaclass resolution algorithm (#17713),2,25,4,0
+4322d4f443ef7568b1c0f4fec8df9e12e90fd8b9,1750434510,"Improve the handling of ""iteration dependent"" errors and notes in finally clauses. (#19270)",2,43,4,0
+d52ce3b3702bc7c194d6c14bca7affad2596e84b,1750289211,Fix constructor type for subclasses of Any (#19295),1,4,3,0
+ae778ccd7dea64f4d3756eb23a127aa9ea275e49,1750285939,Fix `dmypy suggest` interaction with `__new__` (#18966),5,6,3,0
+b62957b992ec1da37c42ad37e8ed23fc51644b3e,1750270623,Fix missing error when redeclaring type variable in nested generic class (#18883),3,5,1,0
+4373e057219f4a8f511eeb8678b2863d532885e1,1749832057,Fix tests in master (#19293),1,0,0,1
+61cbe0c3cada14eb3638de8becff8988ae8cb1db,1749648771,Fix couple inconsistencies in protocols vs TypeType (#19267),3,6,4,0
+8667022a7ee2d7a5af5e840214c05add62e67d31,1749592085,Fix missing error context for unpacking assignment involving star expression (#19258),1,1,1,0
+dc42e288cc8eb8ae409a6e678873353a84dabc59,1749572910,Fix and simplify error de-duplication (#19247),6,213,33,0
+f1b496c0f93fe16c07538e4d825a92373c2d7015,1749366065,"Fix help message url for ""None and Optional handling"" section (#19252)",1,1,1,0
+4c825e9cc2c777769c244b83bb2c0342c0658c16,1749337163,Fix properties with setters after deleters (#19248),4,8,5,0
+325f776733b3f1818b2df7611cedb7dc33f0f065,1749253117,Display FQN for imported base classes in errors about incompatible overrides (#19115),1,1,1,0
+ce6355e1f17078ab5f3e581e507dd84479758d3d,1749135288,Fix type extraction from `isinstance` checks (#19223),1,1,1,0
+f295bb8507f0b4ea1f136cb500808518f9a9851e,1749049435,Avoid spurious non-overlapping eq error with metaclass with `__eq__` (#19220),1,0,0,1
+413671554c77ad2e2c0f262cac752f0e27b25e8b,1749005736,Add flag to raise error if match statement does not match exaustively (#19144),3,0,0,1
+29d8f06d5449d24b7d446762afe0e73467173298,1748971502,Fix crash on partial type used as context (#19216),1,1,1,0
+5727d33012d5ce786423f2abb1e091fb54a70976,1748935085,Fix crash on invalid property inside its own body (#19208),1,0,0,1
+e50b401a8afdffbf4164c68b6391434972508b73,1748874025,[mypyc] Fixing condition for handling user-defined __del__ (#19188),1,3,2,0
+0ea84886e5a6decdb46b5bae93c4452a0a6ca6bb,1748740120,Fix nondeterministic type checking by making join with explicit Protocol and type promotion commute (#18402),1,3,3,0
+e57ece0705609ed42e62088f801c1d48b4652325,1748629232,Use more lower case builtins in error messages (#19177),3,5,3,0
+29e125f858e75bb9ba6f0c389718bc14075e866a,1748424038,Fix nondeterministic type checking caused by nonassociative of None joins (#19158),1,0,0,1
+f328ad6ab81fba3c8470e98f8e6795813a89f810,1748404532,Fix nondeterministic type checking caused by nonassociativity of joins (#19147),1,11,6,0
+27d118b053d5eb5ef374dfb5a681daf2b3475ebb,1748339724,Fix nondeterministic type checking by making join between TypeType and TypeVar commute (#19149),1,0,0,1
+9f53138a082e8449dcb3773947b107c6639982ab,1747753369,Syntax error messages capitalization (#19114),1,1,1,0
+1a2dccf1ef10b392f86226f6d72929ac6e03908d,1747044041,Fix stubtest tests on 3.14 (#19074),1,0,0,1
+d68ea3549c51c4b224f8dbdf44558df8af523e91,1746269087,Fix argparse for Python 3.14 (#19020),2,4,3,0
+4b46d09f4e74df0feea38e879e25ac4d100ecde2,1746117612,[stubgen] Fix `TypeAlias` handling (#18960),1,6,4,0
+25b1bb8f24b2cdbac20fecdbd5a5b1deff884295,1746113769,Bug fix of __r<magic_methods>__ being used under the same __<magic_method>__ hook (#18995),1,1,1,0
+1ea9373a2eeed13b50dae92e9e73500a79a5c14f,1745497364,[mypyc] Add more comments about overlapping error values (#18963),2,0,0,1
+99e26883370f843c539077624fe8981d64d8d92f,1745015505,Make some parse errors non-blocking (#18941),1,10,4,0
+9a52273b9b8f1dd969ad8a69dba3cbd308d0af0a,1744895224,Fix PEP 695 type alias with mix of type args (PEP 696) (#18919),1,1,1,0
+a3ce6d5307e99a1b6c181eaa7c5cf134c53b7d8b,1744670850,Fix swapped errors for frozen/non-frozen dataclass inheritance (#18918),1,2,1,0
+54975a008f229941c29b4df5ecd755d4f5166d71,1744401713,Fix incremental issue with namespace packages (option 1) (#18907),1,0,0,1
+e9fa89b2a43af3a2df0a5f5006772e60e9cf8ecc,1743903626,Fix error message when returning long tuple with type mismatch (#18881),1,1,1,0
+6b686615dd9fba32af3395d5eeefe2812997c7be,1743645435,Warn about unused `type: ignore` comments when error code is disabled (#18849),1,3,2,0
+d6cb14f330ea913102137a3e1a6c44f19808cba2,1743596000,Fix descriptor overload selection (#18868),1,5,3,0
+7846464a2c8ab1f6fa50dbd081f0addf31e7ab3b,1743427539,nit: Fix wrong example code in comment (#18860),1,0,0,1
+c6af00ff0330d7a940abdafb46f4f7519f6b2d18,1743380990,Fix crash on multiple unpacks in a bare type application (#18857),2,1,1,0
+9e2198f8591ba95e3fd207d18d8918b783aa06c4,1743379270,Fix crash on type inference against non-normal callables (#18858),2,2,1,0
+b1be379f88e1e3735e04931f8253bbde4b387602,1743008190,[mypyc] Detect more issues when generating annotated HTML (#18838),2,1,1,0
+5c87e972d3c2c3c1f6229e1a655c4b903207dd32,1742158145,Fix dict.get issue for typeshed update (#18806),1,2,2,0
+0f5ddd5e647d14afca93d3f41892b62af302e894,1741712826,Fix crash on decorated getter in settable property (#18787),2,5,2,0
+662bbebef7ab4c958ebc2ff4f632792f075ede88,1741691281,Fix crash for callable with *args and suffix against Any (#18781),2,2,2,0
+34f6f6ab0b6de5ba419817d2683891c27bd80249,1740499764,[mypyc] Fix order of steal/unborrow in tuple unpacking (#18732),2,6,1,0
+66dde1497fae172988d577ef1a41ee0d89a47b56,1740416580,stubgen: Fix valid type detection to allow pipe unions (#18726),1,1,1,0
+7914b2dc7b5c65d64a750ee4bd964b339025a571,1740416196,Fix mypyc crash with enum type aliases (#18725),2,1,1,0
+1ec3f447272b8719ed417277bb7ac771a5dae063,1739470920,Fix instance vs tuple subtyping edge case (#18664),1,25,4,0
+306ff8bfd35ca11b4307ab60f30a684b00fc2bd7,1739359829,Fix handling of named tuples in class match pattern (#18663),1,11,2,0
+44f82eff158315c86430e8fd14968234838f9692,1739340860,Fix regression for user config files (#18656),1,1,1,0
+24ecb27fe365550087484ec346f7de5bb2400e82,1739219738,Fix crash on deferred supertype and setter override (#18649),1,7,1,0
+ecc13c803e35f075ed11ab5609eccc9548cf2a04,1739127588,Fix spelling (#18642),13,4,4,0
+29ffa3eb7e0fc7b822fc77819b66080cafc03921,1739092080,Fix overlap check for variadic generics (#18638),1,2,2,0
+52496543b972f0e204343c9e62541d59861259e0,1738970692,Test and fix trailing commas in many multiline string options in `pyproject.toml` (#18624),1,1,1,0
+75b56040dca6f1d64f5618479f170281a623c003,1738922258,Fix crashes on incorectly detected recursive aliases (#18625),1,4,3,0
+ac921ae5f5f60092df4fc719dd038e74cba82a3f,1738763796,"Fix ""not callable"" issue for `@dataclass(frozen=True)` with `Final` attr (#18572)",1,0,0,1
+274af1c14d3a3d8bf7625187d5a9775a79c97c34,1738594420,Fix inference when class and instance match protocol (#18587),3,22,4,0
+e046a54b4c51a5fe26c6bb8b2e5bc905eb2c6dbf,1738060196,Fix unsafe default return values in NodeVisitor methods (#18536),4,86,29,0
+82f4e88fe75504091e9e0c5bfddc4344d9522138,1738019544,Start propagating end columns/lines through for `type-arg` errors (#18533),3,3,3,0
+16e19f8fd435d0b87ad2ec11137964065410a43d,1737975496,Fix literal context for ternary expressions (for real) (#18545),1,1,1,0
+65193350d87fcc75636b1e3f4404693d57309e4f,1737605222,Fix isinstance with explicit (non generic) type alias (#18512),1,1,1,0
+c61bce4e728f87ea8d10f5e2cd0d10135807b72f,1737110031,[mypyc] Fixing __init__ for classes with @attr.s(slots=True). (#18447),3,2,2,0
+fb7b254ba811f3f477e23597561a925e0418f15e,1736934797,Prevent crash with Unpack of a fixed tuple in PEP695 type alias (#18451),1,3,2,0
+ce61d116bdb848071fe71e189c2f62b2e5d3fe9b,1736867752,[mypyc] Report error for nested class instead of crashing (#18460),1,0,0,1
+d7ebe2e6fcd32e4c9c32e007aaa0b130e40a9829,1736810709,Fix crash with `--cache-fine-grained --cache-dir=/dev/null` (#18457),1,2,2,0
+9274a07bfa3c92b38fe35cf9736beb068ae9196b,1736632080,Fix parent generics mapping when overriding generic attribute with property (#18441),1,0,0,1
+d86b1e52a865cde01a4fbc142ec3d28d00dc6e48,1736620712,Fix attribute type resolution with multiple inheritance (#18415),1,8,4,0
+ccf05db67f6f99878c73eb902fc59a6f037b18a6,1736231820,Fix list index while checking for Enum class. (#18426),1,1,1,0
+306c1afb9f7a8f6d10cbd1ab05fabe4de53fdcd4,1736214864,[stubgen] Fix UnpackType for 3.11+ (#18421),1,1,1,0
+6181b0f51bf7fc9b67630afbf075be01ec7964dd,1736194938,"Fix line number for slices, clean up old logic (#18397)",4,24,11,0
+b96a3f1ae121f6255d45afc8b11cd1d3e6e24d47,1736194913,Dedicated error code for explicit any (#18398),2,1,1,0
+9bf5169ae401bd07d10f02976167f609ea14d8da,1735686566,Fix line number for decorator issues (#18392),1,1,1,0
+e139a0d26c455060e5dde9ffdcc79a4cefd25abe,1735566807,Fix enum truthiness for StrEnum (#18379),1,5,3,0
+7b619454636fb08a09441654bb7972c7736d6609,1735520243,Fix  --install-types masking failure details (#17485),1,2,2,0
+670f486aa249e18b0793295fbb13b5c4ee845f63,1735404918,stubtest: Fix crash with numpy array default values (#18353),1,15,5,0
+7959a2025c7c9bae429589928490270e4d140329,1734706296,Suppress errors for unreachable branches in conditional expressions (#18295),2,4,4,0
+1f9317f593dc41a2805a3093e2e1890665485e76,1734588081,fix: fail check if not enough or too many types provided to `TypeAliasType` (#18308),1,1,1,0
+ce1404369c563a1faa9196112902a845add4434f,1734213387,Use more precise context for TypedDict plugin errors (#18293),1,13,5,0
+973618a6bfa88398e08dc250c8427b381b3a0fce,1734194284,Gracefully handle encoding errors when writing to stdout (#18292),1,0,0,1
+9db236818df2e6ef14ad95f1fcfb3d08684ef0af,1734156640,Use more precise context for invalid type argument errors (#18290),1,7,2,0
+82de0d89e7a6f20dd2d25477abb30ae723408128,1733473180,[mypyc] Fixing iteration over NamedTuple objects. (#18254),1,5,3,0
+f51090d053874aed0f3bfdb354e42f641296eaac,1733309375,"Make ""deprecated"" Note a standard Error, disabled by default (#18192)",5,5,2,0
+725145e3153b43fe8cf70d56bbdf4064e31e8960,1733137877,[mypyc] Fixing condition to fall back to PyCall for staticmethod and classmethod (#18228),1,0,0,1
+d39eaccf7bbbad5c1d3d1e0c0a971501d764a1a2,1732747173,[mypyc] Fixing index variable in for-loop with builtins.enumerate. (#18202),1,2,2,0
+2842e8f27993e303d757a916acdf278bfd6fd682,1732747125,[mypyc] Fixing check for enum classes. (#18178),1,2,2,0
+880eb87b11ba72fca79fc3c5c234e516d7a96972,1731683825,Fix checking of match sequence pattern against bounded type variables (#18091),1,6,3,0
+fa01a0744eded37b61e44c2e00067524a8f9df24,1731556691,Fix incorrect truthyness for Enum types and literals (#17337),2,0,0,1
+f067db4b7246c6684b86bc53d67079edfbac8a89,1731337826,Fix `OR` pattern structural matching exhaustiveness (#18119),1,1,1,0
+54a2c6d38800195091f23e98e7cd3ef3a6a66702,1731337652,Fix type inference of positional parameter in class pattern involving builtin subtype (#18141),1,1,1,0
+3b00002acdf098e7241df8f2e1843f8b8260b168,1730999177,Fix [override] error with no line number when argument node has no line number (#18122),1,3,1,0
+976d1056a4abd2e3d145f2476e1d74cd6962cac1,1730725410,Fix couple crashes in dmypy (#18098),5,16,5,0
+ee3122f22167b5c1260d7bfe9b90ba08ce44cdd2,1730688814,Fix subtyping between Instance and Overloaded (#18102),1,1,1,0
+1f200dde451493a070b9464011998dd837df4bc2,1730558868,stubgen:  fix FunctionContext.fullname for nested classes (#17963),3,10,2,0
+58f76280d816bfdc1ce625c0c0ab3519337bbbe7,1730247697,Issue warning for enum with no members in stub (#18068),7,35,9,0
+d81a9ef6aa58a126f9f24de47123fd4fc99c7dbe,1730189806,Fix enum attributes are not members (#17207),4,17,8,0
+654ae202dd0229ca8ffe2b1025ebfdb1d5d59d13,1730166065,Fix crash when checking slice expression with step 0 in tuple index (#18063),1,0,0,1
+2b033cbd7ab7b5d0cc9a625df14dcaeab7100c24,1729908675,"Fix approved stub ignore, remove normpath (#18045)",4,29,11,0
+715b7686cc25ddd0088709ae33dbf841920ee2c4,1729884018,Filter to possible package paths before trying to resolve a module (#18038),1,9,5,0
+9323b88bf10f5adf03730f49d15055b6b262c63e,1729857554,Fix overlap check for ParamSpec types (#18040),1,1,1,0
+376e2ad72da9739f1c771ffa15e8ba0f847e3e71,1729847331,[mypyc] Fix is_native_ref_expr for class attrs (#18031),3,8,4,0
+3420ef1554c40b433a638e31cb2109e591e85008,1729766161,Fix ternary union for literals (#18023),1,0,0,1
+60d1b3776229d3e3c332413ef49ad89be469a5e4,1729653540,Fix compatibility checks for conditional function definitions using decorators (#18020),1,33,9,0
+5bae05dbf8c8a449dc320f8ba0da8727e78170f9,1729495700,[mypyc] fix name generation for modules with similar full names (#18001),1,3,1,0
+cb9dd7d201f58bfce0f708b9d820da5c7fedf4c4,1729495520,[mypyc] fix relative imports in __init__.py (#17979),1,3,2,0
+bd2aafc13686711d0db11d30efbf1d4f68718136,1729248298,Fix type object with type var default in union context (#17991),1,1,1,0
+539513a5ff41954b0d0d5b0cd25b1cb03a10122b,1729156727,Fix iteration over union (when self type is involved) (#17976),1,0,0,1
+dc352e90852bec0a9cbea92d00589c547f53f779,1729149702,chore: fix some comments (#17615),4,1,1,0
+6728848d8f360fe4c763ee51c16fa524815444fd,1729113705,Fix cache-convert (#17974),1,1,1,0
+fbae4325e5fa2b4cf8502402ee0440e7870f933d,1729089369,Fix crash when showing partially analyzed type in error message (#17961),1,2,1,0
+10f3ce5584cc4053fc9c7fe1eee1b34c7d13f0ed,1729061239,Fix generator comprehension in meet.py (#17969),1,2,1,0
+c32d11e60f04a0798292c438186199ccdec0db61,1728867015,Significantly speed up file handling error paths (#17920),3,47,12,0
+b1701e516ad019a8d1dfc463541a0fa850221543,1728641780,fix crash issue when using shadowfile with pretty #17853 (#17894),1,1,1,0
+54f495421e3aaf7d3fede9ff899ce78c1cd6cf66,1728641758,[PEP 695] Fix multiple nested classes don't work (#17820),1,8,3,0
+eca206d3c96bf4082a0a087c2614deb5af8c4afd,1728499967,Fix union callees with functools.partial (#17903),1,1,1,0
+62a971c868e43d940769d9b9da341b4ed175ef15,1728483597,"Emit error for ""raise NotImplemented"" (#17890)",1,0,0,1
+b10d781e004339c4d592b0ad5372f8e014130f7f,1728221154,Fix re-processing cross-reference when node kind changes (#17883),1,1,1,0
+bc8119150e49895f7a496ae7ae7362a2828e7e9e,1728052008,[PEP 696] Report error if using unsupported type parameter defaults (#17876),2,0,0,1
+9330193cded6a872a6f8202ee197a5a378e17673,1728042721,Fix narrowing of IntEnum and StrEnum types (#17874),2,7,2,0
+ca284252de6455444806ef9752d8a30d3a9d4c37,1727554816,"Fix get_member_expr_fullname returning strings with embedded ""None"" (#17848)",1,1,1,0
+1c018589a621e38e4851a64f500a42ebe99ef21d,1727418779,Fix negative narrowing of tuples in match statement (#17817),1,1,1,0
+9ffb9ddf80fbf92956a55946c8f023fc09638959,1726962325,Fix crash when passing too many type arguments to generic base class accepting single ParamSpec (#17770),1,3,2,0
+94109aaabf87be093200b19760a8e75318c62f9d,1726956798,Fix TypeVar upper bounds sometimes not being displayed in pretty callables (#17802),1,2,1,0
+18fee78645a32b4333a1b80720c7b7765775ad4b,1726832954,[PEP 695] Generate error if new-style type alias used as base class (#17789),1,0,0,1
+2a8c91e6413f07f800833d6e3409070b91d725b4,1726764269,[PEP 695] Fix crash on invalid type var reference (#17788),1,0,0,1
+4554bd0c6d49506a4a1c77dcf344dca4efee92e1,1726694526,Added error code for overlapping function signatures (#17597),2,0,0,1
+9d7a04277ebb5edcfe649977fb5bb45ac91573f6,1726666945,[PEP 695] Fix covariance of frozen dataclasses (#17783),1,1,1,0
+f68f76d7ab7a5a6277a47fbadd6012ddd16ea731,1726658541,[PEP 695] Fix nested generic classes (#17776),1,0,0,1

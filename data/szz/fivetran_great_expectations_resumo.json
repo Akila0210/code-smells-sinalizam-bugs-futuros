@@ -1,0 +1,16 @@
+{
+ "repo": "fivetran/great_expectations",
+ "sha_T": "ac488f64a962be56cce564d219defdb84caea178",
+ "sha_fim": "913d59083d6a93c49ecba83a0fe497888eefe26b",
+ "commits_na_janela": 1186,
+ "assunto_com_termo": 235,
+ "excluidos_cosmeticos": 19,
+ "fix_commits": 145,
+ "ghost": 21,
+ "taxa_ghost": 0.1448,
+ "pares": 451,
+ "arquivos_T": 475,
+ "buggy": 117,
+ "pct_buggy": 0.2463,
+ "segundos": 19.7
+}

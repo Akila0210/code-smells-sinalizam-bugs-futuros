@@ -1,0 +1,16 @@
+{
+ "repo": "google/grr",
+ "sha_T": "08b20753cc882ad438cc1254632841bcdefd0fcd",
+ "sha_fim": "9f8f7974b3ba063a7e60526d4881db0c88746aa1",
+ "commits_na_janela": 27,
+ "assunto_com_termo": 4,
+ "excluidos_cosmeticos": 0,
+ "fix_commits": 3,
+ "ghost": 2,
+ "taxa_ghost": 0.6667,
+ "pares": 1,
+ "arquivos_T": 618,
+ "buggy": 1,
+ "pct_buggy": 0.0016,
+ "segundos": 2.1
+}

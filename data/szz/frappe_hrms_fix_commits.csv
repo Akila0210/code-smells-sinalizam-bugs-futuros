@@ -1,0 +1,627 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+5350ccbc524a45b138fd67ec6dc56d1cfa9f6f24,1789540326,fix: preserve contribution total across cost center splits in employer contribution JV,1,9,2,0
+747ff2d721009d63650667722a7e748be0e14bf8,1789467062,fix(expense_claim): block advance rows missing account and reference,1,25,11,0
+fad7c18345bd103e93ad2aee92b0d3458355b195,1789046376,fix: remove Leave Period from Employee Grade connections,1,1,1,0
+9aa2366a4afd607ea7aa777171f7616eccbed137,1788946042,fix: resolve salary slip custom fields in component eval context,3,28,3,0
+4ec082c8424a449af35992e2e3a7ce1b368d1fee,1788868520,fix(shift_type): enforce write permission,1,0,0,1
+a2a9928390e647197cc2c0f1f1a5acf3fbb01d36,1788864702,fix: limit whitelisted write endpoints to POST requests,27,50,47,0
+50e9e14e21bb2bdd57b0abc168f0292703daae25,1788852819,fix: validate search input,1,0,0,1
+68dd57aa10e0dd6ebcbd2b7ec1fea5def8b12885,1788777429,fix(api): check read permission on parent document,1,0,0,1
+0f81d7c1f33537f29d773f969168270360f63fcf,1788523554,fix: validate based on salary component,1,0,0,1
+bda8d06105d4c1f7f9737fabcccb2d547b3792b2,1788521511,fix: validate salary structure for timesheet salaries,1,1,1,0
+b9cab27245089a5b4e89d92327806a425804ac7c,1788517156,fix: prompt user to update status if linked job offer is cancelled or rejected.,1,9,3,0
+76049aa8202c8bc9bcabe3b079d4548b6123c803,1788517156,fix: do not change status of rejected offer on employee creation,1,1,1,0
+582833e005cd038be7aa107d19b0323dbea2f182,1788517156,fix: make job applicant and job offer read only and hidden when empty fix: filter accepted job offers in employee onboarding,1,0,0,1
+8a006b9f28f352f408cbe05cef49cfa3fd6d597a,1788517156,fix: make job applicant non-mandatory in  job offer fix: add job offer field in employee doctype,5,52,9,0
+8520ec89e2d6a5ad69c1a48a505715b0399c4841,1788438052,fix: Expense claim workflow cleanup,5,37,5,0
+370fe1b470e9bdb5d3fbf5df97aba807d0f76847,1788431429,fix: HRMS dependent persona capture,2,0,0,1
+bc1835d30cb6680145431c5bb5012cb631fbcb73,1788338054,fix: clear unused dates when Is Recurring is toggled,1,1,1,0
+a6b0e5c164f994781d8d2f9bea4e6d219f2be77f,1787929269,fix: update employee permission filters in payroll entry,1,2,1,0
+3e50f00f1211769339c1579a260a9606367c9ae2,1787902836,fix: mark absent for overlapping shift assignments in auto attendance,2,4,4,0
+22f5c315d6689f442785437a936eea8091d1f2f5,1787902631,fix: error message in html to text,1,1,1,0
+53b788e38766c8cccd1f9cccce39947e67173d8f,1787902260,fix: support custom attendance calendars,1,3,2,0
+d6587cd110d9634b0ab71543b6248a99c20544f1,1787833462,fix(expense_claim): skip exchange gain/loss when advance exchange rate is missing,1,1,1,0
+51c2d3bde2d2797ad929eaeef27311c64d5a1b33,1787233499,fix(expense_claim): remove duplicate employee advance query in validate_advances,1,10,3,0
+e47c503385cb64c32f50e379a9eab4f3a2d0633d,1787233499,fix(expense_claim): validate advance ledger entry matches its Receivable account,1,2,1,0
+41357569a3f5ce936bb77e4fc6492032465ee988,1787233499,fix(expense_claim): show the actual reason (currency or account type) when an advance can't be claimed,1,2,1,0
+fd37650e376ea6bfb715cecd97f24244e7c782ee,1787232403,fix(job applicant): update kanban column indicator backfill to skip custom columns,1,2,1,0
+0afc42c61adaf8141741e1dc215db89a3370b90a,1787232403,fix(job_applicant): set indicator color per kanban column,1,3,1,0
+6d5137ece0509666ae833b2dadec15075434644b,1786940020,fix(hr): exclude cancelled Job Offers in JobApplicant.onload,1,2,1,0
+551bdd06120a385a741d783b6632c73243bab5d8,1786717715,fix(employee_leave_balance): restrict report to permitted employees and default filter to self,1,10,2,0
+ff97bb2b6ad5d1e165a8f4784fb3bb9c41bc1872,1786635769,fix: Improve telemetry events,1,1,1,0
+f6779407cf0fe2ac212a1253793f10533c45457a,1786619022,fix(monthly_attendance_sheet): fix half-day present/absent/leave calculation using half_day_status and leave_application,1,7,3,0
+edb3c081761595c8dab83aa184db6913cccd7ee9,1786617541,fix: add more doctypes whose audit trail should be maintained,1,1,1,0
+119ecc3cf9e543f7a0d98f8574a0aac72a0954d9,1786605901,"fix: add audit_trail_doctypes to hooks, allowing better customization for audit trail doctypes",1,0,0,1
+5f98a4b9b1cb046b342ef3bb4e29cc62a080eec6,1786515164,fix: Re-write query,1,17,2,0
+7ec198aba8b09dad3f087a07040ee5003161f0c9,1786009901,fix(leave): enforce mandatory leave approver and fix leave approver name sync,1,0,0,1
+927b6e56fc0e67d5cc32a3525f9d7a7201e18d61,1786004828,fix(setup): include the regional custom fields when the app is disabled,1,1,1,0
+f49a2a354fcc55206fc28ae96f864337021a85f2,1786002187,fix(setup): import the customization helpers inside the hooks,1,1,1,0
+201825d76d4284d4c02d78872db66d46f14c5905,1786001572,fix: Postgres compatible queries,6,25,5,0
+65022c87565dfea70e848e88fcdfcee69b954846,1786000690,fix(monthly_attendance_sheet): fix holiday count for date ranges spanning months,1,2,2,0
+9f7f36233046e655d2d2871d34ef85200b3a29bf,1785922377,fix: Make multi-currency optional in Expense Claim,2,0,0,1
+5afe2f4fd13eef07d972d3eb3a5bd7fa79711175,1785854020,fix(salary_slip): fix incorrect ctc value in salary component formula,1,1,1,0
+450aa41e51f7973602abacc0c7fb77b22279656a,1785768755,fix(payroll): filter submitted records in get_payroll_entries_for_jv,1,0,0,1
+ef023843d6cd1727d464701290e646471cc40785,1784950183,fix(hr): resolve AttributeError in update_job_applicant_status exception handling,1,5,2,0
+34802bd9040c8464601f470aafc5ae15d2b70642,1784878023,fix: address review comments on Unpaid Expense Claim report,1,3,1,0
+bcc53de7ff0861fb5eb1fd85e18c557fc4979b31,1784632372,fix: correct salary slip naming when created via data import,1,1,1,0
+286eba0ccb91fc792fe3134091d21987cebb9382,1784627527,fix: Re-write queries using query builder,18,329,43,0
+8195a43859a393189fe1885786a8261203f7a5bc,1784620515,fix(employee_master): apply docstatus=1 filter to get_timeline_data,1,8,1,0
+abb8d795b13cac6888f573dc16b55e4773cd302a,1784620370,fix(vehicle_expenses): apply docstatus=1 filter to get_service_expense,1,8,2,0
+84e408b28932f80b89b97bb671e3f5f1d2c19220,1784616432,fix(payroll_entry): harden create_salary_slips_for_employees against mass assignment,1,2,2,0
+9e5be5659f615f7031acb39a984d58ad5cb4d590,1784612712,fix(leave_ledger_entry): ignore cancelled allocation in expire_allocation,1,0,0,1
+32d5ce0c396a26b096cd693b86a2781896e99920,1784286019,fix: Avoid lambda in safe_eval (#4955),1,1,1,0
+a82999ad60adb4dbe8c2cb86d13ea3156d74ff91,1784216278,fix: use frappe's new N_,1,3,1,0
+27c7252bd406fda6e15c30f19f37021e4bb9db99,1784207411,fix: More cleanups,1,1,1,0
+8bc522c9a1fddb5c29f05f8dc5aca0d5095fea46,1784186509,fix: exclude disabled users from approver list,1,6,2,0
+185d3c6fe0afede897b9fbaee66821529decbd8d,1784029445,chore: fix indentation,1,1,1,0
+d3c85e1c1f1a4f530b47b68534a572e9c4ec0ec1,1784025399,fix: add sequnce for desktop screen,1,0,0,1
+071ae76503feb85376f2dd2cb67b062ec7bdcfd8,1784017665,fix: HR form cleanup,2,16,7,0
+4e3af90a6bae8a6659071e2c6f9dc15711b02645,1784011142,fix: validate payable account before save,1,2,1,0
+73208fb06f053894dd278152cbb90f97fb2946b5,1783967106,fix: add required fields to salary component eval context,2,0,0,1
+3faae9be13f2c1236ba5cc1567d06dde0ff304aa,1783949358,fix: cancelled Shift Assignments silently block new shift creation via Roster API,2,0,0,1
+76ccc384c9e7779bec5a717d97e1b1ce49789b7a,1783705091,fix(pwa): include socketio port in boot data,1,0,0,1
+38502b91945b258efec8dbcd8b664eeea8a8af10,1783422078,fix: include expense claim line projects in project total expense claim,2,6,2,0
+7d9de2ad3477fa05d260ebec361ec82991c160e6,1783276900,fix: add job applicant permission check and require time fields in schedule dialog,1,0,0,1
+135dc8cf295c396d2cf71d0616a983c3cf117f07,1783273165,fix(leave_policy_assignment): correct half-yearly max_allocations undercount,2,2,1,0
+57bf4b0ab415cfa0cbff861e79d290b3e06b374f,1783166695,fix: add docstatus guard to half-day update WHERE clause,1,1,1,0
+438d85fd639404fa4020398cd1cc27ba337edb60,1783166613,fix: handle null late_entry/early_exit in half-day update query,1,2,1,0
+4a94ad25b52c49cbc19b5684d0b328aecd1c5edd,1783151295,fix: resolve attendance half-day permission and N+1 query issues,1,6,2,0
+07ea63036f579f23ae8f460898c116b4513d4f2b,1783123822,fix(leave_policy_assignment): correct half-yearly earned leave schedule for joining date based assignment,2,20,4,0
+f16d21d9fb9b99a81ef87f7f0b495b9a325bb3e1,1783073002,fix: full day + half day leave on today validation,1,1,1,0
+41a968b34cebce418b91e6c0d6c3d2964571dcce,1783007637,fix(pwa): show employee number and reports_to in Profile,1,0,0,1
+41fd284eaf0732e36e7402299ea023c1c7414196,1782992364,fix(job_applicant): set source to Website Listing for web form submissions,1,0,0,1
+f39e0302146068385053cc5c02283153c37e7d17,1782983398,fix(payroll_entry): remove spurious debug arg from db.count in onload,1,1,1,0
+f8c175c006af4c69f13f31d375e2936c902a0593,1782849894,fix(employee_advance): improve advance return validation and banner,2,24,3,0
+f90c3e8ecd224b6f200e6ff32d05681efdc16878,1782849894,fix(employee_advance): use Sum and Count directly in query,1,7,2,0
+f02f4634f3e8dec2fb38e5606e8c41bd3ad4d933,1782849894,fix(employee_advance): add banner for scheduled return via Additional Salary,1,0,0,1
+544c23245043d662b69cd5dc8164057c3ff12d45,1782849894,fix(additional_salary): validate employee advance return amount before deduction,1,1,1,0
+f90ee0bbcfc17c5dc9642f3c0ce41efd38e43cce,1782849894,fix(additional_salary): remove direct return amount updates for employee advances,1,12,2,0
+14f2ba42542c8a3bb4551a77b7a97d098d47cf76,1782821590,fix(income_tax_computation): use taxable earnings till date only when Salary Structure Assignment is within payroll period,1,2,1,0
+ae5eaec40e8f293e3d32919c4c077ac5d043c215,1782715622,fix: implement close warning for job openings and related validation.,1,0,0,1
+89e9d59f29533d66ecfb213cc7290b0ac5dae14e,1782627451,fix: resolve test isolation/regression causing CI failures,1,16,3,0
+b30f50412ebc84e1030e1ba7a1119fb9453e9d8c,1782578737,fix(attendance): prevalidate permissions before batch update,1,3,2,0
+5db518152eacdf1f9818ae7fa7c32e6fa350ece6,1782392107,fix: warnings thrown to the user during setup,1,3,1,0
+94ed07a0532ff072d84025387e7f25e25826b9be,1782288530,fix: permission check for whitelisted methods,30,4,4,0
+70ca7d9fe09dc84ff6a737651965a0ad7a9ae8ad,1782287091,fix: use leave period dates for half-yearly earned leave allocation,2,15,8,0
+19237ed535b37bb1ef1728f6b1688eab9e15889d,1782223140,fix(employee_payment_entry): set source exchange rate on payment entry creation to avoid empty exchange gain/loss account error,1,3,2,0
+de73f61c81350e8eb1e02e328ab37a9e333afa67,1782154109,fix(employee_leave_balance): include carry forwarded leaves in allocation calculations and add related test case,1,11,4,0
+d5d5d1523c5b6fa17811a48500e479fff7f3c7d8,1782121551,fix: filter employees in the selected payroll period for income tax report fix: 0 check for remaining sub periods in additional salary addition,2,1,1,0
+aeeaf488a64fbb3f828d6656491bc6789d9bfe86,1782113714,fix: remove ignore permission parameter from whiltelisted method,1,0,0,1
+14fa9b14abbacde5be7e01f0273a982351453afd,1782003597,fix: use frappe.db.set_value to preserve audit trail on half-day update,1,6,2,0
+63f7b81b5c1558ac6f0aa7106b820120e2a803ce,1781977493,fix: filter attendance lookup to submitted records (docstatus=1),1,1,1,0
+b62203e72f8b059e1072410d507f10cd6632b5df,1781977171,fix: scope qb.update to the exact attendance_name validated by permission check,1,1,1,0
+fd6161cbfcf7b6a831ed8a1133cef75dc3143298,1781976478,fix: add delete permission check for next_shift,1,0,0,1
+a108e075c9b919cc886673023d0d7132ca130984,1781976442,fix: guard raw query builder update inside permission block,1,5,1,0
+fbcddcf5ad8e9d04e7862cc2517a6d96b8e57c2f,1781976161,fix: add permission check for insert_shift mutations,1,0,0,1
+f1a572da5123026a14c8554fae7e358068b3badd,1781976123,fix: add permission check for half-day attendance updates,1,0,0,1
+2c6c4b1e310176ce0dea37715cde9f0171539fb9,1781976085,fix: add permission check for allocate_leaves_manually,1,0,0,1
+e7970db751bc3508fdbbc0f5e924b52eb6624c85,1781953541,fix(expense-claim): filter advances by claim currency,1,12,1,0
+3a28f69598d074dea94f1f33bb41a11ef843a1a7,1781953541,fix(expense-claim): convert advance amounts to the claim currency,1,6,2,0
+439b9b50fa2b20544a969881608ec471d00e9b62,1781807766,fix(report): show employee name in group header when grouping by Employee,1,1,1,0
+f6eb09e0aee430ff0c06aceab321fe2b0c6c9187,1781806942,fix(report): show Title and Outstanding Amount in flat view,1,0,0,1
+044fb1a80ef7afbdee5def3e4fa65b332b7280af,1781767898,fix: add salary slip dates to eval context,1,17,1,0
+ff54be74e25ce3574195d61adb1b68e4319ec108,1781767898,fix: add salary slip to eval context,1,7,2,0
+3cf53cabd5e88efae6923851c51b190ed4a2ce83,1781690781,fix(vehicle_log): improve cancellation logic to handle linked draft Expense Claims and update description handling,1,2,2,0
+86cf38aefdad222ae540703f68b2caaab18ff94a,1781605512,fix: update get_shifts to include ShiftType details and add unit tests for shift retrieval,1,3,1,0
+55a2a7a1e490a143b7e3dfe7ba9f834afa3e138c,1781535563,"fix: update partially paid status, color and pending amount handling",1,7,5,0
+1c11337ca23fdca156b40920f3dbb13668cff683,1781535563,fix: update pending amount in employee advance,1,0,0,1
+5bfe67f1a0eff7bf732674aca4948bc940c9128e,1781508295,fix: update shift query to use ShiftAssignment and include ShiftType fields,1,3,2,0
+5f229848d811e11d338cb88f38b344c9ea332b8e,1781503876,fix(vehicle_log): enhance cancellation logic to handle linked submitted and draft Expense Claims,1,18,2,0
+eff239f91306741cb16a2d39297e534119b5e6fe,1781177711,fix(vehicle_log): update cancellation logic to unlink Vehicle Log from submitted Expense Claims.,1,5,1,0
+1a201a9cce49fee5ca0de01602cc297d26b44a94,1781128612,"fix: notes, variable names and redundant function passsing",3,58,12,0
+fe4c73b58555baa1e9ce070b95be33253528500c,1781124154,fix: move timesheet wage component calculation to salary slip,2,63,3,0
+4f7155ecda7b56419173fd161583c53836289b52,1781090386,fix: rename ts_config which sounds like a typescript config file to timesheet_config,1,8,1,0
+d2cd378896c63df810e5cc9d4575804e92c26238,1781087674,fix: exclude do not include in total from annual_gross_earning and include it in ctc,1,6,1,0
+adfc736bbb74a12a44fba4fdbecb8168f3b8799f,1781084736,fix: filter employers contribution components in the child table,1,16,1,0
+7f76024bf45837afbe8693de69ae6b893a277f03,1780939106,fix(vehicle_log): add validation to prevent cancellation of Vehicle Log linked to Expense Claim.,1,0,0,1
+01dec19e67c3fbecb4845cedd9402f4f57985794,1780732069,fix: invalidate salary structure cache on document update,1,0,0,1
+00ca5aa7da24ee7b6064f643f553990342a965fc,1780663698,fix(goal): replace query builder with get_list to apply permission in goal tree view,1,28,3,0
+f184d452de8fdabf128211e899067e838cc159e6,1780662969,fix: Deduction using additional salary with tax exempt,1,0,0,1
+65e04cc5a251a0f3447ff74d28659387b840a810,1780651465,fix: Better perm check in roster,1,22,4,0
+3f86d9de899fdc64b8f0797177f7d7fcd27ce80e,1780483596,fix: pass salary slip end_date as value_date when creating loan repayment entry,1,0,0,1
+b3c0cf2679c91dab33e2402cf79a9b317f31277e,1780468661,fix: make reason_for_adjustment optional in create_leave_adjustment method,1,1,1,0
+b90d64265c446b0a73a6306eb3c8974065302487,1780394544,fix: set party_not_required flag for loan repayment GL entries when employee-based accounting is disabled,1,0,0,1
+4da8656cf93191a3b2d76581c0fc02c987e1af00,1780303562,fix: salary slip preview calls,1,1,1,0
+9b4f3a34499b8458fb97aada060347d9f64a9759,1780299821,fix: Better perm checks for HRMS,6,21,6,0
+eb3591922834b0e074bb7e4abc7a41c0f1cba630,1780203532,fix: Shift tagging for attendance request,1,1,1,0
+a0139c9056ec81d1f197deb8f2554b700fe248c7,1779971604,fix: grant HR User and HR Manager Project/Task perms for onboarding flow,1,0,0,1
+febd6aaefb4d3b0f48ca23552f933b5444ba04f1,1779963982,fix: prevent unauthorized status change on Shift Request,1,0,0,1
+2d1fc557afe867545dc8dfd2e4250079b3324489,1779860532,fix: Add missing perm checks,2,1,1,0
+33400de37adcbd76e5eee2765e861171febd7261,1779698243,fix: missing_translation_function,2,2,2,0
+32f1307b14a0c69be5d864e92b71ce2781f86a99,1779544007,chore: initialise empty dict chore: fix flaky test,1,0,0,1
+79d7eef59fe300ced4ddb356b38e71c9233be583,1779536474,chore: wrap exception error in str(),1,3,1,0
+47ee8580ff3dd24f2d6c830bdce86d295bf59e54,1779272153,fix(expense_claim): prevent partial advance claims from being marked paid,1,0,0,1
+592549447454df9d7931c67f9989267ed6cf3f9a,1779173396,fix: include leave adjustments in employee leave balance report,1,1,1,0
+71a41571cc6a245ed2abdcbe63df39a253085ffd,1779104875,fix(attendance_request): enhance leave record checks for half-day attendance requests,1,0,0,1
+c4a2d4c29d6c95639b387e76b842666aeeadbf40,1779096860,fix(payroll_entry): ignore permissions when canceling payment ledger and journal entries,1,3,2,0
+6d9d865cb2723f2d8f90ba6da31626dc10e12342,1778517680,fix(leave_policy_assignment): add allow_negative to get_leave_type_details,1,0,0,1
+87120dc1029d1a02ae2e71179a39d43c08fc705e,1778515448,fix(hr): allow zero allocations for negative leave types,2,1,1,0
+64ff857aa3ae4edb2e8c03062796f8c058301ccd,1778326453,fix(expense_claim): sort advance payment in claim based on creation,1,8,2,0
+9929d5d568119b6cae684a647c46af971f701669,1778155234,fix: Applicable after based on calendar days instead of working days,1,8,2,0
+34f66cf905b63e61af8666d70a413fda482441b2,1777278542,fix(monthly_attendance_sheet): update holiday list assignment functions for better clarity.,2,13,2,0
+fa14f04f4951e97e8fcb668602f82f8d60f6422c,1777277596,fix(monthly_attendance_sheet): rename variables to full names for clarity,2,7,1,0
+a374082f4bd00e4586bec5137c2756b4b1599b70,1777031043,fix: marking expired shift assignments as inactive 1 day buffer,1,2,1,0
+7b7e1d3f7cc63fe57e6eb63dc74f1ed9d132328e,1776919618,fix: move before migrate hook that made workspace sidebar standard to pre-model sync patch list,2,4,1,0
+f8cd391174f7f95bc821854286189bf4f03e4e23,1776842913,fix(leave_application): update condition to validate leave for those having read perms,1,1,1,0
+bd1502d00c66c5bf23e3e3877a1d55df8edf3452,1776836885,fix: Make employee attendance tool a virtual doctype,1,1,1,0
+55ee832c0a50aba1327fb1f62e117f798e6309dd,1776775572,fix(leave_application): validate leave access for approver & employee,1,3,1,0
+38649d51c5eb672b816f85979dd6699d593bf84e,1776707132,fix: add site_name to hrms page context,1,0,0,1
+ad3b5fe7a31e17e91ba437600dd41f835d42db27,1776684033,fix(monthly_attendance_sheet): refactor holiday list assignment logic for improved efficiency,2,115,7,0
+5de5dab2e0a16c20c869b276f7e78624b147ee14,1776666112,fix(monthly_attendance_sheet): enhance holiday list assignment handling for employees,2,5,2,0
+ce5ca472db50fbc3dc12ab9e29df5571cbfd1b63,1776436764,fix: add validation to prevent half day leave on holidays,1,0,0,1
+cabfb23581d6b69b3e99f05ca7d8ea0e62cab1bc,1776342259,fix: allocate remaining leaves possible to allocate when periodic earned leave exceeds leave type limit fix: set the partially allocated earned leave in the schedule test: partially allocated earned l,1,15,6,0
+05c4afd4108865ca2137120dd8e792311d20186a,1776333911,fix(test): missing repost defaults,1,0,0,1
+b83b9e33def220fb99815611d5cf635b4ca426cd,1776266195,fix(pwa): approval actions button for self leaves,1,0,0,1
+b1af155af68776088d601db539d9e388d77d0fcb,1776164217,fix(monthly_attendance_sheet): update holiday list assignment logic for employees,1,2,2,0
+90306fb9f12dc1772ad8eabed8b3c42525c2000d,1776147300,fix: hide interview summary section if there's no interview created fix: make get_interview_details return None instead of partical dictionary if no interview exists,1,0,0,1
+21b424ede7ae2303bd343d63367cf80d5ce30b69,1776147300,fix(Job Applicant): Unnest Action buttons when there's only one fix(Job Applicant): filter interview type by designation while creating interview fix(Job Applicant): new Shortlisted status,1,1,1,0
+92527aaf6226fdd72451af8d12855f25ac2ac850,1776147299,fix(Interview): missing type hints for whilelisted methods fix(Interview Type): missing type hints for whilelisted methods fix(Job Applicant): missing type hints for whilelisted methods,2,9,1,0
+cf0b0b41bb438b7c7ffd714484311385842c155d,1776147299,fix(Recruitment)!: rename and merge interview round with interview type,4,44,10,0
+ca9d4e193a25818f414a62bd5fa99acab14cee14,1776089354,fix: handle zero-value additional salary components to avoid invalid salary slip rows,1,1,1,0
+37158b65ffaec8a2e485676fc084c262c6e94167,1775766142,fix: add update_permission_property to update perm in existing custom docperm,1,6,1,0
+3e8274a8ff2c16cafe0d94cb52596d622ff17d71,1775743466,fix: remove unwanted import,1,1,1,0
+7cf3240e08dc1a4ac79b71dd053b7be836c206ae,1775663261,fix: add permission checks for employee leave detail,1,0,0,1
+4a8fff886cdce0068310fff92f8d79bf54bfb4b5,1775566991,fix: default perm for HR manager & HR user,1,0,0,1
+7e8a988eee85545670c6d732f12af9d802039343,1775540208,fix: wrap strings in translation function,1,2,1,0
+03e50bf32393ee1f3251a0dd11d43ef9d36f420c,1775540207,fix: better description and validation message for when attendance request day is holiday,1,5,1,0
+ab87babcc3bd8e3d0c6349f77f2061e25e0f510a,1775540190,fix: correct employee grade filter field name in Employee Attendance Filtering employees by Employee Grade in the Employee Attendance Tool throws a server error.,1,1,1,0
+7d0e407e08bea13b06ec2b59ed00096ab4e284e9,1775481385,fix: add functionality to mark expired shift assignments as inactive,2,0,0,1
+b252f5312fe1f5a5542653e925b22850671a3b7d,1775127406,fix: Add status check in the assignment query,1,0,0,1
+27f7d847394a7729f278c13adcc728c97b5c071f,1775112988,fix: correct fieldname and auto-assign shifts,1,3,1,0
+4ee2aca043ea705eb8834010258fd7b471b404bb,1775045686,fix: conflicts,1,27,4,0
+7e85ade2e1a0fc1e8a0222634c28eefdc2e4f202,1775040479,fix(employee_advance): validate selected employee advance on server side,1,0,0,1
+27de7b83eb4187997dfce183552616ad58e42750,1775040478,fix(employee_advance): add validation to fetch only selected employee advance,1,1,1,0
+d9add6cc406ee1c8aed2d1ca7d6139c78435746c,1775038728,fix: Self-approval of leave applications,1,1,1,0
+8eea702e212fb38f5f468b84294df46089ebe049,1775032176,fix: Overlapping attendance request for different shift types,1,2,1,0
+72c935602dc528a88c3af91e8bc6332aa16d4460,1774949909,fix(leave-application): improve half-day date validation logic and refactor related functions,1,19,5,0
+bba75b6a6ec470a16901605102b384ba2c2e4db1,1774946261,fix: Ignore user permissions for approver field in employee doctype,1,0,0,1
+604dc0706c1c6d03214b396a4fa5bb4fce4e7d06,1774852189,fix: currency not showing up in recent expenses,1,0,0,1
+c6e46fc0eb17001f56a00d1364e5ac3d6f49e7dc,1774523446,fix: default permission for HR manager role & add custom docperm for doctypes in frappe app,1,0,0,1
+9e6568e952bfff8543d5190bb7b75b2f55d44f40,1774431884,fix: remove ess user type limit,2,11,3,0
+28607b899e236dfa0f1eb35cc7b9305404323e8f,1774248092,fix: correct type hint,2,4,1,0
+e6e0b2bb2ca3c7f5f75e8d97c5bd0c8dbe1d600e,1774245869,fix: force type hints on whitelisted methods,1,0,0,1
+52fb6346436804b77f634f7ed5f8c8d73e4ebfcb,1774245689,fix: remaining missing type hints,9,34,13,0
+ed9291b1df0942240201e7c880c9718f69ec3f28,1773990800,fix(salary_slip): update round() for remaining sub period,1,2,1,0
+4e0722e0639f2787d1d5fdac0560586c72e176a3,1773958399,fix: modify voucher type based on account type,1,2,2,0
+c8fdb10c52ff6c385ff8b10d4e55060629d5b680,1773957223,fix(expense_claim): filter reimbursed payment entry,1,1,1,0
+cf1951cd2097a7c3c994d6cc1e5b33297146fea1,1773919601,fix: commit after batch (had lost the indent because of the flag),1,2,1,0
+acf41ea8057dec0daa795d544fd3bafcdff92a12,1773919600,fix: use background job to bulk mark attendance for more than 10 records,1,11,5,0
+df957cb3f648b5db8a0adf0de35e1fc7a842b8fd,1773224308,fix: use get_list in get_all_employees,1,1,1,0
+8c0ce5bfea51d0771626cd24ddb04b9c6c8ebf67,1773224308,"fix: get employee from session user in get_shifts, get_leave_balance_map",1,2,2,0
+6791d952e8badee00963dcf0349b6b72f9be8899,1773224308,"fix: get employee from session user in get_expense_claim_summary, get_employee_advance_balance, get_attendance_calendar_events",1,3,3,0
+afc1542e501ae84446c51589e68d1eb09d20f2dc,1773136744,fix(shift_type): filter half-day attendance by last_sync_of_checkin,1,1,1,0
+a00f69109b5dde638f4db93b079759bd85170910,1773128926,fix: fetch holiday list of an employee based on month end date filter applied in roster,1,1,1,0
+ea36652fa3802331a9ac829fd627f7435fcd971e,1773045051,fix(payroll): fixed type hints for Document and datetime.date arguments,4,6,2,0
+0912671ac2068511a164cf9f37275d356cc3bece,1772795588,"fix: update currency in advance account filters, remove fetching default account api",1,3,1,0
+0ad5cd48f74de5c6762df6719cc799f02769fa31,1772740029,"fix(leave-application): update half-day validation, adjust test assertions and refactor get_half_day_validation function",1,7,1,0
+79ed797ecea73f465f66441443773fbb49d80cae,1772614449,fix(payroll): update type hints for date parameters in payroll functions,3,3,1,0
+713210e995b7c3296a9a973f289cc6cd7d2a6789,1772463385,fix: rm dt overrides from type annotations,2,3,1,0
+f849143c7f46b0817295300a889dd268dc5a4cd2,1772205157,fix(payroll): add type hints for whitelist functions,10,50,26,0
+728cad2bf7e8e809e1097096b905e4d0ee95e5e1,1772182285,fix: correct type hint,5,8,4,0
+51c2d4673d44a4d40d614f17f261b4b9cb4713bf,1772182285,fix: correct type hint,6,9,8,0
+67c93678ae8199f0976a2e6940580f95efa1d3b7,1772182285,fix(Vehicle Log): missing type hints for whilelisted methods,1,1,1,0
+35457e29c313efc06c1f75793d738c608b97256b,1772182285,fix(Full and Final Statement): missing type hints for whilelisted methods,1,1,1,0
+0bd6dace0c4b7e729dc9cfe32c968015a2bea071,1772182285,fix(Employee Advance): missing type hints for whilelisted methods,1,10,3,0
+b731267f390241cfcb730c92ff2304d55b65f33e,1772182285,fix(Expense Claim): missing type hints for whilelisted methods,1,7,7,0
+9f991499be16e88e77aa515b8256038dddbf36cc,1772182285,fix: remove redudant function parameter,1,3,1,0
+640d2aa26aac469e01c3d00f0e7153dea7e3fd92,1772182285,fix: correct type hint,2,2,2,0
+8f23ef54cbfdbd40c8b357f08a5730a9b89ae5d1,1772182285,fix(Shifts): missing type hints for whilelisted methods,3,22,5,0
+fd00dd2950c430e66526cd0149261dffa2e2ff5a,1772182285,fix(Attendance): missing type hints for whilelisted methods,1,1,1,0
+8e9f0ce5357a7bcaba9be7d7125e5265417c826d,1772182285,fix(Leave Policy Assignment): missing type hints for whilelisted methods,1,2,2,0
+bd56b65738b4c68f48ef94845c20871dc618df26,1772182285,fix(Leave Block List): missing type hints for whilelisted methods,1,1,1,0
+b2ce0c471dd9a3870301434a370f77e5064dc256,1772182285,fix(Leave Ledger Entry): missing type hints for whilelisted methods,1,4,2,0
+637c2e7e0f26c277266a9ca47f7a4230307d9ea8,1772182285,fix(Leave Application): missing type hints for whilelisted methods,1,6,6,0
+522439f1f1b79b87aa9737241fbda09179bfd842,1772182285,fix(Leave Allocation): missing type hints for whilelisted methods,1,3,3,0
+b8f5df53e19efe7cf2bc206214e66a45aef89256,1772182285,fix(Department Approver): missing type hints for whilelisted methods,1,1,1,0
+234fe8784cd8a424db74cb7d04cd701c3f7c8007,1772082928,fix: correct type hint,1,2,1,0
+849d0725acf9b3dee6c72f6d68d2736b3b1092aa,1772022870,fix: correct return type hint,1,1,1,0
+e3c5d90fa1a1653fcfe98d210e91833f2bed7103,1772022870,fix(Appraisal): missing type hints for whilelisted methods,1,3,3,0
+1e5928835aed582568656e3a4d7e594f0affce6b,1772022770,fix(Employee Payment Entry): missing type hints for whilelisted methods,1,4,3,0
+86a93b688da2ba38dffbb535547a08d04f5a9245,1772022770,fix(Employee Master): missing type hints for whilelisted methods,1,2,1,0
+7cd937b690f6754d29b8d91f845722f0a62b1ca9,1772018719,fix(Exit Interview): missing type hints for whilelisted methods,1,1,1,0
+9e4a7d22e8d4dcc3415b754fdfd80e1969f8e964,1772017831,fix(Employee Onboarding): missing type hints for whilelisted methods,1,1,1,0
+e17c77e7ded5072b222f6496417bf6a04f2d03b2,1772017606,fix(Training Result): missing type hints for whilelisted methods,1,1,1,0
+a70f1e427fafd0a1e731a444a65e649603091dd1,1772004307,fix(test): pass correct function argument fix: correct return type,2,3,2,0
+d90a2f25c153f6fbba248aed43e3bf301526f43e,1772004307,fix(Interview Round): missing type hints for whilelisted methods,1,4,1,0
+a7bae71ee49d3e4d14c16c3fa82f5a314976dd65,1772004307,fix(Employee Referral): missing type hints for whilelisted methods,1,5,2,0
+bb92fb99d15bdeaf2c65ceb6f869cf6c4772b2d7,1772004307,fix(Staffing Plan): missing type hints for whilelisted methods,1,3,3,0
+e7372206e08c1a71926776e0e44843b7f51ddc02,1772004307,fix(Job Requisition): missing type hints for whilelisted methods,1,2,1,0
+42b13076492bd13e936a4738386edf79a84b1066,1772004307,fix(Appointment Letter): missing type hints for whilelisted methods,1,1,1,0
+ef9aa5fb99710b81fc4878c8079b56e3b295ac36,1772004307,fix(Job Offer): missing type hints for whilelisted methods,1,1,1,0
+d10d63b527e9f8c79d6362cfc7c7d21dcb98937d,1772004306,fix(Job Applicant): missing type hints for whilelisted methods,1,7,3,0
+af715d68183cc65827d437b074faa44c6faa376f,1772004306,fix(Interview): missing type hints for whilelisted methods,1,5,1,0
+cda9063daac3a8f2b27485b49fd3ed21dc19eba9,1771594140,fix: better api endpoint,1,2,1,0
+4ca429d2fd091f66b20581cd4a50ad45346f86a6,1771325103,fix(roster): Use frappe client api to get employee values in Roster (#4142),1,3,2,0
+4f114b62e248efad1a5e9feca4ff25d5b578d7d5,1771226027,fix(leave-application): prevent half-day selection on holidays Closes #3331,1,1,1,0
+365024af39a8c005f1f43ebe77a86e6ffdb925c6,1770461822,fix: show date for which the holiday list is missing,1,5,2,0
+9773285fac2cfae64ab0c9e08e26978c24eb60b6,1770376225,fix(attendance): use valuewrapper for doctype,1,2,2,0
+ad741a7d152dcc56b4eadd2fe933dfa58678f61e,1770376225,fix(attendance): remove invalid field for attendance calendar view,1,2,2,0
+6212f0725ede3046adead8fecf499217b2b3d1eb,1770287283,fix: correct query to fetch records without checkins,1,1,1,0
+d87cf169f9e66ad51bf2d4b7b21ac6ad3eda1da3,1770287283,fix: show attendance records for a shift that dont have checkins like absent records or manually marked attendance records as toggled with a checkbox in the report,1,21,5,0
+3691ed6ad02328c769ab596c4e6e7fc43239994d,1770287283,fix: apply user permission on attendance records while querying for report #3937,1,0,0,1
+5bec6b2967e340c6608712f63b95c3f0de52cd75,1770013514,fix(naming): use function appropriately to avoid double naming,1,1,1,0
+93ea7c5d758ca183b449fc42cd1eb152131cf91f,1769688957,fix: payroll date validation in additional salary,1,1,1,0
+fd7aa114510d6d9a5d527d40698ff4d9532e530a,1769688096,fix: validate dates in additional salary,1,0,0,1
+0e8db30e8122df5b540520c3b1b6ad78add9415f,1769683220,fix: avoid raising exception for unassigned holiday list while bulk marking attendance,2,3,2,0
+ec3437eba3ac1b46284a516053f2da4aedb013d6,1769683189,fix: consider holiday list assignments while fetching unmarked days for bulk attendance marking test: test unmarked days excluding holidays across two holiday assignments,1,2,2,0
+23f3a4e4e000cbb94f6ed78865def1c61029b44c,1769673367,fix(gratuity): consider default amount (#4007),1,3,2,0
+71e95d75874f25df02815196d73f6339acbffbad,1769670129,fix: update leave balance while cancelling the compensatory leave request,1,1,1,0
+e96aa2165d5301881ca92f89cba9f3a384248515,1769663071,fix: check_app_permission returns False for Website Users,1,0,0,1
+b8c8eff84928cbae174caaf43c22c73e2672a7df,1769517396,chore: remove patch in post install,1,1,1,0
+4f4ada0ad4cf18b4663c18873a15ba2d3a1931c6,1769517396,fix(user-type): add leave type read permission for employee self service,1,0,0,1
+025b231d96a8f34b4b65e79e439be89dc687f949,1769512551,fix: employee advance account's account type should be receivable,1,1,1,0
+3190c252f6a19f9b79c65589742b643c48b76078,1769505114,fix: enforce permission check for employee doctype fields,1,1,1,0
+2492aaf3bd9d2f8bfaff85f79eda409b47bccab9,1769501943,fix: fetch only the enabled tax components,1,0,0,1
+f200383622bf8e98f688b005c652a749fe934f90,1769059400,fix: translation,1,1,1,0
+2912a1e6bb98214e2d0fab4b48711bc2bc4b4cb6,1769000245,fix(employee_advance): improve validation message & removed relaod_doc from patch,1,5,3,0
+5c0d61a15d20872f479662c6dbcbcc8804faee96,1768483602,fix: add advance account,1,0,0,1
+a86f6da780cae1c23cd2b2fbdfa545f302189e02,1768477989,fix: remove code which sets advance row data as it is already set in other func,1,21,6,0
+88de3961f32c7e3abd7f7d8660599a3b0e389ec4,1768468233,fix: link to holiday list assignment in the message,1,2,2,0
+674dcdd3eb76824a058af7e149c87cd193794082,1768308083,"fix(expense_claim): pwa changes related to multicurrency, patch to udpate older data & some functions refactor",1,36,6,0
+83e56a8bea33c7bbe2d9bb29401b97c7142e90fc,1767960523,chore: rename HR workspace to People chore: fix workspace links chore: rename icons chore: edit delete workspace patch,1,2,1,0
+96c23ed59c7d858b4bdb7ac9c65f4ae5b0515199,1767876597,chore: run create holiday list assignment patch on migration instead of post install,1,1,1,0
+21850690ec448b1fd1c800eb39ae598b6e9421eb,1767867756,fix: fetch holidays belonging to different assignments test: number of holidays spanning two assignments while creating leave applications,2,32,7,0
+078e06e314b3c3ec2410110b3b9946a37a1867a0,1767770185,fix: correct working hours threshold for half day test: test attendance status according to working hour threshold on half days,1,3,1,0
+2c209023bd81d3908e8ba748830449a1ab6b2f09,1767770185,fix: return True for only half day holiday,1,4,2,0
+81117c59c022a285e6fd2f2c6e1b67db5d2dccaa,1767770185,fix: get holiday dates spannning two assignments chore: holiday list assignment in tests,1,4,2,0
+bac24b03d377460f4f361e1233198b2669b5bf2c,1767770185,fix: create holiday list assignments according to exisitng list set in employee master,1,0,0,1
+fff5e996b1b06354bfb854829b2b2232d9c80b28,1767770185,fix: fetch correct applicable holiday list test: fetch correct applicable holiday list,1,0,0,1
+50c6c71001d1a0c719e16089e72e2c6f43b9dfbf,1767770184,fix: convert NoneType to 0,1,4,1,0
+12e030cdef4c30432ac01991875b3306bff0bf16,1767681540,fix: NoneType check for allocation,1,0,0,1
+fa9b8af06dd113c79212327b3e497c148d03f410,1767680764,fix: create reverse ledger entry for backdated leave applications,1,0,0,1
+723ea9d0e5b139e44ad66722529a6e5b750f81f4,1767593756,fix: correct condition to fetch manually expired leaves,1,3,2,0
+93237032e22e23cd1b728a0cd9e68fa8884d9f06,1767588124,fix: allow backdated leave application after creating expiry ledger entries,1,3,2,0
+ef470b3e48ca6632c6c1abc0a2426ef725f1aa0c,1767083683,fix(salary-slip): overwrite structure value with zero value,1,1,1,0
+99f3b4a9322172a51b43646fe7f3690e6c2e83f0,1766571022,fix: order by from date,1,0,0,1
+b7f6e57d4a695004a3d2322161174c82955eddb6,1766571022,fix(additional-salary): validate salary component part of salary structure,1,1,1,0
+fec8791bbe72f731555dc99c8274fb93d261badf,1766486345,fix: unsupported string alias in get_all,1,2,1,0
+c5bb30e4ee0fd7867834433080ca5578a84a2ed0,1766050749,fix: consider overtime for default shift,1,0,0,1
+5d09711dfef6f3f2e8a8c3590315647091d08e2d,1765956079,fix: show total designation positions before saving job requisition fix: set correct total number of positions,1,1,1,0
+6c91cd016efd0ae959ac141777704b87e3333ec7,1765535198,fix: add accounting dimension for payment gl,1,0,0,1
+207135e945feafde1edeea8cde59a1d2b8b2ee7e,1765442016,fix(Salary Slip): update status on discard test: update status on discard,1,0,0,1
+74367e51455e3396631bf2f8132788a4179d637d,1765442016,fix(Leave Encashment): update status on discard test: update status on discard,1,0,0,1
+d6490154f6a8cad18c3e1f30a46c8c8d1f246c2a,1765442016,fix(Leave Application): update status on discard test: update status on discard,1,0,0,1
+0c58b4adf0ebd872fe8562eef024f3a7f0665a2a,1765442015,fix(Shift Request): update status on discard test: update status on discard,1,0,0,1
+a494c3f63fae961dfd3f19aca4bf98724c72044e,1765442015,fix(Job Offer): update status on discard test: update status on discard,1,0,0,1
+3ad4513a614c413a1581f0ebf8a8b422e7d9d86d,1765442015,fix(Payroll Entry): update status on discard test: update status on discard,1,0,0,1
+cf41c9e1c05bf464a7abea4e1c5736bf3b887d09,1765442015,fix(Full and Final Statement): update status on discard test: update status on discard,1,0,0,1
+aea1cb2a4018d090df683e8f6f5e52a692cf247a,1765442015,fix(Gratuity): update status on discard test: update status on discard,1,0,0,1
+b53a8ff8a0c37f05e385e64a878d164cacdcfa70,1765442015,fix(Salary Withholding): update status on discard test: update status on discard,1,0,0,1
+f308079e4dbb59b695796c5e4dd21614a1d921c3,1765442015,fix(Interview): update status on discard test: update status on discard,1,0,0,1
+b99d556b25eecb1b91b1ac7a73b280edae7d0307,1765442015,fix(Exit Interview): update status on discard test: update status on discard,1,0,0,1
+176103113a9719ca89c8c07f1a2e17828f955a73,1765442015,"fix(Employee Referral): remove unique constraint on email, it prevents referrals even if document is cancelled fix: validate for referral with unique emails test: validate for referral with unique ema",1,0,0,1
+b42a53f270122df19bbcc45bd0a52b897563fe01,1765442015,fix(Employee Referral): update status on discard test: update status on discard,1,0,0,1
+99d4140d5c3c5067034a8e040aefa4e00fe7b4fa,1765442015,fix(Employee Grievance): update status on discard test: update status on discard,1,0,0,1
+cad85c54b2bf77fb9de20e483c02315e2af5aa81,1765442015,fix(Expense Claim): update status on discard test: update status on discard,1,0,0,1
+624583699f9f560b489b47be5df4ca5b5827113e,1765442015,fix(Employee Advance): update status on discard test: update status on discard,1,0,0,1
+593d4372f183e5b3e38847defa1d800dea7141c4,1765368075,"fix(employee_advance): validate advance account in case of diff currency, toggle base field",1,6,2,0
+a4958b3e7202b39a74380c6ebfc409830388a921,1765364193,fix: set default dimension in expense claim,1,0,0,1
+ae098d0d6fda3a61887fbc462d6701b72d25a326,1765361773,fix: preserve original filters,1,5,1,0
+8fd2f2e01057ef51a3093bc4b811d5c812369f5e,1765360563,fix: validate for company,1,0,0,1
+042f5635bff8427f14b5d7a6a72806d2ce242356,1765360427,fix: filter total employees by selected company test: modified test for the scenario,1,1,1,0
+3b6e543f70ab8d4aa8014453f456435fd726b553,1765359002,fix: remove publish update from attendance,1,7,1,0
+52d1b31d39d194ccab9361fe1c94c1550c2e1233,1765359002,fix(Employee Analytics): select active employees only chore: removed redandant parameter,1,1,1,0
+6e4793aacbd4e72c2b8d5eeacdf9fc180b95e0ee,1765359002,fix(Employee Analytics): use qb instead for v15 framework compatibility,1,6,2,0
+26337f205a26e80df4a3630dba04f3cd3a36ddde,1765359002,fix(Employee Birthday): replace frappe.db.sql with query builder,1,28,3,0
+800d73eed1d3132e5881174cf7687561c36b4f1f,1765359002,fix(Employee Analytics): replace frappe.db.sql,1,23,5,0
+0af694bd9e71cf1115eb3282feed25ee1bdc1ff8,1765292034,fix(Additional Salary): change `validate_update_after_submit` hook to `before_update_after_submit` (#3792),1,1,1,0
+f4855d656603d283d8efa92628d7233fcb96f21d,1765282556,fix: use singular/plural forms for 'years' in employee reminders (#3829),1,3,1,0
+822467c30850d05755bc7a417992629f711c87d7,1764966663,fix: return error feedback,1,1,1,0
+86309b3abbf463dd1f1d43fe2433622606c4623c,1764966662,fix: preserve whitelisted method fix: prevent duplicate job queueing fix: show job link in message to moniter status,1,10,4,0
+d11481c21d2ec61797b7f9ca146ffa3e7de641b3,1764851034,fix(expense_claim): change voucher type to expense claim to fix the ledger as per accounts,1,4,1,0
+dbb970c7970ec7aa328aa1b4fd4f13ed1d6cc7f3,1764743495,fix(leave-policy-assignment): consider earned leave type,1,1,1,0
+494f9a1a662edaa7f3ee2e576dea9a82338dd1fd,1764588293,fix(monthly-attendance-sheet): compare using day,1,1,1,0
+76a4f3345bd3f9108727b0f5f652713734e29205,1763982001,fix(salary-slip): do not default amount as amount,1,2,2,0
+3d3742db164e9c596206ef590d7d13e3c52e5373,1763714258,fix: maintain correct field order in company in v16,1,1,1,0
+99bb1cbb9a15a40996a8e205e7593317a805bdb8,1763638720,fix: remove 5th param from filters,1,2,1,0
+6411c1015f0013b8df2ee9777c1cea2590ece95d,1763635213,fix(Earned Leaves): no schedule is created for non-earned leave types,1,2,2,0
+746fa7edb1a4e0dfe01c398c4df4414a3eda97b1,1763569585,fix: more functions,5,17,10,0
+a857f47f78b6c462e5e21a58474d9db0cb9de57b,1763569585,fix: some more functions,3,3,3,0
+b5c18c32071778023f8922e2d5730675bf1c09f5,1763452166,fix: apply employee filter,1,1,1,0
+c6667518ca71b2db68a9adc7c33e5a4b7e39df07,1763450120,fix(expense_claim): update status after payment unreconcillation,1,2,2,0
+6a2800799c4137808ce290db8e8175b6610fa17b,1763111614,fix: make the failure reason small text instead of HTML,1,3,2,0
+b80802d6d5d9923f21a9d3a141808d0715e8df36,1763111614,fix: permission check for retrying failed allocations feat: hide retry button if user doens't have write permission,2,7,2,0
+874965ed28bd8a55ef63f3a721b355c7b975d7cb,1763111614,fix(Earned Leaves): group by earned leave allocation by correct column,1,1,1,0
+58c336fb68a2951b0a4cedcd9401f8e3fcc14f97,1763111614,fix(Earned Leave Schedule): correct schedule dates when date of joining is end of big month,2,1,1,0
+6a74dc6190ffcea1e29c40424e2d87e588d7d9b4,1763111614,"fix(Eanred Leave Schedule): correct schdeule dates when allocate on is set to ""Last Day""",1,1,1,0
+b4e25b7b49571294621acb134b97010687babda0,1763111614,fix(Earned Leaves): correct parameter order for failed allocation email,1,1,1,0
+52a56ae0eb9d547e2f2909c09b8ae22ca5ba6e4b,1763111613,fix(Leave Policy Assignment): correct function name,1,2,1,0
+bbf21e5a142ee19f0c0facf97de5814cf91dec48,1763111613,fix(Earned Leave Schedule): allocate leaves pro-rata if date of joining is after start of leave period,1,43,4,0
+9d2d474967a537188a4a8c34bbd05bd26832e389,1763111613,fix: incorrect schedule dates,1,6,1,0
+dc73cb450fdadc0ee531613f8645eae156958117,1763111613,fix(Earned Leave Schedule): Club new leave allocation together fix(Earned Leave Schedule): Allocate leaves pro-rata,1,14,2,0
+901f13646ba252ffe7842431e616198773d1dbfd,1763111613,feat: use indicators to show successful and failed allocation attempts feat: log errors in error log list,2,9,5,0
+a4886b86b7046bdfdfe5e60f03053fb979625c0e,1763051958,fix(emp_advance): pass dict value in query to fetch account,1,1,1,0
+31b3c1c3950987ec8e3572819641eed7e5ae35db,1763039031,fix: remove debug keyword,1,1,1,0
+86ae0339ea0afcedfebfae7e58175d90a5a90c04,1762930391,fix: ignore translations from frappe and erpnext,1,0,0,1
+1e479188ac19d71f6ca24644d7d07a1c399e5200,1762152188,fix(Earned Leave): correct date object,1,2,2,0
+843592282d2764293fd5d0b6c2f758a47408eb3c,1761896690,fix(salary-register): include loan repayment in total deduction,1,1,1,0
+894ad2da7293b098ee4aa24dbf549fdf0f5b41b2,1761568314,test: added multicurrency advance & claim test cases & fixed bugs,2,3,3,0
+c4ea4257afdc0f46e087e7adec6c4ac04772d003,1761122255,fix(salary-register): include loan repayment in total deduction,1,2,1,0
+7b7e15d97bed405a5330d03234688f6b93d18669,1760510953,fix(Monthly ATtendance Report): Fetch full joining date instead of day,1,1,1,0
+9164e36961c80081675ede54431f10335595a921,1760421891,fix: Gross pay calculation to update total in it if component added manually (#3639),1,1,1,0
+8a5d057decf35519098550010b89a34bcbcbd5e6,1760095710,fix: set Payroll payable account to Payable & cancel linked payment ledgers entry of payroll & journal entry (#3570),1,7,4,0
+4024506efbe27b2afec3bf602043c7f78457b3eb,1760016469,fix(salary_register): include loan repayment in total deduction,1,5,2,0
+eb59c4a5701cad74563ce89a29ba3d0ed04a2e6f,1759907650,fix: set half day status when leave is found,1,1,1,0
+d704379eaa9463392a964aa1c6925109626acd0b,1759836149,fix: add payment ledger entry in ignore_linked_doctypes,1,1,1,0
+144b4f62d59a5f4b666c18b25367792ba9399d06,1759835468,fix: validate updated paid amount,1,1,1,0
+e51781092961814a3029e449347280e658ccac47,1759814320,fix: fix query to pluck value,1,6,1,0
+fb7c21d64b039d7b6f33ba89939c194f571fdc16,1759813456,"fix: for additional salary against benefit claim, do not adjust amount for payment days, since claim amount can include amount accrued over months",1,1,1,0
+61484383d938740348d859023a2536004b6d9e8e,1759813455,"fix: if lwp_days_corrected is passed to get_working_days_details, verify if corresponding payroll correction entries exists",1,2,1,0
+354466291e94ca6d7f1b1ace94d2206963293977,1759813455,"fix: when employee took a lwp after her benefit claim included current month amount, this would result in higher payout against claim but lower accrual, in this case adjsut next month's accrual to adj",1,1,1,0
+86aaea0accb2b568c1bab485e95604a4fccec7af,1759813454,"fix: while calculating salary structure arrears, consider payouts via Payroll Correction to get accurate differences in component amounts",2,5,5,0
+effc9803fa1779fdbd490382817182f5d450c15c,1759813454,"fix: for additional salary against and accrual component or arrear/payroll correction, do not update amount based on payment days since these are precalculated amounts",1,1,1,0
+ca4a24b506d1b63c1f6ccdf8dd35c0de9e7085aa,1759483090,fix(Employee Advance): add missing translation function (#3505),1,3,2,0
+97d539800eb558d94cc9c5825582c09fbab6eb44,1759233283,fix: existing test cases & fix gain/loss jv creation func,1,43,1,0
+1f45fc3a3fa831bfe1516c865590f6745d50c259,1759145659,fix: skip validation of outstanding amount in case of excange gain/loss,1,10,3,0
+95de8805506b2fbd7589d0a1df737fe1a88ce8a0,1758869931,fix: incorrect expense calculation in vehicle log,1,1,1,0
+48d9e1a6ab149c489833fe53a70607fdf91c1442,1758781017,fix: use number of stars specified in options to calculate score,1,3,3,0
+136db0276f8b3d7cb627de53a8a648da924a0dcb,1758626265,fix(income tax computation): include deductions_before_tax_calculation value in total_taxable_amount calculation,1,11,1,0
+d9b32df40bc1fa5644bc0c12b295a157725c574f,1758626189,fix(user): ensure approver roles even with role profile set,2,1,1,0
+961bf1a4fcf90c75ecd877017dad440c680dc2ee,1758616107,fix: exclude cancelled leave ledger entries while calculating manually expired leaves,1,1,1,0
+144d6a470bc46196059433702517b10579b593be,1758433166,fix(shift-assignment-tool): fetch employees with with user permission,1,1,1,0
+3783872bd5f8f59479e611eb507fc14e75f1c24c,1758210936,fix: fix accrual amount calculation,1,2,1,0
+2fe5cb82d5775b3354711c84b76cbc530980299e,1758210936,fix: set refernce for benefits in employee benefit ledger to either benefit application or salary asstignment,1,5,3,0
+8509393d27104f7a4069fcfb352ca4f544946092,1758210935,fix: handle case when claim against benefit includes current month entitlement,1,1,1,0
+d6cfe1562af534bc4a4431166fdcbf427961ee34,1758210934,test: fix tests,2,2,1,0
+f937faa3f68dad35e4ea8260504c283cd56333f4,1758210933,"fix: when claiming for benefits, fetch claim details from applicable parent which is either salary assignment or benefit application",2,96,9,0
+a6fa6bbc3c64590b0d0305e92b83983dd727d568,1758210931,"chore: edit payout option label, add patch",1,1,1,0
+5c020d1315e2cf36bbe4309651a66ddd04efcf65,1758210930,"fix: add Mandatory Benefit Application option to payroll settings, include this logic in salary slip while fetching benefits",2,280,33,0
+265257e6165e79351dc62ea4d310e71f8296601f,1758210929,fix: add accrual earning components fetched from salary structure to Accrued Benefits table instead of earnings table,3,40,10,0
+fc7328a84e47fba626b92964fb3526cb652995dc,1758210928,fix: salary structure -  benefits validation,1,1,1,0
+86686ef5328e91050425842a0f8b46d7546a8405,1758210926,fix: employee benefit's maximum amount validation,3,17,5,0
+f1cf220834329d25a7577aec6be20c93b4e2e4a2,1758210925,"fix: remove deduct_tax_for_unclaimed_employee_benefits field, flexible benefits are not taxed during payout if tax is applicable to the salary component",2,40,13,0
+c28dbac922910c1253bc7f523e2628df1b30855b,1758210923,fix: accrual component validations in salary slip,1,12,1,0
+d103062063a75b0da334bc32e9110cc25fc52fc6,1758210921,fix: remove code that handles,1,36,10,0
+e3a517382b067918a3899491ff0ceb2f73422e34,1758210920,"fix: accrue sull monthly benefit even if part is already claimed, this is for accurate future benefit calculations",1,27,5,0
+a9452863302042ff0bfa4c96a901e26a3cfd9a07,1758210917,fix: benefit claim logic,2,49,8,0
+8ef9c5d3a8b7841f856da5404fb46d869937a4bf,1758210916,fix: update salary slip code to handle accruals and payout,3,67,11,0
+5f176ee2b0267aed8757c33e0ae2636927a0e348,1758210915,fix: update benefit component row,1,0,0,1
+6724ee65a6da981e4392a6943566ecfb8302a9ee,1758210914,fix: do not include accrual component in salary accrual jv,1,3,1,0
+7dfa16af381b9216bbf27989014866882278faa7,1758128318,fix: check perms in number card methods,3,3,2,0
+ccfdcca8a9984d59fa57f4858f8152d83e73efe6,1758112859,fix: Add flag to skip receivable/payable account validation in payroll entry (#3564),1,0,0,1
+c9dd04752eaad231f2c3ae5a97ad580d7f770a83,1757241358,fix: consider leave adjustments while fetching leave balance,1,5,3,0
+6ae42e3bbadc199f1c1dde3b7db4ca8fb91f47c4,1756538215,fix: enable multicurrency when company currency is different from component currencies,1,0,0,1
+c2653a8b1d58f68a0f70e09a65974f51c0dd8981,1756472818,fix: check for custom series,1,3,1,0
+1ffd4c4f5656cdfac74a22294642d14aa6e74b80,1756449666,fix: update condition,1,2,1,0
+202b6ccb648936346d814180274c3ddb9345054a,1756206326,fix: remove addnl earning tax if income tax added via addnl salary,1,9,5,0
+020aed72e8f0caa31a513be9f05dfd98cd59d9a5,1756126227,fix: fetch component details from salary component,1,10,4,0
+153c4e33f7ec668aaaacd12f752d34b75dbccb84,1756122395,fix: strict date comparion instead of simply day to avoid incorrect allocation,1,3,3,0
+e98ecf34e1a00e9c1efcc5c42ea478d8b24337ec,1756120467,feat: allocate yearly earned leaves fix: ignore annual allocation limit for yearly earned leaves,2,2,2,0
+d8dc6012c9c84416913305b89c05ba1870745bf6,1756120467,fix: get correct effective day and period start and end day while calculating prorated leaves,2,29,10,0
+2a0b7ad54d89cf7e919247fff42e4c4c01dfdac2,1756120467,fix: correct condition to get effective allocation date for earned leaves,1,3,1,0
+1d43f3c97f23102be2ff0c9f540797b9295fc5fd,1755605794,fix: round with field precision,1,3,2,0
+18f6e32b08fc1ac26213dc8e18ef156fd2cc184e,1755535291,fix: validate joined_in_current_period in query,1,8,2,0
+be0a014b7ccb7a22115161e86b7bf17fb8bb0cf7,1755535291,fix: convert using cint,1,1,1,0
+cc46a6d48722081d685a27c5dac0d8bf86f9ac10,1755535291,fix: show attendance summary after joining date,1,3,2,0
+9bdc1239c96df0218bf0e8abdf69fb404e4a1292,1755495746,fix: add missing translation function (#3476),1,1,1,0
+4c96ac936923c3caf6125d81fbc62439eacc8669,1755166712,"fix: fetch correct allocated, expired, and carried forward leaves",1,32,7,0
+f387e3194b7c5d2295a56fb72ffda8d3fd785ede,1755161346,fix: get expired leaves within the allocation period,1,3,1,0
+d7cedc08fd61cd31a9a2b64df4faae15e2c4ea45,1755160143,fix: leave balance when allocations are manually expired,1,7,3,0
+b756b74d1813e8c9ec226b54237c246ec2e730d1,1754995045,fix: allow employee advance to be in a different currency than advance account currency,1,1,1,0
+a3229ca1fd420c2d37d0975cb01c7bfb13ec465a,1754995044,fix: throw validation error while updating employee advance status if account type is missing fix: convert amount to currency only if account currency matches company curency but not advance currency,1,3,2,0
+18fe917c74c1ac81fb1bd1fa516b6be670875ee0,1754977090,fix: calculate hourly rate separately for each overtime log since standard working hours may vary,1,7,1,0
+4a72bc2282d523bc540dbedb025461c422a6e6a9,1754912702,fix: calculate_time_difference method,1,5,1,0
+428a156539668d88393627df2ae6e58685a4dd0c,1754906798,test: fix tests,1,0,0,1
+b67b7597288f112274467ea98a2aebd6c2c88ea8,1754906798,fix: refactor and rename OT methods,1,1,1,0
+319490f9d79d67e9eb85c6dc73c9a8c79a78c791,1754906798,"fix: change duration field to float type, move payable OT hours to OT slip creation from attendance",3,56,5,0
+f1f243ac4e70b4e22c43abeff8af21f1b24d3a56,1754906797,fix: populate overtime typein shift assignment and emp checkin records,2,1,1,0
+b18511867d1b621016f50e084e542c36abe32451,1754906797,"fix: separate ot slip submission and creation in payroll entry, enable overtime slip creation workfow via payroll settings",1,2,1,0
+f1e53961a90739cf72695cd59e10b3d8ad89ca81,1754906796,test: fix test_overtime_slip_creation_via_payroll_entry,1,0,0,1
+9151e39a555a6bf3e27a5bc8fb601912bb8d210d,1754906794,fix: override default behaviour of time field that sets value to current time,1,15,4,0
+fcc7da99be9e24f0e1eba8cfcb156558b2cc9dfd,1754906790,fix: code cleanup,1,9,1,0
+a944eb030a036f3c5f866aee0aa28d92e6254da4,1754906762,fix: import error,1,2,2,0
+93ee9a9a2b717174233f894a667941533db6c19f,1754906620,fix: remove overtime slip related code from salary slip class,1,20,4,0
+df76555acef2dd55ff5a590576692fa910b64b9a,1754636205,fix: validate employee advance account to be receivable,1,1,1,0
+c48199064c4652b1a3b1b6ba2adf6fde13a35625,1754629244,fix: calculate leaves according to quarters for quarterly type else calculate as usual,1,4,3,0
+ed4fbc629365bca0bcb09b7eeb3dc26ffa55d59f,1754629244,fix: calculate passed quarters across years,1,5,1,0
+af0db7995a12d8666550eadfeb06f51c9ce0ddbc,1754629244,fix: calculate passed quaterls for quterly leaves separately,1,12,5,0
+9061fd3fc31c2ab5cc00149d7ca92081a53a0bb4,1754567908,fix: set flag on journal entry to ignore employee party type validation,1,0,0,1
+5f9ae9559a9b0222b477b5a79d8e9ccfb0396aa9,1754564958,fix: set correct condition for paid and returned amount,1,3,1,0
+f251f1d8be9f61ff1b49c92e1612b955fe615212,1754478060,fix: set party type while creating journal entires for leave encashment,1,1,1,0
+7045a14a1533e767c27b915a11f89b5094a1b520,1754473768,fix: refer to advanced payment ledger entries instead of gl entries,3,39,4,0
+60d7ff5fab20db051db1e64b89c222740d457b61,1754384812,fix: add Advanced Payment Ledger Entry in ignore linked doctypes for advance payable doctypes,3,3,3,0
+578dbe2a48fb747015981873442b4364c4f522c5,1753873411,fix: Show company currency in Employee advance summary report instead of default currency (#3417),1,2,2,0
+537ff493a029737cf9ee2a5fe47234832c992fb9,1753865591,fix: show remaining amount of approved state in case of sanction amount less than total claimed amount,1,0,0,1
+20d8a58457116c5bb054ad33338a4f2199e94b04,1753864148,fix: use claimed amount instead of sanctioned for rejected claim,1,3,1,0
+7ecd6b3d01e14d7630a34da7ef6fa187be4b7838,1753859972,fix: add expenses table for reposting,1,1,1,0
+bb42d38184bc10bb2dab3bf3952023b69278a7d2,1753853989,fix: remove components marked for exclusion from accounting entries from bank entry as well,1,0,0,1
+f96113253e537f2b61a6b950a935365d2bafb1b2,1753852918,fix: warn for allocated earned leaves before changing max leaves allowed,1,0,0,1
+bfbd1c9670a00150cc7701b7d682988011235e90,1753701464,fix: refetch attendance calender events on update,1,0,0,1
+fc42eb1bbfe00e34fdecb4509cd230f228e17490,1753689750,fix: validate for self approval before submitting,1,0,0,1
+69c7b2104ca93c2be384ad7c9dc39150f59340c8,1753178137,fix: half day status change when attendance is created through attendance request,1,3,1,0
+40837e6e5d4fa69b39e157a2ca5f02588732598d,1752816613,fix: compensatory leave request for half days,1,1,1,0
+da6ee485b3783e4f70d30e9c815b789d8fe089cb,1752660209,"fix: absent day & lwp caluclation based on half day, assert test cases based on updated conditions",1,7,3,0
+9b76cb3bfcf62e9044bb7121234c4a030cf871d9,1752639816,fix: add comment for backgorund job activity,1,2,2,0
+a62239604f3c7edddd4231a998aeb797f8b6dd94,1752638811,fix: use db_set to set create_shifts_after from background job to avoid activity clutter,1,3,2,0
+6b36b4c484e02cba32d4f6907d739a2f868a3d0b,1752587203,fix: ignore validate while bulk creating shift schedule assignment,2,0,0,1
+60d2aae5c9ac8e2e9aaf5f2080f578ef6a0a4e33,1752572343,fix: added exception catch and error log in create assignment background job,1,2,2,0
+e8bd8f1846d029d1d40a2e8d8981d2eaf08f8761,1752558283,fix: validate existing shift assignments for schedule,1,1,1,0
+0a05931fc9300863261b38cf12cb8de56d69637e,1752488479,fix(Timesheet): billed status,1,1,1,0
+3fc2d2d22571d0e2a9e1ec62808120bbd6c6cc43,1752228631,fix: only fetch data if field grouped by fields are permitted,1,2,1,0
+1e82fa0da8ee109f316dccc19a4cb04b4e35ccc0,1751893367,fix: add missing translation function,1,1,1,0
+fff6f0de0616ce85e40cb82be0b269a94e5674a8,1751889365,fix: exclude sal component which is not allowed to include in jv,1,3,1,0
+aad57c35ffc32e343cc4c7940489972aff4b48cb,1751286372,fix: make labels in error message translatable,2,5,2,0
+f12a2d85653f0b30582b965e0176f5f8b1b73115,1751124250,fix: update team requests for session user,4,4,4,0
+07d4044cb52d59b43f68716d1c80d35fa0f02ed6,1751109148,fix: status not found while fetching attendance requests,1,1,1,0
+691501659d0c587d7fc36a0cffc521ee4183ab35,1751017515,fix: fetch only submitted attendance events,1,1,1,0
+1440887173119e52b4db7d489b0bc7d5e6bdf680,1751013237,fix: show employee name for all rows in attendance report,1,1,1,0
+a29c9fc42d1075fa09f811957f97f2ae8e339aba,1750755499,fix: fieldname syntax in get_value,2,3,2,0
+a7e8fc21e9333da9a2330988134e33537b3ceda1,1750325482,fix: company wise filtering for revruitment analytics report,1,17,3,0
+afb3fdb62325d9d48541cda786c02aea18b7e3ef,1750258476,fix: error when accessing provident fund deducitons report,1,1,1,0
+f7a1d2cad5e9910de1dd384fae2f3c40730353a4,1750153855,fix(Shift Request): publish update on update and after delete,1,0,0,1
+feb5cf99dc81db81c06a2b10460bcfa844412dc6,1750153855,fix(Expense Claim): publish update on update and after delete,1,0,0,1
+64cabede036dce28caf66379af1d17bccc4a5cf5,1750153855,fix(Attendance Request): publish update on update and after delete,1,0,0,1
+360bad9df6e62ab68c2450a5646c6ac044079825,1750151682,fix: calculation of future recurring period for recurring additional salary which effects annual income or ctc amount,1,0,0,1
+85b2406ca0f7116ee122c2bdd959e62eab056312,1750105395,fix: auto update last sync for extra long shifts,1,1,1,0
+4892cef2e61e3f707323aaadf26242bc9cb8160a,1750075728,fix: inaccurate lwp calculation when partially paid leave exists,1,2,2,0
+9287053518d89157c2a871646930b9deb2871487,1750059932,chore: edit error message,1,1,1,0
+155aac5fc075ce4b165b027df98b07039b98f944,1750057842,fix: edit the error message for advance account to direct to company doc and fetch it from there once set,1,0,0,1
+690fe502c2b04a379e8cd7fa10032b65faa138a7,1750057505,fix: prioritise attendance record over holiday for calendar view,1,3,1,0
+070d20cdf93568449f2aa5f60fb5aaf50368c7ac,1749838473,fix: revert accidental edit,1,0,0,1
+f504bbfddc139819c62660236eb964d528ec16c5,1749838339,fix: revert accidental edit,1,1,1,0
+827e3831b17a3fc8401fc336d4eef5100c900590,1749836793,fix: loan demand processing and lending tests,2,33,3,0
+3b15dd77300713b342bdee45f36132d0337ae96d,1749461402,fix: add lending verion-1 compatability,2,12,3,0
+9e3f34e53cd38e57c79d61edccc46ffecb1b5f22,1749145436,fix: sync amount_based_on_formula as well while syncing formula of a component with salary structures,1,0,0,1
+dcb0ccd8db586c58b197d9668b9ff831b49bdfa4,1749117176,fix: exclude disabled additional salary,1,0,0,1
+a59cbcfa87eb01ad757ddada8a92d1b74b21a2cb,1749116568,fix: recurring additional salary creation error and payroll date overlap in additional salary,1,10,3,0
+bec1ee7e479c032893fd2d53bd71252946144339,1749060387,fix: update salary_register.py to handle apply filters,1,1,1,0
+7dc6e2974cfbd7d57c05c7d89ca4f2532830e5b2,1749060377,"fix: Salary Register Report Departmnet, Designation and Branch Filter Update",1,0,0,1
+f3cce0ec8c9f4a141e95faba0b3223726a0660c6,1748599394,fix: refetch cached team leaves after approval,1,0,0,1
+a6300c26b68e21d3ac888db12c136e4ab6c8107d,1748591559,chore: add fix for salary creation error to develop branch,1,6,1,0
+b9f63f6b38184b44a5d7a2376d6c175a566bdead,1748527236,fix: checked multi currency,1,1,1,0
+ca6b4ce478f9343d405d4cde15199004e3329c13,1748260204,"fix: only fetch half days in which leave type is set, to avoid incorrectly updating attendances created from the tool",1,0,0,1
+6f6040d170065d79bed1d6ee1c94e1293ea9afc8,1748259940,refactor: re-introduced checkbox grid for intuitive UI refactor: separated the checkbox grid for marking attendance status and half day status refactor: added extra columns in marked employee's table ,1,4,2,0
+28007d77588b70cb66633bb90719004706acec1f,1747811231,fix: add missing translation function (#3127),1,3,1,0
+b776fef065247943cf1bf00038f172e8bdd6853f,1747753682,fix: remove or_filters,1,6,2,0
+abf918db4523d29d9bca54e043db6f5e4d7a1908,1747750456,fix: add Employee Status filter to income tax report,1,1,1,0
+f484b47bb64bab389fc04f44257732ae8701d249,1747484077,fix: error in Attendance Gantt View,1,2,1,0
+763137705ddf58e9425482bd053364926b84975a,1747483854,fix: error in Attendance Gantt View,1,2,1,0
+0d7b8f274575aeea32a7c7f5504dce112b1b65f0,1747295398,fix: get correct reminders for validating frequency change,1,2,1,0
+801de3f9b361c3e66ff5076dfc2a962c150521f6,1747212071,fix: make default half day status present when attendance is being updated from absent to half day,1,9,3,0
+c6a84033fc4af7ae83d2187ac9431a0417745110,1747212071,fix: update modify flag on updating half day attendance,1,13,2,0
+ec4f4c5d58a6f6166c93a385f39fea676481a9dd,1747212071,"fix: fetch attendances with modify flag true instead of half_day_status as absent, because absent could be the actual result of the attendance",1,1,1,0
+8376cedf58f28765530f2c84ec85ce88e17c84cd,1747212071,fix: mark status of the other half as present when checkins exists and result attendance is full day,1,3,2,0
+bf3284c5a258fbcee6542487f213b8daa70d2279,1747212071,fix: mark status for other half as absent when checkins exist but working hour threshold is not met,1,1,1,0
+cf14c4398b51aacf5d096c737ffc4d15e9e4a7d4,1747212071,fix: set shift name when marking half day status as absent through auto attendance job,1,1,1,0
+8c6d5d7e7ce0464ee9f85f0dba3dd71096b7bed3,1747212071,feat: mark other half present if half day is created from leave application feat: use modify_half_day_field to mark othet half as absent through auto  attendance job if checkins are absent or work hou,2,2,2,0
+a2cfa53458267f1fe85f9cc8c09ac091f105a4bd,1747156254,fix: return correct no. of payroll subperiods when employee relieving date is equal to salary slip start date,1,1,1,0
+89b321a8833a49ab71b5159c051cad54e86683f5,1747153776,fix: hide marginal relief limit field if currency is not 'INR',1,1,1,0
+fa27d7fd527876f4a7c8bf1484134541edbbf081,1747148811,fix: tax calculation from other taxes and charges,1,3,1,0
+5e3620b87d59a9812669d852e8327e092fbfbca0,1746612521,fix: auto update last sync for shifts overflowing into next day due to extra buffer,1,10,1,0
+fb08b2560e1cf6f724cb52a0c90a67fed8e89007,1746452509,test: fix failing test,1,1,1,0
+0f083b996e008e9eae2d1bad7f46008a7be818d6,1746431421,fix: update attendance once at a time instead with two functions at the same time,1,22,1,0
+860dbdad363119178a97a3f52a8ac03b727ba97d,1746165738,fix: keep half day status unchanged if two half leave applications are created test: keep half day status unchanged if two half leave applications are created,1,0,0,1
+446184b8fb02c79b8c60c4087d4ff2b1834aa2b3,1746017354,test: fix test,1,1,1,0
+0ac8df9746aa3849b971659ce252452856da4475,1745400686,fix: remove validation for half day to allow creating two half day leave applications,1,1,1,0
+04be596520e5f4bcbe9e8ec5eefca3c64a85dc8a,1744980959,fix: auto update for night shifts,1,6,3,0
+84eddb72d9e660d754de2ee6cb11372153003ba7,1744789671,fix: taxable amount calculation,1,4,1,0
+e51ebe6107026949b017f3537d6ce487bb474742,1744787124,fix: none checks for non-mandatory fields in validation,1,2,1,0
+7128b8fb1ca9fc32f772fc09fbd8272844ef6518,1744785711,fix: set payroll date to none before validating if salary is recurring,1,0,0,1
+369438e5bf7a2cbb068972f0b9fa41a4b87217cf,1744720912,fix: precision error for outstanding amount calculation in expense claim,2,2,2,0
+78bc2df270ef21461d6569bb94f6f8671f06f04f,1744720132,fix: change ctc column label to Gross Earnings and update Total Taxable Amount value,1,14,4,0
+2ae5cd331989d72cf319572ae90bac6016902839,1744582628,fix: remove useless hook,1,1,1,0
+0ac89cd416418f7c5fa9489aecd53407c3cc10f1,1744270284,fix(payroll bank entry): ignore employee with zero payment amount,1,0,0,1
+2a20c48111f2c6691fe9605a47390e0e36667124,1744237659,fix: better duplicate attendance condition feat: set half day status when attendance is created through bulk tool,1,1,1,0
+683e4ccb9cef9e0e1dc3f4bb06c863520a12bfb7,1744223019,fix: duplicate attendance condition,1,1,1,0
+a005be5582379563492896f276dbb5c8efd4e32f,1744223019,fix: filters to get existing half day attendance,1,1,1,0
+a9c93526dde0bb6e59524686f3a486d205f26490,1744181985,fix: fix flag value added for the test,1,1,1,0
+ca09e82d871360d4ad910bafb23907b77ebcbfaf,1744176624,fix: translatability fixes,1,1,1,0
+4e5ae22a67f4fd1e2518fb4fc64a81adb16c771e,1744116334,fix: auto update last sync of checkin to time after shift end,1,7,2,0
+6de45e2666019ef7542abec1d129d82c8b2a396c,1744103947,fix: fetch child table fields from meta,1,1,1,0
+ff1d38a9bf459c42816761fcf0c8e02ab618634e,1743253935,fix: cannot cancel gratuity when payment ledger entry exists (#2911),1,1,1,0
+5c15398c903c5050119ea5abb68638aab5bf2359,1743146127,fix: add @if_lending_app_installed flag to process_loan_interest_accruals function,1,0,0,1
+af1436538aab33f0a537a43bc652e7954d1d3e5f,1742978560,fix: display slab based tax and additional charges separately in income tax computation report,2,6,3,0
+1c9664aeae79461798a9875f5b0686ce360b1a4d,1742973314,fix: set overwrite_salary_structure_amount to False,1,0,0,1
+57a8f51b0e0497f7f5f86aa1ddc2330f928b175d,1742906785,fix: separate loan interest accrual processing from set_loan_repayment function,2,8,2,0
+53dc4189c09ebb41e2992217be44a7688cf5e3ae,1742210669,fix: exclude opening balances if salary structure assignment starts before payroll period,1,0,0,1
+981c291ebf83d1861f35ef369be0f5c14210e99c,1741974379,fix(Leave Ledger): Remove DocType Link from Report,1,2,1,0
+80a2d5b030893924ddc9f9fc9d607a330ea4691b,1741967030,fix(Leave Application): Check presence of any submitted attendance,1,1,1,0
+6e62798615f455cfb630c5c89f802912dca100a4,1741965553,fix(Leave Application): Validate Attendance marked for *all* present types,1,5,3,0
+d068928dd339c99da01a671dd19e448648bc0705,1741585322,fix: skip attendance if new status is same as old status fix: validate if there are no attendance records to update or create,1,7,2,0
+cec13aa37b7dd8dffc033f91c2b97665ab8db66d,1741498030,fix: update status of linked encashment payable docs,1,8,1,0
+9d0593d21fc28494087f4f10aca3b01a4b6d45a6,1741176911,fix: make time readonly and throw a validation for time change if attendance is linked,1,0,0,1
+7549d49967d6ea01cc663a19a07c01a4d3dec2e7,1740748823,fix: reset loans only if field exists,1,1,1,0
+a1c9bc43d5a8f2b9ed58adc569ef2c110e44123a,1740400877,fix: clear loans on employee and salary slip date change,1,0,0,1
+fa496584463c5a8a5258fe3ecc27c6245a313672,1740133237,"fix: delete duplicate patch file, add validation, refactor functions",1,50,9,0
+f449498b560fa715a515ba94dfc20e7b8a06853e,1740069357,fix: auto-update doesn't work when initial last sync is None,1,1,1,0
+5e9739a655921397d7cb60db8e5edb28a152f314,1740053195,fix: calculations in income tax computation report (#2798),1,6,2,0
+7bcba1f70b26cb64cdf12d4fdef028772f677afc,1739945182,fix: validation for circular shift times test: validation for circular shift times,1,1,1,0
+f76b3642112277632d6256f41d1518717d7c7d5c,1739330092,fix: also make the log valid again once it does belong to a shift,1,0,0,1
+9660419a63bc8f805647f6d3e02fd504903be1e5,1738729392,fix: only fetch active shift assigment locations for geofencing,1,0,0,1
+0f883a07c3a2d9ebc2feac3e7fe45f6bf8b4b0c2,1738673512,fix: remove employee other income from CTC,1,1,1,0
+bff9ed2158352dbfe61e6e55b42586bb7159a2f5,1738648381,fix: allocate earned leaves pro-rata if policy assignment is submitted after the effective period,1,1,1,0
+e2850a14a28e2fb9569dfa1e3bf27805a6d90748,1738644947,fix: set date filters correctly,1,2,1,0
+7483e0940cdb25d84a46fc223033bdf62cfea3d6,1738644947,fix: don't show any records in calendar if not employee,1,1,1,0
+e0dd97026cf0672dddb6d7bab720ea1a624ce4e6,1738644947,fix: applying permissions while fetching attendance in calendar view fix: added attendance date as seach index,1,27,5,0
+1e95e61c0cc81ddf062f5811e45e20de58597fd0,1738557996,fix: show validation message before changing shift start time chore: added tests,1,0,0,1
+52b5e1f9b9c27c1c8f286137ee5ecbcadc77cdd9,1738228830,fix: status fields becomes read only if self leave approval is prevented refactor: used onload to check hr settings refactor: hr setting name changed for readability,1,6,3,0
+654d55b978921eaa7cf2f048efa7b7a817acff7f,1738228830,fix: let administrator approve leaves irrespective of self approval setting,1,3,2,0
+7653c51233700483491324f6e8bb1ee33de29b08,1738228830,fix: ignore the self-approval setting a workfow is active on Leave Application,1,1,1,0
+13b7cfed0cc031881ad4ce193bcfb064b28dba04,1738150816,fix: include current month full tax in total income tax and current month tax,1,2,2,0
+3bcb7b8810ab20ceb313d39d32f3cea409437f93,1738056567,fix: Lending app uninstall error,1,0,0,1
+8f5581f7d0187763f1c19753a152c2ff2432fef8,1738049002,fix: handle None values in earnings and deductions to avoid TypeError,1,4,2,0
+6cd653b8476bb1552159cccfdd80fb8c6c75a872,1737632277,"fix: clear company field in single docs, delete other linked docs",2,13,2,0
+5b1729bd7a465e48db011771bf17056ff42f522b,1737632162,fix: edit company_data_to_be_ignored hook content,1,2,1,0
+30eee47f0656465a23ef96f5baa0c893aa7747ef,1737631771,fix: Don't show warnings for opening earnings and taxes if assignment start date is same as payroll period start date,1,3,1,0
+e71278bf6c74b367d23d4b99aebe209b32b8837c,1737628516,fix: HRA calculation if there are multiple salary structure assignments for the current payroll period,2,4,2,0
+8abf1c4ee8eb41236fc2a301a5829432855543cf,1737542087,"fix: allow setting payroll frequency for timesheet based payroll entry, calculate salary slip dates if payroll frequency is set not if its not a timesheet based salary slip",1,3,2,0
+ba780fa44ec5a68a0512bf11e253afe869c6a29d,1737483959,fix: update function clearing company field and replace SQL with query builder,2,44,2,0
+5051d6a9fb56de2028a199982e286842caef07ae,1737444464,fix: add doctype list to ignore to hooks directly,2,19,2,0
+eaeb28dbd720fb24f3546ab5ef5c926eb0ec0c0f,1737357972,fix: Bank Reconciliation tool fails with KeyError: 'payment_doctype' (backport #2592) (#2671),1,0,0,1
+e72431986ff53f23056f6f3bc414f0ef9d841224,1737357957,fix: Bank Reconciliation tool fails to match on expense claims with tax (backport #2594) (#2669),1,2,1,0
+b9f272244bfd797c1e8f98cad2ed78973d088085,1737284886,fix: set company field empty for single and master doctypes during company deletion,1,0,0,1
+ae7e5771da75f781a0809fb1d1d0fab59e2ce385,1737284710,fix: add company_data_to_be_ignored hook,2,0,0,1
+88a88e266813679c9ec598da6a215b83bc3a4fc2,1737011510,fix: set leave encashment amount and payable account in fnf,1,1,1,0
+054d0219aac33d838f9e549c314f306bca135ab9,1736940471,fix: undo change,1,1,1,0
+a77be530109da5d32ae81027e0957952d481b1d5,1736940278,fix: cancell loan repayment on fnf cancellation,1,2,2,0
+a0b56e1657363496851a7f9239a52a92f4bcb626,1736938144,fix: handle loan repayment on fnf submission,1,0,0,1
+6309bf8654f953e9418ea2633de3d13cd0907d32,1736862812,fix(Income Tax Computation): include all tax components under Total Tax Deducted (#2607),1,1,1,0
+383b066011da369c9f280f16f0622f817ddf9f73,1736855905,"fix: set default value for total_exemption, remove tax exemption eligibility check",1,3,2,0
+69dcb2ace08f7f7b887d2f98d1d60d7f6f29a33a,1736838183,fix: allow setting opening tax balance in salary assignment for old employees too (#2618),1,21,6,0
+5f70a97078a6d75b28def8ea88c3e7008e3ed1e0,1736749512,fix: set party type & party for gratuity payable row in journal entry,1,1,1,0
+d8e42343c1b94781a2dc3703950e3642ff6ac766,1736746215,fix: create single leave ledger encashment entry for carry forwarding leave type (#2614),1,1,1,0
+e86ef6db04394f2015a4fd68bfecefcab3dc8677,1736515547,fix: validate if company is set in department,1,5,2,0
+6033d8bfbccce44d14e31ecc08c9df323f531082,1736515547,fix: validate department based on company,1,0,0,1
+0504c74d2fd47e0e0870369df4027df1f390f35f,1736509449,fix: rectify and add more info to Leave Ledger validation message,1,2,2,0
+92ba5d83b48357eb7d2d24da3e6102cd8ae9100f,1736501964,fix: add leaves to the correct allocation for compensatory leave request,1,16,4,0
+acd618f84c5d6458b1c41947bd995305e5b56a71,1736498851,fix: create single leave ledger entry for encashment if leave is carry forward type.,1,1,1,0
+3007ff063c469eefe39e7d9b902832ca454b727f,1736408416,fix: skip updating gratuity status on FnF cancellation,1,1,1,0
+ac81cd43f3087151fd65988f66d48710d42e624a,1736406276,fix: updated filter to exclude past and current date shift assignment,1,3,2,0
+96d5efc86ae3518ca5e06b848fd319d3300e6de9,1736403217,"fix: removed unnecessary filter and checks for assigned shifts, mark_absent_for_dates_with_no_attendance function takes care of which dates to consider for attendance.",1,16,2,0
+08417527cab48bf3c5755cbac8fbd6b0951b6844,1736401715,fix: further slabs need not to be checked if experience is within current slab,1,1,1,0
+83281c6a4941681bc7020a87e1b4a402c2ae2969,1736400999,fix: added check for 0 absent employees chore: better test scenario,1,2,2,0
+06790352b6c7ceb88c96a38f6d9edd2ec26819db,1736337932,fix: mark absense for default shift due to missing checkins when an assigned shift exists for the employee but the absent dates aren't overlapping with it chore: added a test for the case,1,5,3,0
+25a90281cf5687c64783609d007a5a52bc8fca9b,1736326498,fix: Breadcrumb Label for Non-Logged-In Users in Job Portal (#2439),1,1,1,0
+aa8aac39b74577d6334f3405caab8c97220e34cd,1735819160,fix: correct date handling for get_weekday in shift schedule assignment (#2567),1,3,1,0
+71dc1b094c1635542175b1831adb697075878368,1735806674,"fix(CTC): `amount_exempted_from_income_tax` only considers last deduction item (exempted from IT), not all (#2568)",1,1,1,0
+da2d5042266bf32816cf6684c5a3debd86096bba,1735713688,"fix: set gratuity to unpaid on FFN cancellation, edit test",2,5,1,0
+8f98b7027b7b64aca13f9ef31e812259bf25e0af,1735687288,"fix: refactor code, consider fnf payment status update via journal entry",2,20,2,0
+9079dbb11417fa9eb69cfbacf3eb0d218918f01d,1735686710,"fix: refactor code, consider fnf payment status update via journal entry",2,20,5,0
+9c4bde1a004353bbd84fe1cb4a9fe43391d6341c,1735275815,fix: fix test,1,4,2,0
+c0b82e90e0202a45c9965a48f348da02598451ee,1735275706,fix: claim allocation issue,1,4,2,0
+3997c5a5816fa00625fd4618dfee939cc923373f,1735275023,fix: exclude claimed and returned advance amounts,1,20,2,0
+6786671e803f9e075ecba1a9195f6706f0b5359f,1735275004,fix: exclude advances scheduled for deduction when adjusting them against expense claims,1,1,1,0
+3814612c95d1de1e747cafd6054d5ec4f4bffc5a,1734597620,fix(Shift Assignment Tool): create shift assignments after shift schedule assignment,1,4,3,0
+282124afc1babbe499cfe758df8d32f644a6333b,1734511308,fix: only allow date selection within the allocation period,1,0,0,1
+ce3d8d39e495649f3198486313c350ffbe0a5dde,1734509033,fix(UX): inform the user on successful manual leave allocation,1,0,0,1
+2a131a27c1191b8e2451a91648fc2b681a115d23,1734375057,fix: effect of fnf statement cancellation on gratuity record,2,8,2,0
+b5af146f1825975381716a70e7cb3c28cfa7a4e9,1734375004,fix: set gratuity paid_amont field,1,5,1,0
+885cf10b790e97dfa824dadc89c2542efb41c85f,1734374944,fix: update status of reference documents,1,0,0,1
+ce75e4e9a8207946683c98b8d57725db91ba36e7,1733887684,fix: set field level precision for work experience field in gratuity,1,1,1,0
+ffa45095cd8c7a23063977a0876e32283f21e606,1733723471,fix: Apply system precision value while validating leave balance (#2482),1,3,2,0
+72c4b7583b32a17e857706597ee3a6205974b17f,1733315292,fix(Salary Assignment): skip warning for missing opening entries in the absence of tax components (#2472),1,0,0,1
+3776c6073059c6c146b1ce12049050a66bc6feb7,1733313273,fix: prompt user to select company for shift & attendance report creation (#2461),1,0,0,1
+ac80ace0219f526a7e1cfed7f68d2ce1c1f32670,1733134631,fix: gratuity calculation for 'Sum of all previous slabs' option,1,2,1,0
+a8a92ad4c237657c9ba47a5168c5fd1f3983186d,1732736381,fix: set correct work experience for gratuity,1,1,1,0
+a3bc4e58531e9f533d93009db038bd92103536a5,1732546308,fix(Salary Structure Assignment): validate cost center company on server-side (#2445),1,6,1,0
+6d19abceb11bc5fe424279f9df99e6192f74bc5c,1732101921,fix: ignore linked ledger entry record on employee advance cancellation,1,1,1,0
+edfe4960b3b3e2c8591ac2f4d274bfbd9fd97f10,1731492130,fix: run process_auto_shift_creation hook from Shift Schedule Assignment instead,2,5,2,0
+e32f28ec8cc649fe65c315e3dadada03b50b37fb,1731491791,fix: deletion and viewing of shift schedule,1,3,1,0
+e5af27cfbf1196036e20b0100e1a923b0e98c210,1731072536,fix(Payroll Bank Entry): deduct loan repayments from employee-wise accounting entries,1,7,5,0
+67aeb648bbbfd5a7cb831f6acbaf37ddf531506c,1731004862,fix: Exclude carry forwarded leaves from expired leaves,1,0,0,1
+942b39c3b11e8936ce3414cfa3531e7d21b75e34,1730889742,fix: pws notification logs prevent user deletion,1,0,0,1
+97559c30abe410c71a65ede9c010ce6512836e58,1730290406,fix: submit attendance request for future dates (#2352),1,11,3,0
+852c13f65fd6cf2b7cbd791794f900c8356d884f,1730290280,fix: stop leave allocation for left employees (#2358),1,7,2,0
+4ba8046db65f0b6b802b3927cb164ef3e9b0a11d,1730193440,fix(PWA): post login redirection fails due to `default_route` conflict with other app (#2351),1,0,0,1
+44cdcc7df41214a0a60d9e40c24559eed4e32beb,1730114799,fix: correct bank entry calculation and update the testcase,1,4,1,0
+3ce58901c65596cfd3e9231a00d2ca350901849a,1730106423,fix: correct bank entry calculation with deductions and prevent multiple loan repayment deductions,1,1,1,0
+80f17c99aee38116c0bd4b794845ebe5290d083c,1729776080,fix(appraisal_cycle): Value missing for Appraisal: Company while creating Appraisal from Appraisal Cycle (#2336),1,0,0,1
+8c05286e628461d8a6ab22309c5ba06d6fbcae31,1729666403,fix: total_loan_repayment field in payroll entry (#2324),1,1,1,0
+df980cea583c240e4ce1c17ca24f0f621cf37b8a,1729259859,fix: show opening balances section if employee joined after payroll period,1,10,2,0
+049a215d013ae9bb200f50a29ab674fa7108bf18,1729250083,fix(Payroll CTC Calculation): compute future non taxable earnings with full payment days,1,5,4,0
+f41657ccd1a2a467d116e72775bd97011d38f297,1729244121,fix(Employee Checkin): fetch geolocation,1,1,1,0
+128ffd7b9a9d8e49ed4024f848d9d3b7e720fe38,1728990940,fix(Leave Policy Assignment): calculation of months passed,1,1,1,0
+44ffdb0c91294c60d170d36d5bafac568c6828f7,1728973862,fix: payroll bank entry with the Loan Repayment amount,1,0,0,1
+3d6d7163775f7d79c9317926320cf2ac53e67ba1,1728558043,fix(Expense Claim): update ledger after updating cost center,1,0,0,1
+bd11ed045936280164de8ff25f048f2e980520ee,1728377287,fix(Salary Slip): consider only leaves taken until End Date in Leave Details,2,6,5,0
+0b1e276f64b1a61b0fdf1f4d5e33864f2825926a,1727257389,feat: add error message for annual allocation exceeded,1,0,0,1
+a6e74cc768141c15fa23f6928e35a34da8677120,1727095550,fix: Accomodate `common_filters=None` in Bank Reco API,1,6,1,0
+63f34cf875e822cc166b3fa2e5e0f53426497b15,1726895735,fix: don't access db unnecessarily (#2219),1,1,1,0
+e0edd24b6a72530a294fc6884f2981d8c788a389,1726724848,fix: get_shift_requests api fields,1,1,1,0
+b4222f708159d10f15e570a8a7dde05d5238827a,1726723227,fix(PWA): site name != host (#2211),1,1,1,0
+642fe9e2da6fae2bf7f803acf39d83c03d2711f2,1726486640,fix: show shift for month full of leaves,1,6,2,0
+a98ba048a19c312c433c8a84c4e377c0dc81e235,1726478484,fix(Income Tax Computation): consideration of new employees without prexisting salary slips,1,1,1,0
+032cd71d6c500defc64192bac7882991bb392c00,1724242563,fix: colors and icons,1,3,1,0
+6973582a30a3981f8435a751cfc20f34edd250a0,1720775595,fix: consider only submited shift assignments while validating distance,1,0,0,1
+019b410af28513143314856da6cb770ed4a550e0,1704700578,fix(Leave Policy Assignment): calculation of months passed,1,1,1,0
+a74e831bd1ebe0beafd081517cc5f0ccd02d5067,1697555254,fix: Update condition in query builder,1,1,1,0

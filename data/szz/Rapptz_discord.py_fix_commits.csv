@@ -1,0 +1,73 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+1add8a0b40577186431cdb5f63f97affadab285b,1784728320,Fix DeprecationWarning in escape_markdown(),1,1,1,0
+188d32d63221a986dee732ce6e620d0a267979cf,1783735205,Fix Message.edit suppress default,1,1,1,0
+1cc278dcdc5495a92c1c8a9ee196267b939d9ddf,1783727179,Fixed grammar error for WebhookMessage.clean_content,1,1,1,0
+d2996be144a94d0c872a45dd2d98d9f875814bd6,1783726661,Fix nested UI item parent state,1,0,0,1
+34c66665ddb68e4c239fba670fb0c372e1c57d64,1783639180,Fix docs for role member counts to not mention manage_roles,1,3,1,0
+05b56e02f745e7f12123552aa965b54b1950b77e,1783542318,Fix command/group call overloads with custom contexts,2,63,10,0
+cc00d56a22b211ce531b9beb9584079277bde40a,1783541681,Fixed item state management in the UI View,1,6,1,0
+f9c66a6a38cfc187e4a077e51c33f64e37140f95,1783541586,Fix heartbeat latency race between keepalive and event loop threads,1,4,4,0
+f7868eaf235f4ccf7e73285af1609806e9ee4131,1783541323,Improve error from Webhook.from_url when passing client,1,0,0,1
+84f9877860d434969443c68ad2bed5f66ac0270f,1776216729,Fix comment about inspect replacing inspect,1,0,0,1
+699a97f3eb3fbb90b9b019ef15f5d770838d24af,1772482264,Fix aiohttp websocket timeout deprecation warning,1,1,1,0
+616137875b2c4ab442f5cdb75874d5ee77d6d7ef,1772469231,Fix memory leak with the view store when removing items,1,7,3,0
+7f9c3b1b4044dbea1a3abeb3e5b23fc308dae26d,1772038982,Fix FFmpeg errors not sent to after callback,2,9,5,0
+93fa3cb9d65be3ce6815ae2b6ae6f3e262237895,1771796749,Fix (Sync)Webhook.edit_message missing the view parameter,2,15,7,0
+2f1c3fde7bfb02cdf10f7604d0ab5e7afbbcc5e1,1771471643,Fix Message.call raising an attribute error when accessed,1,3,1,0
+103fe90d8bc36f7d9b119fffe6c2be162f98c131,1770301087,[commands] Fix decorator order mattering for hybrid commands,2,44,10,0
+b9b21ca270e139dd344d7961b1ab9330609bca05,1768136570,[commands] Fix Context.from_interaction derived Message.type,1,2,2,0
+c342db853486ef6e26d72b10bf901e951c4b4d8e,1762996965,[commands] Fix flag annotations in 3.14 using annotationlib,1,3,2,0
+e2cf721e9ce0857c698fed17e7d890abe39f8c54,1762559584,Fix container items having out of date internal state,4,16,5,0
+055885100dba865679f5fbf6580b6820d095b5fb,1761652165,Fix default value for reason parameter in delete_invite,1,1,1,0
+6d19bc763c540a36b83429f8e9c6bb3dd8e16c7d,1760476603,[commands] Fix flag annotations not working under 3.14,1,0,0,1
+944ffe93c77250d18d70875675d46a3262856e43,1759089977,Handle resolved data for modal components and types,6,21,8,0
+1d3642d1fed01b18acc96a84c70d6198652f42aa,1759089977,Fix KeyError on custom_id for modal components that don't support it,1,2,2,0
+830858cde8c67fcb4e2a5884be389a4107369e5b,1759079874,Add MessageType.is_deletable to fix Messageable.purge failing,2,0,0,1
+78ff16621a5552fe30c562c5c662c446777e668b,1759079123,Fix certain component IDs not being able to be settable afterwards,1,1,1,0
+a2a228105b5c98e0f3f9da2735639aa00cb56694,1759075430,Fix various TypeDicts for Unpack,6,36,4,0
+7c52dbdba01bf2572db862381c9949d61de08f22,1756222463,Fix spelling mistake in LabelComponent slots,1,2,1,0
+69f06c945620c581847531088734b05f7752474f,1756178677,Fix Select.required not being applied,1,0,0,1
+d5946d1cbc78bd90b3c1ca5cc84e8f638f3f75dc,1756135784,Fix bounds for TextInput and Label generic,1,2,1,0
+9677dada1fbe22f495146ed3ea32dff774b7d047,1756042961,Fix Modal not raising when hitting the 5 item limit,1,0,0,1
+3ef6272e078f63ab3898adff625ae2a5eb36f399,1755558259,Fix error with View.from_message when having multiple items,1,1,1,0
+6f6d990195273f1f1441003451003b9a0e46213a,1755515630,Fix type error with ItemCallbackType,1,1,1,0
+13432591c6a7b095cb8daec687667c69a3469d95,1755187209,Fix various docs around UI items,1,3,2,0
+4496df79d047b7c26f0413c8a34086d309b96904,1753913016,Fix crash in Activity.__init__ with missing keys,1,2,1,0
+1cd90f8b1cb48f784ddb7413f6eeb91cd0eedc7e,1753909688,[commands] Fix converters not working with Optional for hybrids,1,1,1,0
+348c7d787348371f51b06646d936d0bbeb598136,1753869688,Fix audit log automod_rule_trigger_type extra missing,1,2,2,0
+2695fa056a05113ce01b12951e05ec4b735edb10,1753869610,Fix guild_only app command decorator,1,1,1,0
+ce9f5ad1ba07d070a50bf41b9d26f68a85be610b,1753816805,Fix context install decorators to correctly restrict commands,1,3,1,0
+5b81a99b60ce89e4e9f412aa957dc74dd5c91a4b,1753638201,Fix error when sending non-interactive views via partial webhooks,1,1,1,0
+0e97ef21aa808f7f1f80e8dec5eb65c583d26a79,1753209902,Fix key error on role create or delete,1,6,1,0
+66922cc2d15417d2ce900f04987c2f361537ac6d,1752023707,Fix documentation on Role secondary and tertiary colours,1,0,0,1
+2175bd51c0d0c2817e69a708e507108f3bc902bd,1751267663,Fix voice connection issues and upgrade to voice v8,2,6,2,0
+20055e7cc1d631ce7fad10e21ed0feda49f1a58a,1750899913,Fix calculation of hashed rate limit keys,1,3,1,0
+e9f807e5ecee491e78f5e36092f0d818f2c7dd33,1750447220,Fix Thread.applied_tags for media channels,1,2,1,0
+667e7c906523a20fea8313b3eb59bdd8019525ff,1750445744,Fixed to_dict() bug for user-defined embed classes,1,1,1,0
+b28a4a115e72977a9091091983a1213e91f8a5e9,1750444315,Fix potentially stuck ratelimit buckets,1,1,1,0
+e177b4a70502cf248ae0d682ed011875999ffd1f,1750444210,Fix EmbedMediaProxy boolean check,1,0,0,1
+aa5f4bdd7a8327fdcd1d68c96c1cc97c87cca534,1750444057,Fix poll parameter defaulting to MISSING instead of None for Context.send,1,3,1,0
+3e48119654411d1fbf4dafaae8f06c6a0d053cfd,1750443895,Fix unreachable code not triggering privileged intent error,1,2,2,0
+8594dd1b309fd66bc2defc1f73540dfa9357e2c7,1741130678,Fix embed media flags regression,1,10,3,0
+de5720e6593922dcbe2b03b6046dee2e18531b02,1740973133,Fix attachment is_spoiler() and is_voice_message(),1,2,2,0
+0e4f06103ee20d06fb6c0d64f75b1fc475905b95,1740003307,Fix InteractionCallbackResponse.resource having incorrect state,1,1,1,0
+4c3ce8fb85e5c901589d056996d6f81dee8dda4b,1739357034,Fix Member.roles having None members,1,1,1,0
+52967ec1034ed02f1a12f7bb0eefd1b8b5660f3d,1739066925,Fix path sanitation for absolute Windows paths,1,2,2,0
+a8134dfa1616f51483c83e191d848765303e4fff,1739066449,Fix Embed type attribute ddocs link,1,1,1,0
+7f511360b8862a9b819c780485698b490b66ddf5,1739066411,Fix wait_for overloads,1,127,8,0
+88d7bd127587246829dbd8cfbb76bfef30ff5d2e,1739065661,"Fix message_pin, message_unpin target id being None",1,1,1,0
+743ef27dd7eb58464fe05bf2657c7694982d7f7b,1737261062,[commands] Correct ExtensionNotFound error message,1,1,1,0
+d95605839ff052ae2af0d52622bb340dd97ae8a1,1736985759,[commands] Fix _fallback attr not being set on replace for Parameter,1,1,1,0
+7c8503fefbf5d75734e528b5525c647df6302b8e,1736983623,Fix callable FlagConverter defaults on hybrid commands,1,0,0,1
+f2aa0b833c05bb60bd1c308e6d604c383fbf85f8,1736983082,[tasks] Fix race condition with set_result,1,2,1,0
+af75985730528fa76f9949ea768ae90fd2a50c75,1730336197,Fix incorrect import,1,2,2,0
+354ae4208c860f68d0404f8b86b53af7724411ff,1729118981,Fix abc.GuildChannel.clone implementations,2,28,2,0
+b0c66b7734a5bde4f739105bdf16041c32ab43e4,1729115015,Fix NameError in sku.py,1,1,1,0
+ca85782b351a210b13eafc0f502e18b13a973f0e,1728844000,[commands] Fix Context.defer unconditionally deferring,1,2,1,0
+5734996aaf4495a7fb05b7ab272a18e4d451cd22,1728773481,Fix soundboard sounds event data type,2,12,1,0
+20875646a3581c2712843103ef4935bea899f8b4,1728773302,Fix MessageReferenceType not being public,1,0,0,1
+48cf500e092a5a315b855df60e9122bcdb6c9cb7,1728626907,Fix Message.system_content for role_subscription_purchase renewal type,1,1,1,0
+9d7c253535fa3b2060a0769df6d19230ef45f1e2,1728511887,Add missing error for Message.edit,1,0,0,1
+0ce75f3f53bdf7a8db034c793eb714fcec432831,1728510660,[commands] Fix issue with category cooldowns outside of guild channels,1,1,1,0
+1ad45f585f271270d5215c6a20cc2c57279505e6,1728510367,Add missing error for Guild.fetch_automod_rule,1,0,0,1
+d10e70e04cced1c010dbbaaff193b9c6cd1674aa,1728509355,[docs] Fix spelling,1,1,1,0

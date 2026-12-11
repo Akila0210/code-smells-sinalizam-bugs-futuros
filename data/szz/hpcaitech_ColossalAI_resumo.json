@@ -1,0 +1,16 @@
+{
+ "repo": "hpcaitech/ColossalAI",
+ "sha_T": "10e4f7da724d3e45135d4544678793ecd3e74029",
+ "sha_fim": "4f9953be335ef371b3848719ddafe596c01ecd37",
+ "commits_na_janela": 266,
+ "assunto_com_termo": 104,
+ "excluidos_cosmeticos": 1,
+ "fix_commits": 42,
+ "ghost": 4,
+ "taxa_ghost": 0.0952,
+ "pares": 142,
+ "arquivos_T": 828,
+ "buggy": 29,
+ "pct_buggy": 0.035,
+ "segundos": 1.5
+}

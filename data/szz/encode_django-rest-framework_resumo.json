@@ -1,0 +1,16 @@
+{
+ "repo": "encode/django-rest-framework",
+ "sha_T": "b25028ac8f46984459f9d9e28069b797986ae476",
+ "sha_fim": "b92edf53e21b2de16af5d13529591f1c0d415f93",
+ "commits_na_janela": 243,
+ "assunto_com_termo": 52,
+ "excluidos_cosmeticos": 16,
+ "fix_commits": 19,
+ "ghost": 5,
+ "taxa_ghost": 0.2632,
+ "pares": 39,
+ "arquivos_T": 69,
+ "buggy": 10,
+ "pct_buggy": 0.1449,
+ "segundos": 1.1
+}

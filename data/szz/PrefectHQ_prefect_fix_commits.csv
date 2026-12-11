@@ -1,0 +1,337 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+45de97bdc71c690a9898e39fe9f4fceee86cd974,1789158479,fix(server): begin SQLite write transaction before reading in `mark_deployments_ready` (#23052),1,0,0,1
+b099fb89d3f992fe408f900119d7af1d24e094c7,1789158449,fix: schedule automation cache update on the event loop for SQLite (#23056),1,7,2,0
+4177297a99710a04bf78e251535b24c55588d25e,1788874722,Resolve the Azure CLI executable through PATH in AzureCLI.run_command (#23035),1,1,1,0
+cf8772834607a56a65f5749e36e5b8054ddd0d14,1788874224, fix(server): fix database locked when marking deployments ready (#22967),1,0,0,1
+de997099cd13058c87737386b1a03a36ab6ef9c2,1787760319,Bugfix: automations SDK filter model (#22945),1,0,0,1
+65652d8aa71fb9ef6321362c72793dd40483e06a,1787672340,Fix ProcessWorker auto-uv after pull steps (#22857),2,39,7,0
+411ec69351893088832e4f1691e4a12d7baf9c7b,1786395316,docs: Fix block end (#22802),1,0,0,1
+822be8856f2833cda7d6443cefcf82d8b2b37f7b,1785786010,"fix: raise ValueError for negative timeout in PrefectFutureList.result, as_completed, and wait (#22692)",1,0,0,1
+fbcc7ca71112a3915e16c032b412816da9447b08,1785776240,fix(context): normalize settings paths for cross-OS context transport (#22700),1,0,0,1
+d9b452d59aacb7d6878c1931c3c1c9721a4bfa21,1785444151,Preserve subprocesses after output stream errors (#22573),1,3,1,0
+6180ecb5c89e49a6d2c398be95bb0645b95a2bb5,1785444139,Fix saved block parameters in deployments (#22568),2,7,5,0
+c78eb30a9531de5555f7fb02dad5dc76abed8808,1785245953,fix(futures): make PrefectFutureList.result timeout message reachable (#22634),1,14,4,0
+502c9935c57fb5bdc41d53bc20d1cd1fd051346e,1784837891,Fix db_vacuum retention-override full scan of event_resources (#22536),1,0,0,1
+dd6d16fdea4c2d3e939059b42e22fa9e3072411a,1784819261,Fix as_completed timeout enforcement in worker threads and on Windows (#22607),1,1,1,0
+1144d63fd38a83d06527f353fddc4febc357c0ee,1784651226,fix(server/api): consistent zero-limit behavior for core pagination endpoints (#22566),4,4,4,0
+467544da6cd2526a549c1003d8a991c95a514392,1783552367,Fix RRULE schedule anchor computed in UTC but interpreted as local time (#22456),1,4,1,0
+b2c95fd622d9ba86e5da2be0f7a63d4017f2a695,1783480590,Fix Windows permission error on git pull in runner storage (#22447),1,2,2,0
+5bbc9f513a41a6666809839555361663a8f0383b,1782786075,Fix UI version redirect leaking internal host behind reverse proxy (#22406),1,1,1,0
+138ddaa60bb1e55e38308e47e6c71e5edf4c128f,1782764226,fix: run pull steps for module-path entrypoints when loading flow from flow run (#22376),1,12,2,0
+6da5a09a2f8b130036970e7e27a67a86fcba8b38,1782747151,Fix `set_working_directory` relative path resolution in workspace resolver (#22392),2,0,0,1
+fb3d166c11e5cb0fafde24d0c41569add6237d47,1782419690,Raise clear error when FlowRun/TaskRun passed as task argument (#22352),2,5,3,0
+f32335e857ee43fa2f4208df65015db7d10449f3,1782310813,Fix race condition in UI static directory creation with multiple workers (#22363),1,1,1,0
+871639d876110640c2dad259f382e147cc59a2f8,1782231887,fix(tasks): return `PrefectFutureList` from `Task.map` when `deferred=True` (#22355),1,2,2,0
+9790a398c8ae3900570238164cec526aa01277a8,1782227882,fix: quote -q and -p args separately in work-queue create output (#22350),1,1,1,0
+00b6dc3c94f6fc939e61fa01958c94fb4bfa669e,1782139836,fix(server): prevent duplicate Late state transitions in MarkLateRuns (#22316),2,5,2,0
+0a4a29a5390e043630e09a4273f282e0b8ea17f3,1781806766,fix(engine): avoid subflow tracking key collisions (#22286),2,0,0,1
+174a0f8fae07293c83a5767bf7936251e7620d69,1781709407,Fix `profile inspect --output json` emitting invalid JSON for active profile (#22317),1,1,1,0
+f85b0e4b006a9c3803f7bdb47734a2983c7093ac,1781638951,Fix stale EventLoopThread globals after fork causing subprocess deadlocks (#22308),1,0,0,1
+d26ca5871053fae88d1f757a6c1e9eab7ae48ac1,1781558306,fix(server): snapshot block registry before iterating in auto-registration (#22297),1,1,1,0
+32ac27c4bd64fc5a12cb83144b3fc9166205ff34,1781549902,Fix pending task runs in flow run graph (#22287),1,2,1,0
+d74d6ab288dc34870cef4d9f26a0f33b2e3d40fc,1781537861,fix(events): declare ESCAPE character in LIKE expressions for SQLite compatibility (#22264),1,2,1,0
+336bb4900a3bbca169ca3582aeeff9d58976a51c,1781535489,fix(server): FastAPI 0.137 compatibility — skip route deletion when router is referenced (#22277),1,1,1,0
+323be54bec5ce0eeac278cb011eea3536587460f,1781287786,fix(db): add index on `event_resources(occurred)` for vacuum performance (#22250),1,0,0,1
+65ea05bef8d98f9df644852369cf0abe864e4651,1781286515,fix: prevent SSRF via remote $ref in JSON schema validation (#22252),5,6,4,0
+e6ad0cafdb0f9107898c569ea2ec0ebd2eaf52bf,1781286339,"fix(docker): add ""context deadline exceeded"" to transient build error patterns (#22266)",1,0,0,1
+d858cb6725864c9a993be6a6633009b03b5e6f5e,1780948402,fix: handle RecursionError in Flow.serialize_parameters (#22245),1,1,1,0
+f04ad8cc1cf1593bda08e907389a905d7cb4f440,1780688420,fix(client): preserve IANA timezone names in RRuleSchedule.from_rrule() (#22232),1,7,2,0
+f8e3053c68e98bdaba32d2f5c977ab51deb793f3,1780675369,fix(cli): prompt to save new deployments into an existing prefect.yaml (#22195),1,0,0,1
+27c8ee6110b5748438dde988464f7370fb7e9824,1780524716,fix(services): recover perpetual services after Redis disruption (#22213),5,7,4,0
+aab7d68c9cf95562c25cd2113d79d086fe23e1af,1780407270,fix(pydantic): parse_obj_as() crashes with StopIteration on empty dict (#22188),1,1,1,0
+ca004b6fc3ce494f312702a3964c7287fd0b6f33,1780323110,fix(runner): remove double client injection in `_resolve_flow_for_hooks` (#22176),1,1,1,0
+5e6f056d2dba0902c571f0d27555d567e1d73ae2,1780321549,fix(cli): lowercase work pool name in block document names for `storage configure` (#22144),1,3,1,0
+d83f35d2267d7d872195b4b5072e9f829fa32c70,1779823560,Redact API URL userinfo in client errors (#22098),1,3,2,0
+891582edf50a965a7b08d6df9cfef715d60ad0cf,1779807175,fix(orchestration): guard ZeroDivisionError in RetryFailedTasks when retry_jitter_factor set without retry_delay (#22071),1,1,1,0
+2a9d9f76deaa7f448acfd52027e0d880b872d6d0,1779486689,fix: worker-channel ready frame returns `worker_id=None` (#22067),1,1,1,0
+7f16fbc1540100b98b35e1e36085da5ad658ed63,1779482919,Fix default result store existence checks (#22058),1,0,0,1
+e021a03b139d7de49fb0d1089a14b4fb93d50343,1779472343,Fix low-risk import cycles (#22040),3,6,5,0
+6f3c68fdbf0aafae02c4c50662f2993221056b3c,1779458199,fix(server): surface actionable error when UI static files fail due to insufficient disk space (#22057),1,20,2,0
+f9e3acd99cded740ef8e3a0ece15d63752985a24,1779289198,fix: correctly check process liveness before adding to process map in… (#22006),1,10,3,0
+823fde15bdbe7fa31a90454bce665388d4c7dbab,1779289167,fix: clean CLI error for malformed TOML settings files (#22030),1,0,0,1
+25e6abc344fbe39f5a407b9cbfa256a71cfa2a51,1779213237,fix: improve missing block reference error messages (#21945),2,4,2,0
+97b3c86680db581131c52c588786f8e63880d3c7,1779207898,fix: use stdlib `importlib.metadata` instead of `importlib_metadata` backport (#22012),1,3,1,0
+467c391f32e966977fa520ee54955847b40e7558,1779120597,fix: apprise-logger-level-normalization (#21709),1,2,2,0
+704ecb1e6b76e3c12391fb710d581538f986bf37,1778858841,Fix subflow duplication when process is re-executed against same flow_run_id (#21951),1,32,4,0
+d6258911934bc530344c5f808fef97b532a1b8e9,1778857753,fix(server): guard `.get()` calls on arbitrary `State.data` in result-data-loss rules (#21967),1,11,2,0
+a73716e3bdb996e2741f8252163d36b627db43ec,1778853045,"fix(runner): use tz-aware now(""UTC"") for last_adhoc_pull timestamp (#21961)",1,7,1,0
+431fb79a8600abe0adb696d59f22e40ee62b146c,1778597592,fix: preserve trailing slash when redirecting neutral entry points to V2 UI (#21912),1,1,1,0
+3a832b4fc454cec3d6e2b218430088f9c25ab975,1778469031,fix(cli): infer logs page size from API response (#21711),1,55,9,0
+ec8dcdab699a64b3e9cdc927163b2c74212c564f,1778297689,Fix flow run suspension at orchestration boundaries (#21875),7,4,3,0
+d09f96a627eb1cf2b9942c98a68047ca79f8207c,1778182422,fix(server): fix flow run logs download from Prefect UI in browser (#21718),1,15,2,0
+8e24ba1d29ac466dda9da0ca1cbaaf80231dfbfc,1778077503,fix(server): prevent deadlock in mark_deployments_ready / mark_deployments_not_ready (#21792),1,20,2,0
+2b9d462118706889dfeee26df45a1b6108491070,1778019756,Fix rate limit slot display not updating in UI (#21828),1,17,2,0
+8d09af5e3913bac3f92d4cb5fb18332b2701f95c,1777928358,Fix race condition in `GitRepository.pull_code()` with file-based locking (#21388),1,0,0,1
+7af55e163cbd96389d9f361e80d0d972a017015b,1777680662,Fix #21768: Use now() helper instead of DateTime.now() in deployment CLI (#21769),1,2,2,0
+a85e6b786fdab44d244994c8dc676319bd0fea75,1777670022,Fix task run recorder conflict handling (#21726),1,32,7,0
+7fb21d402a8a45f48f7715167a0dc742bc09e802,1777661016,fix(filesystems): always enforce basepath containment in LocalFileSystem (#21643),1,10,4,0
+091a0900ff5ed7416843bab3b12cffc94c7c539e,1777654353,Fix #21720: Clear BlockStorageAdapter destination before each pull (#21721),1,1,1,0
+10cedbaa9222224dbe2de3de2503fe6fdec41925,1777422636,fix: sort TRR bulk upsert batches by task_run.id to prevent deadlocks (#21717),1,1,1,0
+c00b05116fdd796e8916e40aa3bdf306c48455c6,1776973446,Fix `PrefectConcurrentFuture` completion tracking when done callbacks raise (#21686),1,2,2,0
+94da2fa7e90dcabfd64b4e32372bc469fb5a2bdc,1776823559,refactor `whenever` API compat helpers and fix `in_local_tz` for naive `datetimes` (#21640),2,17,4,0
+6f89b6d66878624ed5e572f85370cb518b630208,1776712845,fix(tests): raise asyncpg connection_timeout in unit test mode (#21614),1,2,1,0
+7c70ac54a5e101431d83b9f2681ec88d5e0021ed,1776712481,Fix DNS rebinding TOCTOU bypass in `validate_restricted_url` (#21591),3,19,5,0
+34586366f0eed9112df75a4e683a4ef91fda8db6,1776697285,Fix _UnpicklingFuture.add_done_callback swallowing deserialization errors (#21612),1,3,1,0
+9551bb8a02c248a56875e201cae6461877876567,1776271976,Fix serve not clearing work pool config on existing deployments (#21528),3,12,4,0
+6f9653ffcf53904391f482174783788872d56afa,1775663818,fix(engine): identity-verify run_results lookups for weakref-able objects (#21443),3,5,2,0
+a6344b22b58356eab60d6e21163d3520134df4b0,1775600835,fix(schedules): persist explicit DTSTART on RRule schedules at write time (#21436),3,5,3,0
+f77d1be6b3168bae4ba4a044cbc8fdd097af61de,1775242857,Fix flaky tests: SubprocessASGIServer singleton cleanup and SQLite lock retry (#21405),1,2,1,0
+35b1d2a591bde4885c0e3ad590aac5fbb63cf362,1775236648,fix: skip Submitting state proposal in `prefect flow-run execute` CLI path (#21411),1,0,0,1
+34f66a7cfc986e5b47688ea8ea7a91f8fc58e01f,1775167948,Fix double-client bug in `flow-run execute` cancellation hooks (#21406),1,1,1,0
+9b4f7e9968a83c055f905f8e83e66dfbeb848105,1775158778,Fix #21401: Handle missing _subprocess_message_processor_factories in ProcessPoolTaskRunner.duplicate() (#21403),1,2,1,0
+6a9d9918716ce4ee0297b69f3046f7067ef1faae,1775146856,Fix git argument injection in GitRepository pull steps (#21384),1,2,1,0
+b9b03fc4ec00d332d62434df6b067604f44f8812,1774987517,fix: set worker attribution env vars in the worker process itself (#21365),2,0,0,1
+f3cc0fe39881bbc356040940287effc733671357,1774898943,Fix `filter_files` to include parent directories for `.prefectignore` negation patterns (#21352),1,0,0,1
+961d4993f3e62dca9d1125094a247071be2f4a0e,1774890985,Fix `parameters_to_args_kwargs` greedily assigning kwargs as positional args (#21332),1,2,2,0
+82a8a347a1403a6da8d6c93074cfd56ab692121b,1774748215,Fix api title duplication (#21339),1,2,1,0
+d4d531034448cd8f5bf8c5d199e509800c5f8011,1774623156,Fix heartbeat starvation under CPU-bound workloads (#21276),1,65,2,0
+b1dea50d55b868f8e183c2f03c2bb230868e091a,1774623093,Fix #21319: Skip dotenv_values when .env is not a regular file (#21320),1,1,1,0
+4a5e03a1b8788d625cb4ca0c78e0f5b898cb2a86,1774617966,fix: preserve field aliases during Block serialization with include_secrets (#21306),2,11,2,0
+73716941fe0e10544d2a075b0d21a1d4f55c0cc6,1774556190,fix: `allow_failure()` now works with mapped tasks in `wait_for` (#21305),1,2,2,0
+98a02e4a09fea886f53833779c5fe1838fbb8212,1774538728,fix: default missing Content-Type to application/json for old client … (#21302),1,0,0,1
+08605413b8991b08d09aa03175b1d85f9f7e68ea,1774469570,Fix ValueError when deploying flows whose source is outside cwd (#21281),1,3,1,0
+abed0e37945cd72d91bca190192a170796e7406f,1774455697,Fix UnicodeDecodeError when subprocess outputs non-UTF-8 bytes (#21267),2,5,3,0
+a92fddb6961ff080496e4d0a790d72f087557416,1774451363,Fix EventsWorker class variable mutation and add `_on_item_dropped` for queue cleanup (#21273),2,4,2,0
+ea79b8f092c564adc724c48468cbe0ed2d9099ca,1774364826,Add docs broken link checker CI workflow and fix broken links (#21250),1,0,0,1
+5685158c6089d64b1a89b90c71059e4d0887d0c4,1774298032,Fix Jinja template parameter type coercion in RunDeployment actions (#21231),2,2,1,0
+8b1804613091b5dac2e13ba0b4d1ed6db073f86f,1774055326,Fix `PrefectFutureList.result()` raising `AttributeError` after flow resolution (#21221),1,1,1,0
+554da05e497ac1f5173f641f102657e73b02a77a,1773854909,fix: use shell mode on Windows in `run_shell_script` for built-in command support (#21167),1,2,2,0
+0b35c5981dfe88e993351f134de52e52e6a486c0,1773850085,fix: shield subprocess cleanup from cancellation in run_shell_script and update docs (#21163),1,2,1,0
+53202f00911fd613085a068b13369f7af3f9ad36,1773845826,fix: add shell mode to run_shell_script for pipe and redirect support (#21130),1,16,3,0
+71db281a25b3a3bdb78f5ef47b23101a2f0d41b5,1773845627,Fix tag-based concurrency batching delay (#21156),1,1,1,0
+0e57b13f359825607f426800dc595fd7a28e50b6,1773669186,fix: ProcessPoolTaskRunner now checks upstream task states in wait_for dependencies (#21122),1,2,1,0
+bba455a9a536b000689a1514afbee7e7f7d29413,1773431100,fix: skip no-op SQL filters for empty values to speed up deployment pagination (#21115),1,25,16,0
+11576ed0153334b1ff5446148dbb80c2c1391dcc,1773341158,Fix noisy 'I/O operation on closed file' during test teardown (#21096),1,0,0,1
+c796a5442638cbc8dc4a836ba7334d5d02632aa9,1773246046,Fix CANCEL_NEW strategy not cancelling late runs when limit is full (#21086),1,0,0,1
+e21617125335025b4b27e7d6f0ca028e8e8f3b79,1773159148,Fix auth bypass via endswith() health check path exemption (#21063),1,4,1,0
+66657cd11dc2c319729a7febb10e5ec065947b21,1773086341,Add deployment step lifecycle logs and error resolution hints (#21020),4,10,6,0
+fe48ce40115d80fb6dea93e70fffdcf221600ced,1773085574,Fix env var leakage between concurrent deployments in worker (#21047),1,1,1,0
+12c7da69ec510080c5409fe44cf3848b505c77b1,1772738661,fix: check expiration on in-memory cache hits in ResultStore._read/_aread (#20988),1,2,2,0
+bdf3ac477cee5e80c30f3b225f895698fcbfa879,1772636989,fix: mark followers as seen and clean up lost follower Redis keys (#20955),1,0,0,1
+8d9c1a323f6ea0ed91a45358cb7141d469bd85a4,1772573936,Fix database reset failing on PostgreSQL with orphaned state_id references (#20941),1,1,1,0
+d00ea26629074100ede500e302874c98133e292a,1772557812,fix: prevent Rich console from word-wrapping CLI JSON output (#20947),12,20,2,0
+5ecc5429d951f9f99fb330e1dcd34bf134c7f63a,1772550941,Fix broken link in PrefectHTTPStatusError message (#20938),1,1,1,0
+24b779fb67c46cde0b1725fb8a2be96957b77caa,1772475013,Fix `match_related` type hints and add Python examples for `DeploymentEventTrigger` (#20902),2,4,3,0
+1600a844812cf95f99f642fd1f07010336319551,1772463500,fix: remove Panel border from `work-pool create` sample code output (#20906),3,44,6,0
+ccc6f23c204eac3eec1623d28324e7aed490b8bd,1772226784,Fix non-deterministic flow scanning in prefect deploy (#20874),1,1,1,0
+380a0d73ea3a71323b1a1f7fca5549190e926c53,1772143256,Fix subprocess events silently lost in `ProcessPoolTaskRunner` (#20876),1,2,1,0
+278a2419782e025a3685f843cbd55f8e835bcf9c,1771952044,fix: FastAPI 0.132.0 compatibility (content-type and ORJSONResponse) (#20822),3,11,6,0
+33a66b33d94c55be6b2924dc53fe917ada5e0ab6,1771869611,fix(cli): migrate automation command + register init at root level in cyclopts (#20802),1,0,0,1
+c693bbce155d6af1718e98c3dde1b60f2c96034f,1771860399,fix(cli): add deploy to cyclopts routing + remove dead delegation code (#20794),1,0,0,1
+67559ad1bff70f86446010420626eb43fb3ff939,1771613706,Fix scheduler to check per-schedule run counts for multi-schedule deployments (#20699),1,35,6,0
+808e9ee7dc3ad061d18cc77c579c70f5a021fc52,1771344672,Fix `uq_task_run__flow_run_id_task_key_dynamic_key` constraint violation with multiple background workers (#20697),1,14,4,0
+3954f8a4a450dc77c7e367575f40acf963a02499,1771338040,Fix order-dependent slug collisions in deployment schedule `replaces` handling (#20669),1,15,2,0
+eb968da99d3920c7adb4e95b5e1785cbce8c2e14,1771295824,fix: update YAML templates to conform with yamllint standards (#20594),1,9,4,0
+d2f74a886f35e6ea0985ed4241b2457c3da19193,1770999766,Add `opaque` annotation to prevent recursive traversal of resolved task inputs (#20650),5,6,5,0
+1a33bc2801e0535b717682147649ad87e166c3fb,1770993725,fix(schemas): include duration fields in TaskRunResponse (#20664),1,0,0,1
+2b7f87c452ac7facd518d33d84e8d1fb579879ed,1770842248,Improve CLI connection message for self-hosted server (Fixes #20599) (#20623),1,1,1,0
+93d86fb6d990254b18d4759783364396846266a4,1770821891,Fix flaky test: increase SQLite busy_timeout for better concurrency (#20553),1,2,2,0
+079f82e1be936c4892f8cc952b74903880ff6f1f,1770820897,Fix `print_as_log` so log formatters report the caller's location (#20618),1,1,1,0
+a37c4215ff24b72e92fa48c79dc835307511e27e,1770758292,Fix websocket timeout when watching long-running flow runs (#20590),1,5,2,0
+85e6cfbc409f381665cd68af442962b1a6f437d8,1770691816,Fix `prefect deploy` stripping `{{ ctx.flow.* }}` templates from job variables (#20611),1,1,1,0
+153bcf04aca1ae7429d67258df44006a0cb209e1,1770690240,fix: remove /api prefix from OpenAPI schema paths (#20429),1,3,1,0
+2421d4aa02213733f71354f3c4e2148b60f0ec6c,1770392725,Fix flaky test_docker_deploy: add retry logic for transient Docker registry errors (#20580),1,0,0,1
+e2bdd43cc5bb0d81bbeec2daade6e2c7469c0ce6,1770389360,Fix flow timeout not retrying when retries are enabled (#20572),1,0,0,1
+298132c93907a830b2f1959813c4f47f13e049d6,1770156554,Fix stale TaskRunContext leaking into Pending event related resources (#20536),1,10,1,0
+eb6aec27487e3de2f1329b616f16e477136d6aee,1770052682,Fix visit_collection to handle NamedTuples (#20517),1,1,1,0
+964b4ca4c2880b758d914d348b624446b479372b,1770048747,fix: resolve circular import when plugins import from prefect (#20514),1,1,1,0
+06530ee81fc8784f313d94c5abfc30a9bb50c053,1769912912,fix: handle non-serializable objects in JsonFormatter for logging (#20482),1,1,1,0
+b87a352c33dee7dc761d4cb004b959c04b5d12b6,1769731851,Fix PrefectCloudEventsClient auth handshake breaking Cloud connections (#20472),1,20,1,0
+e3a296731d79c750874e301286e54fffd6889034,1769530163,"Fix flow_run.id returning string ""None"" instead of None (#20425)",2,2,2,0
+1e406408c582f2870a29b6abf35a190fb900f6b3,1769206795,fix: support IPv6 addresses in `prefect server start` (#20361),1,3,2,0
+c4a4a7e1993bd810a404e450fb1b842685250e75,1769194407,Fix flow runs with parameter validation failures missing end_time (#20369),1,1,1,0
+36576cdd7db99e1112264d9b2e583de8ca5e1a63,1769101662,fix git url comparison when credentials are embedded in url (#20346),1,2,1,0
+4ef53b5895966d5acc582de55d17d5b56794db9a,1769011120,Fix websocket cleanup AttributeError in event clients (#20323),1,2,2,0
+5dacbf6eaf2fafa9e0be5ac49568cea2c57761a2,1768931556,fix: convert dynamic_key to str in sync client's create_task_run (#20302),1,1,1,0
+e67d988c1cd04dfa51d2ac6a39893eaebe2248ad,1768588581,fix: remove CANCELLED from EnforceCancellingToCancelledTransition to allow retrying cancelled flows (#20275),1,1,1,0
+a210ee74c7d72cee59943f24702004bf14bed4ee,1768586973,fix: display error details nicely in `work-pool create` command (#20277),1,1,1,0
+4b51727a4b82c6c63e2d6a2d13e642bde7e7e261,1768572866,Fix wait() timeout not being respected when using WatcherThreadCancelScope (#20257),1,1,1,0
+dd39217d4d10b00b9cea3d9cd08cf18c293dae71,1768495693,Fix MDX parsing error in events CLI documentation (#20252),1,0,0,1
+3125b7865bc18f2d5e9160d5046c43989e66fea5,1767981757,Fix flow run cancellation handling bugs (#20143),1,5,3,0
+bc5ad58de5d9ccd5071136f573bb271abbb6fa32,1767824582,Fix MockValSer serialization error with StateDetails (#20127),1,0,0,1
+554b7a24a440c73e20fba837a8a14d202e6f1944,1767809271,Fix `AttributeError` for `functools.partial` hooks in `Runner` (#20136),1,3,1,0
+9a1a839b7b124eeb0e6dcf1a6d4d290a2ce45e44,1767648143,fix: resolve race condition in compound trigger evaluation (#20106),2,4,2,0
+7d121467258558aef06582017775d2ee8426dea2,1767334234,Fix AttributeError in Consumer.cleanup() for non-memory brokers (#20089),1,0,0,1
+362394dd251462c8fe93b16f2c757d0bac9824e7,1767028055,Fix GitRepository name parameter preservation in pull step conversion (#20004),2,0,0,1
+3a423d0948d72d9b98cb6d4f4d5a8d6ccba36158,1767024543,fix: preserve symlinks in get_directory instead of following them (#19993),1,2,2,0
+beef03b549de23d6421d52175416c2874c6779ac,1766585121,fix: allow string form_data in CustomWebhookNotificationBlock (#19953),1,3,2,0
+e112f05682d044c15a7989ce8a3f17e19c491c51,1766515890,fix: prevent dictionary mutation during iteration in preprocess_schema (#19946),1,1,1,0
+0d60bc16fc9d8ca081bf1bc5bdbacc692bea21ba,1766436057,Fix `TASK_SOURCE` cache policy for remote execution with `cloudpickle` (#19926),2,0,0,1
+bcc62caea9259dabe736991499588501d0e2af30,1766079583,fix: handle pydantic generic models in JSON serializer (#19868),1,1,1,0
+1ac4545122d7e974171fcb8ed2f28641d672473e,1766070454,Fix KeyError crash caused by dead cancellation tracking code in worker (#19866),1,4,2,0
+ed83c5a238a8ccff3bb06a0a969b4e9c30307585,1765998569,Fix deployment concurrency violation when lease expires during provisioning (#19840),1,7,1,0
+218dc437357659d383799a5770c5224cbb9d388a,1765820241,fix: correct docket_url setting path to server.docket.url (#19791),1,1,1,0
+4939097c550d1736e590e15d70f7c93a19e8eb8d,1765809509,Fix mattermost botname issue (#19780),1,1,1,0
+96ab33fd33df46b6a16e3015b5bd1131e61f3ee1,1765686109,Silence retryable SQLite lock errors from docket.worker logger (#19772),1,0,0,1
+a3e1e7f86fcb7552b29116f43ec2b395636da8f2,1765218545,fix: exclude DEFAULT cache policy from triggering automatic persist_result (#19673),1,2,2,0
+5977b96d0741783e9d94df3c5c025f8dd6c3a3ba,1764969495,fix(workers): prevent uvloop from setting global event loop policy in healthcheck (#19660),1,6,2,0
+34b62e70c4cb337b3e7a9456c4622ecfde2ab92a,1764969044,fix(server): Use `history_interval_seconds` as parameter name in OpenAPI schema (#19659),2,9,3,0
+aec08ffb9c1899616ba9d7af8c137b12b1bddaaa,1764864721,Fix compatibility with `fastapi==0.123.7` (#19626),3,29,2,0
+2b76047ec7ffd93ad2da764fdea518b07efbf426,1764816467,Fix performance issues with sync tasks on Windows (#19595),1,31,11,0
+449d31a457873a0a3137a8de3e26715ef701f5f1,1764788974,Fix flakes in `TestReadTaskRunCountsByState::test_returns_all_state_types` (#19612),1,0,0,1
+a9d0a54f5ed7685cbc9184771351439d97517d56,1764133356,fix: optimize /api/task_runs/count endpoint performance (#19548),1,9,5,0
+264a9fc7446353944fd5162a33521e476be72223,1763735865,Fix truncating log behavior (#19496),1,1,1,0
+57addd54c3f9e492d946152b7cff35bd81dbf2cd,1763489877,Fix: Enable parameter type checking for @task decorator (#19459),1,17,4,0
+cf3bce9c94ed5421258dc68956924c1b501cf32c,1763394915,fix: allow pause_flow_run() to pause parent flow when called from task (#19457),1,2,1,0
+9dcf935694dbdbc5c17f09354e82d1fe7598d96e,1763394768,"fix: respect subflow attributes (log_prints, result_storage) when running inside task (#19450)",2,2,2,0
+6e45da393f800ac4b51e272ddefdb0c3c16b84df,1763072431,fix: accept numeric values for PREFECT_API_SERVICES_LATE_RUNS_AFTER_SECONDS (#19434),1,0,0,1
+144cdba00ccee55b1c252f80268ebdf73356dfcd,1762993465,fix: cap retry-after for concurrency limits to prevent excessive delays (#19428),1,6,1,0
+9ff605b526fc7c5efb6c07291402eb1a62d8b8c1,1762962274,fix: add work_queue_id to DeploymentResponse (#19417),1,0,0,1
+7574bf0f73e2d32ecdc3a988ebe1abc218f160d7,1762789094,Fix deployment.parameters in nested flows using ContextVars (#19366),3,1,1,0
+08521e36cd129e4c5a4553625c2495468467478e,1762546434,Add logfire sampling configuration and fix boolean env var handling (#19383),2,21,1,0
+982d6c726bb1be6c308eaedd92fe3a9305b896ff,1762459814,Fix automation deletion deadlock by enforcing consistent lock ordering (#19369),1,0,0,1
+a87d0cd347d8803f7722879bedbe7ddce451a273,1762383065,Fix `run_deployment` execution graph display when called from tasks (#19361),1,1,1,0
+8d076d52703277e13d8733b98b88dccef40ca509,1762357909,Fix import order dependency and circular import issues (#19344),6,29,15,0
+422b9959770b55a6edd88c4d71e02faf0dc651c9,1762194873,Fix misleading pyright error when calling async task with wrong argument types (#19327),1,1,1,0
+fd36f513863ccdd6c11f34007608cb46d291b487,1762184628,fix deployment.parameters in subprocess flows (#19331),1,0,0,1
+294dc7b6396da443e3b9241978111b1f0ea679d6,1761919313,Fix duration in `generate_deprecation_message` (#19314),1,1,1,0
+79232b964d480d065a39b9e3436e45abc95350db,1761862355,Fix multiprocessing deadlock after using prefect_test_harness on Linux (#19116),2,0,0,1
+1eabc207a8886794b808718dcfab27fa50bd79fb,1761747743,Fix time zone normalization bug in interval schedules (#19301),1,35,2,0
+85de0ad6ac5e43f576030367be5ddc88e6562e52,1761588031,Fix datetime parameter serialization in run_deployment (#19278),1,1,1,0
+2e686fb847c117c5e347394af939786acb541f0c,1761246228,Fix work pool env vars being overwritten by variable defaults (#19258),1,1,1,0
+2a595646f62c796a5f2109ff7b83eafd306850ba,1760994238,fix gitlab credentials for self-hosted instances and deploy tokens (#19227),1,2,2,0
+e3822e13ab432087bd460977e6d89b2974239def,1760636754,Fix worker/runner crashes when flow runs are deleted (#19189),2,6,5,0
+9f41466f073c80c3cf5b75a2501af9aec4985dd6,1760632146,fix deployment name truncation in from_storage and afrom_storage (#19179),1,3,3,0
+5ec04cda05a44109997870537f8cdaba0882dd6b,1760627356,Fix TOCTOU race conditions in concurrency lease renewal (#19187),1,6,1,0
+faa0acf84ef7c67c8faf9ce740bbe5622157e5f6,1760473664,Fix `RunInput.with_initial_data` to preserve type annotations (#19176),1,1,1,0
+a408f8ac85f43c7f32bc8672fd5b13ad56e9e44a,1760459216,Fix `ProcessPoolTaskRunner` when submitting with `wait_for` (#19172),1,12,1,0
+c3586bf198f721b7f43617df39af1f5f34154117,1760326620,Fix `pydantic>=2.12` warning (#19146),2,2,2,0
+aa3aed644cb59896189897e2c2818a2dc23cbe6d,1759771974,Fix interference in async cancellation handling from `timeout_async` context manager (#19101),1,1,1,0
+8c68a5b7317124aac3daba5b58b4f684d94e0b91,1759514701,fix async task transaction rollback from sync task (#19097),1,1,1,0
+c842e8aee1308ffa85727b1fd179df2e840f4dec,1759514065,Fix startup errors when installed with `pydantic` 2.10 and Python 3.9 and 3.10 (#19095),1,2,2,0
+83c3cbfc6ace4862df1306bff38e6d33f4b82cf9,1759343059,Fix block type dispatch breaking validation of Block Unions (#18995),1,9,4,0
+859b4a4b7c4a540aee4527afc058b7c898639cba,1759259680,Fix `PREFECT_CLIENT_CUSTOM_HEADERS` JSON string parsing (#19052),1,0,0,1
+60e4b345fff998804dd28127c6d561a8b905dfb5,1759244699,fix keyerror when running deployment without parameter schema (#19055),1,1,1,0
+12398c24eb394d0b244ea3f1495f96a033e9bc91,1758308564,Fix atomicity issue in GCL-backed tag-based concurrency limits (#18991),2,37,3,0
+ff1a5a2935b9eb7bad76c4291932f5f61158d097,1758048824,Fix blocks not registering schema for nested Blocks in piped union types (#18920),1,7,3,0
+2f898fcdc3f956ea18b2a8bdeb0df9f883e8cf87,1758045054,Fix `wait()` to monitor all futures concurrently with timeout (#18960),1,4,1,0
+537fa09cc27e3cf78b930482d98cceaf63f3e2c5,1758037733,Silence retryable SQLite lock errors (#18957),1,3,2,0
+f80d98a01f754a2075748320da42678affcfae27,1757951733,Fix `set_working_directory` to return absolute path (#18932),1,2,2,0
+e4ef2c364a44968a8cded844e0d29e6c5fd8db81,1757622501,Fix `FileExistsError` in runner temp directory creation (#18864),3,2,1,0
+a5b4a4d2f67a3374f1e76479381a13ec1549494e,1757540611,Fix race condition in ProactiveTriggers service (#18909),1,1,1,0
+049536d3a8b4706effb6a15ba0f9e8677c7efc4d,1757021470,Fix `result_async` race condition using final state from waiter (#18850),2,17,6,0
+5b90ba5f5ee38196168f57e12f160122c796b8c3,1756994013,Fix nested `.delay()` serialization issue (#18849),1,3,3,0
+ebf8ce6d4ef67a581576be882315b8208fba3740,1756771665,Fix `AttributeError` in when creating a flow run from a deployment (#18707),1,0,0,1
+f72e6f1ed939c1b80fc3acf0d54cc724974367f2,1756402449,Fix event filter empty label value arrays to return no results (#18810),1,0,0,1
+2874f03f1ccd536f3f8d16a612cf1de4288b6376,1756401834,Fix metric trigger validation in automations schema (#18773),2,8,2,0
+f0d9b133f3516f8a09e3ee931012d19111688c48,1755789759,Fix total run time calculation for tasks (#18759),1,8,3,0
+7ff666a29bda0669636f675fb51263e3d916b6a0,1755289335,Fix apprise notifications failing silently with prefect_default (#18720),1,20,6,0
+1d0ee05e83bfc634e9f4bc2c8ac931a46c00f73a,1755201890,Fix TypeError with apprise 1.9.4 when adding notify type (#18697),4,5,5,0
+8d68d1a76975860ec398068fe645e767cdf36e9f,1754687847,Fix event emission when blocks are loaded server-side (#18679),1,2,2,0
+e825a0f1e8789e69fc3a2578c4101cc12f04fa9e,1754331866,Fix the upgrade guide URL (#18641),1,1,1,0
+092a064fd6138e17c1b70ffb34d4dc947c418440,1753989097,Fixes async locking error by generating unique holder for each transaction (#18607),2,14,3,0
+b2d2db1d774a97dc125e2a6e72360cf91141d249,1753973728,Fixing 404s in docs (#18609),8,9,9,0
+5e7bc1a6eb159dc336f88c7b593e1e75b535afc3,1753455589,fix: allow automations notify when triggers service is disabled (#18577),1,3,1,0
+c60f119c92412e39c8db0117f5bf3f52a8000d13,1753452992,fix example rendering in CLI ref (#18580),1,5,2,0
+459ecaf16f968b447aa85441202da96ec2d3868a,1752770598,✨ fix(server): update Prefect server docs URL in startup message (#18539),1,1,1,0
+dcc1c91b02c90e642e22a0c0ffb11d03c1c50d1d,1752261187,Fix Block secret serialization for fields with Union type (#18491),1,1,1,0
+7e6bff887208c524ad0a79027591299253c284cc,1752165861,Fix visit_collection to properly handle shared references (#18434),1,10,2,0
+a78f598558ac1b0de28f3776ce570fb8f7fc0a85,1751553078,Fix worker crash when flow file is missing during hook execution (#18424),1,5,2,0
+0efc8d5417789ba9a27156e816f1ce28ac0924ee,1751327182,Fix UI URL generation for FlowRunResponse in Slack automations (#18407),1,0,0,1
+264de168a9c745b332b8013570afbf1ef8b7088b,1750962552,Fix subprocess cleanup in prefect_test_harness to prevent ResourceWarning (#18376),1,0,0,1
+95e0c8dae6fd48c71803a68a5f15cf27ef71a591,1750869440,Fix serialization edge case in Prefect blocks (#18363),2,12,3,0
+b9d4adcf5c565c8b49236a9e7b071fa5ba2546f6,1749748821,Fix throwing no key exception (#18281),1,1,1,0
+0a7d010a384a8584787c9be27eaaa8cfc63f2d34,1749680095,fix `TimeoutError` in `result_async` when accessing results from `delay` (#18280),1,4,2,0
+2644c75a5a19916f402e045f49644707269e58b1,1749564960,Fix nested materialization behavior (#18265),2,25,5,0
+81274e086cdb2f297de773f8345e48833bc938b8,1748971447,fix SendGrid behavior when modifying instance (#18219),2,6,4,0
+49f1fbbdefb6d12c0477928c2d8628fe59921c25,1748533184,fix fractional value handling in retry delay policy (#18200),3,10,4,0
+084c399b7e166d3f4ba579c22d42ec48aad0edf2,1748016407,multi-server setup fixes pt1 (#18149),7,7,3,0
+1c2ba7a465a17e2f7b1e5693afdedbc420257748,1747928533,fix `AttributeError` after args/kwargs deletion (#18110),1,1,1,0
+8c13641c653fc0492a048052acf830440faafb65,1747668241,Fix bug where the runner would try to cancel a flow run that was not running (#18108),1,10,3,0
+6c2637fd03aef5cd6293b1ac87d3c77ba2e8d7df,1747667714,Fix: Update call method to handle string payloads (#18058),1,7,2,0
+27cccbf654c20a4adfcc953174438afbeed588d0,1747231658,fix parsing for `PREFECT_TASK_DEFAULT_RETRY_DELAY_SECONDS` (#18043),1,2,1,0
+eac7f62f14c239c846ccab30f8071526b41db531,1746634866,Bugfix: Coalesce flow run start times with expected start times (#17997),1,2,1,0
+612751ab0d7e4bdfd44b7fb92a9c1074abb64e78,1746634486,Fix generated work pool storage config for GCS (#18000),1,2,1,0
+1c5064cf974b431681e59eabe37b9c8f7b213f6d,1746193220,fix: Specify project during Cloud Run provision (#17965),1,0,0,1
+9f71cac1c58b51a11f9e9c63b04cf7073ac96a6e,1746033238,"[wip] fix dead-lock between `ConcurrentTaskRunner`, `wait_for`, and tag concurrency limits (#17943)",2,14,3,0
+28b55e7b1eb4be9610f7a52ed2aeb7c3b820a847,1745600145,Fix errors in `task-run ls` CLI (#17903),1,37,2,0
+a91fe3f19bdfd9bd85e3e10fb876542180d9f99e,1745242094,Fix warning log on events client reconnect (#17876),1,1,1,0
+68833d32b20ff8c6ba6ff0907c5ea7751faef359,1744909193,fix pyright errors (#17841),1,4,2,0
+d867b7140272b86f63c077ddc72ca43d9fc7f894,1744900024,Fixes `Runner` command handling for Windows (#17839),1,1,1,0
+fedfe6623dc34054ed9987efe2b0641bc5252954,1744124949,Fix readiness_result type to match expected Process type (#17771),1,2,2,0
+cf8d1ca6f0eb2e922c48162b40454fd5b1cfb192,1743730903,Add server side error handling to block class registration (#17670),1,8,1,0
+e49e31850463a0c0db93b4798856247a6d1669a6,1743714162,fix improper reuse of client context in new thread (#17719),2,1,1,0
+baf0af1651161925ec5aa1a596330faec8333c99,1743620047,Fix `pydantic` deprecation warnings (#17698),6,24,10,0
+976ecb6615880606a487dba85a759fa3d8d9a4f4,1743435152,Fixes class instance tasks and flows when called directly on a class (#17660),3,21,3,0
+92eeafdd18323c045f5f181d7ce7af7549ebf0a4,1743430446,fix: ui files permissions for self-hosted (#17644),1,2,1,0
+cec3440795e32f6d1f8b2fc641606d01d911457e,1743429439,Handle all `emit_event` errors and log them (#17658),1,29,7,0
+0f5a3081a2658f78eeeaa22440043cf80b19cc35,1743174346,Fix `mark_flow_run_as_cancelled` in worker still gets error (#17629),1,1,1,0
+4a9dba70ca15f3b4b9006fd375db8bd2601d0a86,1742851984,Fix `@classmethod` and `@staticmethod` flows and tasks for Python 3.13 (#17583),3,13,5,0
+fbde6fc54a2524194817f3f31ab4030df22067bd,1742489420,fix(flow-run): ensure state is consistent when cancelling (#17537),1,3,2,0
+f9b108e1c21e874e25f80e0a7e6c73094c2ca26a,1742481093,#fix: fix docker build with context arg when already set (#17535),1,1,1,0
+7294b5b0aee637f9e7f699c91958aec417a87aa2,1742308002,Bugfix: Paginated task runs route + client-side fix (#17407),2,1,1,0
+dfd3d070e2d1d6fd6b6e4829c835d44fedd5de42,1741877172,Add caching to `create_api_app` to fix errors when using server-side orchestration client (#17474),1,0,0,1
+1fedfca82a518967f308db0852b9833209bef6bd,1741712868,Fix `serve` deployment name truncation (#17447),1,1,1,0
+19f68fd6b78853db744ecf2be11e2e4fe044e858,1741703270,Fix `disable_run_logger` context manager (#17443),1,4,3,0
+826eb1a7423831a2eeb6541909ef35ecca17fde7,1741622619,fix improper `await` of `RunnerDeployment` (#17436),1,3,1,0
+99d6464409ff4f7334a273c3f10382cdb807be82,1741281743,[ui-v2] Fix types for `parameters` and `job_variables` on `DeploymentCreate` (#17400),1,0,0,1
+51bdaf08c2ab7c335708df7128c15c84f5e0972f,1741202768,Fix generated api types for `/ui/schemas/validate` (#17358),1,0,0,1
+62f899c9a39cf5e39914986dc1ca52dd79f91535,1741186207,Fix bug causing duplicate flow run heartbeats with a process worker (#17375),1,29,2,0
+b657c9c458b29f51ee4e1a10234b59522634af54,1741107277,fix `git_clone` where branch name has forward-slash (#17359),1,1,1,0
+af502b4497663b65418e2891ea3baf384c338c73,1740776184,fix 3.9 specific flakes (#17326),5,93,11,0
+ec16d74424dd52ce9927fcdc1384c0d9dc023329,1740680588,fix `profile use` switching (#17300),1,22,6,0
+df860d463b66ab502cdb2d2bfb4d7de3d5826da3,1740606023,fix go back to acct for `prefect cloud login` and `prefect cloud workspace set` (#17296),1,3,1,0
+d73a0010af9d172841851f5da629f718a880017e,1740075588,Surfaces pull step errors as independent log messages (#17214),1,2,2,0
+2040ad06efa3bf52b4ab025d2a9458e2da0bf4f9,1739933790,Fix update logic to account for pull_steps (#17185),1,5,1,0
+b19a7cb5f7d575c85e9ab6e82c1f919332d97133,1739301760,Fix bug where schedules without a slug or active raise a 500 (#17091),1,2,1,0
+ffd0d50632dc57f8ebd1af3533d600fff4415a51,1739288490,Fix printing `flow_run_id` in `Abort` case of engine (#17087),1,1,1,0
+f8b15dfbe4dc668f9048f5199efdd90dc8626859,1739222453,Fix bug where a flow's parameter schema is not included in deployment create/update requests when using `prefect deploy` (#17079),1,1,1,0
+c8986edebb2dde3e2a931adbe24d2eaefcb799cb,1738980141,Update the SDK to use `PATCH /deployments/{id}` endpoint for existing deployments (#17050),7,45,11,0
+e93ae0fd602daa0c937439ad97a82a2e4f2952ec,1738949653,Update deployments PATCH endpoint to make more targeted updates with slugs (#17027),3,12,4,0
+31fb757f5101ff7f531d68cbb13cf0e98e74d60f,1738695004,fix handling for bad `host` with `prefect server start` (#16960),1,0,0,1
+376f013c65a615d36efea24cd8e6d92306773fbd,1738688155,Fix: Event cleaning without timeouts (#16921),1,13,3,0
+df7464f709fe8c5b6013025b400761be29fe49e4,1738599443,Add fix for creating profile with default name conflict (#16932),1,2,1,0
+5f1ebb57222bee1537b4d2c64b6dc9e3791ebafe,1737667324,Fix subtraction logic on non-input cache policies (#16840),1,4,2,0
+1f7dc91901d98b287c9c74414649c5da205d59f1,1737663423,Fix serializtion for `FlowRunContext` for flow runs kicked off from a deployment (#16831),1,6,4,0
+35f6cf4f280b4e021570bbe09bebe8381f13de03,1737479707,Fix configuring loggers found in 'PREFECT_LOGGING_EXTRA_LOGGERS' (#16652),1,5,3,0
+e04760780e1af1acddd68f00b69386431552514c,1737421850,fix block cli error messages (#16787),1,2,2,0
+e18e438fd8ef283c09b7892837411b4678e4d9a3,1736985933,Fixes to Prefect Basic Auth (#16735),1,0,0,1
+f906b7003a699e1d68e489af47661f50dac56c1d,1736970643,Fix bug where a server can't be stopped an restarted without waiting several seconds (#15729),1,0,0,1
+a9fcf7d47201109e65765f20482e50b3191afcb6,1736526136,Fix `SendgridEmail` code example (#16677),1,0,0,1
+5635267ad8e08c18485d2df1c1bfe62f5b2bd0c5,1735923853,fix redis link (#16594),1,1,1,0
+e448bd3462d7c2580427624f426d81cf6e9a7ff1,1735845077,fix task overload for decorator kwargs (#16540),1,3,2,0
+9ac5c5e16e765c3c97f5eddabfda99fc8e8589b6,1735581255,fix overloads for `wait_for` and `return_state` in  `Task.__call__` (#16547),2,67,21,0
+d62209cfd86508a7f676a06afe47fee4dbcb4f5d,1735423186,Server should exit with non-0 on error (#16476),1,3,1,0
+b11b56fc6143df2bd4c7018f7a974dc656fe9aa3,1735109920,fix incorrect use of `getattr` (#16498),1,1,1,0
+068ea22915c17434616c008485a43062f1d6cd15,1734465084,fix passing `enforce_parameter_schema` in `prefect deploy` (#16418),1,5,3,0
+1d6ae61101c78eb84ea1b90c0c5c44b54d7644ae,1734046971,Early error on bad retry delay types (#16369),1,0,0,1
+a8e098098cff4c67714c432fd2c17f4a96f7a84d,1734020094,Fix missing terminal state timings for TimedOut tasks (#16328),1,0,0,1
+bc34f3d07ef738ac37f1c43f24447951e4334554,1733261335,Fix result store serialization to include all necessary attributes (#16189),2,1,1,0
+972ff6914bd9d1c9d5344d055bb60bce758264e8,1733195451,fix `__getattr__` conflict in `prefect.docker.__init__` (#16172),1,1,1,0
+c0963fea291fe92c6c18236b7f1fb13565ae629a,1733189473,Fix setting task states with duplicate timestamps (#16145),1,0,0,1
+7bc9111ba20376a8f8a7a6916b09633f0176afca,1733178797,fix ssl verify and update tests (#16149),3,18,5,0
+9526d4f31acdbbfe7bacf02c5d0881a8eb2c8b5b,1732727001,Fix error when listing workspaces without an active workspace (#16130),1,1,1,0
+ada7db589c09ff0c46a7c572ef334a66d8551d5e,1732151474,fix pydantic 2.10 compat (#16076),2,2,1,0
+fdca91664a8a11590b4b2b5bf2e67080afac6655,1731965050,helpful error on unhashable parameters (#16049),3,8,2,0
+d1e15a0bc22acc835feb510c26a7a7286010a085,1731962120,Fix env var deep merge order on worker (#16045),1,6,4,0
+be8fa7bca595b15d5e04d452f2c2be96c093091c,1731691012,fix worker not releasing limit slot on failed propose pending state (#16012),1,4,1,0
+61daf53f5859d36e07baf0cf3ca3e664328d4f67,1731429150,fix delete block type prompt (#15989),1,1,1,0
+98592bd40e9457718248345f21a5463bf9eab689,1731362810,Fixes the arguments for the url generation in BaseWorker (#15982),1,6,2,0
+c8180d5ce4fa3ad8d4d512d871ac07874f2a80ae,1731347789,"Fix the key for worker metadata: it's is just ""metadata"" (#15965)",1,1,1,0
+7a3e50ff633d181474d4bdfda128d37411af8c0f,1731336864,Fixes the worker url slug (#15964),1,1,1,0
+41d39063d3b548c97c53ba3c33de88acaf84a155,1731098189,Fix the direction of our integration string replacement (#15959),1,2,1,0
+6d357da4e5a06e4971699518b5dd771c067c68a4,1730995348,fix flow run graph endpoint for nested task runs (#15939),1,2,1,0
+103c925a2b3a9a692ff2a594911199bf22d4ef41,1730757941,Fix `prefect config view` not showing .env file settings (#15922),1,1,1,0
+ab964c1c4b52fd9ae61bc8d816505ac89df7a8f8,1730691171,fix extra loggers parsing (#15913),1,2,1,0
+90ba8574dca6064acd500868c7f3558130f4f715,1730320497,fix non `soft_wrap` link in `prefect block register` (#15876),1,1,1,0
+19f941dd211c7d2ac75b9c37ac2a00ae73c58022,1730306949,Dont cache on any key computation errors and log for visibility (#15868),3,12,6,0
+a17ccfcf2be76360f13806d7aca1e2cf9fa3741e,1729809366,Fix worker filter param (#15804),1,1,1,0
+1e6cb809f307fbd938647a22cf7fbb1eca95eeb5,1729787868,fix phantom missing fields for triggers schemas (#15792),2,8,4,0
+3e5d0bdea6421088d0e5345e3af5bec06b5611a1,1729703024,Fix custom task run name rendering (#15773),3,27,6,0
+decdb965f0e9786b98b848ce84c266e31741e304,1729527538,fix wrong exception in lazy import __getattr__ (#15741),1,10,1,0
+0eecd597b8d4b25200d0bb8b6881457f450e0d73,1729199600,Fix handling of Dask DataFrame and other Awaitables passed to `run_coro_as_sync` (#15687),10,24,16,0
+36276a09adb89d29c2de0a26e949abe253775fab,1729198261,fix(runner.server): Pass lowercase log level to uvicorn server (#15680),1,1,1,0
+3aa2d89362c2fe8ee429f0c2cf7e623e34588029,1729017119,fix bug where `.serve` exits early and add integration test (#15691),2,35,5,0
+8fee9e1ef3f2b4f71adcf080bf9cb36db79c5f5a,1728514558,fix prefect version parsing error (#15638),1,1,1,0
+1d1b92a79b8972823ae9050d70bf60b7c586aabf,1728428159,settings docs updates and a minor fix (#15617),2,2,1,0
+0fc625b3e83fc7c15423ab22a4f17018519a3250,1728401948,Fix flow run parameters literally named `keys` (#15611),1,1,1,0
+6d084cce302aacb738354e5f27c6088dcc38c899,1728351503,Fix errors loading settings when profiles file can't be read (#15602),1,1,1,0
+ca98922966ab0d9cb6a4a27793031bd081116711,1728349642,Fix issue where transaction parent look up fails in rollback hooks (#15599),1,4,1,0
+335bc826b47154560a82c34f3deb79270e8e34a2,1727286030,one small type fix (#15479),1,2,1,0
+9d293adc8ba7b1bb53fd8f4d8b57f756181452e6,1727279269,Fix block reference load in async flow (#15487),1,1,1,0
+3cdcf87f5d38ca32749797197287e1def2b5d795,1727200845,fix test (#15480),2,0,0,1
+8ebcefd79839168433fa2080c101221131050e05,1727103910,Fix use of deprecated field on `websockets.exceptions.ConnectionClosedError` (#15467),1,5,2,0
+e248442a1414aeb69acd607ca22fe841381a215d,1726761046,Fix bug where task cache storage is misconfigured (#15433),1,1,1,0
+a09aacc388a69b70add28ad632f13bffac8e07e6,1726752226,Fix task run count when a task is configured with `retry_delay_seconds` (#15424),1,4,3,0
+77f34053e395171ddb433b459d9ce32db2ea95b1,1726686501,Fix ephemeral server start command for Windows (#15421),1,3,1,0
+d0ba1d2b5d883ff90239360ee44462c9aa92966a,1726684420,Fix task linking (#15418),2,5,2,0

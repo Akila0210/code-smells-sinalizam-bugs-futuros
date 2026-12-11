@@ -1,0 +1,93 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+20cd4391cedc0feb05b4cc4c6bf2df7c4a2b80d0,1786457728,[CHIA-4280] better errors for wp (#21242),2,3,2,0
+d1d9a2b40b29cca03eae9e37d5e05dfe3f4a8a55,1785870875,Fix deadlock when creating the DataLayer wallet during sync (#21225),1,1,1,0
+f921270f413e7a03c9729a8fcf05be2ee741c820,1785426913,[CHIA-4271] Improve error handling when adding block batches (#21210),1,13,8,0
+29e23ff7a777d29eec43242503a46d0a41050e67,1785270443,[LABS-475] Fix basedpyright errors (#21048),16,51,23,0
+ae262f60cad2e2e9f9514cce53e8d94ece1c52b1,1782861070,Fix DataLayer unsubscribe cleanup (#21049),1,4,1,0
+34649a174a24ed9016b27c3374e8fd11ce2ad2e2,1782849726,[LABS-470] Fix mismatching Wallets with WalletProtocol (#21040),6,24,8,0
+7eef85c3a7bc3ff3c2efea2f6b2736bd77931673,1781169843,[CHIA-4002] Fix off by one in cleanup (Thanks roopd3v) (#20993),1,1,1,0
+7e426c03ba78ee9cbfd264a1ab22ea8684feee5a,1781167576,Fix chia peer errors for invalid or missing services (#20973),3,14,6,0
+b2b9830c11939b21136745586465091c8874bfac,1780602987,[CHIA-4231] Fix stale overflow (#20924),2,11,6,0
+9329009b20178b7f5a71dee2109b8045a048fc66,1779985291,fix 407 cases (#20908),2,24,4,0
+05398e14acbd5d99be66451671f3b4000a5f38e8,1778601125,fix error handling in chia plots check (#20875),1,1,1,0
+03861b260512b8737863df67e933964716a4bfcc,1777425606,Bram fixes for gaming (#20805),7,47,24,0
+22fec70ef9bcc8ccfce3f325e12f6f216b038e7d,1776102040,[ASB-203] [ASB-202] [CHIA-4004] [CHIA-4005] Fix wallet tx inflight tracking (#20745),2,13,4,0
+81d11cd919e4e41fc7311268ea2b6f889171d098,1775604272,[ASB-128] Fix SyncStore handling of stale peaks and empty peer entries (#20769),1,4,2,0
+e826b8d3334729516d138dce516cee0778f00174,1774637930,Fix combine_coins ignoring --max-coin-amount and including spent coins (#20717),1,9,1,0
+d69c5214bd33f16f57afdb650521f56de1dea07e,1773684761,[CHIA-3947] Fix PendingTxCache eviction when encountering empty height buckets (#20635),1,1,1,0
+8c5de5cd41a66e1404105844010adebbb1ebbdb6,1773678620,fix(data_layer): apply client_timeout to all plugin HTTP calls (#20660),2,24,7,0
+f5542f056a66cf282dfe5ca5e8c8aafa2b5e53e4,1772662116,Fix timelord to skip processing after failed VDF proof validation (#20586),1,0,0,1
+5268819234fa193794965c00c3fa7ae7aa0a0061,1771861446,Use structured RPC errors in full_node_rpc_api (#20477),3,54,25,0
+d7594688e962f04210eeb7558391c54611d27752,1771283657,fix reorg edge case handling in the wallet protocol (#20502),1,2,1,0
+4e364606227ab2eead3d0fc7a0c8c8030715326c,1768498668,"get_flags, fix pre_sp_tx_block, test  CHIA-3861 (#20400)",8,50,4,0
+27bfa214ad7c3e0c016a7571ee166016940160e3,1768326583,blocktools double sub epoch summary hash bug (#20399),1,1,1,0
+6b8202cd6a7f63145feb967e4fec65f03745e91b,1767634581,Augmented usage fix (#20361),1,1,1,0
+b8c0e7712a83a7d342e4f3f01eed60aa07419c4a,1764100753,fix plot filter for v2 plots (#20293),1,6,2,0
+72d68282d1532a63bb9a0da03e4a780f32a51e0c,1763747391,[CHIA-3811] fix measurement of harvester lookup times for logging (#20285),1,1,1,0
+d34bb600f07700e99c949f8266e68d478ec2af4c,1763746714,[LABS-310] Improve `WalletStateManager.get_wallet` error handling (#20260),2,6,3,0
+25501d67ebd8accdcb1c2fbbb123aa729f35e20c,1763232686,[LABS-160] Fix bulk minting endpoint to work properly on testnet (#20254),1,1,1,0
+ab53414e2aa5988d6feb91ce868b8e62f895b21d,1762973144,fix tx block refrences in blocktools (#20239),6,21,6,0
+810b9cfc52f9011514cf2bdf81809e7bd3ee051d,1761926150,fix BlockTools confusion between tx block and block with generators (#20212),1,17,6,0
+5522ab551f9a6c1c40352bbd32150d67dea48920,1761865463,fix get_fee_estimate assertion (#20211),1,2,2,0
+39764bb7c5f5845e88e7c6991265dde848231859,1761657521,use log.exception() instead of log.error() and log.warning() when logging exceptions,2,7,3,0
+3da54343821256417b21fbd0bb1e84dcca5c0e47,1761235145,fix serialization of partial-proofs (#20188),1,2,1,0
+85e935ef2935bdb4aaeee891c6b885394c0933e6,1761148369,BlockTools issue (#20185),2,6,2,0
+18c1010240a19e3ce700783d2894c5884597ac25,1761069484,[LABS-285] Fix RPC key deletion endpoints to actually delete intended DBs (#20171),1,7,4,0
+30e3985ee0179f78b4882fa94057c60709ddba65,1760708025,chore: fix some minor issues in comment (#19980),1,0,0,1
+dbd67001f7f18026388dfa83473908849a4984c7,1758035447,fix sp lookup at genesis (#20057),1,3,1,0
+326b1084ce483cadcda7a8641f43e7e829dfb3cf,1757532660,[CHIA-3729] Fix clvm streamable type analysis (#20031),2,41,5,0
+6df066fa0cb4fe22ebef55c2dec4f27cb22be323,1756998491,fix incorrect assert in create_block_generator2() (#20015),1,3,2,0
+12948b8376df815f838bbda0c65241d1ad5323ff,1755102271,fix validate_rpcs. Run RPC compute heavy jobs in a thread pool (#19922),1,5,2,0
+d2e9df3b510fdf8f9312af58096378902baddc67,1753288840,CHIA-3286 Fix rebasing fast forward spends on new peak (#19857),1,3,1,0
+9d8c170b1a524b6032a32f1de2cec00bfe1d5bc5,1751048947,Fix plot size override (#19771),2,3,3,0
+f5fe748c19326dd31010c77993045d3311f3fc24,1750788296,less response failure error consumption (#19282),1,0,0,1
+3a0efbd463ff9ddf0b334c1e31fd88671b1f315e,1749161204,fix(full_node): use f-string for log message when adding blocks (#19681),1,1,1,0
+e4ccb8024f8f83ccb889749442b4023c2caf6e1b,1748009171,Fix `chia.util` <= `chia.server` dependency (#19629),9,38,3,0
+3901126c3d4b12cf7567f9ff33081d1ae99f626c,1746471955,amendment to Dedup patch #19565 (#19569),1,1,1,0
+6ab2a4b7c5a48fdd3c2ac551afa91d89cceae3ba,1746119126,fix tl node peak sync (#19389) (#19445),1,5,4,0
+198b757f332ae6690763aade5be9fe52989b8165,1745604846,log an error if we fail to compute the block cost (#19524),1,1,1,0
+631215624c148006a0d634c88791c59b52174571,1744816028,chore: fix some comments (#19293),1,0,0,1
+09f48746de70a7647b74dbf65a12cf323c985952,1744388601,chore: fix some comments (#19493),3,0,0,1
+889f4af357db0863df55510c0ed42f33e3fdbf6e,1744119987,CHIA-2646 Fix create_block_generator2 to perform identical spend deduplication using the mempool item's potentially fast forwarded coin spends data (#19450),1,2,1,0
+4dc7893bee2e16a48d42dff3d6474ebf958b2628,1742230228,fix tl node peak sync (#19389),1,5,4,0
+ceff18cb2c0cb3561efb3c64ca10bc838a286d2c,1741798111,correct tooling bugs i made (#19370),1,1,1,0
+9ba6c0407b0c7189e484726ddd6515b0ddb41fd2,1741099323,address issue introduced in #19207 (#19328),3,9,1,0
+c6d78c38fe2b05273fa2503e9b0491111c954ea9,1740491229,use rust datalayer errors for consistency (#19307),1,8,5,0
+7a235ed8e06dc1eb94af3fca338757cc1cee6909,1738709728,Use resolved root hash.,1,1,1,0
+648a02f79e3582aa5b8e21699620324dfff078dc,1738709672,Fix test.,1,5,2,0
+66496e2c2363995919fc9aa4b498720a00ea95cd,1738699673,Bad fix from last time,1,1,1,0
+645d1197c8af186636491d8d005531ddcd3515be,1738689769,More test fixes,3,10,7,0
+131cc3c7850a3d12b9053c91bf5e9e7af28d5d52,1738601564,More test fixes,2,1,1,0
+dd6eef201d99c2e8bf2427fa276d38bb2a8ea8d8,1738599095,Fix the other `create_tandem_xch_tx`s,3,8,1,0
+f8bf930eddb284c5625af01f03c01ad7329af6bb,1738596654,Fix `create_tandem_xch_tx`,1,3,1,0
+f8285291405e1449b8f29feccc2d3276edf85837,1738259799,Some test fixes,2,4,4,0
+3e8b3b599901fc9aa58986a15dfe884745a12fb9,1736793986,Fixed an issue where cancelling NFT offer did not cancel other offers… (#19129),3,65,22,0
+ca2ae585add8d2244f54a93f0360150fea6dfeda,1736769785,Fix import order.,1,1,1,0
+3ac345e34a2328bc72603bf5c93f83d223159076,1736363200,fix postprocessing priority mutexes,1,9,5,0
+07480964ca24aef7984866b87be49684c9111ac4,1736266547,Fix TL log spam. (#19032),1,5,3,0
+1d0df78bdd642337c10d4d66e27658addc47113a,1735834469,case insensitivy on the key already present errors,1,1,1,0
+8a56aa1bd4993f8108ebdb6ddb51f86cad9561ad,1734548501,ignore errors in daemon plotter process cleanup (#19025),1,1,1,0
+c6a6c0bbc3e981f0ad3c8e02064d0ab54ba9b0c2,1734548490,CHIA-1862 Fix FullNodeAPI's request_block_headers returned filter (#18923),2,2,2,0
+beff6e2aedc57655170333c5ba235330b58354f1,1734022310,CHIA-2022: Fix problems with startup timing and the Datalayer processing loop (#19014),1,1,1,0
+29826679a4e3dcf23759409153d6dd352f5c669d,1734020128,fix wrong param in prevalidate (#19035),1,1,1,0
+fe9eb677a087fb46b5d8b0c66e7f24b883477855,1733331044,fix short_sync_backtrack (#18951),1,2,2,0
+61703ce09a5b5d7d535edf348c271b71d355ef60,1733163775,fix trusted wallet sync on deep reorg (#18831),2,10,9,0
+50b4bf4d0c5d09925554ad6fe70cd4ad380e7316,1732554878,Fix DL index.,1,4,3,0
+14da93c58c5e468e1d0bf6a5e2e578583bb393b8,1732118341,fix the rollback of fork_info when validating a block fails (#18873),2,4,3,0
+ed74439d7353c5db97a049b7c8d089adfb695a9b,1731597356,check network errors and their `.__cause__` for expected error types (#18849),1,1,1,0
+569a47c84b16207b557d6b0264358ea029558a24,1731081525,CHIA-1717 Handle index error on empty peers with peak in request_validate_wp (#18830),1,1,1,0
+cef14dbe0141d45fa477c32ec00cf614f9b8db50,1730948752,Fix bug.,2,34,8,0
+c7a7d4e99aa7ed1a5131de9d12c97ee1847eb9fb,1730915393,Fix incorrect comment about default hidden puzzle (#18820),1,1,1,0
+15079c6a57a7a73caa5bf801503e2daf30732ce9,1730836204,Fix pre-commit in chia/rpc/util.py (#18823),1,1,1,0
+72e271da6eaad63c0a0dd18ff42cedd358658d10,1730771246,Fix tests.,1,7,2,0
+c77fa7b3a4f3574dd88ccecbd0a4d39c5fcd40a6,1730249076,Fix test.,1,5,1,0
+27b36c9a4c3367d3045120955d063ea7a155a578,1729561292,Fix more tests.,2,66,4,0
+e3b93d9ae8c60495208692c0bb4b93c229d20b55,1729527400,Fix code after merge conflict.,1,6,3,0
+bc048007cafb28ec82f80541c14f00e0bcd10e84,1729526661,Fix test.,1,7,4,0
+658d3562a99d55e4f2b58356e11d8d3f11ad86a1,1729127557,fix bluebox,2,2,2,0
+08a9a4d2b7f833730a59c8b970f9bcd16b846bec,1728414674,[CHIA-1569] Fix fee behavior with `chia wallet coins combine` (#18679),3,10,2,0
+870df12d613320e5aa914b999c46f2692888084e,1728351582,Fix more tests.,2,301,31,0
+74536ba7813bbf91746ca95ab0065c8bbcb1f608,1728057629,CHIA-1568: fix object has no attribute code errors (#18665),1,2,2,0
+4befaf54bc545f7a78168e1cccc373324a4100e1,1727969193,"Fix DID balance reporting, and port DID tests to WalletTestFramwork (#18662)",2,3,2,0
+89721b68b3873ac90bff20721c8cf9facc9b14f8,1727832577,Checkpoint fix tests.,2,169,27,0
+3d4158d92be402f726463d5f4be6df46bfacfe5c,1726791261,Fix tests.,1,5,1,0

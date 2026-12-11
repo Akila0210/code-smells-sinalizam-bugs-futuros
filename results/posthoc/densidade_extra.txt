@@ -1,0 +1,20 @@
+                                  lab        term        est        RR
+1:           NB offset + spline churn smelly_gt10 -0.3269185 0.7211425
+2:                     Poisson offset smelly_gt10  0.1076671 1.1136769
+3: NB elasticity with smelly in model          lr  0.8981961 2.4551703
+4:      NB log-LOC free slope: smelly smelly_gt10  0.2137716 1.2383398
+5:    NB elasticity within smelly = 0          lr  0.7482332 2.1132630
+6:    NB elasticity within smelly = 1          lr  0.9933033 2.7001392
+          lo        hi             p
+1: 0.6727652 0.7729984  2.770157e-20
+2: 1.0764517 1.1521893  5.391424e-10
+3: 2.3778405 2.5350149  0.000000e+00
+4: 1.1401115 1.3450311  3.983341e-07
+5: 1.9941211 2.2395233 6.469947e-141
+6: 2.5963464 2.8080813  0.000000e+00
+   LOC local_elasticity
+1:   9        0.6682896
+2:  26        1.2553134
+3:  74        0.7644331
+4: 191        0.9959878
+5: 418        1.0138257

@@ -1,0 +1,16 @@
+{
+ "repo": "PrefectHQ/prefect",
+ "sha_T": "8f159b404126d93964a4daace7619bc553fa318c",
+ "sha_fim": "f306e6cfb7eb4832ed83f783eb42598bcadbdb40",
+ "commits_na_janela": 4393,
+ "assunto_com_termo": 968,
+ "excluidos_cosmeticos": 61,
+ "fix_commits": 336,
+ "ghost": 58,
+ "taxa_ghost": 0.1726,
+ "pares": 717,
+ "arquivos_T": 363,
+ "buggy": 137,
+ "pct_buggy": 0.3774,
+ "segundos": 42.8
+}

@@ -1,0 +1,16 @@
+{
+ "repo": "Qiskit/qiskit",
+ "sha_T": "87836411a897a977b3d19c4a76d71634c47d7747",
+ "sha_fim": "e665ada17f08904255a883f8f045f34ea0d88db8",
+ "commits_na_janela": 1646,
+ "assunto_com_termo": 388,
+ "excluidos_cosmeticos": 55,
+ "fix_commits": 153,
+ "ghost": 23,
+ "taxa_ghost": 0.1503,
+ "pares": 349,
+ "arquivos_T": 796,
+ "buggy": 151,
+ "pct_buggy": 0.1897,
+ "segundos": 19.5
+}

@@ -1,0 +1,16 @@
+{
+ "repo": "lncrawl/lightnovel-crawler",
+ "sha_T": "827d8ac524891a315776b71218df325acb8be728",
+ "sha_fim": "59b0382d51927953aa8120c5de62dab23ce3f731",
+ "commits_na_janela": 1552,
+ "assunto_com_termo": 221,
+ "excluidos_cosmeticos": 39,
+ "fix_commits": 63,
+ "ghost": 6,
+ "taxa_ghost": 0.0952,
+ "pares": 271,
+ "arquivos_T": 462,
+ "buggy": 52,
+ "pct_buggy": 0.1126,
+ "segundos": 35.3
+}

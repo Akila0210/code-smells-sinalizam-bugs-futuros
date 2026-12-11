@@ -1,0 +1,54 @@
+{"repo": "django/django", "sem_erro_v1": 600, "arqs_dif": 2, "por_smell": {"Wide hierarchy": 2}, "charmap_v1": 22, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "pandas-dev/pandas", "sem_erro_v1": 238, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 4, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}
+{"repo": "scikit-learn/scikit-learn", "sem_erro_v1": 180, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "sqlalchemy/sqlalchemy", "sem_erro_v1": 200, "arqs_dif": 1, "por_smell": {"Wide hierarchy": 1}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "sympy/sympy", "sem_erro_v1": 714, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "pyinstaller/pyinstaller", "sem_erro_v1": 194, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "strawberry-graphql/strawberry", "sem_erro_v1": 181, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}
+{"repo": "mlflow/mlflow", "sem_erro_v1": 422, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "ansible/ansible", "sem_erro_v1": 418, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 1}
+{"repo": "python-telegram-bot/python-telegram-bot", "sem_erro_v1": 187, "arqs_dif": 1, "por_smell": {"Wide hierarchy": 1}, "charmap_v1": 4, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "scipy/scipy", "sem_erro_v1": 486, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "streamlink/streamlink", "sem_erro_v1": 218, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "celery/celery", "sem_erro_v1": 122, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}
+{"repo": "sanic-org/sanic", "sem_erro_v1": 96, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 5, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "keras-team/keras", "sem_erro_v1": 256, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 3, "charmap_v2": 0, "charmap_recup_none": 2, "outro_v2": 0}
+{"repo": "Textualize/textual", "sem_erro_v1": 177, "arqs_dif": 3, "por_smell": {"Long statement": 1, "Broken hierarchy": 2}, "charmap_v1": 15, "charmap_v2": 0, "charmap_recup_none": 4, "outro_v2": 0}
+{"repo": "falconry/falcon", "sem_erro_v1": 58, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}
+{"repo": "Rapptz/discord.py", "sem_erro_v1": 121, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "networkx/networkx", "sem_erro_v1": 45, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 2, "outro_v2": 0}
+{"repo": "pydantic/pydantic", "sem_erro_v1": 72, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "TencentBlueKing/bk-sops", "sem_erro_v1": 4, "arqs_dif": 1, "por_smell": {"Broken hierarchy": 1}, "charmap_v1": 920, "charmap_v2": 0, "charmap_recup_none": 73, "outro_v2": 0}
+{"repo": "espnet/espnet", "sem_erro_v1": 744, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 15, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "rembo10/headphones", "sem_erro_v1": 43, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "PostHog/posthog", "sem_erro_v1": 731, "arqs_dif": 1, "por_smell": {"Long statement": 1}, "charmap_v1": 8, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}
+{"repo": "ytdl-org/youtube-dl", "sem_erro_v1": 700, "arqs_dif": 66, "por_smell": {"Broken hierarchy": 65, "Long statement": 1}, "charmap_v1": 133, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "hummingbot/hummingbot", "sem_erro_v1": 624, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "indico/indico", "sem_erro_v1": 703, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}
+{"repo": "zenml-io/zenml", "sem_erro_v1": 651, "arqs_dif": 1, "por_smell": {"Wide hierarchy": 1}, "charmap_v1": 5, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}
+{"repo": "joke2k/faker", "sem_erro_v1": 189, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 190, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "rafalp/Misago", "sem_erro_v1": 616, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "agno-agi/agno", "sem_erro_v1": 356, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "leo-editor/leo-editor", "sem_erro_v1": 463, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 5, "charmap_v2": 0, "charmap_recup_none": 2, "outro_v2": 0}
+{"repo": "google/grr", "sem_erro_v1": 524, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 5, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "fivetran/great_expectations", "sem_erro_v1": 414, "arqs_dif": 58, "por_smell": {"Broken hierarchy": 56, "Rebellious hierarchy": 2}, "charmap_v1": 6, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "Chia-Network/chia-blockchain", "sem_erro_v1": 379, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "pennersr/django-allauth", "sem_erro_v1": 409, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "hpcaitech/ColossalAI", "sem_erro_v1": 632, "arqs_dif": 2, "por_smell": {"Wide hierarchy": 2}, "charmap_v1": 10, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "beartype/beartype", "sem_erro_v1": 255, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "Xpra-org/xpra", "sem_erro_v1": 488, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "DefectDojo/django-DefectDojo", "sem_erro_v1": 394, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "eosphoros-ai/DB-GPT", "sem_erro_v1": 478, "arqs_dif": 62, "por_smell": {"Broken hierarchy": 59, "Wide hierarchy": 3}, "charmap_v1": 78, "charmap_v2": 0, "charmap_recup_none": 6, "outro_v2": 0}
+{"repo": "zulip/zulip", "sem_erro_v1": 379, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "Qiskit/qiskit", "sem_erro_v1": 556, "arqs_dif": 4, "por_smell": {"Wide hierarchy": 4}, "charmap_v1": 149, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "element-hq/synapse", "sem_erro_v1": 501, "arqs_dif": 1, "por_smell": {"Broken hierarchy": 1}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "pyload/pyload", "sem_erro_v1": 480, "arqs_dif": 1, "por_smell": {"Long statement": 1}, "charmap_v1": 9, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 1}
+{"repo": "PaddlePaddle/PaddleSpeech", "sem_erro_v1": 482, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 69, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 1}
+{"repo": "Flexget/Flexget", "sem_erro_v1": 64, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}
+{"repo": "spyder-ide/spyder", "sem_erro_v1": 412, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 5, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "pretix/pretix", "sem_erro_v1": 323, "arqs_dif": 1, "por_smell": {"Long statement": 1}, "charmap_v1": 2, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}
+{"repo": "robotframework/RIDE", "sem_erro_v1": 365, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 3, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "ietf-tools/datatracker", "sem_erro_v1": 341, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 5, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "kizniche/Mycodo", "sem_erro_v1": 419, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "lncrawl/lightnovel-crawler", "sem_erro_v1": 432, "arqs_dif": 1, "por_smell": {"Long statement": 1}, "charmap_v1": 17, "charmap_v2": 0, "charmap_recup_none": 0, "outro_v2": 0}
+{"repo": "jesse-ai/jesse", "sem_erro_v1": 395, "arqs_dif": 0, "por_smell": {}, "charmap_v1": 1, "charmap_v2": 0, "charmap_recup_none": 1, "outro_v2": 0}

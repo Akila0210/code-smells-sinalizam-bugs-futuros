@@ -1,0 +1,313 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+81ce1dd0d1c2ee88df9292043f92f1feea783c54,1789536480,Fix grouped int4 quantization: one-signed groups and the tensor path's value range (#23636),1,65,3,0
+f3b31e4f4667849d98c1e230e142c9f445f2eed0,1789490288,fix: R2Score returns NaN instead of 1.0 for a perfect prediction on zero-variance data (#23420),1,1,1,0
+53c11fd0ad30fa64aa0775cc30673dc5c4aec6da,1789072011,Fix Functional dict inputs with extra keys (#23261),1,0,0,1
+b54a80058a9e337a172897ed42432e098e307db3,1789070555,fix(layers): don't drop call-context kwargs from the recorded Node when conversion is skipped (#23296),1,1,1,0
+14ad8ba25998833cce4adea4597df9676b61e27b,1789002276,fix: Improve loss error messages with output and shape information (#23117),1,4,3,0
+045869cc7c57095016edf4302763db2b37694f1c,1788562503,Fix compile config mutation during HDF5 save (#23475),1,1,1,0
+6b6f7825464c515c8916809f2ebc861c9c120042,1788461452,Fix PyTorch multiprocessing segmentation fault by using spawn context (#23554),1,3,1,0
+cf2c7a7d87c0d43bc0d039d8d42b0449a2badade,1788397130,Fix symbolic output specs that disagree with eager execution (#23424),3,3,3,0
+83320b5aacba8cf4be4eb1aa9e25ec8e13f1206d,1788303274,Fix NumPy normalize shape for 1D inputs (#23428),1,3,2,0
+5b5af7c4fe1c6c1a8665d04f323f5348b54bebe3,1787959504,Fix three documented defaults that the signatures do not have (#23477),3,3,3,0
+cd24a2c48fa525b60917458275752f504c0b45d5,1787951510,fix(preprocessing): apply correct h/w offsets to bounding boxes in RandomCrop (#23519),1,20,5,0
+8c81d3d8f1a32ac1e6767bf4095cbc7dc3a42c6b,1787778415,Fix Torch stateful GRU/LSTM cuDNN backward in-place state update (#23464),2,0,0,1
+37d6c4b6818a5346701ea833fc83d33395ce0b88,1787698437,"Fix GPTQ/AWQ calibration: dead hooks, zero-point range, group cache, and sequential Hessians (#23512)",1,0,0,1
+bdcb90a604213303124096eb9421500177815d6c,1787695724,Fix incomplete revert of pluggable_backend (#23511),24,21042,612,0
+d0abc05616b81826278ee1574cf90f42127eb1f8,1787243760,"Sweep quantizer correctness bugs: get() kwargs, g_idx loading, 2-bit GPTQ (#23470)",5,26,5,0
+f4d0e5d83bcd4282c0c7aeb0ba7cc15baea5a99f,1787179073,Fix categorical_crossentropy label smoothing for custom axis (#23437),1,20,1,0
+028f26efe8bc21a588dec46e9bc5be4e2e52e1ba,1787164026,Unify int4 string/config resolution; fix int4/None reload (#23467),5,27,2,0
+afcca41fd3a3c8101c3703fa746c2260cca77174,1786729340,Fix symbolic shape and dtype resolution for binary bitwise and shift operations with scalar inputs (#23429),1,26,2,0
+cf11238dbb30500b21880be6be041c1e1a023484,1785984027,fix: serialize `sparse` argument in `CategoryEncoding.get_config()` (#23375),1,0,0,1
+d0a04c1dbad7efd6166c873af2711f6303dd1ca4,1785865994,Fix unpack_ternary decoding for signed int8 packed tensors (#23391),1,0,0,1
+f3799aba621bc0ce58092fc504d4274c285d3351,1785862961,Fix callback validation to fail fast in CallbackList (#23368),1,0,0,1
+e9c83e75db1ccf6ae8a6b77b293c8a1b72a89e2b,1785801117,Fix NumPy normalization for axis=0 in the keras.utils.normalize (#23328),1,1,1,0
+02fea07fe5854a54392f9d7512677ccf86a78e7b,1785531773,Fix R2Score num_samples inflation and refactor for readability (#23334),1,1,1,0
+a40425e32be974da8bd1223bc8173e35530de2f3,1785466518,Fix robust sample_weight handling in FBetaScore (#23335),1,1,1,0
+51470cc4dac03b9d0e2f78d2455cd1d65a951106,1785445453,Fixed — normalized class_weight keys to integers and added a dict-like check. [Normalize and validate class_weight keys in class_weight_to_sample_weights] (#23221),1,0,0,1
+0f351d158c9e4c1ab0d8ec1b6b86984162d1a8b0,1785280470,Fix TraceContext error for NNX backend  reported in https://github.com/keras-team/keras/issues/23289 (#23326),2,1,1,0
+8a90a7d828bd4bc8f9dbf9c4790c36ab3f219e0c,1785257085,Fix graph-mode evaluate() metric mismatch for fixed-batch tf.data datasets (#23179),1,6,1,0
+fa9afd5a266fda5309ef11c8afebd8f8cc8f1e2c,1785210830,Fix alpha and beta swap in Tversky loss (#23333),1,2,1,0
+75cd9546585da2d00a5dc51ae79570295be2b003,1785210696,"perf(ops): inject traceback argument info on error only, not on every call (#23183)",3,70,5,0
+ceb3d72880f918f643d52f589f66217133bc54ed,1785206865,Fix GPTQ/AWQ quantization of layers outside the quantization structure (#23321),4,20,4,0
+322d51145bd1ff806cdf33738332ab527a7fc5a7,1785183603,fix numpy bug in keras/src/ops/numpy.py and add test cases for it (#23340),2,9,3,0
+abd068b3cfd8da17c5c8fb8da53f8598645b4fd0,1784915489,Fix Logsumexp symbolic output dtype inference (#23307),1,1,1,0
+c1a707e2707e134bb0c8b0740929e5a2a8a0e458,1784755619,"Fix Huber, CosineSimilarity and SparseCategoricalCrossentropy losing delta/axis on serialization (#23286)",1,11,4,0
+6ef170a5bdaf16d81754db76a2de01c5bd60fe6d,1784749932,Fix keras.ops.roll shift/axis handling to match numpy broadcasting (#23242),2,1,1,0
+14ce04ca54dcbc01aa297918260ab79910752275,1784682339,Fix ops.select output-shape/dtype inference under broadcasting (#23265),1,2,1,0
+e628df14dfd226dad833821d3610e09b3f9fe7f3,1784681740,Fix `pandas` and `tensorflow` interaction that caused deadlocks on MacOS. (#23306),2,11,1,0
+cec15de6c8c630d976f4c10f6ca78c0ea9c97d39,1784677356,[Bug-Fix] ops.normalize() with order=2 produces NaN gradients for zero vectors (#23093),1,2,1,0
+a8b52ca11a46486ec42211692d663eb0749a2fea,1784585769,Disable automatic mask propagation in RNN layers to fix CTC loss dimension mismatch (#23235),3,3,3,0
+20e05def5bfd647792d94f4b7ba9f4aa855858b0,1784576536,[Bug-Fix] tf.data class weights fail for omitted classes (#23073),1,6,1,0
+8ec790152e67f170e88876a61dd6cb685e7d53b4,1784151033,Fixes for Python 3.14. (#23259),1,3,3,0
+87934094fa6349e81c1dd3270bcc82dfaabd33f0,1784078378,Fix get_training_or_validation_split dropping all samples when val rounds to 0 (#23202),1,7,2,0
+3b82762c473d3bf4ab6865cbee58ac33a55e6e87,1783987142,[Bug-Fix] Audio resampling truncates before resampling (#23069),1,4,2,0
+9d36a67f0ead90836f61631580bb9a2ae1f2f532,1783446817,[Fix] Refactor _load_state to capture weight store while preserving Keras test passing (#23226),1,8,2,0
+f16d2f55cfce218541cba92e559e6239e4f8d2fa,1782538451,[Fix] Torch random.shuffle(axis=-1) mishandles negative axes (#23119),1,0,0,1
+a61b6bef38506517f65fa3835eaf1c28a873bcf2,1782499532,[Bug-Fix] TorchDataLoaderAdapter corrupts dict and single-tensor batches on non-Torch backends (#23096),1,6,4,0
+195ba1de731a696da1b2ef7d5039983e489ba420,1782499171,[bug-fix] enter `tf.init_scope` when adding optimizer variables with TF backend (#23087),1,0,0,1
+b34af30ad9898b4aadeccde6a7d0daa1702a5a59,1782265410,Fix pad_sequences string dtype check (np.bytes_ instead of duplicate np.str_) (#23092),1,1,1,0
+76c1585f6a79d2a425b96a160f8bbc015beb6408,1781293749,[Fix] ValueError when loading SAMImageSegmenter from preset sam_huge_sa1b in Keras Hub (#23036),1,4,4,0
+8f2ba6b9aec046f177102d4fb89dd21b24e89947,1781143218,Add rsqrt dtype tests and fix dtype mismatches in the NumPy backend (#23067),1,1,1,0
+cdb63a578d2d002440c1e8353d92e49833b0443c,1781135774,[Bug-Fix] Empty Python generator passed to model.fit raises raw IndexError (#23074),1,0,0,1
+1ddde9593fc63dc2f5381be6e9bfeeccd8d2b60f,1781046279,Fix TensorBoard callback step counter never updating (#22357),1,0,0,1
+4eaf883164e0243e611282c4c61450f1b0d377b5,1781044071,[Bug-fix] Audio padded batching assumes scalar labels (#23062),1,3,1,0
+bf214162049dbb4956b3ce67b6fed7da244c0b93,1781043747,[Bug-Fix] Sparse TensorFlow wrapper drops trailing all-zero rows (#23060),1,1,1,0
+32fc5c747d9129592f15bdde35204f8c56295336,1781043560,fixes `LambdaCallback` docs (#23057),1,0,0,1
+2d166b6575c21055da94e4731ba12ec526b308ab,1780518777,🛡️ Sentinel: [HIGH] Fix insecure deserialization in dataset utilities (#23026),3,3,2,0
+34849f50b22225b57db6d46c90fa7dc6bd2c29e3,1780442039, Fix bin boundaries calculation in Discretization layer (#22892),1,1,1,0
+9867df45c456dd1077a6243bb56219f66e288150,1780365781,Resolve paths with realpath to prevent symlink traversal in extraction (#23015),1,1,1,0
+4933ea4a5b3fcc24ceacdc276f5bb5dfbd06756c,1780335767,Fix: reject HDF5 shape-bomb datasets in the main load_model/load_weights path (#22975),1,0,0,1
+f937c535589df095b99f27d78a2cd92982f485d9,1780335671,Fix: reject hard-link tar members whose name escapes the extraction directory (#22973),1,1,1,0
+b963d40136775917c358614dc3228db4b99400a5,1780009009,Fix data distribution for model training in Jax Training (#23003),1,10,2,0
+341ab04b1b871e14279fc6bf6ce8e9bb64ff669d,1779994763,fix: added type validation for inner_config in deserialize_keras_object (#22974),2,9,3,0
+8348c36355a71592a978bd3f36fbd8e66e168cea,1779918170,fix(ops): drop temp dim from matmul output shape for 1-D operands (#22994),1,4,1,0
+a58d65f5e69e4135f7d1e3c38f3c539fef98ae65,1779843974,fix(ops): validate axis in symbolic sort/argsort/cumsum/cumprod/take (#22924),1,1,1,0
+02d276e066f2788d1706143a68756a0214597a93,1779841000,Give clearer error when dict-input Functional model receives non-dict (#22968),1,0,0,1
+bbf29950611d2ec2135d0fe6ed7ff86ca0935df4,1779840879,fix(callbacks): reset `self.best` in EarlyStopping/ReduceLROnPlateau between fit calls (#22967),2,0,0,1
+dbb4abab016a477667a448ae778628ad48abce74,1779475432,fix(layers): validate scalar args in GroupNormalization and MultiHeadAttention (#22966),2,0,0,1
+3d04e5cba5c82cd373fc20caf0fa3ed35aedec4d,1779475262,fix(ops): validate axis in softmax/normalize/swapaxes/moveaxis (#22963),2,6,3,0
+d2dbae54c800d2d7bf0272051f4ee2d19ae0b37f,1779246145,Fix: load_weights reject HDF5 ExternalLink/SoftLink on legacy .h5 dispatcher (#22900),1,1,1,0
+766c0eeaa7a0c89fde3ad163f054295876523ca5,1779151483,fix(ops): raise on zero-size pooling outputs when pool_size > input spatial dim (#22919),1,3,2,0
+28bad7aaa83edddaff70c6eb380c37d9f64d1e43,1778794277,Fix torch BiLSTM dispatch and engage cuDNN (#22874),1,12,3,0
+0f3a15aa2d113508cf93a061c6bf41125eed986c,1778734081,Fixes backward-compatiblity loading of legacy  files after #22362 (#22891),1,1,1,0
+50106a424f773ba383a51c7890bfa881e9d01ed0,1778714654," Fix misleading error messages in ReLU and add missing tests for ReLU, constraints, and regularizers (#22444)",1,6,2,0
+4b9f71f81d28c1d4d61fdcd477630f84fbd610d3,1778714539,Fix validate_reshape_shape crash under torch.compile with dynamic shapes (#22894),1,3,1,0
+9125289c5f22a2c308e4f8ed3974b17119ea40ca,1778707658,Fix torch Conv2DTranspose same padding (#22876),1,0,0,1
+91d58df500fe6e3136eaa400ea15e8a6f5ec8a73,1778630216,"Fix #20429 — `Attention` layer hardcodes 3-D shape assumptions, breaking N-D inputs (#22361)",1,5,2,0
+61e897126c1b8da7682aa4aeb32b483f8cc09778,1778629774,Fix: keras.ops.argpartition failed when axis==None (#22560),1,1,1,0
+3411a621835218fa18053f9dd9b3ba6a32385ff6,1778627972,fix(ops): validate newshape in reshape for consistent backend behavior (#22868),3,10,3,0
+7149720bc6c646797a60c236ba454a4856a1750b,1778622245,fix(ops): validate input channels in conv/depthwise_conv/separable_conv symbolic path (#22853),2,8,3,0
+75b81b30d4a6074219a1620c2493a322355648bd,1778521955,Fix: Mask out-of-bounds class IDs (#22835) (#22844),1,10,3,0
+b800fdf6a79862420be48c4e857ed1089ee6a180,1778101349,fix: setting a fix seed in update kernel initializer (#22845),1,0,0,1
+ae83d5db8929388f1446df7f7855e189dc11752b,1777922572,[Fix] Refactor axis validation and canonicalization for targeted review (#22708),3,4,2,0
+a633ad5b90e6ca67f7632fc81594e8cb4ad2ff8f,1777661788,Fix #20598 — Custom models/layers with sublayers in nested lists fail to save/load weights (#22362),1,15,2,0
+534a1e7314998e91b8c0e29a56c68d5cdd58f5b1,1777510917,Fix: compute_fans logic for kernel with rank greater than 2 (#22789),2,27,5,0
+bac7b6d6926a74e326c27e17c96973d5ab24bbb9,1777502688,Improve validation and error reporting in `Functional.from_config`. (#22800),1,3,1,0
+5d10c0dd2dab0ea967b9ff32daeaa396ad20f83a,1777440990,Issue 22538 Extension: Removing symbolic tensor support from multiple window functions. (#22793),1,27,5,0
+590376e14b2bcb8dd11b5ed69207cc7138dbb0fd,1777419965,Fixes in `image.py` and `image_test.py`. (#22794),1,0,0,1
+76e2eff36622110a9926f09bc6a065095148dc8e,1777400887,Fix stale return_attention_scores flag in Attention.compute_output_spec (#22738),1,13,2,0
+b477c66fa3e967c2a3f6b6eee0997c1914de0562,1777343530,[Fix] Image padding / cropping validation (#22707),1,36,2,0
+6672dcb72bf1f82d6ad13a7076f0d00f67a3ba61,1777050862,more informative error-handling of missing keys during deserialization of sequential model (#22728),2,0,0,1
+8de392af63dd32b80b35c5e0362b52ebfdcafd15,1776993772,Fix FeatureSpace and IndexLookup tests convert_to_numpy for TF tensors (#22750),1,1,1,0
+d0402efc94245da0dda5c7416cda8f451c8e9e21,1776904007,Fix: Issue #22538 Remove symbolic tensor support for blackman operation (#22748),1,10,1,0
+2742789790fb105f1e99714e51d41a38bc94fd9b,1776816012,Fix stale current_shard_path in ShardedH5IOStore get (#22739),1,1,1,0
+75d7bea33d5f811a0bcb442baf284fab7d85f674,1775844783,Fix regression with metrics passed to `compile`. (#22663),1,31,1,0
+8c9f5a26d1caf795d761321aaebaf665de2ca94b,1775684376,Fix incorrect check in `ModelParallel`. (#22655),1,1,1,0
+f85617c930112d2ad0a7b19b418e0e698bb99c0e,1775590045,Fix symbolic output shape in GroupQueryAttention (#22642),1,0,0,1
+baea76fd64df2eadb3fdc9dde17614914a64450b,1775533916,[Fix] Mixed Precision (float16) numerical instability in GroupNormalization with small epsilon (#22589),1,1,1,0
+bfe3412265677d068d8d178e5bb1ffda875bc1a1,1775266769,Fix train_on_batch/test_on_batch returning cumulative metric instead of per-batch loss (#22617),3,0,0,1
+3e1a77692d478325ca2f56f58eaa556bf6c8622e,1775245948,Fix `L1L2` regularizer. (#22629),1,11,2,0
+6c5956d837f87aa89225c962f9f23dcc423dbec2,1775069290,[Fix] MelSpectrogram skips fft_length >= sequence_length validation for symbolic Keras inputs (#22549),1,0,0,1
+48d9059de91990aea8d38c5ba2de1814fcba7563,1774995568,fix(ops): correct quantile/nanquantile symbolic shape for list q values (#22590),1,0,0,1
+49454f181d5b6262a2afa5102114147d35abb318,1774995321,Fix cross output shape for symbolic inputs (#22587),1,3,1,0
+d012094debf1f25004a1315e728dcc8d2f880aa8,1774994936,Fix order of arguments was calling `assertAllClose`. (#22569),1,2,1,0
+b9af4d968edd9acc080cf16c340ef87dcb3410f5,1774994507,[BUG] keras.ops.istft returns inconsistent output shapes for eager tensors vs. Keras Input (#22565),1,0,0,1
+6c31a06846a16740187a67e0abafab2120184a7d,1774993828,[BUG] keras.ops.argmin returns incorrect shape for Keras Input when keepdims=True (#22563),1,5,2,0
+ea24ee36924cbada72b315b13636020734d9d9a5,1774983490,Fix KeyError in model.summary() when a layer returns a dict (#22505),1,2,2,0
+e81d8598f20ed0e30caf42a425c7757179b4d239,1774973180,[Bug] `keras.ops.argmax` returns incorrect shape for Keras Input when `keepdims=True` (#22524),1,5,2,0
+1156f6cfb6852889e2e199e9a7dd8c5eec52e163,1774803398,"[Fix] TextVectorization fails on G4 on Colab (all fine on H100, or A100 and earlier) (#22465)",4,122,8,0
+10900887217b9e0f99a589a27f0033c720a90dcc,1774637623,Functional: validate None inputs against InputLayer(optional=True) and improve error handling (#22160),2,5,4,0
+ebb7e785ad3f4d44e9656314fc4ec3ca4de412b9,1774579882,[Fix] keras.ops.sort(axis=None) fails on eager tensors instead of flattening and sorting (#22544),1,0,0,1
+2adc438096e7b2f9479d838878568f3fc43ac9fc,1774308693,[Fix] rgb_to_hsv does not validate channel count for Keras Input with channels_first (#22478),1,0,0,1
+5973ad4705fa7fcb618599b76f48157d38510433,1774308044,Fix Inconsistent tensor conversion (#22438),1,7,2,0
+9d2ebbf7ea250788f232d95874e5bf8f056c9b5c,1774292799,[Fix] ConvLSTM1D allows invalid strides/dilation config when built with Keras Input (#22477),1,0,0,1
+853c6543b46402a5e9ceb92e84c2cd3f70d423a6,1774286268,[Fix] AttributeError in ZIP extraction: 'ZipInfo' object has no attribute 'name' (#22480),1,1,1,0
+c2f0d559a42f059d7578b4c456e9c8c8194352f4,1773859277,Fix: Conv1DTranspose: Invalid Symbolic Shape + Runtime Crash When output_padding ≥ strides (#22439),1,0,0,1
+3b13145016f55f5e29e6fececef9d60969d100c7,1773434025,Fix Torch backend LSTM cuDNN: remove blanket exception catch and forced cpu() transfer (#22279),1,9,1,0
+80bad7acdea960d8a56a2e2b19b129504399613c,1773283211,Fix TextVectorization tf-idf mode deserialization failure (#22330),1,2,1,0
+6671dff4270c2f6f6c1f541500817796bbd0f544,1773279740,Fix Softmax OOM when using mask on torch backend (#22379),1,3,1,0
+046ce7e5d7a1c73e25d8ac896ba469a6b12a9116,1773256035,Made layers.add_weight() args keyword-only with clear error handling (#22265),1,0,0,1
+69f93112e2dcfb1b145b390cfb4988aeb2606279,1773248268,Fix TracerBoolConversionError when using add_loss with JAX JIT (#22395),1,3,1,0
+4657bdfd5b1c01c6d2f8bf1c322f20c3fd1578b1,1773189803,Fix Function.operations including operations outside the graph boundary (#22316),1,7,3,0
+5e9af706af4cc052cc4a9b321fab4262ba0febd2,1773189401,Fix one_hot symbolic output shape for IndexLookup (#22350),1,1,1,0
+34e55d4561ba2a61bbc72562e88b3704e0a43081,1773181741,fix(softmax): validate mask shape matches inputs shape (#22295),1,2,1,0
+296c6186aae065b45dd0e19f04f3d31b08541777,1773176097,[BUG] Fixes random seed integer overflow bug in OpenVINO and Torch backend (#22293),2,6,4,0
+e6716aaeed1dff860231393c9c8689c79da803b2,1773099778,fix: correct negative-order detection in is_continuous_axis (#22306),1,12,2,0
+a692dae42be9f658a7a5161641e9a88e62caeed7,1773099765,"[OpenVINO] Fix nn ops correctness: moments, binary_crossentropy, softmax, log_softmax (#22322)",1,2,2,0
+cfff1d98e78e9b2b92de48837aa0c207b234d397,1772753557,fix: add oov_method parameter to IntegerLookup for uniform OOV bucketing (#22327),2,5,2,0
+504583086340749f483a9eb8cd7b779157239b7b,1772733056,Fix misleading error message in Sequential for incompatible layers (#22315),1,5,1,0
+a933459042606b1611a412a0d5ad6eb914a8dda0,1772728360,fix(preprocessing): use nearest-neighbor interpolation for segmentation masks (#22192),5,49,6,0
+fc6c4dc18e28c58e8ab12728e5a2dc0fbc1a0621,1772677985,Fix EfficientNetV2 and Inception failures in ApplicationsTest (#22351),1,8,1,0
+f02d82bfb72b1bac5b4529e3dd3795e9d3c57a43,1772595480,Fix TensorBoard weight histogram name collisions in Trainer pattern (#22317),1,1,1,0
+dfa09798fdc611354d1f8dcb4ff8cfec1df748ca,1772588151,fix(normalization): sort axis in build to fix unsorted axis crash (#22296),2,4,3,0
+a20621d121346f23f759ccc3b7010be448c39be3,1772581407,fix(utils): fix is_continuous_axis for reverse-ordered axes (#22297),1,1,1,0
+5f803fda7fe8225c4285b6cfe96c7bfeef75512b,1772580286,fix(progbar): handle target=0 to prevent crash with empty dataset (#22294),1,3,1,0
+0d5c2f778d130ac1df79bee25ddd941b551519e9,1772559657,Fixes INT4 quantization pack/unpack on TPU (#22338),1,20,2,0
+23fcd97d063f79911e7c2dfc539ae3ad15e89bce,1772510544,[Random] Fix flaky test_dropout by increasing input size and adjusting rate (#22312),4,0,0,1
+975e79410cff4a7f0b0cf2f5a0c63a3f8860f092,1772334988,fix(preprocessing): reject zero-scale factor and handle missing labels in RandomZoom (#22250),1,2,1,0
+f10d121a6859d67e7e5702dcc866cf5925b7d17b,1772324622,Fix: Missing validation for sequence_stride (#22204),1,0,0,1
+cef79b5e36f217676d6b150bf9d4e13c291df2a1,1772252950,Fix clone_model recursive=True for multi-level nested models (#22276),1,0,0,1
+db4508d7f84d610c6f19d2dcd329cdac738b4a85,1772057267,Fix Normalization.adapt() for supervised tf.data.Dataset inputs (#21930),1,2,1,0
+81575e639314d6b2ef2ed5ea6b3b8c9bb447263d,1771550064,[legacy] Resolve function strings using module_objects in serialization (#22180),1,2,2,0
+dab7a3356c8e3252394d5b45ca27a510d6bb6673,1771433094,fix: pytorch export pooling reshape layer (#22106),1,0,0,1
+fc134ca21aabb2caa2cd8e8d18fbc34aa40346e6,1771382034,Fix: add block size validation space_to_depth and depth_to_space (#22138),1,0,0,1
+d28f6bff5de124675f4266b0b48ef0f8157f16e4,1771362718,Fix support of tracked collection in saved model export. (#22172),1,1,1,0
+769b68aa07485b505d4cc29541b092401449e6c1,1771027352,Fix custom layer *_mask parameters incorrectly treated as masking arguments (#22118),1,1,1,0
+10c1a7ce7087caa0d4b556ebe666137f2fdb7555,1771016202,"Fix TrackedDict constructor to support iterable (key, value) inputs (#22142)",1,2,2,0
+72f36f1f3d6a9a5e87ee9f8a39982850ecf5e84b,1771016159,Fix order-dependent float16/bfloat16 promotion in cast_to_common_dtype (#22137),1,9,2,0
+66ba40521d5817934e20d487a8188f5bedd65762,1770959260,Fix: add missing validation for output padding < strides (#22130),1,0,0,1
+441d1844e180012979e6552c01e7523a68ca1ffa,1770698331,Fix vocabulary reload corruption caused by trailing newline handling in IndexLookup.load_assets (#22119),1,1,1,0
+80557719d98f1cf990eb28a0b118d8b464f4d51b,1770239407,Fix Normalization broadcasting for scalar and multidim mean and variance (#22068),1,2,1,0
+b97f2c74837e80f571921eca7f971989d711ba51,1769580667,Fix discretization symbolic one hot (#22048),1,1,1,0
+d9de3f797fe867a7b49022e12f687b4c6fb091f0,1769189502,Fix timedistributed mask validation (#22039),1,23,4,0
+b9be2128fd1712b2f476b71ee8f28b9948689c4a,1769118547,Fix: activity regularizer not normalized by batch size (#22021),2,3,2,0
+026022d879c1b8fec9512035a45f5ebbc77a8d8c,1768258415,Unify extract_patches to support both 2D and 3D patches (#21980),1,16,7,0
+6af7e431f4872dc6d30f5eee01f4f3ff39cde9b4,1767049175,fix image.extract_patches strides handling (#21959),1,3,1,0
+1439edc561ee4481f3d194661b7c9e1487b951fe,1766772655,Fix handling of symbolic Tensor in RNN (#21945),1,1,1,0
+7660ee3261e88c560a60af5eaa1b026dd54935b2,1766684264,Fixed a bug in _keras_mask (#21946),1,1,1,0
+0771c8044a5c183e3cd8c1c4e8756a607579d4a0,1765920424,Fix ops.tile shape inference issue on TensorFlow backend (#21860),1,3,1,0
+3989d64176363f69a593554d5950ccde84a510b7,1765858759,Fix fake quant gradient output shape and use `jax.grad` for tests. (#21927),1,1,1,0
+8074733a51f1878c49e09191c6a9dad19bc326f9,1765677160,Fix: Remove redundant epsilon in loss mask weight calculation (#21908),1,1,1,0
+9d1d650cda9931d81842d965f07cf43c6a723f06,1765040802,Introduces layer filtering for quantization and fixes GPTQ dependency inversion (#21894),1,4,3,0
+f2c00fe8ec8fc1d8e92d7295b05b74fd0337ce9b,1764256365,Fix test failures when nnx is enabled (#21875),1,2,1,0
+8287e481b107b2db665982ef856b536f0668573b,1764115022,Fix Torch output_padding constraint for ConvTranspose layers (#21852),1,6,1,0
+3ad384566c180d98b9a529a15ae00ab58d3f13b9,1764036682,Improve error message when layer/model input validation fails. (#21869),2,20,2,0
+529e1624adcf16831435fb879732ea0b5500ec43,1763690673,Fix assigning a value to a variable within an autocast scope. (#21864),1,1,1,0
+032528babea6ba938676375e488604d9ddcf00cd,1763133720,Fix name_scope_stack AttributeError and IndexError in __exit__ (#21834),1,1,1,0
+bea37c5ff5fb1b5e987d7eb08892dac31e5e064f,1762469037,Fix noise_shape validation in keras.layers.Dropout (#21819),1,1,1,0
+68fb29179939e0c9a343d505ac1318fa7898517a,1762468938,Fix CosineDecay documentation to clarify alpha is a multiplier (#21827),1,3,1,0
+b4d9c8913c35b8554e1f41144740e8286be103f5,1762447561,"Fix `Progbar.update` when receiving list, np arrays, and tensors. (#21823)",1,2,1,0
+4f3c60fabb809ed8d62caad027a24d74f8f18c95,1762211487,Fix broken example indentation in Keras io (#21807),1,8,2,0
+47d1cba8ece3cd0776d95e8007dbd0ad5a8c641a,1762205361,Pass optional field in a few places to fix None input error. (#21818),4,0,0,1
+afb1cb1ce297c8981d00df0f40da616ecea7559e,1761698630,Fix tf dataset detection logic. (#21794),1,2,1,0
+18f79d69c9443b21ac4ac902a5f808237708cdde,1761338393,Fix negative index handling in MultiHeadAttention attention_axes (#21721),1,1,1,0
+18e0364cbcd1bfe26e43a4986df59bbf758e94a8,1761330496,Support for extracting volume patches (#21759),1,0,0,1
+1ba3b8f896fbbba30bdcff65483b1dafa356c604,1761330256,Fix discretization discrepancy (#21769),1,4,1,0
+c22de4baa545878e64829bad39b251f9a30f1e9d,1760742137,Fix the Bug in func `preprocess_input` when `x` in 3D and `data_format=='channels_first'` (#21750),1,1,1,0
+ce61e6bebbecf1f2d63c7a160564f48f754c34ec,1759529285,Fix the Doc of the combination relation in func `keras.layers.Normalization()` (#21716),1,0,0,1
+f279e9332c0fa256c64bca2f13144b8ae4ce7f28,1759431698,Bug fixes with variable handling in `LossScaleOptimizer`. (#21706),2,13,2,0
+5ae550357730c54861ec12fd032a71be9a2f3ca7,1759276909,Fix deadlock in `CallbackList`. (#21701),1,10,2,0
+2229a685583bf477f700673b2df88bde29da6e16,1759167582,Ensures compiled metrics resolve output names correctly (#21694),1,5,3,0
+b0623680b50ada962738c81acc4fbbc68912c80d,1759163789,Fix the shape of `KerasTensor` for `glu`. (#21696),1,1,1,0
+52893b0a9ad330a5469200ae93bd12bb900d721d,1758810799,Fixes float64 type promotion issue (#21693),1,1,1,0
+01027776d4d8236462577614a459bc40fb5481dc,1758557462,Fixes the `kernel` property of Dense and EinsumDense to return unpacked int4 kernels (#21684),2,8,2,0
+80b59a2e99f86c0a8ebf3be4b3f3675fd5e14e1b,1758501508,Fix TF int64 promotion issue. (#21679),1,9,1,0
+779fd0b1a3f975ae607b8b7300284e5d1d0c664e,1757969317,fix: use canonicalize_axis function in reduce_shape function (#21650),1,0,0,1
+efb24b2c8d4a896cc48f3437693f0d7b43d4df1c,1757520009,Add _post_quantize to fix torch_params not releasing issue. (#21654),1,0,0,1
+11da67dfa954a6bfb4dab9e509e1dbc249d5b6f2,1757468915,Fix TF trainer bug when first input is None (#21630),3,5,3,0
+d936dc96bfa55a9d94e72fde9d4c859f5938150d,1757284688,"Fix issue with concatenate, masking and symbolic inputs (#21611)",1,4,1,0
+e7c6ff986105ab5832b1a74f60d08b0072c3c15a,1756762185,Fix error msg,1,24,3,0
+1c052d99b2ecabacdfc17cb859cb27e891086202,1756749941,fix(layers): Resolve bugs in bounding box densification and add tests (#21627),1,5,2,0
+e988786e1293bd8e5b84eac9ab8867756037cbf7,1756493472,Fix: StringLookup returns torch native types for torch backend (#21614),1,10,6,0
+a11ef39695d95165d193c3d80ab0fb13dfd80daf,1756168220,Proposed fix for issue #21519: Reshape layer does not handle -1 shape… (#21568),1,14,3,0
+19367bcfa4c8ba47d2f38e723fce36135ae8c14e,1755801450,Fix support for optional inputs in model.fit (#21548),9,19,11,0
+67bcd88b4107bb96ee5b907879c441bbbf120f9e,1755740551,Fix GRU with return_state=True on tf backend with cuda (#21603),1,1,1,0
+79413bc4cbb3f70719d578bed7bfc21336222620,1755714461,Fix shape mismatch in Keras Attention layer during masking (#21595),1,0,0,1
+27504e6e30d021598941a17e2d86f2f11404b85b,1755392097,Fix the `vocabulary_dtype` in `keras.layers.IntegerLookup()` (#21587),1,2,1,0
+db409ff21b33a30f3d56cc596c1ad0f383f33899,1755392029,Improve deserialization error about `@register_keras_serializable`. (#21590),1,4,2,0
+04bc802eb0d982fb5674c78976f357253ad994ee,1754761069,Fix nnx object state (#21565),1,4,3,0
+1d647c3cdbdb36496c01317e1fe51680f4d42e36,1754686983,Fix the Doc of `alpha` in `mobilenet_v3` (#21563),1,0,0,1
+310bcde4c20bdc2cd57ab033aece5361b5b0a470,1754686957,Fix mixed dtypes issue in `nn.dot_product_attention`. (#21558),1,1,1,0
+7e0705a7d0500dba3fa75f74fa441f5e9e0b64bd,1754580574,Fix broken code block rendering in histogram documentation (#21555),1,2,1,0
+b990e5467dcd232a9c60a93ba6dbdbefce4254af,1754084123,Fix: Keep use_cudnn in nested RNNs in Bidirectional layer (#21534),1,0,0,1
+374453863e4fe27ba37a996d429c1f4573585941,1753919786,Bug fix with serialization when walking through operations. (#21532),1,2,2,0
+7b9ab6a5379770f9ab84ca903ea2dd88934abd0a,1753662430,Fix: UpSampling2D bilinear set_image_data_format(channels_first) bug (#21456),1,1,1,0
+e704b460a5c9e5dfecf88b486ddaf99624ca26ab,1753477977,fix torch module wrapper serialization error (#21505),1,2,2,0
+8bb4b25547f6ab40831da084a4966f9af706cfaf,1753382074,fixed-vectorized-map-example (#21503),1,3,2,0
+a9688b49cf9e16c548101787fe801107cd139c69,1752526784,Fix: Update SparseCategoricalCrossentropy example (#21427),1,2,1,0
+5aef6e4e496009fae5c3dae5d8bae403303708ec,1752098180,fix argument description for on_train_batch callbacks in LambdaCallback (#21464),1,2,1,0
+22ab5a33484cf9a39e7a07f24ddfb2072f0da698,1751922262,Improve error message for class_weight with PyTorch DataLoaders (#21414),1,1,1,0
+6c41fc877926db73f669a91ad153faf160351489,1751315423,Fix torch LSTM onnx export issue. (#21434),1,0,0,1
+744b8beb58ff0e162271dce4c69876ed211e774a,1751051496,Fix symbolic call of `logsumexp` with int axis. (#21428),1,0,0,1
+9205298f1b49c3feb375879d25efa84720860746,1750289688,Fix crash when `sys.stdout.encoding` is `None` (#21392),1,2,1,0
+e4bca84e125f731021270286d895fefcba89aaae,1750204107,Fix numpy upgrade error  (#21393),1,1,1,0
+fb0b1e62a3e6d3907f67f3ddbf8a9782b3cc47ff,1749677336,Fix operations which had static parameter passed as dynamic parameters. (#21374),3,125,29,0
+78c729e9042ffd0c7485c48600f14ed505a55d0d,1749068102,Fix callback (#21349),1,4,1,0
+c7b66fc23fbeb7197d7c4a6491d7fda6d3502c6b,1748908601,Fix comment (#21340),1,1,1,0
+de9cf2595b21b2166ce4997d2f6be8b0e4223762,1748534216,fix csv logger bug (#21332),1,3,1,0
+6d70f49a9eaa4b297d584f4fa2e1ea9d65e20861,1748534147,Fix progbar bug (#21331),1,5,1,0
+37a0920a3d83efcb6754fe7f09d991484198f17a,1747759359,Fix for issue #21118: inconsistent behavior across callbacks (#21275),4,116,8,0
+3bedb9a970394879360fcb1c0264f3ffdc634a77,1747688376,Update layer.py add_metric error message (#21290),1,2,1,0
+f98b91f47190f69209d3fa7ea512a05cc58aea9a,1746655331,Bug fixes in `plot_model` with nested models. (#21243),1,54,2,0
+b2fe0a7a881ce9d308c25cf27ff37a80d21a34be,1746068584,Fix stacked RNN with mask in JAX & Numpy backends (#21224),2,8,2,0
+d94e91f831a331edca80f2bb726fe478d53f9569,1745777366,Fix warnings,2,4,3,0
+55adc5780f2326c4f7f98a2aaa75c1873984a56d,1745615608,Fix Trainer.get_compile_config base case (empty dict) (#21212),1,0,0,1
+8a6e83bd237e72a8306d95e3e82802c97b9f8ee8,1745263450,Fix `Embedding.compute_output_spec` with a non-`KerasTensor` input. (#21192),1,1,1,0
+dd9132ff68a4626ee6a1477611ce414f43e4d3de,1745002187,Fix dtype detection for JAX types. (#21184),1,2,1,0
+574d36f10004fb12d1fd75c84ebebafed5264aac,1744049694,Fix Functional model graph under global dtype policy. (#21134),1,6,3,0
+e61e83df13a43301ff132a62ed998d534ee49089,1743697873,#21088: fixes activation layer serialization/deserialization logic (#21117),1,1,1,0
+7577b3a88393842f1f66bf7fce98a915a0f25ec9,1743184125,Fix Remat error when called with a model (#21094),2,16,1,0
+8333ef4705af6228024a62f2bdf7b82e1af8ef76,1742779388,Fix functional dict inputs to support optional ones (#21030),1,9,2,0
+4baba1e997622517a411e1a544505dc11a4db578,1742775790,Raise error if inputs are not connected with output in functional model (#20705),1,0,0,1
+dac30fac60a53fb446146187b806529707a91033,1742170243,Fix optree regsitration (#21049),1,18,3,0
+b539552e9ae63687eeca9ef15b4d08a7401b1d35,1742010994,Fix bitwise `left_shift` and `right_shift` result dtype... (#21034),1,4,1,0
+a8ccaf3652a16c0c29f9ba38f9ad37a7f01c3d1c,1741293889,Fixes inconsistent serialization logic for inputs (#20993),1,2,1,0
+eb1f844472e1018d4db3ca6a9b0b9eab6abcedfd,1741122194,Fix `Discretization` serialization when `num_bins` is used. (#20971),1,14,2,0
+f7115c2bf126b579d4681f0a0bc36c04d65a7db6,1740975450,Fix PyTorch stateful RNN/LSTM gradient computation error resolves #20875 (#20916),1,0,0,1
+7efaff8e4699f6db2b7e692c7593e00e3a187e34,1740721543,fix legacy model saving & reloading with axis argument in its layer (#20973),1,2,1,0
+44dfa9f4a456917a9b5af654b16220781ca2754c,1740457653,Fix `BinaryAccuracy` to handle boolean inputs. (#20956),2,6,4,0
+1510e70ee9c9503b30fb039f2cb024a8b7b38356,1740430944,Fix mean metrics to allow non-tensor inputs (#20954),1,2,1,0
+e045b6abe42ed9335a85b553cc9c609b76a8a54c,1739675609,Fix cloning with compiled sequential model (#20888),1,1,1,0
+cc467763c84589fec2e08f21475815f0b4c25bb6,1738966568,fix time_distributed layer with mask and partial_batch_size (#20765),1,3,1,0
+c49f48788723d7d264f97396a8569a0b02ed1cf3,1738722292,Fix convnext to work with any custom input tensors (#20854),1,1,1,0
+fc1b26de28f07536aa5ecdfdd8672dfd31e77dac,1738365803,fix(trainers): Add support for DistributedDatasetsFromFunction in data adapters (#20829),1,0,0,1
+738c313fbd4f487ea664fb8ed67f3294ac839ebe,1738258280,Add `signbit` and fix `argmin` and `argmax` (#20821),1,0,0,1
+14d9256108a65470512fa0340ecaf9d8eb5b003a,1738190459,Fix for deserializing custom functions serialized with Keras <= 3.6. (#20824),1,0,0,1
+871ad7a869583d57bf429d1e5146bca96a667b82,1738037738,fix(layers): Fix incorrect masked mean/variance in BatchNormalization layer (#20815),1,12,1,0
+6097d53589120d545e4822bf4ee70eeeefb0333a,1737745919,Fix reference to nonexistent namespace (#20810),1,2,1,0
+592c118d321551fe30d37d1a19d6006f51872d00,1737669465,Fix issue with Masking layer with Tensor as `mask_value` (#20791),1,0,0,1
+90568daee498ec53123a46ebf11d11974cb66f1d,1737573758,fix(metrics): Fix BinaryAccuracy metric to handle boolean inputs (#20782),1,0,0,1
+35f76b89b67eaa6fccf2ea6edb1e8945adb5ae9c,1737403830,fix(applications): Improve validation and error handling for ConvNeXt weights and fix broadcasting in EfficientNetV2 (#20785),2,2,1,0
+a25881cc1bbd266cdcfc53914d24c47ac3ac965c,1737157131,Fix memory leaks in `model.evaluate`. (#20779),5,8,7,0
+bb340d6780fdd6e115f2f4f78d8dbe374971c930,1736808648,Fix serialization of domain packages. (#20755),1,1,1,0
+3d20616ea73602f32ea30e85be4ab505947131cb,1736544025,Fix JAX GPU CI and make formatter happy (#20749),20,39,19,0
+fbf0af76130beecae2273a513242255826b42c04,1736274395,Fixing batch_dim_name attribute (#20674),3,14,7,0
+881d8dae1c07c05e0b08b24e30424a4d7d5b50f9,1736104172,Patch `tf2onnx` to ensure compatibility with `numpy>=2.0.0` (#20725),1,1,1,0
+c8c2c6fc7585a56ca8c8dfd084f5dadad6ad1036,1735618937,Fix the aggregation in the codebase (#20703),3,13,4,0
+8907bcbff80cfd93b6b4c148eb7a660a95ac69ab,1735234935,fix attention output with symbolic tensors and attention scores (#20689),1,1,1,0
+df002a9942a99624bda25cd296e86b4d0a2e5ac8,1735009836,Fix: Return Attention Scores when `return_attention_scores=True` (#20684),1,5,2,0
+eb8d13c5b37289f59eb328adbe48467b8ee67fc2,1734543024,Fix example title in probabilistic_metrics.py (#20662),1,8,1,0
+72ca0a0c05cae0ebfeb57aec79a1da5f8f84b17f,1734542998,Fix recurrent dropout for GRU. (#20656),1,12,2,0
+cf0cc4270c765741be0abfab201f4fe44fa2f8b7,1734026062,Fix code style,1,1,1,0
+eec1fbdf90236c2ab8a0c0352d65c30c5b401620,1733965140,"Add `IOU`, `CIOU` and minor fixes to bounding boxes (#20635)",8,75,10,0
+aab9458ed43de7b117ece0e563a630afe72cb5db,1733919277,Fix Layer normalization issue with scalar mean & variance (#20626),1,2,1,0
+e12ae46c0a04a2d49585cd312c7f2cb9e4c275d7,1733890129,Fix CI I guess,1,0,0,1
+9294db1974066eb3383d8a8d988baafbcb6bf246,1733803571,Fix confusion matrix type (#20584),1,4,1,0
+00d0f492c475fcd1f30e201219c80ad8e96c2678,1733779059,Fix issue with unsorted dict (#20613),1,0,0,1
+b1e405710e18f2805fb60e5b678208b25f76a36d,1733774585,Fix `SeedGenerator` in `tf.distribute.MirroredStrategy` (#20612),1,0,0,1
+38b9b9ca8611ce3ca7d9613a5a65ef63ac6c1375,1733714670,Fix loss scaling with `tf.distribute.MirroredStrategy` and `keras.regularizers` (#20609),3,1,1,0
+1597013645bfcd31207d31b969193b458ce85626,1733502687,Fix the issue when using `Model.compile` multiple times. (#20602),1,12,2,0
+033d96790df08b5942dca98d0c75eaad9740a7ad,1733405560,Fix using a Python number as an initializer in JAX (#20595),1,1,1,0
+e53e61d2a17d36600810414e3cf3cc6f55b7d90a,1733363648,Fix masking when `_keras_mask` is unset during `call` (#20594),1,3,2,0
+b02085b9941d68f172e34645b02bdeb5bdd81bc0,1733162821,Fix the compatibility of the quantization for MHA  (#20562),2,5,2,0
+7943660b9d436d75bd4d816506c3262da63a22a7,1732977844,Fix dtype of tf argmax,1,1,1,0
+903f7f451c1fe313f8a2b7d5758594b0e4f0b372,1732965047,Minor fixes.,1,1,1,0
+1412598cfb6264181eb2cd588e5491f6e0d6d6b2,1732964446,"FIX BUG in load_weights_from_hdf5_group_by_name"" legacy_h5_format.py (#20537)",1,1,1,0
+e0f61ee57624700e5bfc6eb917a1d3b17653a778,1732715046,Tiny fix,1,1,1,0
+b6d305f82957ef57089298ebbcb01920fea4bf8e,1732636343,Fix cloning of Sequential models w. input_tensors argument (#20550),1,2,1,0
+e0369f6e7f8780c497f1cdcc73254a64df1c1d18,1732550442,Fix CI,1,2,1,0
+1e8426b2f543c4bb739994bb2fc9e0b5ad117e3f,1732548340,Fix issue with list/dict losses,3,28,7,0
+5d36ee1f219bb650dd108c35b257c783cd034ffd,1732292689,Fix `BaseOptimizer` with mixed `tf.Variable` and `KerasVariable` (#20534),1,2,2,0
+a93828a94f105909f9398c00d2cddf4ac43197ac,1732208215,Raise error when calling `save_weights` and `load_weights` with the unbuilt model (#20530),1,0,0,1
+495a570c5350e689d686c572009811cc4492d8c6,1732112005,Fix incorrect argument name and update description in RNN documentation (#20525),1,3,2,0
+575ed94f91b42c324f85d3c1ed88add23b950e08,1731925811,Fix tensorflow `_dot_product_attention_xla` and update `enable_flash_attention` (#20510),3,21,5,0
+6479475f057236a300dd7102a27b3b5f361343d5,1731918076,Minor fix,1,6,2,0
+5a4a7cc9194d55d01d252aa8044d258f4b992abf,1731773473,Fix rendering issue (#20501),1,1,1,0
+8d6f4b8239067f4c0f141ab7f200e348618b063b,1731588848,Fixing example code for BinaryFocalCrossentropy in losses.py file (#20492),1,4,1,0
+65db1a4bbf741118b61db28f0f2962cdf0078b85,1731533918,Fix `attention_mask` computation in `MultiHeadAttention` (#20488),1,6,1,0
+8deee17166a2f36685a9b51d8ddc6dfee2db1298,1731193752,Attempt to fix torch gpu CI,1,3,1,0
+400dfd4b0b03b3c25bac726bb13a89ea64cab135,1731182480,`CompileLoss`: fix for partially defined loss with different `y_pred` and `y_true` structures (#20477),1,9,2,0
+37cd53b5b2a3aec528211c91ad2a39525857cc9b,1730957143,Fix steps for `TensorBoard` callback for evaluation and batch metrics. (#20461),1,8,2,0
+b91cfe517f722a817da55422e102245b1aaab3c1,1730840108,Fix for https://github.com/keras-team/keras/issues/20425 (#20453),2,6,2,0
+1a01cbddae6b5ac266537a3027010a0e38353bd5,1730825929,Fix profiling for Tensorflow and JAX (#20450),3,13,4,0
+c052cead4cce39e59a239a64d7894559b6821338,1730690036,Workaround for pydataset hanging issue,2,3,3,0
+0adc924e17ce0b1a6dbe769d594f66fbe79e988a,1730656757,Fix encoding issue (#20443),1,3,1,0
+392340095855f3d1b28db4ebe06743683943df96,1730428615,Fix 5D shape validation issues with concat layer,1,3,3,0
+00c904f9f009918614e160ccf66c6b463c432fb7,1730306517,Add error for empty PyDataset,1,0,0,1
+fcb3c276e0e1af94303013cbe809cac5905b1327,1729963985,Jax tracing fix (#20412),3,149,27,0
+c9b942f642bb62d75513ae6712cc5c01b438959c,1729878209,Fixed the Value error in Example from activation.py (#20404),1,2,1,0
+0c2bdff313f7533f0d7e6670a906102cc2fb046d,1729816731,Fix serialization / deserialization. (#20406),1,8,1,0
+8dc19d2d1234366b7e3f0f2f425c58cbbccfed42,1729742159,Fix CI,1,1,1,0
+f0869a9cbe29d0f9fff7ed0e086240cea25a133a,1729736570,Minor fix,2,3,2,0
+6b662d100cbfd41131744fd5fd8863a9671b2567,1729640208,"`EpochIterator`, `TensorFlowTrainer` : refactoring and fixes (#20396)",6,154,22,0
+3591299c23367a693912bb93d3297eb8b5be3491,1729527195,Fix GroupNormalization compute dtype (#20385),1,0,0,1
+1a36912f7fbf5c5b88f570e5784f06592de0052f,1729366693,Fix code style,1,0,0,1
+95ca6a6da5c128c695e92c5142898abf0837ba6a,1728834881,Fixes for reference before assignment… (#18640),15,7,5,0
+8e7843c9f8a3b3298730ab993fd6e6d7bf5c2b1c,1728785814,Fix absence of filtering in CompileLoss when not built (#20345),1,8,2,0
+1ffff0488e618214cc7a0c159c9ea3f5b6a1db9a,1728702767,Update RNN doc on fixed batch size (re: #20327) (#20338),1,1,1,0
+b083f2e95d4d6b09f6ec22717fd1becccbdbcec1,1728099343,"Fix deprecated AlphaDropout layer, seed=... was in wrong place (#20326)",1,2,1,0
+dfe8af72989844a141c68a534a4444b35f4fbae1,1727845174,Fix CI,1,19,3,0
+79adef4527b072c602ad0d1f87af30ec70197007,1727485283,Fix rendering issue (#20301),2,2,2,0
+93cb95443d9150f3e26c5540d2313e3014649138,1727456146,Fix `_filter_unused_inputs` (#20296),1,6,1,0
+5b1fca14fcd5083704306cc68da28766a43fc772,1726800403,Fix masking for jax compilation,10,38,13,0
+f0110214009289cc7dc482e9f8fa506c8ea0c342,1726613256,Minor fixes,1,9,5,0

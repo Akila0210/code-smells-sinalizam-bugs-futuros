@@ -1,0 +1,68 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+07a8e778db3c7c9703ff4c6a68b5983bf6c1346e,1789578155,fix: resolve every index Fn::Select can take (#4705),1,11,2,0
+5fd57cbc510ae99ebe89453715c4e998faa6ed59,1789578124,refactor: Simplify Fn::Select lifecycle policy errors (#4711),2,9,1,0
+1ccc068a4a1ee4785c3c4a790252daec2ee60061,1789083290,fix: Escape hyphen in SSM dynamic reference pattern (#4700),1,1,1,0
+fb6da9d8a151bab2b2fc7b64d271d44324d448cf,1789061254,fix: resolved Fn::FindInMap should not share identity (W1101 false positive) (#4698),1,3,2,0
+e23975450e1c7e230b8bff10284515671b753b71,1789055284,fix: report clean error for Fn::GetAtt string form without an attribute (#4696),1,0,0,1
+33cae2d55926a81693313dc918ef9040fde2c3e1,1789053199,fix: report out-of-bounds Fn::Select on a literal list (#4695),1,0,0,1
+3a3a240237d1ebc43e0c53dd867984b3bcdd5be9,1788993411,fix: scope W1028 to enclosing Fn::If pins (#4690),2,9,3,0
+bfa4984169543f6ea21bd6ba8ca574e6d251678a,1788966411,fix(lambda): Raise E2529 CloudWatch Logs subscription filter limit to 5 (#4688),1,5,3,0
+f4c72e0cf7ccaa05c81d4c161887215936cf553f,1788454420,fix: Type-check resource Refs in policy objects (#4676),3,2,1,0
+239315083cd5113d49b2bb1ca108dfd8516904e3,1787954654,fix: Defer schema metadata updates until install succeeds (#4662),2,12,3,0
+b9bfa8766abebb9db5119226260f9a85145ca52e,1787079130,fix(E1010): Resolve GetAtt to SAM generated resources (#4646),1,0,0,1
+1a58c98a9813baed5baa976dc136b5b6b0b704e7,1787071642,fix: Require object for CreationPolicy and UpdatePolicy (#4641),4,27,3,0
+27904184d3746070606827925645423a1524a815,1787029849,fix: Prevent path traversal in nested stack TemplateURL resolution (#4640),1,0,0,1
+fc5cfa33d9928bd1f0b500fe175b5c45aafe73d1,1786634788,fix(schema): retry transient network errors when downloading schemas (#4633),1,4,3,0
+8b568235d9734c4b68f69e2bebc828dcc3aeee27,1786551885,fix(E3005): skip DependsOn validation for SAM/MODULE sub-resources (#4632),1,0,0,1
+730ac5d12f58b23a33dd16ae738d4a145ae85e74,1786461419,fix(lambda): W2530 SnapStart support for Serverless::Function (#4616),1,1,1,0
+5b3ab9b7aca37e970051ce3de3bcecabf74d10be,1785253232,fix(schema): Add file locking to prevent concurrent cache corruption (#4598),1,27,4,0
+c511ffc802fe43db884b8b776f410d3ed00070dd,1784311596,fix: Don't error on FindInMap keys resolved from parameter defaults (#4580),1,0,0,1
+01fda438a8ba45e3373655720c07dbeb3e0fad58,1783379131,fix: Move schema cache to platform-appropriate user directory (#4571),2,10,5,0
+cc1c48f7c114e7f8a1a1305ce83cc7190996e196,1782406763,fix: Auto-download schemas when not present for pre-commit users (#4558),1,0,0,1
+5002cb59148e77ec1ef5b3420c9d9a53ea90be96,1781649610,fix: LanguageExtensions transform preserves Fn::Sub with underscore variables (#4548),1,4,4,0
+359b10ccb86e7a2a255affc98d314d47b90b2bcb,1781646049,Source schemas from enhanced-schemas repo instead of local patching (#4539),8,486,20,0
+451da213d3df042d5956b5409cf06643e137536b,1780698343,fix: Correct schema false positives for ElastiCache and IAM (#4540),1,1,1,0
+d78d2b18186618e786bd32cd6e30d81dbf66472b,1780074181,fix: Allow ProvisionedThroughput with 0 values when BillingMode is PAY_PER_REQUEST (#4524),3,4,3,0
+1031e38816018074e31c7b12152fa3c85906d527,1779905977,fix: Add schema file for Fn::GetAZs and support additional functions (#4521),2,4,2,0
+39ca3c7e7cdb53361ad08eb4f497d3da52aea112,1779820895,"fix: Allow Fn::GetStackOutput in Output Values, Fn::Sub, and Fn::Base64 (#4519)",1,1,1,0
+9bd40ec4042a9cde9d0caa73899c1161abbab6e3,1778703676,Fix Ref and GetAtt validation for MODULE sub-resources (#4510),3,1,1,0
+e132445efb2d7fc7b114d54c12cb7178c558ca1f,1778617072,Include usage path in resolved function error messages (#4507),1,1,1,0
+d3a87179a773db9af1f64fc4d0caf19aeb287965,1778608703,Fix W3664 false positive for regional CloudWatch Logs principal (#4506),1,0,0,1
+9b9acbfd7943608eb8930ba407d269e8a17c37ef,1778260743,Fix E3039 crash when Fn::Transform is used at list property positions (#4498),1,11,4,0
+49dd9c5e75e4a21e57c1da57cd3a38c81d8e2636,1777394252,Fix E3031 false positive for boolean values with pattern (#4485),1,1,1,0
+9acc06ef3fd3aaa2b5f94b2110c09962d9e63965,1777305861,Fix schema validation false positives and add engine-conditional rules (#4480),2,0,0,1
+ecd7f0dd70959a138ee0cef6101c46e63d321466,1776793990,Fix E3032 false positive on arrays with mutually exclusive conditions (#4458) (#4464),2,21,4,0
+836ae4e1dfcbe1debc480037f42bbc50cc8e427b,1776788648,Fix schema false positives and add EBS Iops validation (#4463),1,7,2,0
+5ebfddf0a4789a40289f26d3e279e5dbad79bf16,1775845193,Fix condition CNF explosion by using flat symbols for condition names (#4455),4,58,4,0
+0806f8454a256e430741f0c7ebb6c33fe8512d72,1775765927,Fix false positive E3062 when EngineVersion is unquoted float (#4454),1,1,1,0
+dba53a02ec1ef20842ddddc105f8975aea40d9c8,1774473965,Fix E2533 not reporting deprecated runtimes from AllowedValues (#4421),1,0,0,1
+2a350c8cb8843f27ffcb5b5597d50db9259f3da0,1774473060,Fix ForEach transform resolving functions in Fn::If condition name (#4418),2,2,1,0
+3c15f64d4416eb01905eeb92c1505fb5eb093b4b,1774463470,Fix max recursion crash when cfnlintrc has non_zero_exit_code (#4414),2,13,1,0
+4aafe3a199eeddc1959d43cfeb836439d85fe9fe,1774289218,Fix E3677 false positive when Code is a string (aws-cli pattern) (#4399),3,4,2,0
+ae5883f41e7f6bc1cd328949705c4310d5df8775,1773764633,Fix/skip resolve unconstrained schema (#4388),2,0,0,1
+a46657d21b9372d968dfa49cf6cd5900f5a7bd1e,1771875298,Fix E3009 false positive for Fn::Transform in additional properties (#4368),1,0,0,1
+f50c1c7d01b1e2e872feb1c1660691149596a075,1768594627,Fix update specs in quick succession failing the command (#4339),1,17,1,0
+536de2619178ac1d850cd0ad00f4fd20039a6ce4,1765236695,Fix Step Functions StartAt path resolution in Parallel branches (#4313),1,3,2,0
+f18378c6ed691e070e68d48aa699e221236ef01f,1765235427,Fix Step Functions Map Iterator validation crash in StateMachineDefinition (#4308),1,4,1,0
+7cd97ee6d5f8c23652c9efe86706b60e3abbcec7,1764019285,.cfnlintrc config errors are returned as E0003 (#4300),3,4,4,0
+8975275b9fcec1f49a0d420f5521a60db215cd45,1751942875,Fix template check when using cli (#4183),1,5,1,0
+c1f90b86d1bd1453765e5bd136012457bf4ae193,1749675329,Better logic of FindInMap resolution when ref isn't resolved (#4162),1,8,4,0
+ae80a38fe08a321d01769d2df3fc1885a5e29a9a,1747837648,Fix outdated GitHub source URLs (#4143),2,2,1,0
+bd0c0ce80d581281cf14e0d93099f5c1a5f50b5b,1746641240,Gracefully exit of a override schema patch fails (#4134),1,1,1,0
+75a32ec6374067f043e21117bf05fd2ad398fe2c,1745075439,Update context when resolving IFs (#4116),2,8,2,0
+5d45fdcf941a08044e6eaef97686030f470c0d17,1744815758,Keep resolution errors to the fn (#4106),2,2,2,0
+92173705f8dffba0027ce31c04b660b33f389fdb,1744231716,Fix context handling None for filename (#4091),1,2,1,0
+eecec889db9bdd43defa4758e9c004b0efd02597,1743550065,Fix SAM transform to require props is a dict (#4057),1,0,0,1
+78023984fc72e0ff2c614a2b816639e2a3c28334,1742343665,Fix merge for yaml parsing (#4028),2,34,7,0
+651367020b0ad6243677e8c280758208889b74db,1741802730,A set of cleanup fixes (#4014),1,0,0,1
+f6952aac242e28560a8ba8e33d95779c5b551781,1739288634,Fix what strings create true (#3953),1,2,1,0
+02c6d2484047250d906772d166f8194468ff1e46,1738338793,Cleanup boto patching and include min/max (#3939),12,6,4,0
+a004434c968df099fe5fd48fc64062837dd8acbb,1737588779,Remove Sagemaker domain patch and run update specs (#3922),34,119,19,0
+e9639026b624a03ff496dd8d622280006aec2a71,1736968014,Fix resolver logic for better context logic (#3915),1,13,4,0
+c6e3878d802efba432d9ac92cba2011b0996c775,1733857914,Switch back to raising bad path errors (#3862),3,6,3,0
+b1ddd334a9dfef2226877d64cbdf2ef15c027c5a,1733857858,fix returning None from FindInMap (#3866),1,1,1,0
+0acac1e13afe5be9c6019d6022ba8b5b287cb4c4,1731606646,update error messagings from json schema (#3798),2,9,1,0
+76c134c5a20c443b01fb023c514487e713c784ab,1731014747,Fix an issue when printing the graph overwriting (#3814),1,1,1,0
+3c42504df6c1628b21d35a8e3ca79a7d9c1b9d4c,1731013104,Fix issue with resource types when condition is t/f (#3813),1,1,1,0
+c817aedc9089f0f6a13beae56aefb93fdfe73607,1730477735,Fix validating min/maxLength with array types (#3805),1,7,1,0
+fb9fba1ad38dd8e9ea83ca1ff40a340eeabdeec4,1728922323,Add automation to creating boto patches (#3742),34,171,12,0

@@ -1,0 +1,3 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+9dc479435bfdd1844758ab18c65636ef674692af,1789314974,Added backslashreplace error handler to text file output modules #5205 (#5206),1,1,1,0
+5121f9c21a8e647154b0e9e6ffcf2f595638aff2,1770657315,Changes to issue templates (#5034),3,5,4,0

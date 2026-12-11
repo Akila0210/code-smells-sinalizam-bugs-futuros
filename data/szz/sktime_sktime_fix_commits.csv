@@ -1,0 +1,213 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+01240753aea897bef2c0883cca89119f0c57ee8c,1789506714,[BUG] pandas 3 compatibility leftovers (#11153),5,9,6,0
+5618d6a3acb2bf6fa410a798e814d65e92a38e31,1789505096,"[ENH] Vendor `tbats` into `sktime.libs` and fix incompatibilities with newer `numpy`, `scipy`, `scikit-learn` (#11150)",3,3,2,0
+1f34921133cf061c8e048eb560117a547cd8a068,1789497160,"[BUG] in `Pipeline`, fix `Step._fetch_input_data` leaking `transformer_names` across edge groups (`pandas 3`) (#11142)",1,1,1,0
+6c6cde9c6b4ac42189f42725e6a5cf2cdc155d01,1789325677,[BUG] Fix `random_state` handling in `statsmodels` adapter (#10972),2,1,1,0
+1373797314b5201e77978d7ec5077fd921fc2fa5,1789318988,[BUG] ensure `DistFromAligner` treats symmetric property directly (#11108),2,3,2,0
+bf4abe8727acb5e3f19cabb55478c3a86367bae9,1789317160,"[BUG] in `DistFromAligner`, correct `symmetric` tag (#11110)",3,3,3,0
+3498ef0090e9c0ebd53c4962dbfbb3c74d4d0dd1,1789288519,[BUG] remove moved ensemble classifiers from `classification.compose.__all__` (#11104),1,2,2,0
+5b08baa3762d62b1e70de94a7cbdf14de1d75020,1788641300,[BUG] Preserve MPS wrapper metadata for PyTorch 2.14 (#11047),1,1,1,0
+0ba14b4404895fc6f0ad7fcf85b6f4c1d0ff90e3,1788558706,[BUG] fix `PeakTimeFeature` on panel and hierarchical input (#10919),1,2,1,0
+309064d6e28a0d4237b8e1e57a2b7739151bffd3,1788551030,[DOC] fix capability:categorical_in_X tag description and incorrect tag defaults in tag registry (#10854),1,24,7,0
+8f02f2c7f1cc379e983a09c002f1f834cfcdecc5,1788549401,[BUG] Fix: raise `ValueError` with correct message in `RandomSamplesAugmenter` (use f-string) (#11026),1,1,1,0
+80d868d398b62858bd46248b02eb256cdce41d45,1788534897,[BUG] ignore sklearn/sktime conftest modules in sklearn estimator registry lookup (#11004),1,0,0,1
+0eab4bcf87f43c85becd8b72642292baa42b0ff2,1788114693,"[BUG] Fix `NaiveVariance` with forecasters raising `NotImplementedError`, such as `ExponentialSmoothing` on `statsmodels 0.15+` (#10958)",1,1,1,0
+2aa1a37eba1f5bfe4f4745020744607eab4ad701,1788087684,[BUG] `TestPlusTrainSplitter` - fix API conformance failures (#10947),1,4,2,0
+8bf804d4c20d9f50dcecaf1af3e80d171b83325c,1787990543,[ENH] fix `ResNetRegressor` broken `__init__` (#10949),1,1,1,0
+4f9061168ec75da64651217c4e72c7cb80ddcf2b,1787482357,[BUG] Resolve bugs in the TapNet Tensorflow implementation (#9447),3,168,12,0
+abbeea614b9b1550a4a36dc6a32d81c0f087d7e2,1787349442,[DOC] fix broken links (#10865),2,1,1,0
+d3b4f89ccdeeb221c994d2e76a565e56851f4bf1,1787347988,[BUG] set capability:categorical_in_X to False for forecasters whose backend requires numeric X (#10855),6,2,1,0
+58ebfdd74dd7581dd907b23cf56d3698541a7497,1787330197,[BUG] Add `_get_keras_custom_objects` method to base classifier classes for loading deep learning models involving custom layers (#10637),3,14,4,0
+ab317b1670fe19823e00cc5d3730efd8a7eefc1b,1786913219,[DOC] fix undocumented configs in various foundation models (#10630),2,10,3,0
+f9c306a15bb53adb2b1a80e98357d4e4c9996e22,1786898644,"&fkiraly [BUG] fix `""bin_mid""` index in `TimeBinAggregate` in integer case, add test coverage (#10175)",1,22,5,0
+0bea802c289a858eda77800731126de354db3282,1786894271,[BUG] fix off-by-one in TimeBinAggregate bin_mid index (#10173) (#10214),1,1,1,0
+43333014e31f5bbb28ccb8d34c3a164f6dfc33bd,1786789183,[BUG] mean_squared_log_error: remove leftover debug print and stack trace (#10816),1,8,1,0
+c4dee8ef982cd690fcc7df8cf4975b105ffef0e1,1786221115,"[BUG] make `BaseObject.__eq__` check the class, not just the params (#10781)",1,3,2,0
+012fdbc4f0057592e4ec2de0277a57ed98e16862,1786047908,[BUG] Disable `capability:non_contiguous_X` for `SARIMAX` (#10741),1,0,0,1
+00c6e8594b3813a1eade98d25f9db6eb516020fc,1785708386,[ENH] address `numpy.trapz` deprecation and fix test tags in related estimators (#10727),3,1,1,0
+c21d42f10c0238b67d5222d2059cb63923dfd21c,1785685257,"[ENH] `FreshPRINCE` classifier - unskip tests, fix tags (#10711)",1,13,6,0
+1beaa44352c93f7916f2408de2288d7fa03e623a,1785620589,[BUG]  reenable tests and fix tags for `TSFreshFeatureExtractor` (#10715),2,1,1,0
+48a8d74dfd6092e884d778816540785140d5a55e,1785525862,[DOC] fix links for pytorch-forecasting (#10689),2,9,1,0
+4be33a6ad4ec955e61c97c034d03555911a7b734,1785098115,[BUG] Fix KNeighborsTimeSeriesClassifier.neighbor() failed (#8093),1,4,2,0
+c99af363f514e51696809ce3e92ba1666d3c23a9,1785087888,[BUG] Fix `BaseResults.save` missing `NotImplementedError` raise (#10171),1,1,1,0
+2f8cc3c30465abda9f15ca9aca9b3fdad924f231,1784999664,[BUG] Align TinyTimeMixer padding masks with Granite-TSFM (#10627),1,3,1,0
+832819b789e430aad8499e515ce7b163ccb74479,1784816745,[DOC] fix stale `no-update_params` description in add_task and evaluate (#10593),2,2,1,0
+53d7dbd4682a1fa2fb48017c8bf609ecb3ffd085,1784816473,"[BUG] in `ARCH`, fix constructor tag setting: move `set_tags` to after super call and add tests (#10613)",1,7,2,0
+01c1be4558cc1364934d461ae7adbd7d9bd8a3a0,1784420535,[BUG] replace generic raise Exception with specific ValueError in 9 locations (#10514),7,7,7,0
+5bb33247cc83ab1d86b250c361ec3fbf7a1cd85d,1783790946,[BUG] preliminary fix for incorrect setting of `_pretrained_attrs` in case `__init__` already sets fitted attrs (#10535),1,0,0,1
+f7a3921976be984d7acc0dc2c66b27e7ffc1ce84,1783782621,[BUG] Preserve pretrained state across repeated `fit` calls (#10529),1,1,1,0
+0a99df526fc93456954654ed2fe6dbf4aae1f587,1783782301,[BUG] Replace bitwise & with logical and in boolean validation logic (#10180),3,6,3,0
+edb6d5a6274be8243d107f07180fd34c7e7e7407,1783780359,[BUG] fix parameter-dependent tags discarded before super().__init__() in foundation model forecasters (#10528),1,1,1,0
+08ac654616008ffd0cf4b92e03668fb0282b2cb8,1783759532,[ENH] Fix missing f-string in _SktimeRegistry.register warning (#10467),1,1,1,0
+59f764d95aeee9eadbd2a0f8f3cc846210f93671,1783439667,[BUG] Fix wrong converter registered for pd-long to nested_univ Panel conversion (#10181),1,1,1,0
+a1d78b5a3574b1c0950b208cd5f28a64efe006d7,1782669394,[ENH] Fault-tolerant benchmark runs (#10461),1,3,1,0
+bfef39b987736e463bcb0a373d04db16f6de3d78,1782656536,[BUG] Correct `benchmark.add()`'s inconsistent API (#10463),1,26,1,0
+fa927cef6521d42fc83bc412b437b78f573c6a73,1782562279,&Nischal1425 &CloseChoice [BUG] Solve the multiple failures in `pytorch-forecasting` forecasters (#10412),2,49,1,0
+2a6b898bf873daca8b5821bd2d45ced8e1084368,1782562158,[BUG] Fix test errors for `pytorch-forecasting` estimators (#10415),2,33,5,0
+4b9c34faf153b143e528c59647935870838ba448,1782562009,[BUG] fix `pytorch-forecasting` adapter `predict` with exogenous `X` (#10383),2,16,1,0
+48a21f5e2a1253c54ad42315d8fd3d4a80e068b5,1781134748,"[BUG] fix cutoff in `evaluate` global mode, use `y_hist` not global `y_train` (#10373)",1,1,1,0
+63b5eab0b90e7702103459d960a48a8852d11be7,1781131028,[BUG] fix predict_interval index mismatch for ARIMA/AutoARIMA full in-sample fh (#10319),2,5,4,0
+fb21dd315b6fc3ce6fb0b4d44efe0a2d81382485,1781111291,[BUG] fix HFTransformersForecaster compatibility with transformers >= 4.41 (#10087),1,1,1,0
+c180c15e94675d3e18728a7ffe7d0902e575f024,1781047769,[ENH] remove upper `numpy` bound in `MatrixProfileTransformer` and address segmentation faults (#10339),1,1,1,0
+6d64f0d2d28dcedc37f748f2dac3a7d949756528,1780222309,[BUG] add missing `tests:libs` and `tests:vm` tags for forecasters with internal dependencies (#10277),7,2,2,0
+01dc66d55aa82a674f6341148318d59dcf576a13,1780187668,[BUG] fix `pmdarima` forecasters `y.name` preservation in `predict` (#10276),2,3,2,0
+3d60c72f80528b5009bbdd4ba5277ee75ae8c1f2,1780186122,[BUG] fix `TimesFMForecaster` multiton method name (#10302),1,2,1,0
+8995eeb4d48d185cf2d662bfcc711d2d2194a786,1780174274,[BUG] Fix `TimesFM` dependency imports and enable VM testing (#10265),4,84,7,0
+8e7a3e1661746531e27d56ab9b86dbcb29e18929,1779985837,[BUG] Fix error message for forecaster count validation for `TransformedTargetForecaster` (#10043),1,1,1,0
+6dd20aa67735c22904f2a1c1aacbc890872ca2b8,1779739312,[ENH] `pandas 3` compatibility fixes (#9821),1,2,1,0
+ff8756b6294946d022947bab34e932e6b5c1fb60,1778520134,[BUG] declare statsmodels as soft dep of HCrystalBallAdapter (#10104),1,5,1,0
+86679822673a53e0f0f5f56e046c34b728b95a33,1777666403,[BUG] Fix load_fpp3 by updating CRAN package version strings (#10147),1,2,2,0
+340170c0c173af47a4f2309f0df08ba6a2d55554,1777333041,[BUG] Fix `TinyTimeMixerForecaster` `AttributeError` with `transformers>=5.0` (#9875),2,0,0,1
+75833505d9c0f5fa9dc0ba2216cd8a3eabfc53c2,1777237794,[BUG] Add missing \`raise\` keywords to Exceptions across core modules (#10060),3,7,4,0
+7fd701409e9d47a8fbbd1302140138c31d582ca7,1777237740,[BUG] fix gluonts_ListDataset_panel metadata (#10061),1,2,2,0
+a9b25e1d6d385d0d0737c1d93e48b7e7918aae0c,1777220334,[DOC] Fix documented default value of `error_score` parameter in forecasting benchmark (#10062),1,1,1,0
+3a41c6e620ca58ba5e93cc7ad5e5959e2e3bdb4c,1777143888,[ENH] change dependency error in estimator `__init__` to warning (#9962),53,290,49,0
+acce0ab20fe10f0c457633eb9afbd7175dd4b338,1777067418,[BUG] fixes to `craft` utility and datatypes returns (#9688),2,1,1,0
+6c1b82617d23b7b848c5664f048ee0df511794c6,1777064334,[BUG] remove eval from TransformIf condition evaluation (#9993),1,1,1,0
+41dcea8fc4d2b64e9adbbc3871959d94baa3c731,1775693763,[BUG] Resolve Prophet crash by robustly handling 'stan_backend' and fixing test dimensions (#9234),2,2,2,0
+668a80252d3ae0219b02bc2939a2b3ebc8f3acb5,1773344425,[BUG] Skip non-converged `AutoETS` fits during model selection (#9292),1,12,3,0
+fcbdec45f7faf0e0f67fe5f805165ebec432352d,1771919014,[BUG] Replace `.rename()` with `.rename_categories()` to prevent `FutureWarning` in `DateTimeFeatures` (#9433),1,12,1,0
+dfe332751aa54c6627ce84ba59113840c9e31b45,1771029386,[BUG] Guard logsignature post-rescaling and add regression test (#9285),3,4,3,0
+cee893e7ddf6a70c1d4477f96f236175a8ce589e,1770894506,[BUG] Fix padding macnn conv layer tensorflow (#9307),3,2,2,0
+1a06974b5121c53c3908cd36b0adcbce0cbd9b96,1770584587,[DOC] Fix broken pytorch_forecasting documentation references (#8923),2,9,2,0
+f131a1c132c0ea663ad958ca7901eaf36cd07cc5,1769243234,[BUG] Fix WindowSummarizer bfill across multiindex groups (#9243),1,1,1,0
+fe0672e0a2646d507ba65c6a0fa6c207c849b330,1768085227,[ENH] `scipy 1.17` compatibility patch (#9238),1,2,2,0
+088f9ff0ea6311be45a57e156f0e6147f71c0522,1767476028,[BUG] fix `VECM` wrong tag and internal variable name handling (#9205),1,5,1,0
+61018b85fdd7df5494b96ddb97d132585a802721,1767452900,[BUG] Fix NaN handling in ProximityForest _stdp calculation (#9186),1,3,1,0
+b5744410ca5d4b2bf4151dbe0f6201a530cd7d2c,1767392594,[BUG] Fix `ColumnwiseTransformer` `sklearn` support using `coerce_scitype` (#9200),1,14,1,0
+9e57e68de845d53b0ab61039a0759fc0b8b977fa,1767389304,[BUG] Fix ColumnwiseTransformer to work with sklearn transformers using TabularToSeriesAdaptor (#9132),1,4,1,0
+481bd44c98ff8be05100093c206efba3be8af6b2,1767384803,[BUG] Fix IndexError in twe_alignment_path default bounding matrix (#9196),1,0,0,1
+35ec07d78c782d043b9b863ab71849802e06d77f,1764437509,[BUG] Improve default hidden layer activation in CNN based classifier and regressor (#9050),3,7,2,0
+7f366a61a2d38e49b31c8f2ac72da0f233711a66,1763501981,[BUG] Fix ForecastingPipeline MultiIndex handling in _transform method (#9075),1,2,1,0
+3e4df3f2ff085140b59aefdb8b96d49fa5bc0440,1763501635,"[BUG] Improve default activation_hidden in SimpleRNNClassifier, SimpleRNNRegressor & RNNNetwork (#9048)",3,6,1,0
+a27959e7aafc3f26876767643974f4e4610800be,1763501146,"[BUG] Align `_predict` method parameters `{fh, X}` order across BaseForecaster subclasses (#9066)",3,5,5,0
+a23f3f2fa7586974103538ab70e8bbf05f07ec59,1763500739,[BUG] `BaggingForecaster` fails `test_update_with_exogenous_variables` (#9053),1,2,2,0
+4aab650ca9ab09d76b2b56e0c26b6a26d8a0c640,1763392866,[BUG] MSTL does not support a trend_forecaster that needs `fh` during `fit` (#8931),2,7,2,0
+ee39257cdf670b8435ccbddd73109f68b7cfcaab,1763273545,[DOC] Fix rendering of examples of AlignerDTW (#9067),1,0,0,1
+5f6f8022b8de8e388d898525ec06afb63e69fbaf,1761858377,[BUG] Add missing estimator dependency checks in BaseRegressor class (#9018),1,0,0,1
+53fb37da5b20a90cac63520622f53d009275e0fb,1761848221,[BUG] remove `KNeighborsTimeSeriesRegressor` spurious `numba` dependency tag (#9019),1,1,1,0
+768769feae5e05aef7cdc33f13d8683cd6e812bf,1761248588,[BUG] Correct `task_id` in benchmark result for all kinds of dataset loaders (#8897),1,11,3,0
+c6b36ce7b564a7f052fc328fd39e4fbe4d2ad41b,1761241674,[BUG] Fixing CI test failing for `python 3.10` (#8986),1,1,1,0
+9f51e7ed6d595cfe9fabe7ae34930a360dda929f,1760797875,[BUG] Fix Dataset Loader Loading Logic in Benchmarking Module (#8861),1,3,1,0
+7435beddf4977115b22e882c55dae704a7247a75,1760737663,[BUG] fix `ColumnEnsembleClassifier` `remainder` handling (#8916),1,5,4,0
+e5b15eaaf07054f39953bf73f280546b82d93031,1760438882,[BUG] fix proxi-forest random-state + pickle (#8965),1,47,6,0
+611f7aab477d6cfd8987c1f9bad17c4d6ad4862d,1760438764,[ENH] add helpful error message to `check_estimator` if estimator dependencies are not present (#8958),2,5,2,0
+651d83e29285304cd190d3c2df1d675d4a48e776,1760127346,[BUG] fixed probabilistic predictions of `SkforecastRecursive` (#8921),1,3,2,0
+aaad6e3b62571cc11ee9a839654bac5a5ae0c3c6,1759870120,"[DOC] Fix code / doc mismatches in regards to `activation` for `TapNetRegressor`, `CNTCNetwork`, and `MACNNRegressor` (#8899)",3,6,3,0
+50cf50e598e8b1255cf1eaec9509fd08a2f0c09a,1759776574,"[BUG] in `CNNClassifier` and `CNNRegressor`, fix hidden layer activation function parameter passing (#8880)",2,36,8,0
+b851566b998d0523048bc2d166898a3adb2b9781,1758823842,[BUG] fix `DerivativeSlopeTransformer` logic and tags (#8852),1,19,4,0
+41dfceb53dedb5d5f643dd77f71cc6a65f4f5c69,1758721661,[ENH] fixes to tag deprecation logic (#8845),1,9,2,0
+7721e0e064fb33a380a4cdb735b9177c0b8c497a,1758279946,[DOC] assorted documentation fixes (#8816),7,48,13,0
+ef8bab6c27a65c44b56416b55794c47334db9fa3,1758272251,[ENH] fix `UpdateRefitsEvery` and `UpdateEvery` stream update compositors to work with newer `pandas` `DateOffset` (#8822),1,31,3,0
+64460a05d7dccbbbd6d174ff5b2e4d72d29bbe80,1758208906,"[ENH] allow transformer instance as deseasonalizer in `ThetaForecaster`, fix test cases (#8817)",1,14,6,0
+7ae5822d8170649cb64630af711e93f89d1da764,1758139524,[BUG] MatrixProfile fails with TypeError (#8798),1,2,2,0
+e852c693d4e3715e0e1fb4f559219bc5f802f37b,1758041126,[BUG] fix `PykanForecaster` test failures (#8764),1,5,2,0
+7e18ff7e6502326c9984b43da932384bf2882d0c,1757871317,[ENH] skip failures of exogenous forecast tests from issue #8787 until resolved (#8803),5,0,0,1
+3c40690ad00a3b37678482b554975c3b21dafc99,1757232016,[BUG] fix `DirectReductionForecaster` failure on newer `pandas` (#8782),2,0,0,1
+f10ba5bc11b863395e82dddde04bd6e4de8db0fe,1757177653,[BUG] fpp3 dataset was updated on CRAN; updated loader to use the latest (#8778),1,1,1,0
+3a27d57202cefbf030297420038f67cd22b3751c,1756043979,[BUG] suppressing `dict` while running TTM doctest (#8738),1,10,2,0
+3696d8c7e365ac93ae4e199636eec8d84ccb994b,1755813018,[BUG] remove customized attentionLSTM layer. Replace with keras attention (#8721),2,730,7,0
+aceaa7111ef92f6a552a37a7a192c652d1ec0955,1755810625,[DOC] minor fixes to documentation (#8695),1,0,0,1
+fb339b437ddbe0b939185fc2f3d40cea7527e6e1,1754514220,[BUG] CNTCClassifier throws error when you provide callbacks. (#8660),1,3,1,0
+437c1fb8c3a3509ff78e628f06ad40c53b2ddf76,1754163343,[BUG] RRF sometimes creates the wrong PeriodIndex when the frequency is higher than 1 (#8606),1,1,1,0
+4807441c79991720667cbda2b05215c006d0aef4,1754162940,[BUG] Fix the predictions from the `ARCH` model implementation (#8610),1,5,1,0
+d885993eec1cbb872371d7168fe5812aecdd3bcf,1753624454,[BUG] fix `ray` backend unintended side effects on `backend_params` by replacing `list.pop` with `list.get` (#8162),1,6,1,0
+b3acdba03599e3a02417e5c1813649e9e9d3e335,1753279966,[ENH] `darts` compatibility patch for 0.35.0 and higher (#8584),2,2,1,0
+391dfcb79c2f4fdb48702a2e13d8d6803d2c924f,1753135260,[BUG] ensure `deps` dependency inspection is compatible with disjunctions in estimator dependency tags (#8585),1,8,1,0
+53560c57f0d8761b325a052c4edf3f6dd315ff7b,1752992658,"[BUG] decouple classifier, clusterer, regressor extension contract from `n_jobs` parameter (#8549)",27,32,6,0
+1778ea60b8bebbdf2f1cafc1996fcb22d2463841,1752578338,[BUG] fix `sklearn` tag inspection in `scikit-learn < 1.6` (#8546),3,31,3,0
+82157292606fac28b17e37ce73cb0db7891c9507,1752578310,[ENH] `scikit-learn` and `pandas` downwards compatibility patch (#8552),1,0,0,1
+a0561cd0a06f5a3b5c7a3499568534c84b07bbf2,1752413498,[ENH] fix some failing doctests (#8536),1,4,1,0
+1e21c15d29c58de517d961b46bb7c4fc1d47a92c,1752312461,[BUG] Fix `TimesFM` `_safe_import` (#8511),2,2,2,0
+34591122e8fbff3f4f70005b1653fb1dea1a5677,1751658877,[BUG] fix accidental removal of dataclass type in `ChronosForecaster` and `TinyTimeMixerForecaster` (#8487),1,15,2,0
+405d530ae3aada36c8d07c6f74ab84557b955eb8,1750948451,[BUG] fix forecasting metric functions incompatible with scikit-learn 1.7 #8457 (#8459),2,1,1,0
+6d12520ed14a7cc127c59c529654eeb07e9eb513,1750634316,[BUG] fix `_check_soft_dependencies` error message if version is wrong (#8430),1,6,1,0
+c9ecbda07a00337f2dfd70ff0c47070fdd34097c,1750630199,[BUG] reindex features in `TSFreshClassifier.predict_proba` to match training columns (#8285),1,7,3,0
+4384317dfb91541f0d6bfa0513db8138bd5b69c4,1750609534,[BUG] fix `RotationForest` for a custom `base_estimator` (#8270),1,2,1,0
+cc69618fb74696cbebf4b3d501963fe60adb3c92,1750185363,[BUG] fix incorrect scitype inference in forecasting pipelines for polymorphic forecasters (#8237),1,3,1,0
+b65ee30f5da585db90ca5f16dc5b7826b677c98b,1750181624,[BUG] Fix boundary equality in `EmpiricalCoverage` (#8372),1,1,1,0
+bbe642f41b219eb727136c09b6cc3d18cccda0f0,1749678997,[BUG] Fix Aggregator inverse_transform being skipped (#8358),1,2,2,0
+43ff2b7706159952f9e4733c86781d1eb4e97a7e,1748548325,[BUG] fix: use names keyword instead of name (#8257),1,1,1,0
+efdc92d1612ec77e54d346b5b2d8d5682674d991,1748497972,[BUG] fix pandas future warning in `pytorch-forecasting` adapter due to in-place modification of a copy (#8269),1,1,1,0
+41696445af852800fbb7ee015164d81e0728fdfe,1747941118,"[ENH] Add `relative_to` parameter to percentage error metrics to enable relative-by-prediction metrics - part 1, functions (#8266)",1,34,6,0
+4c6f4ed21b20b9c8e24379fa0d8c88612b61f8c0,1747688157,[ENH ] skchange homogenization: variable identification + minor fixes (#7509),1,0,0,1
+315834058f9f3e99b8a3b258ba6b9872f702f90b,1747605293,[BUG] Fix `fh` handling in greedy splitters (#8200),1,3,2,0
+1d6b79e2db94fd5a4864c8761710c27597ffc75d,1747205196,[BUG] Fixed `AlignerDTW` when `window_size` needs to be passed given `window_type` (#8124),1,2,1,0
+abbb4ec5ec147ea5865aaa710e92c44a987c02cb,1746966372,[BUG] make ForecastKnownValues multiindex-ready (#8236),1,8,2,0
+5dea61d7e52b958ef10e5eb468d44e56b154f58d,1746124719,[FIX] Doc link fix (#8178),1,33,3,0
+30fb8b86f59032cca5a82652e36490472626b105,1746024482,[BUG] make `numpy` output coercions consistent in metrics and distances (#8194),4,238,12,0
+beaee3f1691853e38f913ab4de9e35efe227738c,1745940492,[FIX] Fix aggregation function assignment in EnbPI class (#8230),1,1,1,0
+7fa1aa7d52af8cde3cf558b5f77d513a405ffcdb,1745849155,[MNT] fix `apply_split` doctest and skip `SARIMAX` failures (#8220),1,1,1,0
+b136850c051f0ebbca06306ad9113c6cdb201ad0,1744487985,"[BUG] fix accidental failure in fixture generating utility `_get_parallel_test_fixtures`, (#8193)",1,1,1,0
+05ce98ae66469263341173b47d88eecf70ec836c,1743859111,[BUG] fix `scitype` return in case `coerce_to_list=False` and `force_single_scitype=False` if two or more types are detected (#8133),1,1,1,0
+86187a829d893b7a53df5a5b484b41860b8b8a28,1743626287,[BUG] squeeze output of `CNTCRegressor` (#8116),1,0,0,1
+b4a74f8581375f1c1c6943477f52bae80d91ff84,1743613121,[BUG] freq loss in NaiveForecaster (#8091),1,0,0,1
+c46302c791675f3317b2d6a76d19932d532df610,1743452686,&LorchZachery [BUG] Fix VMD odd length data returns even length decomposition (#8094),2,11,2,0
+7fe39d95104eb98c8334296a86eae3fef6c19110,1743366852,[BUG] Fix serialization errors in tests of `MACNNClassifier` (#8057),1,1,1,0
+709bfcaacee0e72c36bccf104eeb6084b07b0246,1743366215,[Bug] Handle hierarchical input types in ColumnConcatenator correctly (#8070),1,2,1,0
+c39907458bf2209dae99d578d65f2cc104d67932,1743364806,[BUG] Allow `Merger` to work on hierarchical inputs (#8071),2,2,1,0
+9dc1d3918cafb180acdcb976b01feae910218259,1743344394,[DOC] fix a few broken glossary refs (#8050),1,1,1,0
+1c30ef61825d4096e4bda153013ba08efcd42d0f,1743269857,[BUG] Hierarchical data passed to `ClustererAsTransformer` fails (#8053),2,7,5,0
+39bedad0fd9211e30d3a1d880854db5ab2317eb2,1742946457,[BUG] Handle hierarchical mtype in ClustererAsTransformer (#8013),1,4,1,0
+9bfc624cac80a8e6144f9095bad52638886a76f7,1742945146,"[BUG] Fix failing tests for SklearnClustererPipeline, TimeSeriesDBSCAN, ClustererPipeline (#8028)",1,1,1,0
+859e33d4d2ea74afa985086875d3f3c1485656a9,1742896189,[BUG] fix `Series`-to-`Primitives` transformer output index for hierarchical data (#8037),1,1,1,0
+453761671836a8b23df9568de64abfb657492e8c,1742891650,"[BUG] Use delegatedforecaster in Hierarchical prophet, and add upper bound to Prophetverse version (#7980)",1,4,2,0
+b7d6bc2704ccf849f45b62f90a1a7ed7a536db85,1742678792,[BUG] fix `_check_estimator_deps` in disjunction case (#8025),1,1,1,0
+ba5dad065e15d5131833fca87cbcfa1680193ab6,1742599700,[BUG] fix `_HeterogenousMetaForecaster` handling of `forecasters_` (#8020),4,10,7,0
+8306244589717a1675efae296c2d221d7d3a48b9,1742213662,[BUG] Data loader functions for datasets to return `y` with numeric `dtype` (#7588),3,12,5,0
+868cf695f565f6df14c461630a3a25374e7395ad,1742207855,"[BUG] Testing util retrieve_scenarios should select scenarios for forecasters, clusterers, and classifiers (#7971)",4,4,2,0
+6abf7dd91fb4527912ca535ebcdab6f30b6f058d,1742201943,[BUG] fix `_HeterogenousEnsembleForecaster` parameter inspection (#7984),7,50,11,0
+6d8494f0ea7c2c4605846f38069c2e13ce4ff749,1742195490,[BUG] Fix `HierarchyEnsembleForecaster` test failure (#7992),1,1,1,0
+54f67282db1158c8333fbdfd47e7c48b6f6cbcdf,1742099734,[BUG] ensure `statsforecast` adapter keeps track of trained forecaster (#7983),1,4,3,0
+6575e10c25ae26b2277c546ea34485111e4996b8,1741458328,[BUG] hack-fix for round trip conversions of `pandas` time series (#7925),1,3,1,0
+a6831677432352afeb0d8e85a73996f93d7ef08a,1741290243,[BUG] safer context manager for `pandas 2.2` warning suppression (#7910),3,7,1,0
+f4d9bd93aa9b75e97b74a22ece7cd04f071c1f68,1741277131,[BUG] Fix RecursiveReductionForecaster failing test_hierarchical_with_exogeneous (#7927),2,5,1,0
+4664936ad6f483bf410f2c098a91cf1b17658e38,1741037130,[BUG] fix parameter estimator missing univariate scenario and masked bugs (#7932),6,13,5,0
+cc227fb5456653613ef91708303f10c428a8085b,1740924282,[BUG] Fix infinite recursion in `_SuppressWarningPattern` and `LossySetitemError` in `SummaryTransformer` (#7903),2,16,2,0
+e1c2e3cf886c76723dddeef672d03787256cbddd,1740396119,[BUG] fix sporadic out-of-bounds error in `ProximityStump` and WDTW (#7836),1,1,1,0
+11b5b3f4bd1be847443b92253389718caa5dae12,1740155050,[BUG] fix unpack error from `check_align` in `datatypes.alignment` (#7821),1,3,1,0
+8bb606f1eeb5e25d739f03e51fdbe2d92ebbc1f9,1740131624,[BUG] fix `load_fpp3` with fallback URL to avoid failure from changing CRAN URLs (#7799),2,43,5,0
+01e89ea1922344fa61135badb2f4a343401d642a,1739987585,[BUG] `sklearn 1.6.X` compatibility for `TabularToSeriesAdaptor` - handle `stateless` tag by `requires_fit` in `adapt.py` (#7845),1,3,1,0
+dfe1626591f9a7bef538ac41900b750f0b2487c0,1739901350,[ENH] Add error handling to cINNForecaster's CurveFitForecaster (#7602),1,2,2,0
+7d2bae4fce94808cc4223e056a600441aa46ff53,1739864200,[BUG] conversion `Series`-`pd.DataFrame` to `Series`-`pd.Series` now retains original column name as attr name in `pd.Series` (#7762),2,3,2,0
+fcfe13da2a8510d0d1cd78bcb09bf667c7fe7ffb,1739607456,[BUG] fix `statsmodels` adapter variable name for `pd.Series` (#7832),1,1,1,0
+7e44cb816c50bbaa3055e90d045badb19ae1f0e5,1739118189,[BUG] Add missing frequencies to `load_forecastingdata` (#7575),1,11,1,0
+4895a484b55872b782016bdf5f515313af6943df,1739043913,"[BUG] fix (str, forecaster, count) parametrization for `EnsembleForecaster` (#7785)",1,2,2,0
+1cba3ad3b3b08469882de03642834d49e2f4b0d1,1739043855,[BUG] fix `BaggingForecaster.predict_proba` (#7791),1,1,1,0
+12716944f4201300c1bfcea525717968a6a2e695,1738710539,"[ENH] `sklearn 1.6.X` compatibility patch, part 2 (#7755)",6,7,2,0
+80bb22c855d414e036a1f774aa6f2382ddc21ea2,1738710523,[MNT] fix some faulty instances of dependency handling (#7760),1,5,1,0
+766e15b507fd9213258084d1ec06b9700e18eb2e,1738676883,"[BUG] fix `BaseDatatype.__call__` dispatching to private, not public method (#7748)",1,1,1,0
+10f02b88db4cdb1b367538918c98ba2b57e50b10,1738528812,"[BUG] fix bugs in `MACNNClassifier`, `MACNNRegressor` (#7651)",1,20,1,0
+20ac8ce6fa1783f94c826389ab397233705d5e64,1738528727,"[BUG] in transformers, do not pass `y` to inner in case of scitype mismatch (#7733)",1,33,5,0
+5f83f3180f5eacb473fba6a7f4dd8ab760171514,1738274756,[BUG] fix `all_estimators` lookup in case a tag is used that is not scitype specific (#7679),1,11,2,0
+d672f1379abe98c47461e6d63a0bf1a5367f65bf,1738250164,[BUG] Fix inconsistency in `_online_shapelet_distance` std computation (#7499),1,1,1,0
+5ed3d4f7b3d231c5fa1e917fd567559e16fef3f4,1738224950,[BUG] fixing spurious retrieval of fallback `Normal` distribution (#7720),1,0,0,1
+4af8f332b3868cfdce335cdb2db17956fabdc5ed,1738168670,[BUG] `AttentionLSTM` - Remove activity regularizers (#7582),1,17,1,0
+376915f2c7347948342e6eea1e79b657e4ddeb8c,1738149612,[BUG] fix use of Imputer in RecursiveReductionForecaster (#7706),1,3,2,0
+1f4bd06c8261418969b505a9f7da46339095b84b,1738059718,[DOC] Fixed `TablePolarsEager ` rendering issues related to recent merged PR #7666 (#7699),2,4,2,0
+d8253ba7566ee51bfc37cee853ac390863973acf,1737274073,[ENH] Validation split fix issue 7644 (#7647),1,7,1,0
+9ba65b6f1b983a7bb167d14738af16f4ea90615b,1735831013,[ENH] `PyODDetector` fixes for new detector interface (#7584),1,4,3,0
+831f2204d48a44910239205650005f9353b90560,1735516823,[BUG] deprecate `fitted_list` attribute of `_HeterogenousEnsembleForecaster` and  (#7423),1,5,2,0
+2547a52da388badc7a50621d37c932ff97df0c7e,1735464338,[BUG] Accepting prereleases as valid python version (#7544),1,2,2,0
+d19042eb09e984de14dbdec97f855ccb030f4a8a,1735382099,[BUG] Make sure distributor gets passed through to extract_features (#7541),1,9,3,0
+d41d5a199f0760f7bdf7aa05f5c8c30d48a12a34,1734558003,[BUG] fix `get_fitted_params` access to wrapped estimators in `_HeterogenousEnsembleForecaster` descendants (#7522),2,10,3,0
+476ea492bea9148146a502511751462643c40e52,1733760614,[BUG] Fix codec error on traditional Chinese Windows systems (#7498),1,1,1,0
+5908bf235f6e0aeff102abc08fbf92a749846d6c,1732982093,[ENH] fix API incompatibility of `SubLOF` detector (#7468),1,1,1,0
+9915adb0c6833be67b9b79707ebfb9cec0141c2f,1732392177,[ENH] parity of `_HeterogenousMetaEstimator._check_estimator` with `skbase` and fixes in `EnsembleForecaster.__init__` (#7429),2,7,3,0
+5f871b1052ec08d2314842d0feabca8424a18875,1731988080,[BUG] rectify `ignores-exogeneous-X` tag value in `Croston` (#7404),1,0,0,1
+490ba7de32bcfc495517b633eaa3352cde1b7fde,1731961383,"[DOC] fix duplications of the word ""correspond"" (#7403)",1,1,1,0
+5c96fb8514982cd52d1501756e67c8b28a6687cb,1731692598,[DOC] fixes to the mtype API reference (#7393),1,8,1,0
+04fabcf1368e987a3342561fe3b937d9ca6965cb,1729747408,[ENH] fix input shape in `CNTCClassifier` and `CNTCRegressor` (#7269),2,12,2,0
+36177eeee2626c8f233690362cca8a0594028951,1729242580,[BUG] fix singular matrices in `test_reconcilerforecaster_return_totals` (#7293),1,2,1,0
+add253a5561326e69187373684f9119357fe7805,1729240277,"[BUG] Prophet not tagged as ""handles-missing-data"" (#7267)",1,1,1,0
+db734af0a4e594c7d7f84f80358929e8e9308eb5,1729226898,[BUG] Fix `ExpandingCutoffSplitter` when `step_length` > 1 (#7290),1,1,1,0
+6079f8fa8cabe53616672ad63a106f99f80eaf5c,1729193517,"[BUG] in `ReconcilerForecaster`, fix `return_totals` parameter for all strategies (#7208)",1,0,0,1
+974ceface95b3ae159596525550be5d02cacfc93,1729082800,[BUG] fix ForecastingHorizon `to_absolute` wiht multiple frequencies (#7172),1,4,2,0
+922cb2c53e510356c4221498c465aa1d8cde8156,1728858454,[BUG] fixed `dask.dataframe` import error in dask_to_pd.py script (#7260),1,2,1,0
+f79fd0d3ba1c40d041e532dbab1925f7146e999f,1728638468,[BUG] Fix `DartsLinearRegression` failing instead of giving a warning (#7235),1,2,1,0
+10d80e72d8cc119b78e267c1d13990422b4633bc,1728243345,[ENH] Fix polars `PerformanceWarning` when object is of type `polars.LazyFrame` (#7221),1,6,2,0
+746ea363bd5757bd0b8d663144e15031871ccfa9,1727335892,[MNT] fix FPP3 download link (#7164),1,1,1,0
+accc939d804ad6d3b370073199757f8e17e1e15b,1727275170,[BUG] Adding a parameter to `reconciler forecaster` to return a dataframe without the dunder levels (#7127),1,1,1,0
+1edebdf1199866afba0e0f3f19e2ad988d890918,1727163337,[BUG] fix probabilistic forecasts if only `_predict_var` is implemented (#7153),1,3,2,0
+c325e97019e2797d0acb463204998288b13080c0,1727163283,[BUG] Fix pykan forecaster (#7150),1,1,1,0
+0228e3cf7c7cd850c60e6991c9e687bb75437856,1727020841,[BUG] fix `drop_na` and update mode of `Differencer` transformation (#7115),1,2,2,0

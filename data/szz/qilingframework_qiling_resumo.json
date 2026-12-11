@@ -1,0 +1,16 @@
+{
+ "repo": "qilingframework/qiling",
+ "sha_T": "ea1a17b0421b4c78dfec05dd2b9c10d509921575",
+ "sha_fim": "86c927cb329993b14e2586e04d1dd7a90deee5fb",
+ "commits_na_janela": 282,
+ "assunto_com_termo": 68,
+ "excluidos_cosmeticos": 8,
+ "fix_commits": 36,
+ "ghost": 6,
+ "taxa_ghost": 0.1667,
+ "pares": 66,
+ "arquivos_T": 496,
+ "buggy": 29,
+ "pct_buggy": 0.0585,
+ "segundos": 1.3
+}

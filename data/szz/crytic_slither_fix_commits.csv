@@ -1,0 +1,66 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+24d50cc958abe502ca481f452dbb1693770ac194,1780062810,Fix divide-before-multiply false positive when divided variable is reassigned,1,0,0,1
+0f9b70bc0f290fca3294e5e85e6af569fd315fe2,1780057632,Fix naming-convention false positive on Yul-local function parameters,1,0,0,1
+af5da89e0aae1c62505ce90202db0a22c259f04c,1779984500,"Fix incorrect-modifier false positive on revert(""msg"") and custom-error reverts",1,1,1,0
+f2063b95a8ba5076e49bb7a5100fa84a72c7e499,1779036888,chore: fix some minor issues in comments,8,4,3,0
+50a0b0587bf262402d472c223c82efaead004227,1778996702,fix: update register_printer to handle multiple compilation units (#1780),3,8,6,0
+da3e59c8809b93338089ed9a50fe41c6b62a7e6c,1777335039,fix: accept onlyDelegateCall as protected modifier in unprotected-upgrade,1,1,1,0
+f964805fa84b4be2b4afeeb8037484177db56247,1771688791,fix: len should gte 2,1,1,1,0
+98c99368c4fa4d4bb607fcc492a940070928acc1,1769818887,Fix super call resolution,1,23,2,0
+f8630ea611a0ce63f2a83bfc0844711e69cacce9,1769587246,fix: use solidity_signature for Variable labels in _process_external_call,1,1,1,0
+09900f1fae1102ad41d8781d82d43b3bdac41271,1769587246,"fix: skip external calls for top-level functions, remove unrelated changes",3,20,5,0
+9e28742599081735949492f8b7802626185760a6,1769587246,fix: handle TypeAlias in read_storage for custom value types,1,31,9,0
+e1d6bfc0a61f0a1ba5c278ebb653b22fa1d322f4,1769587246,Fix call-graph printer to distinguish overloaded functions,1,7,6,0
+93c439c6252a657761bba29aa6192b0fcf194180,1769587245,Fix call-graph printer to support top-level functions,1,16,8,0
+5a0732d41fbf79b9ca1db39ee8cc3f793d813b6b,1769193096,Add issue reference and explicit test for virtual without override,1,0,0,1
+07ff8a2c334ae417f865e3fa944ca78ef98e52b0,1769192280,Fix dead-code detector false positive for virtual functions,1,0,0,1
+de91b23450fa5898007b4432302c5aec300a5a7f,1769191392,fix: unused-return false positive when return values used in return statement,1,0,0,1
+25483a032ad29495a9bc48fad36c961cddff3fd8,1769191385,fix: handle TypeAlias in read_storage for custom value types,1,31,9,0
+c1b00b4fd015d94498c6abb60217833f8dc9688b,1769064465,Fix dead-code detector incorrectly flagging library functions (#2905),1,5,2,0
+b4cfb1cc52ae42347cf758dc97f025592d98303a,1768934018,fix: correct NewContract expression type annotation (#2914),4,11,7,0
+12fdde08b9533cf1f2460d117aeffe5fb9f1317d,1768933355,fix: only exclude unoverridden virtual functions in inheritance-graph (#2915),1,1,1,0
+e3b1df6f6c1371866303d6a093d58a3c0c5d30c9,1768932849,fix: output to stdout instead of stderr (#2912),1,3,3,0
+f570c7898a5c99c92c6cd01ecaeb4e02d6f5e90b,1768930785,fix: handle unhashable types in using_for lookup (#2916),1,14,8,0
+4388af8f16a3ff6417e690099093ffa0f8dd1a31,1768926752,fix: add ArrayType and complex type support in _find_struct_var_slot (#2922),1,2,2,0
+de200d60c0cfd0a924c78f122a2d33673fb51806,1768923306,Fix external call classification for Yul/Vyper (#2938),3,18,4,0
+d6f924397fdb282795e52f50aaab917466ce8656,1768546870,fix: add fasttext as optional dependency for slither-simil (#2899),1,2,1,0
+470999b56185868183d387e4f3259e619f47483d,1768546440,fix: raise exception for malformed disable comments,1,4,1,0
+6d4b7361be980dee02a1d7761718a38b85884cad,1768545583,fix: correct ERC conformance JSON key and document evm-cfg-builder dep (#2896),1,2,1,0
+5b68304a662b4ea5b3549d693ac847a22f352fe5,1768513919,fixed consistency (#2556),1,0,0,1
+030a0e14edce491072afddc1d61e0533b6a0f0b0,1767917404,fix: handle Unicode characters correctly in mutator byte offset calculations,2,4,3,0
+1d1580a31bdbec8b840a81349b7f60fce07f47e7,1767838331,Fix aliasing of member access with Vyper's builtins when parsing an expression,1,1,1,0
+d49960c7a39c6a44a7f913cf9c9922344f933f49,1767832142,Fix parsing of modifiers,1,1,1,0
+e0f9a585e28b540121b0f93231c7e4d23eb6ade0,1767657517,simil: fix fasttext import,1,4,2,0
+4978d71b48199f60501c7e1282eb350f062230d1,1767653114,Fix plugin loading on Python <3.10,1,5,1,0
+f5056e4a0694df9af0b1c8e5a9ee67b69f86ec09,1764667314,fix: expand add_refers_to assertion to accept TopLevelVariable,1,1,1,0
+29e07eb1c0c163b216919eb6fcd70ca78d0bb75d,1764099359,Fix trimmed network string,1,1,1,0
+289c3950be693727a58993de31a02c95744777f1,1756153248,The correct fix that uses the constant folded length,1,6,1,0
+d2d72d3a8cb81da63c02b14e9c668e8a265c3891,1756152598,Fix signature of fixed size arrays,1,1,1,0
+d4f53e17a1c4d59487c2ebc0ba7925bffa2c18e2,1748974424,Fix try-catch parsing,1,1,1,0
+666e61b9ff9a75134115b2d6b02c6543fac8b3ef,1748280406,Fix crash when casting a string to byte*,1,0,0,1
+beb6dd925fb360a45b6077861c49bfad5610da79,1748280345,Fix crash when casting an address and accessing its members,1,0,0,1
+5699f0c814dc57edaedbd0fa4f45e42875dd0cb6,1744831578,Fix written variables in storage pointer analysis,1,1,1,0
+28269c4ccdac2d36cbe4a466035230263a48b5c6,1743452980,Fix variable name,1,5,2,0
+116a31ac426ba422ec0b467afd2b26587df0b57f,1740049787,fix linters,1,2,1,0
+0abe7727a316254606bd9fa11f215315df59ec9c,1739361341," Fixes issue 2524, Slot Calculation for Variables that Cross 32-Byte Boundaries",1,1,1,0
+78fe705920ae0b79277447c4065b34a867d689df,1739205701,bugfix naming_convention formatter,1,1,1,0
+172cdbb1eeeac09a52657f6b0317929a5efbbbb0,1738956067,fix source_code access in documentation + flattening tools,2,26,10,0
+84011e4a52b2c465b2d383b93ce9dbbd9c83d222,1738956028,fix source_mapping.content to handle byte offsets,3,12,4,0
+0a938882428839d05552e92db6b53801df3ff78d,1738331197,Fix array .push and .pop edge cases,1,9,1,0
+af8e5cfb05d28a13669e54c9c118fb77c75daf98,1738011149,bugfixes & fix pylint,3,4,1,0
+2295939b63103d96bab291829db7ac66d0dda59f,1738009318,fix bugs in other mutators,4,5,3,0
+e31a88196d3a2fe6f33ee88cb606a61163981586,1737999273,fix mutation logs & RR mutator,2,4,4,0
+789e107a8d979c03418da6379eb747fa8911655d,1737999140,fix unicode patches during mutation,16,23,5,0
+cc15939e94a03c65e5fe619e885cd1e0b3d30c85,1737371235,Fix detectors wiki links,1,1,1,0
+5ce67b751b1ba70d138877a789d626c1625b6750,1737115165,Fix analysis for named return variables,1,1,1,0
+653cda5dd46234519c38149309d24c75b9d36e77,1736966062,Fix infinite loop,1,1,1,0
+7642299d3944372cd8293a890dce92a449c76022,1733501754,Fix reorder argument edge case,1,3,2,0
+2c401e6ca30bc154e6941c5871fa3b6886b344c8,1733245529,Fix reorder arguments when a function is overridden with diff param names,1,12,1,0
+4b91acd5f5f7d458b3718ecbcf73ad72426e6452,1728655500,Fix IR conversion when an Event selector is accessed,2,3,2,0
+f93b65fef3bc7e6cebccd444215d9579e0bc22bd,1728335341,Fix for user defined type and variables defined in another contract,2,4,2,0
+0cfaa681a2255da6834a492468d725c8103c0fa1,1727391571,fix: mapping to type value lookup with top-level constant,1,1,1,0
+4de824bac7af0236a3bf82e09bf6e9b9bb3d4e7b,1726665767,Fix function name,1,1,1,0
+109c31adcf0b31f4a45c1ce63ab97db63496844e,1726056119,Add require with error,2,1,1,0
+7bfa87ad76e39f7a046b20a7342e1e4c8239ddce,1725871108,Add support custom errors in require,1,0,0,1
+1512fb0740a6c4d70bc5268adb613c69da37ac13,1722185095,chore: fix some comments,4,4,4,0
+114dc2eecaff3262472645f19f961971ee448de5,1712569422,Fix #2266 where the type of functions when used as RValues was not properly printed.,1,2,2,0

@@ -1,0 +1,16 @@
+{
+ "repo": "pandas-dev/pandas",
+ "sha_T": "081dcdee8d754af90e307cf2311b06b3d02fae2a",
+ "sha_fim": "baac16ef9eb46b14abdebca405b8f2cf2a2c8e8d",
+ "commits_na_janela": 3492,
+ "assunto_com_termo": 1489,
+ "excluidos_cosmeticos": 113,
+ "fix_commits": 970,
+ "ghost": 308,
+ "taxa_ghost": 0.3175,
+ "pares": 1823,
+ "arquivos_T": 293,
+ "buggy": 147,
+ "pct_buggy": 0.5017,
+ "segundos": 426.1
+}

@@ -1,0 +1,4 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+9f8f7974b3ba063a7e60526d4881db0c88746aa1,1778572440,fix: harden robot router GetFileBlob access validation (#1162),1,0,0,1
+685566862bfee58bc50868967b8d0971591dda46,1776338704,Fix ScheduleFlow missing CheckIfCanStartFlow authorization (#1161),1,0,0,1
+545bdeab06cdb5bc8fcb7ac8d43b1bc6e060d6f3,1747920025,Resolve daemon warnings for threading methods (#1134),1,1,1,0

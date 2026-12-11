@@ -1,0 +1,237 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+0059b5fd76735b1feffdc7b6712499c383f2f646,1789555885,fix: update bytesperpixel after argb conversions,1,0,0,1
+991b5c061d382962996366b1e3657bdb5cb1657a,1789465137,fix #5039 - legacy resize counter handling,1,1,1,0
+aba3d8e3114cfc8bcd9ffff0b9d6d62607e1bb96,1789406555,cleaner error message when display is not found,1,1,1,0
+53a6b5653bfe4724dc85ccde10ab4777fe01a3fa,1789202278,fix OpenGL scroll clipping and snapshot reuse,1,5,2,0
+22b828361944765381315316169442c010fb3556,1789136471,fix video maximum size parsing,1,1,1,0
+92a3d65a5ff8087cef58f4ec6e30c8565edf4df1,1789061411,catch the errors of a packet handler where it actually runs,1,10,3,0
+5ce03e54666014b4117f32df2bcf83ccd7777c5b,1788797684,fix CUDA device check with mmap,1,1,1,0
+b7acf17381640aa7c9bbcb0fa0c6b68fbe84f222,1788782737,fix `xpra clean-sockets`,1,2,2,0
+a116fcfbc58d693a451dab685dd1d9df55595ee0,1788719420,#5034 fix proxy runtime directory helper import,1,1,1,0
+b7adc327a2262e0399571283fc30b4266f64be57,1788698541,document the decode error refresh timer race,1,0,0,1
+3089b89816a379819cfb38a99a663ee54447f1fe,1788680560,fix client capabilities when features are disabled,1,29,12,0
+c6a92c218f9135eab1ca4be5d0468ad3be3a41a7,1788674399,fix opengl windows never painting without a configure event,1,1,1,0
+8eb8e3f1d00d274882ac384d7ec3f3f55ed7eda0,1788620618,fix #5029 expose a monitor name from the gtk backend,2,27,4,0
+c368f097f277ef11da2e3e4b17b01e642d864cce,1788612257,fix #5028 the printer source mixin was wiping the file transfer attributes,2,9,5,0
+399cc0abfa79ac7cfad029fcee1654d8f037832d,1788609967,fix #5032 use the system config file when running as root,1,6,2,0
+da40aaa44dddfd815aa1b7f47a943fb3ba34771a,1788533686,fix #5026 `is_X11()` must not return True without an X11 display,1,6,3,0
+316578aa3a233353a4d0d735474d64bfabcab522,1787905005,fix remove_dupes() miscompiled by Cython 3.3.0,1,2,1,0
+617ed23485c8e232d556f0f05a77145776626476,1787768804,avoid errors for packets from detached clients,1,1,1,0
+37f5a05759fab9a1e054dcda51593df7dc14f68a,1787659646,fix --encoding client-side validation after subsystem refactor,1,1,1,0
+7ab59df2a55745171c2329a012944ecd95001071,1787636080,#5016 unused argument logging error,1,1,1,0
+03f0737be293b478e9ead0cd2571af55a5d3fddd,1787589406,gtk3 client: fix window restack passing ClientWindow instead of GdkWindow,1,1,1,0
+61e79c2eaca8212ccd23d108d97ed603092d0558,1787588270,"#5012 fixes: pointer events go to the `pointer` subsystem, not `window`",1,0,0,1
+7eaf4facf348b268ef69d3a828dcdf79334ada7b,1787412758,#4496 fix type bugs uncovered by e226ef91c560934fe0505e337356c39e0e736598,4,7,5,0
+49b665dca6b81d7e1143ca3ab8290cbd5cda080a,1787331979,fix window content type updates,2,4,3,0
+b4bdd8cd05d0fade49cff987af34739e6e7674a5,1787315074,#4496 fix AES with backwards compatibility turned off,1,2,2,0
+486c81d384852b81d3d86ce867126b3f10261c07,1787305842,#4972 fix the `encodings` packet name for the non-subsystem clients,1,2,1,0
+93ed4d74a0b8babb553252fb81d1ff42d338781c,1787072066,fix host key lookup with 'cythonize_more',1,1,1,0
+c9d92c35a19d8a4f2ae15996971c2d8075a2dd4c,1787062694,fix saving host keys when no known_hosts file exists yet,1,10,3,0
+3580053f95db14c9f6f231a33577150e1047053d,1786867760,fix xpra packet type detection,1,14,5,0
+a15344fd28df8da4779ddb6fec7382edec8f3051,1786867290,fix protocol receive-pending semantics,1,1,1,0
+11403db3870cd74dceedd1788ee8c8220abb19a9,1786866612,fix raw packet size logging,1,1,1,0
+482b547146e4ff2136b0a2b77be8837776ea008f,1786866573,fix network input packet statistics,1,1,1,0
+30d1f0a43a1d3b47a070d0d75eb3d4eb664010c3,1786529157,support backend=help and fix backend=win32 for shadow servers,4,50,12,0
+15b30cdddb3b51ed987245553a2294c7d5d71749,1786529126,gl on wayland fixes,2,11,3,0
+9256eaac263af32cffdd5b2aa9fc016de0d6490e,1786470681,Fix server endpoint in session info,1,1,1,0
+8f68a7c8ab4e354992328f5ac38826f1a7867027,1786470579,fix window title server information,1,4,1,0
+3f06223255d215c12da21ee6f85c24c25fa24dea,1786469400,fix session info dialog sizing,1,8,4,0
+61d70f50825bfa7290fbfc9c176520b57e3c3fa2,1786378856,#4963 don't resolve keysyms using the previous keymap,1,1,1,0
+d065e1ad47bce6b403f2e33504f02498387a6fa7,1786292754,fix object leak querying cursors,1,0,0,1
+a81200aefa5898c51080c539f6a18dfab6463017,1786285462,avoid wmi and its threading issues,1,16,3,0
+b27159daf158db1ae29beff7f6084b834c81b5c6,1786267029,opengl: fix overlay alpha blending,2,2,2,0
+2bca0cbb9eec0840582df52a0b63808b908a90c9,1786202188,fix X11 focus bookkeeping on window removal,1,0,0,1
+ced449792969092099ec1d4914556644907ce95b,1786190562,#4993 fix 10-bit shader scale in cythonized builds,1,1,1,0
+6547f64e9d907c9cf3f17640476dab26ecbb47d2,1786118737,fix segfault querying pulseaudio X11 properties,1,2,1,0
+c603076052ccf32a2238396e0d27eb2cfd9ce85c,1786009244,try harder to normalize the mode (fix mostly for unit tests),1,0,0,1
+48e10cde468338b97d8fdfcf6b11b3457c51f177,1785757562,fix dbus notification retry loop,1,0,0,1
+81dff126e54590806ddf576912574aa89b3e4df4,1785424068,fix clipboard compressor negotiation,1,1,1,0
+b8562659a79cda327b13ad863f415d35ffbda04a,1785300017,fix(audio): repair PulseAudio device enumeration for microphone forwarding (#4984),1,2,2,0
+7624c7c3d606b3dfe73368490a596a7c0ad8a198,1785257508,prevent errors if a callback tries to mutate the list,1,1,1,0
+e88983f52fcb9ea0ba2a43f674519929dbc1db2e,1784907631,fix peercred query wrongly run on every stream socket,1,1,1,0
+9db955b2c5e643ac21c89d7620262f372eb3dbe6,1784876037,mismatched type fixes,4,8,6,0
+19685b6e12b7a8b892ff881dd4552ba43dfa1b9b,1784870176,fix RFB encode type hints: pixel buffers are SizedBuffer not bytes,2,11,5,0
+4e68b028a5522958be9ef5eb6e42e69b273bccc5,1784784842,fix two X11 atom-name bugs found while tracing InternAtom traffic,2,6,5,0
+0c2cd65ee7c855641a464a5ba01ad39ea866b4d2,1784655886,notification: don't warn on close errors during client shutdown,1,1,1,0
+a2f4e5fe9b480800ca39471496df79ef9b08ae75,1784627576,proxy: fix large_packets exemption location for draw and window-icon,1,5,4,0
+ef6c3c742577de8cc06e891166a591d93ffbcb8c,1784623743,fix file-send / file-ack-chunk broken with BACKWARDS_COMPATIBLE=0,2,9,8,0
+94811f9e74b96413b9924ad6d4ec9fe0fea0aff2,1784560540,#4465 fixed dav1d decoder,3,2,2,0
+9aea759ea2bb0152de1982735cbe3e9d22389b59,1784482415,fix shadow server busy loop: refresh delay was rounded down to zero,3,6,5,0
+89a3c32f832f987323d1a600b3c4d5826ef4f2a6,1784044107,use more standard parsing options and more helpful error,1,3,2,0
+8db575d961f86b4cd6cc003d96b81c25476319d1,1783863450,fix webcam restart after suspend,1,1,1,0
+84c75612eba83176398ff29c02c9027f4930ce60,1783860525,fix target ownership confusion,1,2,2,0
+f7e49c39001529db6e4c11360edc1d2633db6565,1783787365,fix type hint,1,1,1,0
+406635a12505292df174441a19771616f5a711d7,1783785693,#4948 fix session info after client subsystem split,1,30,17,0
+413deb6aa87659b71a615f894eb31cfd7f3aa004,1783091103,"#4948 rename from mixin to subsystem, and fix unit tests",14,77,19,0
+36a7d70bc40c5dcfe48c99a582388106384c9936,1783087443,fix stop client: ignore startup-complete and do timeout eventually,1,0,0,1
+8fbf20abf7937dbd64512b512f201515f6fbedd6,1783023199,minor test fixes,5,5,3,0
+c5be7372c4c8ef0a5b5a1514fe65baab936d213d,1782907147,handle pillow decompression bomb error more gracefully,1,2,2,0
+fefb9c362e90f584d6ba440bcee8673959829f01,1782904769,fix chunked file transfer early rejection,1,1,1,0
+142eb7fdafb7c5e4c49a98c82a1af3c97b30aca7,1782820569,"workarea intersection with client area can be None, causing errors",1,3,2,0
+cf7b27dfef608a34009596f9a5ec2a700732ad46,1782474752,"treat a symlinked download target as a name collision, not an error",1,6,1,0
+d3cf04ca32e6cfe0f1566f65df76af01318c0c38,1782371287,cython 3.3 build fixes: use stricter types,1,2,1,0
+d4b64ee15b4fb28c83bec8e4d7cb882fa88e6906,1782323588,better error handling in fdproxy,1,3,3,0
+0cff4450444b64615dfcf925f6c1d8e7d568e09a,1782323414,cleaner fix than da3fa8745e7e67845e63cf6d80ed31c768f97138,2,4,3,0
+408a35c5887d5e5a2ef552a9bcf053e76e6aabcd,1782121683,fix codec module availability detection,1,1,1,0
+1c0d5bfd05ee6a2fc5b0f03e7c6a4488bc18f45d,1782068340,#2990 fix file transfer adapter capabilities,1,0,0,1
+823a998df2e14de7210e0438afbc787d56439617,1782048813,#2990 fix file transfer timer races,1,7,3,0
+559b67991520e4b0dc2dea52d6409b4d935af7ef,1782046047,#2990 fix file transfer cleanup and short writes,1,20,6,0
+714a908ccf9d95d9a7163545984f70a0c7b95aad,1781804777,window.window was confusing... and caused errors,2,5,5,0
+17ac9c2138d9fca716c691908e1f53bfddbeb92e,1781630628,"RFB client issues: packet handlers, scheduler injection",4,38,11,0
+9b6135860830d5335dd4f62a468cd4457a2b1dc4,1780896634,avoid error in the log when we don't have clipboard targets to send,1,0,0,1
+f0520872cc6f443f18b58ecce91be5c91d46a1c6,1780809052,solve warn_and_quit threading issues more generically,1,3,2,0
+7da9c089024f5e2e06d51e247ccf6e4a0c642a1f,1780760669,bug: give callback function instead of calling it on the spot,1,1,1,0
+49942a8355932616c136604f1bd73eb6819a5e0e,1780588943,"keep the underlying error, which can be shown at debug level",1,1,1,0
+49a2217839518467b39501262da386524d969d35,1780584912,show the display name that caused the error,1,2,2,0
+47ea62559990cd38df775abce09949429fd509b5,1780571166,"make sure we always stop the main loop, even if we hit errors",1,4,2,0
+9f401bc228b9a79e69e45eaeb39cc1b000fd7752,1780563199,log more details on sourcing errors,1,2,1,0
+8bcda313e3b9f32a6658e367fc06c20ea217678b,1780419661,sonarqube is back - fix legitimate warnings it found,5,11,6,0
+e073ed0ff9f3399688ef4dda26acd1f09db9fcda,1780325797,bail out immediately on ERROR ...,1,1,1,0
+40ba61357347cc139a4f29c842c7f1cdc8afad98,1780309833,show warning with command on error,1,2,2,0
+17ffed51f7a711b09de73d5c1a35f01b8be3002e,1779893904,fix invalid type hints,3,6,3,0
+ef6d0b6e0ec467729e88be985c342c4f361e1a82,1779874128,error message was referring to old code location,1,1,1,0
+859e8162941f893d14b577d51fb28584bfb993ac,1779867205,opengl: glFinish() at resize_fbo commit points for driver bug (#4889),1,1,1,0
+9b50ad5af25521213c4835bd389dc23db142927e,1779812031,avoid cython bug,1,1,1,0
+2dae0c23ef84aacf88b6cd369f084a72a639c2b7,1779798712,#3256 fix zlib compression: use a single zlib stream,2,4,2,0
+17a91496688f0819eb3de2c482622b4a5c61ec8d,1779796715,fix cursor polling with subsystems,5,83,22,0
+82cc7ba5411ae0c207a9981cf15404aaa543f316,1779729485,"all conflicts should be resolved, so turn on warnings",1,1,1,0
+9263d95538c0ca2744de4b6914589f7b0bd6a4b2,1779688686,use more explicit errors with exit codes,6,100,50,0
+7711ab2a3cad57e69d129ac5f6d174e3720fef2c,1779536975,extract resolve server display_name into a function,1,37,20,0
+b15f7098bc06cc13501610f0502d63781875134e,1779353791,fix threaded init: use subsystem,1,2,2,0
+2ef7030f187776f36a916df8c8af5bb2580c9d87,1779350674,fix references to audio and encoding subsystem,2,2,2,0
+1e6f8d62f9cb84cb562c5c0e67a26ad8f347f2c7,1779180968,#4885 fix desktop and monitor servers,6,278,46,0
+1e11a7022f1417bbc4b8dd50060a04f982a068d5,1778820608,#4885 migrate more subsystems and fix existing ones,14,43,19,0
+069574b2e0905e5f28f665d7479cee78d7300e21,1778661684,avoid errors when running without pointer subsystem,1,1,1,0
+a294b3a324857deac5efdee8780aa8796d42afbb,1778427810,#4860 missing codecs should be discarded without warning or errors,1,0,0,1
+783d21d9112ed6f009ee7165bbaa479751021928,1778346016,#2441 fix app bundle structure,1,0,0,1
+1810168009a0932e6725a2e99c42952f4ac86713,1776783536,Fix nvjpeg never excluded from video fallback: guard checks wrong encoder name,1,1,1,0
+e634cef97cc6911dab1f96a124220344df2d08ac,1776696919,denied or not available hello requests are errors,1,2,1,0
+f24f53f0f3b8fbc89111558d635d73f786fd90c0,1776670701,"better fix for race condition: don't use idle_add, add_new_client will send the encodings",2,1,1,0
+9c24b28e388554763add057970a791f2c9404d32,1776232882,two bugs found by the new unit tests,1,1,1,0
+b8b6aeae97d8745b6054a8d136f5787e2c9878ac,1776230820,#4869 cairo paint padding issues,1,3,3,0
+898f7b26a386d35d422ac5e140837380a7517c78,1775832494,fix error extracting frame info: main_thread is a function,1,1,1,0
+a4d437f06e8a703e33d107b958657e33480ec029,1775633577,Fix audio capture negotiating mono from stereo PulseAudio source (#4859),4,1,1,0
+c5b8b81a064e8c8f1fb4c714f5f0556a59df1850,1775118169,Merge pull request #4857 from andrewachen/fix/cursor-hidpi-master,1,0,0,1
+e2c597d480c6dc29066fc08be46c9477ff401d1f,1775102833,Fix session info graph labels for HiDPI displays,3,34,6,0
+a3709ef12f8a2c2257a8ec440b1885e766cd3601,1775012961,Fix scaling recovery: verify_csc_and_encoder ignores scaling changes,1,1,1,0
+71ef8c80f3f7bcb7a0ed55e2d70d234b23690759,1774998336,Fix nvenc h265 lossless support and prefer h265 over h264,1,2,2,0
+cab52cf0ff9260188c39c432cf31781326f95a07,1774970902,opaque region handling fix,1,11,3,0
+636d594f39887bed7fa21d10354fd2bc01eb372c,1774903184,Fix keyboard repeat rate lost after client attach,1,1,1,0
+4d53f39abe2c30642c430b129551a2bd1b1a529e,1774676862,Fix NV12 OpenGL shader (4 bugs) and add self-test with CSC fallback (#4835),2,9,7,0
+df15c413ead98114ca826c8c8b535616df0e3203,1774539734,fix AV1 320x240 test data: Profile 1 (4:4:4) should be Profile 0 (4:2:0),1,1,1,0
+576edd1aaa9c740f5c245cc3251a185c5713f9ef,1774470818,fix OR window geometry race: re-read after event subscription,1,0,0,1
+cb7cd5e8fbbe9dc47a42b375ce5262469206e508,1774285006,fix Window Encoders section in Statistics tab,2,10,5,0
+f7a114f21997bc0b55d89b4572f39a9c83240ccc,1774181342,no reason to limit too strictly - fixes the unit tests,1,1,1,0
+6cfe6d6f41889899228228fa1e8eebfa6ce4d0b1,1773664144,fix padding calculations: width and height are padded on both sides,1,2,1,0
+9b846f9b957ad47b8120129d16f642569e24f09c,1772828930,Fix session info dialog showing wrong connection time,2,4,3,0
+5786fe4f259129816c381f87999e8f1982ce94e4,1772673748,Fix nvenc race: allocate CUDA context on reinit if missing,1,4,4,0
+b762cc5963eef5df9b7d10bec176fac39bd40f92,1772601032,fix audio forwarding: correct PulseAudio device routing,1,1,1,0
+7b3ce57dc546ab9248a8335943b4e894c3a62655,1772009966,"missing module should be a warning, all other problems are errors",1,2,2,0
+949945f4ea296e4561a5faddeb9f0823e231919e,1770912004,fix failure to connect if we fail to instantiate the clipboard helper,1,2,2,0
+64b3243c1e93993348a359c32447f7847d6acc6b,1770379176,cosmetic tweaks to error messages,1,2,2,0
+1d3d2ac17bb2f5d767417bc4791eba0246e93bf6,1769852530,#4772 better fix: only use XID as wid in seamless server,2,7,3,0
+dcfa87868ea50cde18115e266ced8e497e101f3b,1769612457,fix type hint,1,1,1,0
+42a68f34ac2505d45b6bbdae063cb2b0e9a3f200,1769175981,#4384 fix --resize-display=yes:none not working,1,1,1,0
+0e254cd01415c298e35b450d3397e2378636d013,1769008207,fix type hints,2,2,2,0
+cc3a93799d133bd9866bd9fb8a56da67a43a2dbe,1768909466,don't block in error path: set initialized flag,1,0,0,1
+28f22f3fd8f2a809a4125b18b25e12682da16c44,1768314249,clearer error message,1,1,1,0
+6dc7e0cba1eab78032961b6f1e2cd9050c264404,1768221176,more correct error message,1,2,2,0
+04200c297163c860eccbbde746c36b46818eaf57,1767094996,fix pointer position,1,0,0,1
+41370c7b535c6919417a01563f89c7f16e74c5f8,1766678914,use unicode error / warning symbols in more cases,1,2,1,0
+748d4f5a5c7316115c90404645d2aa8da1742933,1766660988,"log backtrace from caller, not from import error",1,1,1,0
+fcc2f374233acebfcf45ec0d4c537c8254e036ae,1765876264,fix: auto-reconnect with seamless mode,1,0,0,1
+c8a5a76e641d9717a3303b027893678e43855e9c,1765299251,#4732 make it easier to override http error pages,1,1,1,0
+a3ddeab48c7f28c8b4a92fe5a7d8ca82f229cc4d,1763727501,only show the property change error if the window still exists,1,3,2,0
+d864130eab20981f089c34c219ee639befc90c07,1761748133,don't schedule another error refresh if one is already due,1,1,1,0
+ee9a0556cfaf14a06608092d62d7847e5857cd37,1760873497,avoid xpra info errors,2,0,0,1
+288bd464676a7ab9285e125e70679138eace2c53,1760710403,better error message when image is invalid,1,0,0,1
+41c37d9f1cc387aad3875ecc00ab63a380bea7fa,1760630134,fix file leak warning,1,0,0,1
+8420ebe7b9e7464fbbe5d001914a09c23ed918ba,1760415767,#4686 fix regression caused by 2195687aaa0d4da099a30f0b115a2f82bbd93dde,1,8,2,0
+751f2e39e032444a7c369441f84cf70431e7bead,1760189884,replace common warning and error prefixes with emojis,1,0,0,1
+38e51b5cfb6421e40cfa0d7a88ebf65ce17e5f78,1758975432,fix xpra bundle path for non-appstore builds,1,1,1,0
+df9fa27897e9e88154cf02eb16a7b32ba7b544a7,1758892886,avoid errors if focus is lost before all the widgets are realized,1,1,1,0
+3cd4be39cdaee91d9716690b339ff68d47863331,1757696220,"catch exec_command errors and log them, show pid",1,1,1,0
+c787a999cfa6d9dcf650ef67894e4444e954c02a,1757035668,better error message,1,0,0,1
+5300c1b70070560e93a5b54616c6b944abeeb898,1756711616,lack of Gtk X11 bindings is no longer such a big issue,7,10,4,0
+2e89026e1a2e8ae8459a3bafd2a75f9d8d2b81b7,1756665390,more accurate error message,1,1,1,0
+9a686b1509b7e61d7940607583163f06833e95c2,1756108521,fix import location for get_root_size,1,1,1,0
+ea75f1cea56e5debab2ef40bf6ca350d0dcc8713,1756046554,better error logging,1,0,0,1
+40a47c805a3ae43dc660bc9bd4ded8bcd0b3bd70,1755246343,errors when _NET_WORKAREA is unset or invalid,1,1,1,0
+12cca27b34befcff6b6a22522d4d4916fef8f27c,1755013921,fix type hints,1,1,1,0
+0c364c02f08b9ca5383928c303182f98dd96c64b,1754800630,root window always exists and does not need an error context manager,1,7,2,0
+0e030cad4b4f80d79fe912c70448a01f870d2bbf,1754235390,catch gio file monitor setup errors,2,8,2,0
+6d862a5522c2acba0e73f3fce69bcc5c57b49ec2,1754149760,dependency inversion: x11 calls use the generic error manager (#3871),42,71,20,0
+6014fafe26ca5c646b3801c319fbf0438a824959,1752408352,error message should not assume this is server mode,1,2,2,0
+c364f1ac2325b748501a7fdaa57d66eb6293544e,1752408323,fix breakage introduced in a61c300ec3532368f23a9eeddd7300504bb6a93d,1,1,1,0
+96682726520b21180083ef96cc1eb5a48add3aa2,1751534667,make it easier to figure out where the error message comes from,1,9,4,0
+a47c5fff83285fa39cfa9a2889854f58655e99f8,1751527382,silence deprecation we can't fix,1,1,1,0
+763bf7520f0ff792bae038eb9ff305865f3fdedb,1751512452,"expose display name, shown in errors",1,1,1,0
+841e93fb8f02f683d932d1c6755f808c5cbd1808,1751025496,type hints fixes,9,32,19,0
+ab5c8163814d7e906efa2b63666278564a3ea28d,1750857981,"only LogicError is a warning, others are errors",1,1,1,0
+ce1c53d73abf72231845496e7338f8fde566b52c,1749891687,improve error logging,1,2,2,0
+58ccf2744295016d4e63f74071cbae6e99ebadd0,1749890699,try to recover from xshm errors,1,1,1,0
+4fe9180c87073899ee781c21257aead709031ade,1749725007,cosmetic renaming and fix client listen mode,5,104,27,0
+e9f775bbb1d1b2ea9edb359fd97beb8cb5d0fcb2,1749483489,avoid errors parsing empty or incomplete addresses,1,0,0,1
+5e12f8d303298ec8607ff05638a89a306f120227,1749294547,move uinput and depth patching to functions,1,16,5,0
+abb557e75e89b5241c60ff92edea3a5caf72cea2,1749046016,fix non-standard port host key verification,1,1,1,0
+00c60a7678eb819e0e15d6efbe5261a37b8a459d,1749032035,#4598 fix 'ResourceWarning',1,1,1,0
+a1afd2b55cb5942e4faac14f5989b3233f1d6af8,1748174913,handle system tray forwarding errors more gracefully,2,3,3,0
+daff0382d5337e6b41a0d4c62a771d4b90b63aab,1748163773,more type hint fixes,5,12,7,0
+1213aef52ba41935d1868fea23ef13063bcfd907,1748008734,cosmetic type hint fixes and delay import,1,3,3,0
+564e3258cae2f3bc13ec56ea987c50f8e90ababa,1747932159,add error handling: /var/lib may be readonly,1,9,3,0
+6100ebc2198473b8dd645f15733c5309ce09ffa1,1747743830,fix some sonarqube warnings,3,8,5,0
+ddc066c4879bf31b8eafc677ed3e5d45bea13684,1747711490,fix win32 builds: can't import vfb module,1,5,3,0
+18b813409e272827b4f37cbbd9a2d79fdf21d442,1747226900,show notification cleanup error just once per notification,1,2,1,0
+c2e01d312b75587a13303ed67694eef14211af6f,1747138158,move apply_monitor_config to a function and catch errors there,1,5,4,0
+35f2cc2822905c5e6094e5cd136f8e628c5e7815,1746699860,minor type hint fixes,17,20,13,0
+18a9a6d32019c0130ca445d339b4d3f53b11134a,1746699848,potential undefined var error,1,1,1,0
+b975a5a8124c9047b65a0797f6b18b18d089cf79,1746539765,type hint fixes,2,2,1,0
+dcb26367286699f0680a58cd7d05dd6931b1e5e9,1746537945,show error if display is not accessible,1,0,0,1
+51ffb9181a3d62cd9b46408a30592b1d345053cb,1746024089,#4570 fix client tray,1,1,1,0
+ba417c6d1ae54bf4f3256270b918c981c7b128b0,1745933681,type fixes,2,2,2,0
+fa9ad6b6cb219bb6a54b8d1ec48248e7dd11a7df,1745744612,fix type hints,3,3,3,0
+4a798fd445df1374d1bd81b2c798a8e2203ddbad,1745687861,"tolerate packet parsing errors, at least for now",1,1,1,0
+99cba9441aa572548f2bb73c6ee9dc1daed8c52c,1745672112,avoid tray errors when connection fails,1,0,0,1
+b2b15f60d667dc0d73ee7ff44e678efbc34c4a68,1745380244,#4491 fix backwards compatibility,2,14,5,0
+a4f9b7f713f22e3198e5604273ab7fbaa3aa8302,1745380146,better error message,1,1,1,0
+c3bf3d614a26e452383146b221fc774712f4e48d,1744643308,fix deprecation warning,1,3,2,0
+c7b3ccf3aecb4d86aa997b72c9b6eedb67910d28,1744627640,fix compatibility with newer python versions,1,1,1,0
+91b4af580d9a57c91c20da6470ed294fd3611347,1743426031,fix cython qrencode method name,1,1,1,0
+98c79149b853759c855ac7f42a7c85a3abee3d9c,1743160167,fix parsing of csv / lists,1,1,1,0
+2e57e12d4c32453e3c8438265940246ada93c1f3,1743159780,fix shutdown errors closing pipe,1,4,2,0
+747ee2016055c623bfc1e943181cc92d32f33033,1743072851,fix session not resuming screen updates,3,4,2,0
+5bfee456ca6ee90495dffd054f96046eba422257,1741693972,fix video option parsing which broke when adding options,1,6,3,0
+c1980463188841f5afef20e1baef52b4d3ace854,1741613554,fix detection of win32 named-pipe server state,2,6,4,0
+cfe6c55b913661dd84910d8bf04a4c96b8ab1b97,1741418604,type hints and ctypes import path fixes,2,11,4,0
+3162d272bfe76b35f41b3f2dad86f8ca025f50ba,1741236754,better error message,1,1,1,0
+1cc2ba48112ec3dfc78ee28a544d29309318f801,1741102908,fix parsing of strings containing the 'all' placeholder,1,7,1,0
+0fd5c17e6a6b320ee8bbe437074b4eae0ff868de,1740231815,avoid errors during tests cleanup,1,1,1,0
+407f7464e0ccefc322360c980993af41d0f939ba,1739876921,#4483 handle failure to connect as a transient error,1,0,0,1
+34bf6e6f7a57b29eb5ab4cd773f36d55c472609b,1739871257,better error and debug logging,1,1,1,0
+beea4d7ee334bbdffe1c5f4567c6cd824eafca31,1739444432,"codec errors should be handled as ""RuntimeError""s",1,2,2,0
+28d1e5f3c972fc83ac3518e413f231c734623f96,1738591292,better errors and type hints,1,2,1,0
+b3b9ad69cb1470757fd780149d32230b1eff4633,1738579413,better error handling and debug logging,2,5,4,0
+13928d6d9c2303c5948ad2742e61a3adc9752a05,1738558281,fix type hints,4,7,6,0
+00735573f9634414dd06b7dd1f950884820c7f16,1738507752,always quote encoding in error / log messages,3,5,4,0
+72753f6970bb436522b8b7c928908175d08a9e04,1736937158,only log connection error backtrace at debug level,1,1,1,0
+d6c3de5beac5518ca30b4e5724c997bfc90af82b,1736928050,#4474 also use fallback on internal library errors,1,5,3,0
+8e7561e0024224bfc87fe2e0cf3f08f0c829dea4,1736853206,handle context query errors slightly more gracefully,1,1,1,0
+8ddb4041e861ee6949b0fb71e7d349a5c7ca22c7,1736765602,looser type hint fixes cythonized strict mode error,1,2,1,0
+2b3eea6ab353b3bb0972a27b7a67f94ccbf1a00b,1736595464,better patching of the vfb command's geometry,1,11,4,0
+6d86c1b8986aa772eb3858bdbe041d07f543ab1a,1736320014,fix erroneously inverted condition,1,1,1,0
+49b33c44cd04fd5d90aa4ac4f10d19619ce10529,1736216982,#4458 handle yet another NM API error,1,1,1,0
+faf1291ef0ff88beaa3a939127159736a403de09,1735646760,move icon patching to the function,1,13,4,0
+5afdac32b3452aaf459bdc2c19720cc59d3fe410,1735054457,log all error details using 'error' level,1,1,1,0
+af67943db9ddd5d7facbd2ab7cec5ababd98cd71,1734832397,#4449 fix debug logging,1,1,1,0
+9089b560e6d5a4fff6fb00ac786a3d70d7cb7803,1734621672,prevent division by zero errors,6,12,8,0
+83c59af0eb37ad92b36a2b9936f6fcb14c5ddf1a,1734433527,handle challenge validation errors more gracefully,1,1,1,0
+005d360d3b9a2a6d6cd4982f7598e360f58702b5,1734345476,Fix language issues of ir and ku layouts.py,1,2,2,0
+0e971b04fed9e45404ec9c7130fdba824c5fecd5,1733412531,fix 8-bit image compression breakage,1,1,1,0
+df0bad61d152789253aa8c7e4637ea56484477ac,1733234920,avoid logging a backtrace for SSLV3_ALERT_CERTIFICATE_UNKNOWN errors,1,1,1,0
+ada30d6eac7de91b2b5acbf20b205bd459e64f92,1732876180,argb encoder error with more unusual bit depths,1,0,0,1
+65eea920fb13134e32ab828028ca0ca5d4e47a02,1729230244,#4396 patching fails if there is a tray window,1,1,1,0
+494ba0b2ce0c49c345450e977aa4be9f7aa21b2e,1728558991,ensure file-transfer error handlers clean up properly,1,47,20,0
+ac22f456643439ba6a5f33589f17a22660e1e347,1728470110,type hint fixes: need stronger type,1,6,1,0
+b959aabaed1843e70b2479fbc029da2555350dcc,1728401374,type hint fixes,6,28,20,0
+89cbc11ca27afcffd962b55d2d3dd140d57c7ae6,1727866463,fix type hints,2,3,2,0
+eb0086c54db539884861c221584675a76a5ea6ef,1726829013,silence http timeout errors,1,1,1,0

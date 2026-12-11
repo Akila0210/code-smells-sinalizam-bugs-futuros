@@ -1,0 +1,16 @@
+{
+ "repo": "google-research/scenic",
+ "sha_T": "b712494288c6f8b08e725c8a89e5ea16932c2b00",
+ "sha_fim": "86ee88b34b640b6bae2d76f99564761215580a68",
+ "commits_na_janela": 75,
+ "assunto_com_termo": 9,
+ "excluidos_cosmeticos": 0,
+ "fix_commits": 9,
+ "ghost": 0,
+ "taxa_ghost": 0.0,
+ "pares": 17,
+ "arquivos_T": 912,
+ "buggy": 17,
+ "pct_buggy": 0.0186,
+ "segundos": 0.3
+}

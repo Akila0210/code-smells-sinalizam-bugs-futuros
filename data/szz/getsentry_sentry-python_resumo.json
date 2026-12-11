@@ -1,0 +1,16 @@
+{
+ "repo": "getsentry/sentry-python",
+ "sha_T": "4f6ccc45af0e0cc0a09f3b38c76f02b49e469feb",
+ "sha_fim": "3189a58cfa0faf6e72386930df267948082cb88a",
+ "commits_na_janela": 1812,
+ "assunto_com_termo": 498,
+ "excluidos_cosmeticos": 38,
+ "fix_commits": 305,
+ "ghost": 32,
+ "taxa_ghost": 0.1049,
+ "pares": 704,
+ "arquivos_T": 136,
+ "buggy": 84,
+ "pct_buggy": 0.6176,
+ "segundos": 12.2
+}

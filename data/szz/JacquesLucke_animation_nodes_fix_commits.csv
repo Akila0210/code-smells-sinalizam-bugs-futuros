@@ -1,0 +1,4 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+e2c208acae6a6649644d52853549dfebd5ac478e,1783411403,Fix #2007: Can't enable addon due to mussing UI panel,1,2,1,0
+b35be88196a632840a9965f02d9abeb5dc0cbd4b,1746953358,Fix #1974: Crash when using 3D Viewer node with matrices,2,12,3,0
+a45df0daa0c247e49691e3d0f27dbe89549799ed,1737805425,Fix #1971: bpu.types.Sequence no longer defined,1,3,1,0

@@ -1,0 +1,37 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+718280f68482534b62e97d982a8a9b781e377450,1785832830,fix: render trailing qdb register row,1,0,0,1
+493e1f0b82ab9f62a1b3acc2a23132bb72496b62,1785736871,fix: flush gdb tb cache,1,0,0,1
+d8f904c44ae8550f6e73edc685d3fab49215476f,1783417079,Fix FLS FiberManager writing last_error to a dead attribute,1,3,2,0
+9e21eb9d6699ede45382939039c2d04b3635dae2,1782391130,Fix MIPS socket option (SO_*) values,1,16,1,0
+012726f27236ef8bf8f15af0b801d189cb67bfd2,1782311321,Align getdents64 records to fix unaligned access on MIPS,1,0,0,1
+3a8d37168d5e477d2f0c6a26bff7e1d8ad0cd451,1777355570,Fix MCU wait,1,1,1,0
+22d109d882490ba6e74843f48c8e15dfc33f3758,1777353077,Fix windows collector,1,0,0,1
+4810ad7cfb17d7cd26213cd3fde74caed51f6e9f,1762269815,ppc xml fix,2,8,2,0
+b6f085c4d2148a15870ff1f99ea6be4e3344c4b3,1761917314,Minor bug fix in change_mapinfo,1,16,3,0
+0af477cde5b1aad310332f1d37880cbac5d4a4eb,1760089695,Fix the way input btyes are passed on AFL crash validation,1,2,1,0
+13e4569e276fdd9d1fe8f1394f9ef57b82a54083,1751987313,Fix gdb regs reference for Cortex-M,1,1,1,0
+bb21658e32eeb1ceaa45894126282ffbb1ff3601,1751815500,Fix QDB crash on allocation boundaries,1,2,1,0
+0022b8d2d4b0a7f55269f6ee6f409c1dc56c313f,1745836092,Refactor and fixes,1,21,3,0
+290f11671a3d1a1cf8f9eea120e8e2e44de71930,1745546633,Begin fixing this PR,1,0,0,1
+a3bccf5bc7d5816c60b6c628127320f2a7ec2560,1743605416,Fix buffer overrun issue in LCMapString implementation,1,11,1,0
+6adafd598b4ee659cdfd37cb1a2ee8a08447f40a,1743605224,"Unify heap API hooks, address debug CRT init issues",2,73,13,0
+92cd2d41db3a962a1538144d3c987d4b7889b8b2,1743545365,"Fix an issue with forwarded symbols, and improve readability",1,15,1,0
+844517d013335c8cc291efa1b3c0457ff30bec3c,1743417771,Fix symbol lookup bug,1,1,1,0
+32e9fe345f5e62a5052782650358f7aa8cf7e2d7,1743333405,Fix unhandled exception filter not being called correctly,1,1,1,0
+4a34aef1be109498791fc95829c8e2802496d021,1742297998,Fix: gdb cannot parse some regs value when debugging ARM64 (#1526),3,2,2,0
+74dc4964783dccf49488051b643d388d4f429328,1741702984,Fix open files flags,2,23,2,0
+6501462cb3bc294b0674ae995caed532d3c8a4bd,1741543225,Fix script quit bug,1,4,2,0
+5dd9cd15d67dcef6a6158c911b56f905c0c0f272,1741543190,Fix MIPS branch prediction bug,1,2,1,0
+0328e2623f0fc11927d4c5fb93355601d1a0107c,1740050360,Fix QDB bug that mistreats prophecy prediction,1,2,1,0
+b25c910f92e75de31e3dc0513281d8d4632b8cc0,1740050245,Fix QDB bug where prophecy target could be None,1,2,1,0
+0bc8dec52250bfa628091794143df894de9d7d49,1739912067,Insignificant endianess fix,1,1,1,0
+0cef716c9de6aeeb40f626fc4ee8784001dc3950,1739785981,Fix stack alignment for MIPS,1,1,1,0
+f3f4174a7a31eae57c1a411a2068cfdc79546ba4,1734686116,fixed predict function maybe misleading by zero in branch_predictor_arm.py,1,1,1,0
+32984d62d5769abed9025f9d5d59bf2779686229,1731878558,Fix FreeBSD breakage,2,6,3,0
+8b34114d6b2e05ae39afd074c584f633489fff40,1730413054,Fix ARM fcall unwind,1,1,1,0
+2a3c9f1e73f0faa54440cd7e627b94eb72f0d424,1730198682,Fix up arch_convert in utils.py,1,0,0,1
+1a00eb194d7e52540b520daacffd1dc7cd678a2e,1729503375,fix null byte truncation in __place_input_wrapper,1,1,1,0
+a027f460b2013a42b042507c5ef53734aa6574a8,1728574226,Opportunistic styling and annotation fixes,3,36,10,0
+6cd5f26361d43504355552f834fa33b0355dc554,1728572211,Imports cleanup and annotation fixes,2,35,4,0
+ac0743acaa67f2c638ccc4e07c36f5a93eddb112,1728572211,solve a IDAPython relocation issue,1,2,2,0
+23674496526c99535e2e5669d2da82b6e34bf7ab,1727356514,Fix qilingida problems caused by custom stderr,1,1,1,0

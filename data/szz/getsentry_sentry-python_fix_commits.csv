@@ -1,0 +1,306 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+ec530966c522868b1d608e07da8c712105312b56,1789477929,fix(bottle): Avoid infinite serializing loop (#7511),1,0,0,1
+4b364fde15201f8b402f81e8d9e5bbcc3ce9a335,1789463477,fix(serializer): Add type annotations to databag limits (#7505),1,2,1,0
+990839c8230d18e8ad1f444759d62b2df85938e3,1789389060,fix: Don't attach stacktrace to check-ins (#7497),1,0,0,1
+1e758fab4d210d0506d1542644084b02387fd933,1788939687,fix(aws-lambda): Attach user info when streaming spans (#7429),1,20,5,0
+655460760072c5b9476f27ee26c84f39ce0663ec,1788938560,fix(clickhouse_driver): Only set `db.result` in breadcrumb with sensitive data opt-in (#7432),1,1,1,0
+75d6b03fe68cca8c7892c312831af33eeb7c8a30,1788878329,fix(tracing): Make `functions_to_trace` work when streaming spans (#7430),1,2,2,0
+f4d4af70919c13199e72097c4cc146bcdc886352,1788876148,fix(aiohttp): Preserve SigV4-signed propagation headers,3,4,3,0
+02f93c0694845a6c892b5944d6f16d38624a1b22,1788766293,"fix(mcp,langchain): Add mechanism to captured exceptions (#7226)",1,1,1,0
+2f5afdaa42ccdc4b362d2c38bfbec562589be177,1788428280,"fix(httpx,httpx2): Always capture breadcrumb (#7351)",1,42,3,0
+959bad78e77b6232825fa02b1492b6b121550d20,1788422501,fix(openai): Read `input_text` parts for the Responses API (#7333),1,3,3,0
+61db0dc47c4b00aab979c48c8bf9720e4b77c004,1788181945,fix(aiohttp): Gate server request query_string via data_collection option (#7300),1,1,1,0
+e1175deae88ff10e0e0504ba662b686be0f62501,1788179727,fix(integrations): Gate REMOTE_ADDR on data_collection.user_info (#7298),3,3,3,0
+a9f7946b62b2b963b8111c7ba1cab1be885382b3,1787917524,fix(boto3): Fix botocore SigV4 failures caused by post-sign trace propagation (#7050),3,5,3,0
+8fae8a6e6eabc3faee1af3e843be1c708257707f,1787840122,fix(starlette): Use `url` transaction source for host routing (#7266),1,8,4,0
+1ec2d5d8da968a5681cf751a73aff0cf8251a397,1787768865,fix(starlite): Gate request body collection on data_collection experiment (#7260),1,1,1,0
+6875bb6a9541d7281aa7f4edfb037697a21381e8,1787761133,fix(litestar): Gate request body collection on data_collection experiment (#7259),1,1,1,0
+0f466b02d5c9a444ee36c9208845e4d353d55529,1787761133,fix(aws_lambda): Gate request body collection on data_collection experiment (#7258),1,0,0,1
+728a7e30a0cbef858e6a2c92362b06aadc09b861,1787761132,fix(gcp): Gate request body collection on data_collection experiment (#7254),1,5,3,0
+d2bd83f53e40bcb38cf1207f3d269aa33a70bd0c,1787761132,fix(starlette): Gate request body collection on data_collection experiment (#7253),1,8,2,0
+f070b6a6533ce5c108d3a8a912e87ecf193928b7,1787761131,fix(fastapi): Gate request body collection on data_collection experiment (#7252),1,9,2,0
+36ac99edd0ddcef4cf9ec79c04e23856f760c288,1787761131,fix(dramatiq): Gate request body collection on data_collection experiment (#7250),1,6,2,0
+9820bf949fb8cd967dc2b84e090dcfbd11f4f10f,1787761130,fix(aiohttp): Gate request body collection on data_collection experiment (#7249),1,1,1,0
+15f4bda71b068cfce11f9f700f5bf83d4ac93ff1,1787751687,fix: Allow to correctly compare parsed versions (#7184),2,6,2,0
+9147b3c8bf03072e0ed2af8fc4c58507a700a286,1787591685,fix(starlette): Set transaction name on current scope in sync handler (#7201),1,1,1,0
+cf426adb428dd693089c745f51ffadacd9cf98cf,1787581740,fix(openai): Check `Response.output` is a `list` before iterating (#7238),1,3,2,0
+df4ec02a1b4bfc50f6218908fe497dd0ec566801,1787575066,fix(logs): Don't stop sending auto-collected logs when `enable_logs=True` (#7237),3,14,3,0
+11a8b8569924f766d1499d522b74748278b5d4d3,1787571666,"fix(langgraph,huggingface_hub): Gate `gen_ai.response.tool_calls` on outputs, not inputs (#7208)",1,2,1,0
+a4bfb12ba5e65e4985723c31f315a54c2e98a3c6,1787571666,"fix(anthropic): Gate `gen_ai.response.tool_calls` on outputs, not inputs (#7207)",1,6,1,0
+14d2cd09ba37d6d8a8c9de63c8c3c5948be3d96b,1787571666,"fix(openai): Gate `gen_ai.response.tool_calls` on outputs, not inputs (#7205)",1,3,1,0
+77180f40fe195dcaeb93a15992e8911b36ac013f,1787571665,fix(langchain): Use `gen_ai.tool.definitions` attribute when data collection is enabled (#7204),1,5,2,0
+8ad1b762254f16ba7c590fafa264add9e3f4f883,1786535415,fix(ai): Gate response tool calls on the gen_ai inputs setting (#7174),2,8,3,0
+488f971be9e72b0c6a31971f0a22d71984b6a2a0,1786353811,fix(langchain): Stop double-counting usage in multi-candidate responses (#7064),1,9,4,0
+446a1d5d0838df306abf956769fadfacc2f09f80,1786096485,fix: Do not let exceptions in before_breadcrumb bubble up (#7133),1,3,1,0
+65ec535a0b68daea4bb0fb4f74548f8103bebaea,1786086686,chore(huggingface-hub): Fix chat completion stream type (#7070),1,5,4,0
+3e163b1a5a775340d88a6186c450e3f69375bc01,1784817298,fix(sampling): `sentry-trace` should take precedence over baggage (#6863),1,17,1,0
+96672844070ab894cd690eabf997752686efc3dc,1784797121,fix: Include query string and fragment in `url.full` span attribute (#6861),3,9,5,0
+4524b65d4118f497e4fc497b9bba25a0359847b4,1784708093,fix(tracing): Stop setting `NoOpSpan` on scope in the streaming trace lifecycle (#6844),1,2,2,0
+3a50950e632d9923f45a9b6fb18d89e1f27badad,1784660656,fix(tracing): handle exceptions raised within traces_sampler and other callbacks (#6853),3,17,6,0
+5ba869c03908edde69b2c6526bdd5f03a37bfef4,1784204075,fix(tracing): Skip child span creation in streaming path when no current span (HTTP clients) (#6811),4,76,13,0
+efddaab9211769982e0c1874e2fb77b0db88b4cd,1784202677,fix(tracing): Skip child span creation in streaming path when no current span (task queues) (#6814),4,5,2,0
+b199a9eea34d7107d81714ca2d1c759f3a6e7e0e,1784135888,fix(tracing): Skip child span creation in streaming path when no current span (misc) (#6815),4,7,1,0
+d695a6eb6ab6a81251d1abec12b61456b786a566,1784128137,fix(tracing): Skip child span creation in streaming path when no current span (databases) (#6808),5,40,9,0
+dbf5d03f30d97cffd12116e09a34df7b4c2fdafe,1784127957,fix(tracing): Skip child span creation in streaming path when no current span (web frameworks) (#6810),6,14,2,0
+5c1403440a25999f7d6ce69fcb106205be0b8322,1784058181,fix(tracing): Skip child span creation in streaming path when no current span (django) (#6809),7,3,1,0
+153230e6b426f7e7ae1c5d518926f457bcc67db5,1783934817,fix(tracing): Fix unsampled/deferred trace propagation in span streaming (#6757),2,18,5,0
+ef9a569e0b7c18b9dc6c039001e9361092fdc3ef,1783926921,fix(tracing): Set `sentry.op` to function in new trace decorator (#6796),1,2,1,0
+e2dd16256e8e2c8a62d48bbe311a3f2bd57503af,1783425523,fix(starlette): Don't overwrite user set during request in AuthenticationMiddleware (#6760),1,1,1,0
+99854bd309d13077bf8ecffe1e0d23729a7bf7a7,1782913923,fix(tracing): Take first sentry-trace header in case multiple are supplied (#6722),1,0,0,1
+171aa1646187b79e2a85ce1177a65e509333a8aa,1782831128,fix(django): Avoid `ValueError` in async middleware `process_*` hooks (#6698),1,7,3,0
+7024d199a564dafb4da50f6e7a462b8e2c20e385,1782825129,fix(scope): Drop None user attribute values in set_user (#6692),1,1,1,0
+7ce81ec95e428f0263c978e15d2890eea5710083,1782473664,fix(stdlib): Gate url.full and http.query behind send_default_pii (#6666),1,4,3,0
+94fe8d43c40ffe9d8097e3102d86a75677317125,1782473647,"fix(boto3): Gate url.full, url.query, url.fragment behind send_default_pii (#6674)",1,1,1,0
+3434c4715aa6410bcc6eac76712aca22dcf3d8bc,1782472718,"fix(httpx): Gate url.full, url.query, and url.fragment behind send_default_pii (#6668)",1,2,1,0
+26032101c87ed62b01958a914eb673bb482f5b33,1782472706,"fix(tornado): Gate url.full, url.path, url.query on send_default_pii (#6664)",1,3,1,0
+4296334be1e97fae197f0b4cfb8bac2eda626abe,1782472690,"fix(sanic): Gate url.full, url.path, and http.query behind send_default_pii (#6663)",1,3,1,0
+fee5f8a404e49e7e3a0bd0d364b1cafa139c1317,1782472238,"fix(starlette): Stop duplicating `scope[""root_path""]` in URLs (#6579)",4,16,6,0
+72a7248737714bc8cbf8bec06b1d84cfff17d582,1782392880,fix(asgi): Add url.path to ASGI request span attributes (#6652),1,0,0,1
+07451d65111215928baeaee784ac795f26a45a1b,1782391770,"fix(aiohttp): Gate url.full, url.path, url.query on send_default_pii (#6650)",1,8,1,0
+68e5ea7783dc0563cb56d7f9f2d2f3998e5ea463,1782391751,"fix(wsgi): Gate url.full, url.path, and http.query behind send_default_pii (#6654)",1,4,1,0
+e7262e9578b220b1ee13ea6f3e9c204d10100cf8,1782299792,fix(pymongo): Add db.query.text to streamed query spans (#6637),1,0,0,1
+c04b9445fc514850fefd2505fe088464bab9633a,1782232432,fix(asyncpg): Add db.query.text to streamed query spans (#6633),2,0,0,1
+bb1451b622f8b2f0c0659a00ab4fa51c35650969,1782201222,fix(langgraph): Ignore `GraphBubbleUp` exceptions (#6608),1,4,2,0
+4340e54f6a6c4cee68f5ae3b733732932febb91c,1782200968,fix: Stop unconditionally importing `contextvars` (#6625),1,14,2,0
+dafa2bd4b1a4848732d1d37ad0c2b4fda6f8eb7a,1782143599,fix(asyncpg): Use distinct span ops for cursor iteration and fetch to prevent N+1 false positives (#6609),3,4,3,0
+72a57de789777a7b0b836ef1225463478cb7df6a,1781612384,fix(flask): Set user data on scope at request start (#6566),1,17,6,0
+6a4c3a1cb84a94b30ff1c0648e127dcf80bd83f8,1781611342,fix: Remove 0000 trace_id fallbacks (#6570),1,7,4,0
+6bcfb9cf7e8e00a009bcd5ba4e1cb00f3fffe2d9,1781544239,fix(fastapi): Prevent double wrapping of sync handlers on FastAPI >= 0.137 (#6569),1,0,0,1
+72d972c176a1d41a8179b6666ca723de665399b5,1781536485,fix(fastapi): use effective_route_context path for prefixed routers (#6572),1,3,1,0
+62af5150d3e7c4c8e312488915fac1bac1682238,1781270050,fix(serializer): avoid creating reference cycles on every call (#6563),1,68,13,0
+f17dad95f33f59aa65bf023a4435e059c4145d37,1781189474,fix(asgi): Gate query string and client IP behind send_default_pii (#6501),1,6,1,0
+dccae6952ea050ec529819f28f6fa4232a0b02e5,1781167710,fix(user): Set `user.ip_address` on telemetry if present (#6555),1,0,0,1
+3bbd78d4fe3a2803839d8091ecc435136bd83363,1781005383,fix(fastapi): Stop eagerly consuming request bodies for streamed spans (#6286),2,44,12,0
+f655e664cc38c7e50501f175604a4a23e0ec6a39,1781003685,fix(starlette): Stop eagerly consuming request bodies for streamed spans (#6282),2,40,12,0
+afff0e23a44e0f264fdd7c50aa0d1af63c1aca41,1780922735,fix(rq): Restore `functools.wraps()` for patched functions (#6532),1,0,0,1
+0788e40038c6bdc3f2c26b5f54276955c62030dd,1780906195,fix(api): Only emit API mismatch warnings when client is active (#6520),1,2,1,0
+baae950e025dca004d5c266dd2c30f2f8e430b91,1780664647,fix(arq): Never capture control flow exceptions (#6507),1,0,0,1
+6bee14761178142b47a65174150bf9e1a96802cf,1780381269,fix(utils): handle image_url string shorthand in _is_image_type_with_blob_content (#6478),1,2,1,0
+53249b34d6699b4f830e61a22c219d3c6300dc60,1780309931,fix(tracing_utils): handle baggage values containing '=' in from_incoming_header (#6450),1,1,1,0
+41ff92e7d355cd12c0a862b8ed425d02b374ef91,1780309044,fix(client): guard against dotless qualified_name in _setup_instrumentation (#6452),1,0,0,1
+1f3f3eb98cf3bacc7d237d2033200bd1b3db0d24,1780292524,fix(sampling): Attribute `backpressure` as unsampling reason more accurately (#6445),1,4,1,0
+8d442df82a9633de7023ce9e8dd07d5fbef08c50,1780047537,fix(span-first): Set `user.ip_address` on all streamed spans (#6434),6,15,6,0
+a08ce8e2485917df7e80e37f5ae93caa308b2720,1779797684,fix(huey): Fix group and chord handling in enqueue (#6392),1,5,4,0
+4446ec05d3b941016eb5cbb002d7a8d7cba53b27,1779452655,fix(strawberry): Wrap yields in try-except to ensure span cleanup (#6381),1,10,3,0
+ad16009aff9fb0c9d54a473cd392137a0e0be285,1779448804,fix(anthropic): Do not set `gen_ai.response.model` to `None` (#6312),1,1,1,0
+0af4a8b4944a84624777072a6d39ce4ca3e46c71,1779343443,fix(serializer): Don't call `__iter__` on arbitrary sequences (#6304),1,2,2,0
+c44340a69f6cab619dd8bf0c226566dc051fe871,1779285823,fix(asyncpg): Use Sentry span attribute name conventions (#6306),1,15,2,0
+46c6f018b144166b5abfc1192984a4971e857f9f,1779281648,fix(openai-agents): Stop setting transaction status when child span fails (#6303),1,21,5,0
+4f3b56a8c61a39fadc2e05f9791b021bdc133728,1779268763,fix(langchain): Stop setting transaction status when child span fails (#6301),1,9,3,0
+a85ef4387b82be0b4ea3e4eb6e905f212fc1f1a0,1779268370,fix(cohere): Stop setting transaction status when child span fails (#6300),1,3,2,0
+7a3781a523805e9727c6b20c987bee67fb4f78f9,1779262453,fix(strawberry): Fix `AttributeError` on `graphql_span` in `resolve` (#6289),1,20,4,0
+3142b16e1f5b586bd9a0c36e915202095e68c9e4,1779193557,fix(boto3): Guard setting method (#6288),1,1,1,0
+b6c2b169896de931491ed1af1db71fbb47966c93,1779115047,"fix(integrations): Auto-wrap root gen_ai spans for openai, cohere, langgraph, huggingface_hub (#6285)",3,11,9,0
+3684f010881035c0d93b6f147458446950a4d853,1779098022,fix(langchain): Catch `TypeError` on `langchain.agents` import (#6268),1,1,1,0
+7b2cd99879fbacca9c51db71ad48120dfba51d9e,1778845883,fix: #6267 - addresses memory leak in SentrySpanProcessor in OTEL integration (#6271),2,1,1,0
+0e47eadedea808a4ca7865a480552872208be890,1778589255,feat(asyncpg): Add cursor span support via BaseCursor method patching (#6252),1,13,3,0
+640c48d444c2e90d7a42d6f85e9e571cd9e9c88b,1778237289,fix(openai): Guard against `choices=None` (#6216),1,4,3,0
+16902363a76e1c69436a47ab02bd4133b184578a,1778153884,fix: Make sure `http.server` spans are segments (#6230),3,2,1,0
+3971a126b6d4e1d16457661a9a90e3ced0e9b4fa,1778140887,fix(stdlib): Instrument response body read for chunked HTTP responses (#6202),1,18,6,0
+e2b3ac085c8a513f30eed83a535057deab7aa85b,1777994628,fix(openai): Stop setting transaction status when child span fails (#6192),1,7,4,0
+b1d5b72ce5dd399085a498c28f1f00381673ba3e,1777993147,fix(openai): Only finish relevant spans in Responses patches (#6191),1,7,5,0
+961eee27deac7d7a4b08aaf0718d97e226a89b04,1777992321,fix(openai): Only finish relevant spans in Chat Completions patches (#6190),1,2,1,0
+ae2cf7c2147b9aa132ad7c455237d77b933bb4e0,1777991145,ref(openai): Separate sync and async embeddings patches (#6189),1,38,4,0
+3660ced1529935d6e6b735b4b4c2f9de932b6529,1777990223,ref(openai): Separate sync and async Responses patches (#6188),1,39,4,0
+90e8c5e8193a8bfd36d74b260b5f14dbcba7f76b,1777989429,ref(openai): Separate sync and async Chat Completions patches (#6187),1,39,5,0
+98294ceeb77376237ce9c4cac66b1925adb37f54,1777556801,fix: Introduce `_get_current_streamed_span()` to keep types backwards compatible (#6177),6,44,12,0
+fc3eab43a6ee9af6fced602d5c56467e2d690603,1777533078,"fix(metrics,logs): Don't attach `span_id` if no active span (#6162)",1,3,1,0
+2b30adda30e4b56fb11f32cf1e9546e3eedb51ff,1777444875,fix(httpx): Consistently early-exit when adding request source (#6151),1,2,1,0
+7d378a86756cb06eaef801d297d88b32abb9e156,1777363304,fix(tornado): Make sure context manager doesn't double yield (#6152),1,0,0,1
+bb7865d362ea439a7407ebc956a4e3748387e5d9,1777291403,fix(httpx): Set `code.namespace` and `code.function` instead of `code.function.name` in span streaming (#6150),1,3,2,0
+ce42d79ab23f141444a334c7fe42f95dcfaa2ff3,1777276368,fix(asgi): Use `inspect.iscoroutinefunction` on Python 3.14+ (#6135),1,3,1,0
+750a5688c86e0677528d925ef43537f152a8c6da,1777276026,fix(starlette/fastapi): Use `inspect.iscoroutinefunction` when Starlette does (#6134),2,5,2,0
+5800f4320b37bcefa4994e5f8357a45aac265871,1777274939,fix(quart): Use `inspect.iscoroutinefunction` when Quart does (#6133),1,3,1,0
+22fc6a6de24216255d89a65cfaa7c4b897eb29ca,1776871852,fix(langchain): Record `run_name` as `gen_ai.function_id` for text completions (#6073),1,3,1,0
+e9f9db5cfa785e93bfa105c8d524ab6b234bc08d,1776843074,fix(langchain): Set agent name as `gen_ai.agent.name` for chat and tool spans (#5877),1,75,6,0
+047a516ff3595f4a7b1a9e5f7dc72f33194d81b5,1776340580,fix(grpc): add isolation_scope to async server interceptor (#5940),1,22,6,0
+fe7e848e6bb0271797b562662cd1561baf173a6a,1776251072,fix(profiler): Stop nulling buffer on teardown (#6075),1,2,1,0
+af3a297c5c12cadebc51e89179b8111250c530a3,1776079325, fix(huggingface_hub): Stop setting transaction status when a child span fails (#5952),1,5,4,0
+301a879f58fca399e51a849bd66b6836f5622e56,1775722266,fix(anthropic): Capture exceptions for `stream()` calls (#5950),1,10,2,0
+0b990da2026b1d26a1bff0a19a972e68dd7fc04d,1775721591,fix(anthropic): Stop setting transaction status when child span fails (#5717),1,4,2,0
+45abbe3b6d2ec50f6fecaf93227d2f13f40dedb6,1775720799,fix(anthropic): Only finish relevant spans in .create() patches (#5716),1,17,3,0
+9cb8aa40f8ecfe9f0fa98848c8068e91a75736bb,1775719948,ref(anthropic): Separate sync and async .create() patches (#5715),1,42,4,0
+4a056c04116d84b8928c6137aafbcad5ebf304e1,1775672282,fix(wsgi): Respect HTTP_X_FORWARDED_PROTO in request.url construction (#5963),2,13,2,0
+ae2866923f9a4e2046f54e86c9151a937986ac27,1774948893,fix(openai): Only wrap types with _iterator for streamed responses (#5917),1,187,12,0
+75163096369e9293407411e06aa071783d763381,1774875673,fix: Add cycle detection to exceptions_from_error (#5880),1,0,0,1
+34e4a8b3d8f36a314c2e790db748e841ed881c7c,1774519739,fix(openai): Always set `gen_ai.response.streaming` for Responses (#5697),1,4,3,0
+2dad6dc07c5c0bf0431ec8c158d94dd654a5e0dd,1774518572,fix(openai): Simplify Responses input handling (#5695),1,15,1,0
+09728a5190944e36c537833ca12cd619e44bd46d,1774517285,fix(openai): Use `max_output_tokens` for Responses API (#5693),1,2,1,0
+b491a5d23dc50ea2e2e244b420e79d4a992f350f,1774516302,fix(openai): Always set `gen_ai.response.streaming` for Completions (#5692),1,4,3,0
+5c970e752593de2145c5d7768b84848144e663aa,1774515357,fix(openai): Simplify Completions input handling (#5690),1,12,1,0
+f4634affb79c072369070f67c2daf473aa49544f,1774512392,fix(openai): Simplify embeddings input handling (#5688),1,29,1,0
+b2b42df8e64bca8b5627d8cbb1533e894a5db74a,1774259370,fix(starlette): Catch Jinja2Templates ImportError (#5741),1,1,1,0
+8d56b30b6f1a4fff18dfd029c78ac8ec2aa2c98c,1773915874,fix(anthropic): Set exception info on streaming span when applicable (#5683),1,67,6,0
+6d33d363a1a862495d717212a5bca8eb7234ad65,1773842026,fix(anthropic): Patch `AsyncStream.close()` and `AsyncMessageStream.close()` to finish spans (#5675),1,46,4,0
+8203912122f06c954078aee940af7b3a415c5be3,1773840025,fix(anthropic): Patch `Stream.close()` and `MessageStream.close()` to finish spans (#5674),1,43,5,0
+6ea663f71d404bf7a261f31a22602ed85fb93544,1773663738,fix(langchain): Wrap finish_reason in array for gen_ai span attribute (#5666),1,1,1,0
+6345af9598de0dd730e85048e5fc68733bbd8b98,1773653380,fix(ai): Truncate list-based message content in AI monitoring (#5631),1,2,1,0
+2ce933d37dbed43185b4287352866f6980d8a39a,1773649694,fix(profiler): Prevent buffer race condition during rapid start/stop cycles (#5622),1,4,2,0
+c84b6d83d9774bef943f920959887b822a27097a,1773411252,fix(anthropic): Close span on `GeneratorExit` (#5643),1,85,2,0
+5c85d7d92cabfa04776ea5f2379c10838a8f9440,1773136097,ci(httpx): Resolve type checking failures (#5626),1,3,1,0
+f665331302739f6ce09f91bda9b028eec660be40,1772723773,fix(utils): Avoid double serialization of strings in safe_serialize (#5587),1,1,1,0
+35070ce497bd01707d76dd3b6ada9ef4506176c5,1772546700,fix(celery): Propagate user-set headers (#5581),1,0,0,1
+7a02bde853732174d1a33ab009bac47b56e5f48f,1772463693,fix(openai): Attach response model with streamed Completions API (#5557),1,0,0,1
+09675e36a3fe5ef78eeb959aeefb36f522b6de2c,1772462599,fix(openai): Attach response model with streamed Responses API (#5554),1,0,0,1
+c56f1f71f7a73d4a2a56378d8232d3ee59d3c0db,1772196191,fix(wsgi): Do not wrap file responses when uWSGI offload-threads is enabled (#5556),1,1,1,0
+fa88d92049de0f7136e3fb19330b3721adc1dd0f,1772020491,fix(httpx): Correctly append baggage in async client (#5530),1,4,1,0
+bd0fc70f1e5f3b71c549d996dc3be9e01ab86ee8,1771923611,fix(grpc): Read method from handler_call_details for grpcio >= 1.76 compat (#5521),1,5,2,0
+594dce5a824e489a8f6f29370f634fb7cd8bb1a5,1771852811,fix(openai): Avoid consuming iterables passed to the Completions API (#5489),1,7,2,0
+d52e511ac0b06029a1cd39285f605f9aacaaa2e2,1771852654,fix(openai): Avoid consuming iterables passed to the Embeddings API (#5491),1,16,4,0
+aaf5c4793c9fd797c53f646f94deb6d34213465e,1771597014,fix(anthropic): fix token accounting (#5490),1,2,1,0
+1ab6e3d6354a42d77c9b4a561603299d4d1aae00,1770369362,fix(celery): Close the connection we're reading driver_type from (#5427),1,4,1,0
+78eca96e1d3c2b5fb4b89261048ca52f1d680e57,1770204863,fix: Fix list attribute type (#5417),2,13,1,0
+78c6011c7637e511f03ebfe4f7fd79755c4910f0,1770114677,fix(anthropic): Token reporting (#5403),1,57,5,0
+8fd735b5e047ceaf2b9c335a7c10462c12365ec4,1770114350,fix(openai): Token reporting (#5406),1,3,2,0
+33cb268baac35161fbc0355505a0808274df9448,1770030088,fix(span-streaming): Warn about thread usage if any batcher is active (#5408),1,0,0,1
+e061eb1b9a4ef1be698e0f17bd064d40baa8bfeb,1769762144,fix(arq): handle settings_cls passed as keyword argument (#5393),1,5,3,0
+ea8e51f87f7a71929fba0eb6986a6d4b19ea89e0,1769694321,fix(google-genai): deactivate google genai when langchain is used (#5389),1,1,1,0
+ae8f065297c55d8337510f644db2c5c1ae0ca829,1769680994,fix(dramatiq): cleanup isolated scope and transaction when message is skipped (#5346),1,0,0,1
+d4db6d32d6f8785178d9fc2fbf819e6e1af44cce,1769591882,fix(ai): Keep single content input message (#5345),2,1,1,0
+141eaaa3bd57d93dcb920063fe88805035625c84,1768555459,fix(integrations): Anthropic: add content transformation for images and documents (#5276),1,11,2,0
+8a48ad2424c4322b10603da53c1f156580139740,1768555340,"fix(integrations): langchain add multimodal content transformation functions for images, audio, and files (#5278)",2,1,1,0
+6db0eb746219712956688725387e255f72344715,1768481183,fix: Stop suppressing exception chains in AI integrations (#5309),5,40,8,0
+93855e71ff128e9b72b2521b4877061d73e7d447,1768398753,fix: Send client reports for span recorder overflow (#5310),1,5,2,0
+b0885b88f4fdf9878ae75cf1b745ff17f6c9cd81,1768312212,fix(grpc): Derive interception state from channel fields (#5302),2,4,1,0
+a350506948ad12ffc6d564cef3985f0dd5435b20,1768298542,fix(threading): Handle channels shadowing (#5299),1,2,1,0
+01363cc5986d1605affe83e9f87abfb6cbbcf190,1768298196,fix(ai): redact message parts content of type blob (#5243),2,0,0,1
+de7854e26edc946a43ebe86db0aac7fd0103f998,1768232527,fix(gql): Revert signature change of patched `gql.Client.execute` (#5289),1,3,2,0
+d54edff82f56d5977f16573871473b763e0740ff,1767951137,fix(ray): Guard against module shadowing (#5254),1,1,1,0
+0e2e1345bd2e3f66d8fcb7c891b994fbf9ca354b,1767949146,fix(pure-eval): Guard against module shadowing (#5252),1,4,1,0
+d781b8871cd97f7210ab930ac8f3a67a7cae7847,1767947515,fix(clickhouse): Guard against module shadowing (#5250),1,19,6,0
+3d83b3912a59406babb15d198e3ad6dd887e4ab9,1767858297,fix(ray): Keep variadic kwargs last in signatures (#5244),1,10,1,0
+f5c51fc4a580d2d7aca30a6e1c33248b5f05ddb4,1767793374,Fix openai count_tokens (#5281),1,4,3,0
+4cb73e9db007aa2eae777c2e1590ad768acb49e7,1766049298,fix(opentelemetry): Gate third-party imports (#5247),3,33,4,0
+256b5d6022da14296e621d57e0267e2cf598eacf,1766048085,fix(grpc): Gate third-party imports (#5246),2,20,2,0
+c9f06b736dc55239ab8ebc55c081a8c0da945486,1766047399,fix(trytond): Gate third-party imports (#5245),1,2,1,0
+a29b42171e68403754113b57701b3a97152247ec,1765891031,fix(logs): Set `span_id` instead of `sentry.trace.parent_span_id` attribute (#5241),4,5,1,0
+5606bb3e58e1c27e2c1e48d6dc69e09e30469897,1765888655,"fix(logs, metrics): Gate metrics, logs user attributes behind `send_default_pii` (#5240)",1,2,2,0
+a6821989907f3c06bd8b79a8e0223a2e38ec7620,1765788516,fix(ray): Actor class decorator with arguments (#5230),1,0,0,1
+01f4edc33f5dcea7ead5654af5480a0d4f6e3983,1765533933,fix(django): Set active thread ID when middleware spans are disabled (#5220),2,1,1,0
+2ce4379d541c2d85b868b3f219c418d0b3b21d49,1765369803,fix: Don't log internal exception for tornado user auth (#5208),1,2,2,0
+b61383b47ade246f23d01c4b7c6335c323042010,1764940287,fix(integrations): add values for pydantic-ai and openai-agents to `_INTEGRATION_DEACTIVATES` to prohibit double span creation (#5196),1,0,0,1
+9a9fbfef0b1d3940b16cef128b24996583072dd5,1764686197,fix: Make PropagationContext.from_incoming_data always return a PropagationContext (#5186),2,7,4,0
+4df00564dc0b0a11904c52ab2c41f540598c46e4,1764671342,fix(integrations):  anthropic set `GEN_AI_OPERATION_NAME` (#5185),1,0,0,1
+6c6705a3d990559a80a48477a873d3171b928b12,1764608626,fix(spotlight): align behavior with SDK spec (#5169),2,33,7,0
+176c7d4b9638a072a426cd06135f8e94ffbd5fb6,1764321755,fix(langchain): add gen_ai.response.model to chat spans (#5159),1,1,1,0
+828e513e566b69a5fcced2bb261b85f5031bb4b3,1764247199,fix(integrations): add the system prompt to the `gen_ai.request.messages` attribute (#5161),1,4,2,0
+adab5acea4f4fbd88ec7ae15c0f4d7c4a51fb699,1764085696,Remove unsupported SPANSTATUS.(ERROR|UNSET) (#5146),4,11,2,0
+eb98edf1190560f5ff0400595ae19b0f4547e190,1764061151,fix(ai): Handle Pydantic model classes in _normalize_data (#5143),1,0,0,1
+145773bd2ce698e174fa75a3607f7390dfb958d7,1763633503,fix(integrations): improve embeddings support for openai (#5121),2,3,2,0
+c68c3d6b5152b879bc107f76d9a9c78e95792235,1763471237,fix: Cast message and detail attributes before appending exception notes (#5114),1,1,1,0
+14aff96f8a96b5ffc9003bcedab7993c2382c82a,1763469724,fix(integrations): ensure that GEN_AI_AGENT_NAME is properly set for GEN_AI spans under an invoke_agent span (#5030),1,56,4,0
+c4d0ba8b37dbe1b3a08f0c199b6201fd14ef6204,1763449722,fix(logs): Update `sentry.origin` (#5112),2,2,2,0
+c747043a8c812745268fa9b89e59ef38b5117a00,1762851798,fix(openai): Check response text is present to avoid AttributeError (#5081),1,1,1,0
+26391d61b26ecb69bf9d5779957fa68706068530,1762416045,fix: Add hard limit to log batcher (#5069),1,1,1,0
+faa327c8de4cdf01052e1e984b64405296cccabd,1762352445,fix: Add hard limit to metrics batcher (#5068),1,2,1,0
+d0e7d1432b769a474643d3d4a688e4558c21b50c,1762263650,fix(integrations): properly distinguish between network.transport and mcp.transport (#5063),1,1,1,0
+7264a9f7881a75e876bdac9fb0c632b83732ef57,1762176374,Fix NOT_GIVEN check in anthropic (#5058),1,4,1,0
+d7ccf06aea28c709abd3d6e7002951c4fa169fe2,1761723249,fix(django): Improve logic for classifying cache hits and misses (#5029),1,3,1,0
+6e06a07467b7b808699d67e8b71bc5ec2fbc9f6f,1761637354,fix startlette deprecation warning (#5034),1,1,1,0
+e6366194f61fdae97e7867c6457b67ac9a77014c,1761636943,"fix(strawberry): Remove autodetection, always use sync extension (#4984)",1,8,1,0
+b12823e1fd287889d09367f52fdc2cb572a0f48d,1760949239,fix(gcp): Inject scopes in TimeoutThread exception with GCP (#4959),1,1,1,0
+1ad71634fa8d72b30c387f65966442c9438cd873,1760943039,fix(aws): Inject scopes in TimeoutThread exception with AWS lambda (#4914),2,1,1,0
+2e259ae9e01a3240ab255415160f06c997c4422a,1760707469,fix(ai): add message trunction to anthropic (#4953),1,5,2,0
+cc432a6f301c24612ee9d4d38003afe6e8589a65,1760704230,fix: Default breadcrumbs value for events without breadcrumbs (#4952),1,1,1,0
+843c062903ae683bb2438f00c261bad4d215decd,1760703280,fix(ai): add message truncation in langchain (#4950),1,20,4,0
+b11c2f2c0e1b36b7c6128eabe994f8e7257a50d0,1760692595,"fix(ai): correct size calculation, rename internal property for message truncation & add test (#4949)",3,14,1,0
+814cd5a0bc8700478526796da53fd9217223d042,1760621203,fix(ai): introduce message truncation for openai (#4946),4,7,4,0
+ca4df942041810c397d44028e5fec8e6c570b101,1760620880,fix(openai): Use non-deprecated Pydantic method to extract response text  (#4942),1,1,1,0
+97d675655fd44a444623004afab7903026f41bef,1760094360,fix(Ray): Retain the original function name when patching Ray tasks (#4858),1,4,2,0
+f32e391a6fe22cc1d26c093e63ac4499e52b9d68,1759925544,feat: Add concurrent.futures patch to threading integration (#4770),1,8,1,0
+b1dd2dcf3b63c73ab91f25ca217a28cf3ea7f6e9,1759920115,fix(ai): add mapping for gen_ai message roles (#4884),5,8,4,0
+bf77a86b92edc8b281b32df99efb6c438e746b18,1759750043,fix(litestar): Copy request info to prevent cookies mutation (#4883),2,2,2,0
+808c1805c0253fe18a21156fb57a219ef2f71acd,1758700309,fix(AI): Make agents integrations set the span status in case of error (#4820),8,10,7,0
+e52c3b117a404fb7755feced02680d29e421b0ee,1758699446,fix(langchain): don't record tool call output if not include_prompt / should_send_default_pii (#4836),1,8,1,0
+43293832af8fd30f3fd18ef9206ba52c78fc5a52,1758105752,fix(Django): Avoid evaluating complex Django object in span.data/span.attributes (#4804),1,1,1,0
+0df7f4508ceb45d146143f2ff95d37c0c54e7b74,1757939683,fix(logs): Expect `log_item` as rate limit category (#4798),2,2,1,0
+a6a2f930ff95807d64ff5bfb892435b3d06cdd2e,1757599078,Add log message when `DedupeIntegration` is dropping an error. (#4788),1,1,1,0
+6463f73e48abd3fc30d26ff07ae60fb65dc38a2a,1757432146,fix(profiling): Re-init continuous profiler (#4772),1,3,1,0
+20f0f848fb7b2520c0b6082597adcce7fbdd8cee,1757405684,fix(langchain): make new langchain integration work with just langchain-core (#4783),1,1,1,0
+f702ec94badc17bd09d7d3ccf7414fde01a173c8,1756885495,fix: Constrain types of ai_track decorator (#4745),1,3,2,0
+b1a8b6333ceafd116fbaf1f50e1e14967f5d9f94,1756815276,fix(openai): Avoid double exit causing an unraisable exception (#4736),1,4,3,0
+bf4d921a5d779076e693545652359b4c0668f384,1756470030,fix(logs): Do not attach template if there are no parameters (#4728),1,2,1,0
+8787ee4d0e1250c3ff1f85aca215c0151873c089,1755665594,fix(tracing): Do not attach stacktrace to transaction (#4713),1,2,2,0
+3ef02a11544c238ae8d2c7399f6b2d9c16419aa2,1754581032,fix(clickhouse): Don't eat the generator data (#4669),1,2,1,0
+fd7dca446da0815e1491a5ec2acdb67e630646fd,1753787819,"fix(celery): Latency should be in milliseconds, not seconds (#4637)",1,0,0,1
+1b4f8d3b1ab070b7b279d72c70e8f28488efe89c,1753193374,Fix threading run patch (#4610),1,1,1,0
+7b028b6c83c4d8ad9191864f25ef7d34ad95b111,1753095650,fix(integrations): allow explicit op parameter in `ai_track` (#4597),1,2,2,0
+d32e2eed6e2db041301ba43d212ca34342efd701,1753095627,fix: Fix `abs_path` bug in `serialize_frame` (#4599),1,1,1,0
+5709b25e817b9c64d729254de53d9ffd96a187ec,1752070523,"fix: shut down ""session flusher"" more promptly (#4561)",1,9,3,0
+ab2e3f08b600b22a95c3313eddd66f733e2d133c,1750845282,fix(integrations/ray): Correctly pass keyword arguments to ray.remote function (#4430),1,46,3,0
+7804260fbf3ed8f797af95d2c0bdfcfeb85b0605,1750844861,fix(langchain): Make `span_map` an instance variable (#4476),1,2,1,0
+0a2d8585f18f1d135d1f04624b702ef46fd119bb,1750844259,fix(langchain): Ensure no duplicate `SentryLangchainCallback` (#4485),1,1,1,0
+dae02180dfb095cdbd8ed7e81544ef048482d70b,1750840498,fix(Litestar): Apply `failed_request_status_codes` to exceptions raised in middleware (#4074),2,2,1,0
+d39599fc374b01a62fd702fa3adc59aac0f2b79c,1750341814,fix(profiling): Ensure profiler thread exits when needed (#4497),1,8,2,0
+449b2fa49417d6bf87ee2d245c2a55cdd26d9fe1,1750155989,fix(scope): Handle token reset `LookupError`s gracefully (#4481),1,6,1,0
+1433ec2af926b2a5f67f555533af3affdacc9f8d,1749563129,fix(logs): Don't gate user behind `send_default_pii` (#4453),1,1,1,0
+8ca298aadf19cc5e2508dae6b281bd37432a1dda,1749557849,fix(logging): Strip log `record.name` for more robust matching (#4411),1,2,2,0
+7cf4ee409ca4a86675b1dcaddcbd90af0e04be2e,1748853495,fix: fix ARQ integration error (#4427) (#4428),1,1,1,0
+385c668272c375aa19bbf1860043b88bef7a529d,1747749552,fix(grpc): Fix AttributeError when instrumenting with OTel (#4405),1,1,1,0
+9582a482fc9f4d84ee2a3ab6863eaed720821258,1747745861,fix(redis): Use `command_queue` instead of `command_stack` if available (#4404),2,4,1,0
+b2d44006e4ab6293f48d1f1aaded74b61d79b0fc,1747741007,fix: Handle invalid `SENTRY_DEBUG` values properly (#4400),1,1,1,0
+830f270791270bd31462acd879ee7a0e8a2926c3,1747659916,fix(loguru): Move integration setup from `__init__` to `setup_once` (#4399),1,24,3,0
+2f97cdaf53eee2737b6dc4aab1d99e91d33b0b76,1747644811,fix(celery): Do not send extra check-in (#4395),2,4,2,0
+eee4cac8f8ae44e5bee9364a482597680b81b52f,1747146199,fix(logs): Make `sentry.message.parameters` singular as per spec (#4387),1,1,1,0
+b96e2b64a8fd29d5b55bf419be5c299fc28956e4,1745314029,fix(integrations): ASGI integration not capture transactions in Websocket (#4293),1,12,6,0
+2d392af3ea6da91ddbdde55d18e15c24dce6b59b,1744713005,fix: Data leak in ThreadingIntegration between threads (#4281),1,2,1,0
+e71ccbf19f644fe7928db37f6e4a09e1febbc4e2,1744647542,fix(logging): Send raw logging parameters,1,5,1,0
+5689bc09fd223f80f65290e2ccb685b8acb9a5f2,1744638106,fix(debug): Do not consider parent loggers for debug logging (#4286),1,1,1,0
+2b3b82d492ece2634e23ffeb2dd589dcce284c10,1743691787,fix: Handle JSONDecodeError gracefully in StarletteRequestExtractor (#4226),1,1,1,0
+5f71872c8abf2ee0cd0f4a35e1771f0a097e6938,1743676710,fix(asyncio): Remove shutdown handler (#4237),1,12,1,0
+e4b8dae2b99d92567c42493eb34b56087708e051,1743600303,fix(ai): Do not consume anthropic streaming stop (#4232),1,4,2,0
+8b40aa04f9aa6b08d44b036ea31a3a5ca5505470,1743595630,fix(ourlogs): Use repr instead of json for message and arguments (#4227),1,7,1,0
+e432fb46684ad2cd2ec3cc350ec89ab746a741d3,1743152345,fix: Don't hang when capturing long stacktrace (#4191),3,5,3,0
+984f29a1e2007eaabd5c46d53e8efc86038de2d9,1742911468,fix(integrations/dramatiq): use set_transaction_name (#4175),1,1,1,0
+fafe8f6267738daa52a5823bd0adda05417c3fc4,1742806717,fix: Always set _spotlight_url (#4186),1,2,1,0
+12b3ca39ca48dc611207a77c63659b3a93d88445,1742488281,fix(tracing): Fix `InvalidOperation` (#4179),1,2,1,0
+5715734eac1c5fb4b6ec61ef459080c74fa777b5,1742475970,Fix memory leak by not piling up breadcrumbs forever in Spark workers.  (#4167),1,3,2,0
+37930840dcefba96e7708b19e461013a919e83a5,1741880127,fix(debug): Take into account parent handlers for debug logger (#4133),1,1,1,0
+4f51ff37a26b1e774b8050119da75074d1a1d5ed,1741879287,fix(quart): Support `quart_flask_patch` (#4132),1,0,0,1
+78db2ec6b787b89c948ca1f049b688bb6300cff5,1741878777,fix(bottle): Prevent internal error on 404 (#4131),1,6,1,0
+e8be8edb56c7d96a35c40177e5286f788daf2af0,1741788896,fix(pyspark): Grab `attemptId` more defensively (#4130),1,2,1,0
+50b1919a9ddeb19138e9a8dc3510043d5cf00e41,1741788741,Improve asyncio integration error handling. (#4129),1,8,4,0
+7deebf0883750823953e84c29e96840319e95f60,1741614615,Fix FastAPI/Starlette middleware with positional arguments.  (#4118),1,3,2,0
+8672dc1a5c98926b570977c31241fb6394aa975d,1741075820,Fixed bug when `cron_jobs` is set to `None` in arq integration (#4115),1,4,2,0
+5d26201b3809a55b8f4fed1b272329b30330e4d7,1740561201,fix(asgi): Fix KeyError if transaction does not exist (#4095),1,7,2,0
+48ebd7321c6fb2fcc9ddbd2039b1211114532768,1740066982,fix(anthropic):  Add partial json support to streams (#3674),1,0,0,1
+24232993da9f1364e0064d155dfe7006ee9b74c2,1740058697,AWS Lambda: Fix capturing errors during AWS Lambda INIT phase (#3943),1,1,1,0
+3217ccab1497d695a563019167d3878d6cd13f7c,1739285277,fix(integrations): Do not patch `execute` (#4026),4,41,10,0
+d670a150c470ef551120d89ec205a4af9df8b4b6,1739191915,Don't set transaction status to error on sys.exit(0) (#4025),2,1,1,0
+8c25c73ef8693a0d75d05e8278ee70dae7846fe7,1738313018,fix(ci): Various errors on master (#4009),1,0,0,1
+a85f0fb8ba6f235d0ca21760dbe3ab64cb46ea7d,1737374033,fix(utils): Check that `__module__` is `str` (#3942),1,1,1,0
+235f5586056acdb1eedf70f73ddea8c962d57301,1736248903,fix: preserve ARQ enqueue_job __kwdefaults__ after patching (#3903),1,0,0,1
+bb85c26a2b877965c5e0a0cd841b7f676ec2533e,1734950237,Fix cache pollution from mutable reference (#3887),2,9,3,0
+f6281f557fe62c847a0aca95eb666129e893cf32,1734694452,Fix lru cache copying (#3883),1,104,3,0
+81b806321fed9715d0c7ff227bdf22c9f1178ce9,1734137725,fix(spotlight): Use the spotlight_url passed into the SDK when loading Spotlight (#3871),1,2,1,0
+1239499b5d6274f997a890650a516f6c5538a188,1734089203,fix(spotlight): Make Django middleware init even more defensive (#3870),1,7,3,0
+5a097705411842c48358b5a797fd92723a853019,1733407601,fix(spotlight): Don't give up on Spotlight on 3 errors (#3856),1,6,2,0
+31fdcfaee7e871802f8ffef72847884e28472969,1733407102,fix(django): Fix errors when instrumenting Django cache (#3855),1,3,1,0
+50ad148803e372bdaea4815884788c28a4897974,1733399829,fix(grpc): Return proper metadata object instead of list in… (#3205),1,11,1,0
+da206237473aeb38d911d9cd86f40bd928a2a350,1732525483,Fix spans for streaming responses in WSGI based frameworks (#3798),2,39,10,0
+bd50c386527f0d014e2e3c5dea274f6836e713e6,1732190416,fix(httpx): Prevent Sentry baggage duplication (#3728),2,5,2,0
+aa6e8fd05ca5812213c96cdaf125ab3ae23726f8,1732185152,fix(falcon): Don't exhaust request body stream (#3768),1,12,2,0
+3e2885322a633398d62e8f1dae6315eefec35a34,1732031489,fix(integrations): Check retries_left before capturing exception (#3803),1,1,1,0
+01146bd3adeb220bcf6cdd7ca634d2d2bc83b18f,1732030033,fix(openai): Use name instead of description (#3807),1,1,1,0
+c2dfbcc3c3de1c32de516ec4268a602cb42e0694,1730913035,Fix(Arq): fix integration with Worker settings as a dict (#3742),1,0,0,1
+5e2d2cf7fdf367dc3bced0d4c4efe33c1046887c,1730405527,fix(tracing): End http.client span on timeout (#3723),1,4,2,0
+ce9986cb19ee80d92bdf68bee6243d5c049fdb54,1730379461,fix(http2): Check for h2 existence (#3690),1,0,0,1
+02d09346e6d070e03b828807d72485b6f23b2c11,1730222046,fix(profiling): Use `type()` instead when extracting frames (#3716),1,1,1,0
+000c8e6c4eedf046c601b81d5d8d82f92115eddd,1730204036,fix(starlette): Prefer python_multipart import over multipart (#3710),1,1,1,0
+ec88aa967212fbfe996048d8aba3beccafd68f71,1729765938,fix(profiling): Update active thread for asgi (#3669),6,9,4,0
+4839004ce7eaa78a75df976dbcec921b58babb6d,1729601505,fix(HTTP2Transport): Only enable HTTP2 when DSN is HTTPS (#3678),1,55,11,0
+336b17714c8101c5f3896915b37acbb8bca5f3fa,1729594904,fix(strawberry): prepare for upstream extension removal (#3649),1,2,1,0
+365d9cf2444832e2b1fae8a84363589fc6832dcc,1729152943,Fix flaky transport test (#3666),1,0,0,1
+891afee6dff62060fa4be27178745276cc62ee49,1729150254,fix(spotlight): More defensive Django spotlight middleware injection (#3665),1,4,1,0
+846b8b26aa94fd69565227cda3fbf107f5c4c1b1,1728994530,fix(langchain): handle case when parent span wasn't traced (#3656),1,1,1,0
+cbe0135daccbf688e5328a4aff818bed5111e242,1728897046,Fix Anthropic integration when using tool calls (#3615),1,14,2,0
+4f79aecf935fcc2c4728ae15368cac9a10687d9f,1728375739,fix(django): improve getting psycopg3 connection info (#3580),1,1,1,0
+a31c54f86eea23a5dfe8da3ee7dbe366fc7d813d,1728305628,fix: Open relevant error when SpotlightMiddleware is on (#3614),2,14,5,0
+c36f0db33af598015e2500ddc4ee66e5597c1af6,1727971080,Fix type of sample_rate in DSC (and add explanatory tests) (#3603),1,1,1,0
+4636afcaaae21a691179d0dd9d150dde3f1d0751,1727774257,fix(tracing): Fix `add_query_source` with modules outside of project root (#3313),1,11,3,0
+09c6f2a898e9e43378d9598f1938412c512ce48b,1727177939,fix(starlette): Fix `failed_request_status_codes=[]` (#3561),1,3,1,0
+26b86a5e256a54ed83060863a350f46c8522645e,1727079694,fix: Fix breadcrumb timestamp casting and its tests (#3546),2,4,1,0
+25ab10cdbc556e949b37daf95c77711604bfbdf4,1727079079,fix(aiohttp): Handle invalid responses (#3554),1,1,1,0
+0ee7c5076828ec6e0ed484ccfcc4d0d28e81c5ad,1727077925,fix(django): Don't let RawPostDataException bubble up (#3553),1,1,1,0
+ed614c0fa52ad457977e648f73bf8a2729c179ff,1726834470,fix: Don't use deprecated logger.warn (#3552),1,1,1,0
+49dd64d7db499da45746f7c947181f7bcc19d4a3,1726816410,tests: Fix cohere API change (#3549),1,2,1,0

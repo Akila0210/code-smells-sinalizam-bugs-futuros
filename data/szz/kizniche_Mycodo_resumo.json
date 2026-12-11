@@ -1,0 +1,16 @@
+{
+ "repo": "kizniche/Mycodo",
+ "sha_T": "d031f164475bf3b93c86641a334759112ad732b8",
+ "sha_fim": "ee70a111c622e2a81026fd5c1553a948acf8161e",
+ "commits_na_janela": 243,
+ "assunto_com_termo": 58,
+ "excluidos_cosmeticos": 3,
+ "fix_commits": 27,
+ "ghost": 1,
+ "taxa_ghost": 0.037,
+ "pares": 131,
+ "arquivos_T": 457,
+ "buggy": 44,
+ "pct_buggy": 0.0963,
+ "segundos": 2.2
+}

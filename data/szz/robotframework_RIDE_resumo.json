@@ -1,0 +1,16 @@
+{
+ "repo": "robotframework/RIDE",
+ "sha_T": "864c33da8624beac69903f5838cebabd329c46bd",
+ "sha_fim": "66c69cfb71d6ebfbd79fb726ee2b4b6f0c71d64b",
+ "commits_na_janela": 360,
+ "assunto_com_termo": 80,
+ "excluidos_cosmeticos": 0,
+ "fix_commits": 41,
+ "ghost": 3,
+ "taxa_ghost": 0.0732,
+ "pares": 204,
+ "arquivos_T": 405,
+ "buggy": 52,
+ "pct_buggy": 0.1284,
+ "segundos": 3.0
+}

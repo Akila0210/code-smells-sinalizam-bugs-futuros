@@ -1,0 +1,16 @@
+{
+ "repo": "beartype/beartype",
+ "sha_T": "c6a3f1acb214e5b8c41152c17ed185ea24dc47bd",
+ "sha_fim": "e789d7da874b93a6c06bf1be66870b0874379502",
+ "commits_na_janela": 623,
+ "assunto_com_termo": 5,
+ "excluidos_cosmeticos": 2,
+ "fix_commits": 1,
+ "ghost": 0,
+ "taxa_ghost": 0.0,
+ "pares": 1,
+ "arquivos_T": 327,
+ "buggy": 1,
+ "pct_buggy": 0.0031,
+ "segundos": 0.4
+}

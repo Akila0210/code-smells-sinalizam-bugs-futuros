@@ -1,0 +1,237 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+689b99c3aabf280b80601264e8c9f5bb2d38eecf,1789393554,PDF: fix inline merge_background on fg_pdf instead of its own PdfWriter (#6555),1,4,2,0
+47096f7f1bdde13e36eef0059325c8fe36dbd3fa,1789374298,sendmail: fix query performance when filtering on checkin (Z#23244045),1,2,2,0
+ce3e59e020bb0dfac95680d35699afe6088bc414,1789371524,PDF reports: Fix headers for overlong event names (Z#23239566) (#6521),1,3,3,0
+eab1efd5f496e3b57fff88ba6329f5eb4689a935,1789371332,Phone number input: Fix workaround for prefixes shared between countries (fixes #6544) (#6545),1,3,1,0
+1aea5633ebffeb6fef849657eab2e421dfdad0b8,1789144537,Discounts: Fix ManyToMany fields when cloning (#6547),1,0,0,1
+d9b5fa5b16a324aaff948814de22bcd498b7101d,1789035370,Fix incomplete warning message,1,1,1,0
+b78de6386b3fe42abe1fd6fe1b33d6dbde1a0f38,1789031852,sendmail: fix quadratic checkin query,1,2,1,0
+3635f6fb0cb28ba1cb1c2d099a75c526c88fb2fe,1788955601,Widget: Add data-fix equivalent for attendee data (Z#23202714) (#6533),1,0,0,1
+023f9104ef17045dde7844a3d965a47dbf9b86da,1788187728,Fix customer password reset rate limit (#6501),1,1,1,0
+d7aae65777a0828cd61f4c4e591aff01ab34be5f,1787643561,API: fix tax rules create default handling (#6490),1,2,1,0
+dbd971cc22432c4cdaddb85493cf40c5fb54316d,1787643491,API: fix writing old permissions on teams (#6489),1,0,0,1
+4969c12c0a46036f995cbb8ba74530299cd4f412,1787123664,Fix widget not regenerating (#6474),2,65,9,0
+f9ea9de0787c083c957c462d98c93d398699c5e1,1787057659,Fix sendmail/scheduled-mails preview event-based placeholders,2,3,2,0
+4dd6e1a19f4fdf7b8d54553d5a22ddf41ff9b276,1786720001,Fix attendee addresses for country requiring state in address (#6480),1,0,0,1
+f25c233e919b8fb3a8ddf88a4e387bd9aebd58a9,1786371234,Fix performance issues in download reminder (#6393),2,68,19,0
+407728cc5500cec225c9b4624f5bf07442c87dbb,1785923212,Bulk refund: Fix only first refund being made (Z#23239965) (#6376),1,1,1,0
+9fe25544c17cd49039ec55b858c38520bb8b7413,1785920696,Email settings: Fix DMARC warning (#6452),1,2,1,0
+c11ebb139138709a7b1171ffd2118228df7882a1,1785877159,Skip over Exporters with ExportError-Exceptions (such as ORMQL-Exporter) (Fixes PRETIXEU-F3X),1,5,2,0
+e4a0bba3bca24b1aba6cbabea1f8b7499ef6d122,1785831729,Fix font enumeration,1,1,1,0
+163cf85c86f10aabb006f41a3a1cb5381ce39eec,1785222494,Orders: Fix N+1 query issues on order detail and change page (#6390),3,27,18,0
+9fd570a53df321944f8fd876b61d79d042f05459,1784724593,Add cautionary comment about vobject bug,1,0,0,1
+003bfb707d412dbd1d04f68c6ccdb50304467ddf,1784722234,Fix scoping for OrderPosition.objects (follow-up to #4278) (#6407),1,5,2,0
+baf3cf04ec3781d0d260de2a42cf3cf63f9848b0,1784651947,fix import and missing license-header,1,1,1,0
+d47c4354893c5a5b8c1ea6a786739dcfde45b646,1784553494,LocaleMiddleware: Always render error pages in cookie or browser language (#6277),2,4,3,0
+09aef94376a11bca40e551897454f0a5bf7e4de6,1784546089,Vouchers: Fix race condition that allows budget to be exceeded (#6396),1,0,0,1
+2de032c2be90b75274c366c031c6cb789826ad5d,1784308970,Fix test failure on PostgreSQL,1,0,0,1
+2574b31afd18b875b27a617c3563c3f2e82018ad,1784306673,Fix unused import,1,1,1,0
+83e607b88d835c7d7351cfea07118f611ace49d4,1784300589,Fix double escaping in dashboard widgets (Z#23240769) (#6394),1,2,2,0
+7cff4321e0ee04dec7b482b84945eb78ab2e3d31,1784199128,Order change: Fix crash if addon has hidden_if_item_available (Z#23236380) (#6357),8,437,71,0
+78f8830f907b80563d8a070a011e78302bb370b5,1783688890,Hotfix: fix order_position_buttons receiver,1,1,1,0
+76e6803eac6ea0f768b3286d174d5ced8bfe6068,1783682740,Fix customer views using wrong csrf middleware (#6027),4,19,4,0
+e19908571c2892f6855777922b0ced1fe4ee4f4f,1783682740,Fix delete_cookie for partitioned legacy CSRF cookie,2,39,4,0
+723c63008df09b6472b51da191b83e7c4bf65b60,1783678424,Team invite: Improve error message (Z#23239860) (#6368),1,1,1,0
+7f847c3dd2776d1087bcdfd3e5ccafb2a803fb0a,1783615969,Fix TypeError if task.request.headers is None (#6367),1,1,1,0
+ba10fc80418c61cbd6a1cb0ba2e892fe99e7e5e6,1783414130,Event product list: Fix another performance issue for large series (#6331),1,1,1,0
+fc4a2f5508cd72e03a82db10371b4914a1d27270,1783349999,Customer SSO: Improve one-time token error message (#5841),1,3,2,0
+388eb7de96b8902751dbf63c2725fa564c614056,1783329593,BasePaymentProvider: Fix type hinting on execute_payment() (#6078),1,1,1,0
+4fb1748bf69bc36125d66500e25608b218c7691e,1782736321,Fix handling country=None in attendee profiles (#6309),3,5,2,0
+7e077bdd7e6f9d2d4b1638a5b5df215703c0df08,1782661402,Subevent detail: Fix incorrect ticket count (Z#23238481),1,0,0,1
+f88c24863dd38fa75bf4312b9cc766da2de71d2e,1782398773,[SECURITY] Fix XSS in ticket layout JSON (CVE-2026-57532),1,1,1,0
+e8492cad3c0cc93b2bc73aae9d5fe8e10408b81d,1782287228,Seating: fix handling optional position attribute (#6303),1,3,1,0
+4c373518d0b3168aa70c46097199e7fd263b8ef1,1782234092,Fix event meta property handling when cloning across organizers (Z#23231419) (#6306),1,3,2,0
+1521c0cfcd0a28ee456d0ce878f17f080d4529fa,1782232471,Fix URL matching in EventQRCode (Z#23237781) (#6304),1,3,1,0
+36d49fbd7783edad1bd5885a20e1956790ed9e78,1781503255,Question detail: Fix crash in filter,1,1,1,0
+63ebe16fd39a350c971de99a49a1f8456064a89d,1781187938,Fix count in order bulk delete success message (#6270),1,0,0,1
+f16034d0ccb603b28e81263a5e6b311c7ec755d5,1780921550,Check-in: Fix handling of optional file questions (Z#23236493) (#6251),1,1,1,0
+6f1512f2009668e2d522d5214815439d4abd9fc3,1780408721,Fix #6232 - Remove pagination on categories and discounts (#6237),2,3,2,0
+dd29063a84e0ad282acdfae5f487295bf92ed0e3,1779361410,banktransfer import: Fix prefix confusion if shorter event name contains dash (Z#23234167) (#6189),1,1,1,0
+ce5af572cc27d1b82b94b95075e27fafe5660768,1779197010,Improve error messages for name-parts inputs (Z#23234440) (#6187),1,16,3,0
+80ed6e76cd78e4dfc92aedcf7fd87d4d6e4f2a4d,1778579838,Fix failing orderlist export if orders with invalid payment provider identifiers exist (Z#23233440) (#6159),1,2,1,0
+8b468c31a53e162f2e1b003fc90b29f2c2a0751b,1778569414,Fix translation for order import (#6165),1,1,1,0
+994e4b410a97bda8568ce484a800cd70cf1abc75,1777994114,Fix gettext singular forms in cart error_messages (#6147),1,2,2,0
+f4fcca19a407f41e7698ee3b6e452363c55bcedb,1777485428,Orders API: Fix race condition in voucher redemption (Z#23230391) (#6067),2,7,2,0
+1157e2aeed78166f5e01dab0f591b36ad8d8d07b,1777295541,Events/subevents: Fix missing logging for meta changes (Z#23232443) (#6110),3,25,6,0
+e3ffd66691bb15ee159580f3446f85f23711baee,1776261548,Giftcard/Reusable Media API: fix expand permission check (Z#23230608) (#6091),2,1,1,0
+0f2ebb8687e56ce3fd3961d5480968af14c283e1,1776178967,PPv2: Fix permission-check for ISU (event.settings.general:write to event.settings.payment:write),1,2,1,0
+efd887b43953b4f96343f4e0e2f515727c866d3c,1776168794,API: fix PDF-download name (Z#23231496),1,2,1,0
+3473fa738dd05685ea5795e52ec49a763b840606,1775818073,Fix AttributeError in CheckPrivateNetworkMixin (#6076),1,1,1,0
+f50548cd02379b138261da24c0891c0d63756491,1775810055,Fix crash on build,1,2,1,0
+c037fd865b740fc57842de93efe51f0020d0624d,1775638978,Fix multi-product order edit with seats (#6063),1,1,1,0
+12171e0665129d71c6ab811c6a139cdc2e699d9e,1775565573,Fix copy-and-paste errors,1,2,1,0
+8bd0665f37bbe9a5908a7cf56e98ae4e3fcbc52c,1775037603,Fix password-manager username not saved on customer account creation (#6043),1,1,1,0
+8c251029b93db65524d52ea6705f217aacdc2e71,1775028554,Fix useless cart sessions being created (#6045),2,12,4,0
+49893ca9df6e4a5811c21754a37531e6d7ae42a7,1774875476,Fix crash in mail_send_task for nonexistant mails,1,1,1,0
+4fed47fb9bc2167228e8d671fda45bf4eff2c30d,1774368845,Fix live_receivers for django 5,2,2,2,0
+f8bbb3d3bb795f2116842fe84b22841f353b697d,1773914891,Fix crash in CheckinList export (PRETIXEU-D59),1,2,1,0
+e1b8e16a34893edf4b0384ffc29f200d0fe6ba75,1773836606,Permissions: Fix staff session handling for organizer exports (#6005),3,4,1,0
+894128deabc05c02df18780beb126e73f05917bc,1773645705,Fix log-display for team.invite.deleted (#5988),1,0,0,1
+f3597f1a44a542e6139714a2c64c206dbf23bd5b,1773212921,Fix orderlist export with no events (#5936),1,3,1,0
+5099fa16e082e41241febc91cdadac13e2b0e322,1773074918,Fix incorrect type annotation,1,1,1,0
+f3fb1e66dc9939cc2a1870fcfff8f3b8d0347468,1773069527,Fix waiting list availability calculation if WL vouchers have seats (Z#23226856),2,4,1,0
+a25bca7471b6e5f3a213ffff39ff1044dc368bbd,1772021993,Fix static instance name in emails (Z#23224360) (#5914),4,3,3,0
+ab447bb85f35f517046e81cab6ca4497d33110a2,1771933723,Fix HTML injection in error message (Z#23225396) (#5921),1,4,1,0
+1463ee92271c4872410731d3533d692d6e31fd50,1771777579,Fix token message translation,1,3,2,0
+802c03f8f3ed808b06ed7c99de499adc1c88bbce,1771775921,Mail: Fix stuck state when tickets are not available (Z#23225229) (#5917),1,4,2,0
+028a41f3e422bbf0b2a48f7a05a54aaecf018907,1771602634,PPv2: Fix processing of purchase_units without payments,1,9,3,0
+fbd8bbbeaaa2564c3e29bd4447ae5a8b17fe0cf3,1771402754,Disable partitioned cookies for Safari due to WebKit bugs (#5843),1,2,2,0
+8a7f54795e1b0002a68d73b3a9cc2aec8e836fde,1771319772,Vouchers: Fix field label inconsistency (Z#23222887) (#5902),2,4,2,0
+61f9cf13b48f330868f8b880b364785b065ec6eb,1771251204,Order change: Fix list of unchangeable add-ons not filtered to category (Z#23223330) (#5876),1,1,1,0
+ad752dc617530ef678c469ac5342e558274a3542,1770986172,Fix placeholder injection with django templates,2,10,5,0
+2eaa6c3069ccab647b733552508ff5937665c66b,1770812535,Fix address-helper wrong locale (Z#23223920) (#5884),1,1,1,0
+f9f6ee94ae92d102a8e945dcf7b3dd397690e9e8,1770811881,Outgoing mails: Fix wrong filter statement (PRETIXEU-CZZ),1,2,1,0
+e2cb83ce28353836e7daa96bdfd93067687f6daa,1770807654,Fix marking invoices transmitted for emails with uppercase letters (#5885),1,0,0,1
+fb5697a27b3894ef93da0573192f0cb2b92121cc,1770742157,Fix is_available on non-event-level plugins (#5878),1,1,1,0
+50da7d4261a91182ac8cc26331b2954db5f71ec4,1770363655,Fix help-text on date-questions not being translatable (#5875),1,6,1,0
+d4460045b4b7ce45cc490d67b19d3b0beb34453a,1770114386,Fix mail headers being None (#5873),1,2,2,0
+6a594a6166b02ea7bee0b2377b325162295e8b9f,1770035836,Metrics: Fix length and age of of queues (broken after #5513) (#5865),1,7,1,0
+0e7bb43a5a33b031cf8b98f54bc3eb57bb42f0a5,1770031973,Manual payment: Fix using hidden method for existing order (#5850),2,3,3,0
+3a3ae6e66cc7ce17fb27e470fd637fb6534c7f64,1770021692,Fix custom pycountry_add index handling (#5869),1,1,1,0
+1e2900ad2a18376c12181c28d12cc351129bf2d8,1769685252,Markdown: fix double escaping URLs in safelink,1,1,1,0
+059179aecb87ee275a3c61c7b75f928355457f80,1769164572,Fix babel locale discovery for zh_Hans_US,1,1,1,0
+baac963fa85375bed5dd0e8f38d8d227352284cf,1769163441,API: Fix crash in check-in API (PRETIXEU-CT1) (#5806),1,0,0,1
+23559e07117b0fdd64ce828b450dd4425744ee9f,1769113593,Scheduled export: Move error message for missing permissions,2,24,2,0
+815e31d9a083a19541af877ce0afa010705d83d0,1768907749,Resolve syntax warning in Pyton 3.14,1,1,1,0
+b5ad372bb29edc30199e7b3544fd05c91d0a68e1,1768595978,Fix crash when not language is set,1,12,1,0
+de9045afcfbc27655c8e1db4c5952aea3875be95,1768579726,"Allow to combine language variant with region (fixes #3947, Z#23220951) (#5814)",4,20,9,0
+c4792800f0612be2297d1ab8c2a8357add498dd0,1768575650,Cart: Fix wrong rounding being displayed (#5816),1,1,1,0
+ca23f7ebc2df49d11dc9b8fe156352196a5f36ae,1768573983,License check: Recognize license keywords (fixes #5812) (#5815),1,0,0,1
+4f3d90fc50deaa69e5e976720b9503091b876dd1,1768570468,Bank transfer: Do not show reference before it is as complete as possible (fixes #5296) (#5621),1,6,5,0
+c65fecf45e2fae05fd5b4e9941dddd7faf4ecbf7,1767960081,Fix #5765 -- Email rendering: Ampersands and placeholders in URLs (#5766),1,3,3,0
+c78365ce43c8709d88db8ba5f0b49ae3c2c5da07,1767710801,API: Fix race conditions in OrderChangeSerializer (#5756),1,8,2,0
+6a07b7d5d178eeb01af83fd1fd651d0051e27edd,1767626203,Translations: Fix translator comments,1,5,1,0
+409e64d5f29895da70e7c9cac24222c646931192,1766065676,Fix off-by-one error in voucher validation during cart extension (#5716),1,3,3,0
+4eb2c50d95a055d0daf6cafab0e039f3a6636c43,1766064258,Fix widget-css etag version limit (#5733),1,0,0,1
+e466c4fb72ea768e2154c443d406906611ba9f62,1765987166,"Refactor validation of cart contents, fix purchase of inactive subevent (Z#23217806) (#5715)",3,142,35,0
+11df4398e178dc58b2511c06dbd28219588cc276,1765984739,Fix presale date display in calendar (Z#23216645) (#5710),1,2,2,0
+b13368d61424a689d7d893cf97eb305f07fefcc7,1765526347,Event creation: Do not declare tax rate as optional (fixes #4794) (#5619),1,0,0,1
+82ca50c7ff5b5db144598339c556a642bbfa2eef,1765280567,Fix templates,1,0,0,1
+165a47b593e9baf3d6ca1e7458d664ca7bf7029c,1765266604,Bank transfer: Auto-ignore all 0-valued transactions (fixes #5168)  (#5620),1,0,0,1
+324eeb8d40bcf82d242ed9765b5edc9ba8141093,1765264174,Fix crash when imported CSV has invalid syntax (#5702),1,1,1,0
+af4eabc8004676bd1526fd974f5b8b1eabcea72f,1764926548,URL generation: Fix bug if plugins declare both event_urls and organizer_urls (#5688),1,6,5,0
+8d66e1e7329d00182f9021a1f4c7b3e4685e930d,1764845320,Cart extension: Fix bundled product being removed from cart when sold out (#5690),1,0,0,1
+5caaa8586d42ad81b58346fa8fe35de48ab9350e,1764842397,Fix accounting report pending payment timezone (#5698),1,4,1,0
+1a40215e91b736505b30b6825e2cf893355da561,1764772660,Fix N+1 queries in API (#5684),5,6,6,0
+40bd66cb8638195e5abc149c82b5372bb3ae7f21,1764677652,Fix PayPal2 payment patch request (#5678),1,1,1,0
+4b5711253e2e75ab2f322e1a0259b9b161ea051b,1764593282,Fix display_add_to_cart for variations,1,2,1,0
+8f69cb166d8c3bc062ee28a2a45176cf5f594955,1764182372,[SECURITY] Fix old password not validated on password change,1,9,5,0
+9c80f3038af20f56393419757c008e96b96ac1be,1763559572,OIDC: Drop scopes validation (fixes #5464) (#5623),1,15,2,0
+44804f05f3067aa318d4d45beeb0a65d634376ad,1763477171,Event quickstart: Fix fields being marked as optional (fixes #3504) (#5627),1,1,1,0
+5e828ab8afe186cf603dc9e71c9cf5947f990ebc,1763474613,Fix tax-code keying function for tax-recalc (#5637),1,1,1,0
+313f4f326b2bcd9a41f771ea34089cf469f8e188,1763474371,Fix program times having no item in clean (#5635),1,1,1,0
+5eade62121433da3949a67bc31990aed2d261fd0,1763473964,Bank transfer: Use less cryptic refund references (fixes #4289) (#5626),2,1,1,0
+2669afa1f85edf3ac9cb2b68d868ab467ffc82b4,1763473368,Webhooks: Allow longer URLs (fixes #5443) (#5622),1,2,2,0
+d42c6f9b72adc06e8b084167b38fecbbb9ff4584,1763473349,Open Fix a missing log entry type (fixes #5570),1,0,0,1
+d8d56ff020cf6d627daf0d579c664d105df59b7d,1763395757,Disable switching currency when orders exist (fixes #2047),1,0,0,1
+818bb76e89e23a92edf831ae14240c8321d79905,1763393960,Fix calendar before-date to check for events (#5608),2,5,3,0
+d7b6856322087156cb97819968ca748f6682f758,1763390213,Fix not allowing program times on event series (API/copy) (#5595),4,5,2,0
+7741e9f93659257f6f097421e0e08c086065541c,1763138755,Remove misleading helptext (fixes #3555),1,2,1,0
+ef9863518b5b112daa2f40a320e26a0438be8d9b,1763110649,Fix syntax error,1,1,1,0
+ad53c48d0ff262c346e1883a2dd23bb3e93d9362,1762513026,Fix price-column in item export for free variations,1,1,1,0
+04fae9ea14a5fbaf5d556ed50d2093c71a386bd4,1761729463,Fix code style issue,1,9,1,0
+4b9f1712f068d514ee9d80fc45911ee087f78ead,1761728465,Markdown link parser: Fix fediverse URLs and URLs with user or path (#5563),1,1,1,0
+2e674916c22dbd3ea8c1837bdd6f506204efc40f,1760528028,"Fix email attachment limit to actually be 4MB as documented, not 5 MB (Z#23210802) (#5546)",1,1,1,0
+ac09b56a2c933abd65ac6f275779a121afaf7a31,1760519179,Fix crash in API validation (Z#23211224),1,2,1,0
+59a754f91377eaacf6426a18dc136f73ae20c2fe,1759859893,Fix log entry details for datasync logs without external link (Z#23210015) (#5524),1,1,1,0
+2611ff74a5c2c3bf6483416dfba98d70ca7c3397,1759391879,Badges: Fix incorrect offsets for DURABLE 8334-02,1,1,1,0
+ba62db7a19ee841852abfdd894e88dc618258075,1759240887,Fix version number (2024 -> 2025),1,1,1,0
+a34b6a04eadef376ebf8be3335e0611433c7a616,1758892051,PDF: fix handling empty qr-codes (#5488),1,1,1,0
+15d15f978f967f48d9817aefe39555c3f543b678,1758700703,Fix logging when changing user notifications (#5470),1,2,1,0
+9a548235159c3cafc4202e2a17628e9ccd561655,1758700658,Fix ticket-pdf export layout selection by saleschannel (#5482),1,1,1,0
+b8b89f3040f5def7fe0f9c4a0ed29638b7e16ac8,1758521314,Fix handling negative values in rrule (e.g. batch-adding subevents) (#5476),1,1,1,0
+b3974067a54347b7492a014daaceb4b3f77c9267,1757439816,Fix placeholder interpolation in voucher error message (#5456),1,1,1,0
+fc18659196ab5b47c0a38a4cc13f3a780ff48f76,1757067990,Fix incorrect placement of background when merging PDFs (#5407),1,4,1,0
+4c2efa0a97ad4b104fd1659b83090f7f8e5c93dc,1756820264,Use different log action types per log_target for mail errors (Z#23204190) (#5422),2,6,2,0
+b7803565d6bb85b6e67f95c08725d705c5f12784,1756799604,Fix PayPal2 payment creation for free cart (#5415),1,1,1,0
+f3b6627e63c0b02833d7a566ac832f6ab462264e,1756799465,Fix handling zero-duration events in organizer day-calendar (#5414),1,1,1,0
+d23735b1a6014ed1c0292b18ddc312e4547b4b03,1756201224,"Fix missing payment provider ""banktransfer"" on export (#5405)",1,2,1,0
+d14f7fb108a8be517e11d30c3483e4fb39d5eb18,1755094505,Orders API: Add check_quotas to orders/change and PATCH/POST orderpositions query params (#5323),2,3,1,0
+154f10af8ff613c174373173206704d345a95181,1754318119,Fix bulk voucher CSV field description (#5120),1,1,1,0
+a8f74d87eccf65b24f6294b2448b58d2fef14dbb,1754315117,Sendmail: Fix selector for pending/overdue for scheduled messages (Z#23202906) (#5338),1,1,1,0
+724a109c52e142bbf546e4bc86e3a6c27c5e33a3,1753719126,PayPal: Make API-Secret SecretKeySettingsField (Fixes #5329),2,2,2,0
+177b9cdcbbdba18c0b105654ddbc7e7d9a886c43,1751976704,Voucher form: Field-specific error messages (Z#23199648) (#5291),1,10,3,0
+2788ba10fee62a5a9c449969b18f534383f37239,1751361302,Fix broken widget cache (#5282),1,3,1,0
+9017128513039582deee61975297c89b85162422,1750834606,Webhooks: Fix retry logic (Z#23197527) (#5250),2,4,2,0
+40855e14d904caef725dfd05f16093e3ddd10744,1750665852,Fix non-total ordering of items (fixes flaky test) (#5251),1,1,1,0
+7bb2e4c170eb0ce861cd5455f3922cd10b6b6d62,1750230676,Improve stats-UI fix (#5243),1,1,1,0
+9fc9aaa661cccb5c4980d84fd35f88ffb5b09759,1750147098,Event settings: Fix duplicate font choices (Z#23196687) (#5230),1,2,1,0
+eba5c1b36de78088e45db4d159c3d27142b1633f,1749729805,API: Fix crash on distributing a fee over tax rates with zero value (Z#23196669) (#5226),1,1,1,0
+24c02751cccec729c0d06aef4e9c8670919e596f,1749580448,Fix phone tel-country-code label and autocomplete (#5227),1,6,3,0
+66a4a3438372b6d68e95b8bfc89fb2720297ddec,1748604573,[A11y] fix giftcard-checkout error messages (#5175),3,91,15,0
+8ad0944dcf01974202b115adfe732e5d10640b55,1748440145,Fix widget v2 deployment updateassets (#5176),2,20,2,0
+7979514efdf0b36cb3cc2e141dc2388d35d7c089,1748328936,[A11y] fix fallback powered by,1,1,1,0
+6e306055cb5d4186567ae95ca4df720311a967fb,1747988155,[A11y] fix contrast for default success color (#5143),1,1,1,0
+5659cc0cf8b8f7312328a7ced82edf82ce6f988f,1747903064,Fix spelling/apostrophe,1,1,1,0
+6b331888e959ff2166fc94c3696e7d7d13460254,1747307965,[A11y] Fix missing errors on empty inputs on checkout-login (#5104),1,0,0,1
+4f4903b00e0cc735330c7f322dee20a949016efe,1747154522,Metrics: Fix Content Type header (#5099),1,1,1,0
+5522d67f9b270cc372d6f2a9678cd165030eca43,1746773980,API: Fix old meta values being returned when updating event (fixes #5077) (#5080),1,0,0,1
+2605fe93d90fc98d4db58981a008e17b303773a3,1746452002,Fix unhandled error when parsing date in calendar-view (#5072),1,1,1,0
+d926030bf67719a5cb9fbca9110bd4418573d46a,1746174124,Event list: fix parsing of date query parameter (#5047),3,20,6,0
+f4478da5ce6b5238ce98b19a9c752b31b59f254c,1745990118,Fix handling of empty giftcard-code,1,0,0,1
+b3919973f17ff62a5f2da79954890a3e72981f23,1745926525,Fix order export for empty attendee_name_parts,1,1,1,0
+ca12cbb69ee69d9580adc2ded298cf5dee728b5e,1745576253,"Fix checkbox-labels always containing text ""required"" although not being required",1,3,2,0
+a252c69988ddef8353b38b7d3a0d728bb80e0d45,1745424452,[A11y] Fix tab order on customer step (remove autofocus on email-field),1,1,1,0
+025ee6710cc8bb6c55b56d994428768336c22044,1745336164,Fix #4982 -- API: Do not parse decimal input to float (#5012),1,4,1,0
+ea955c779e5e268e9ed294c38e31a5af416122ba,1744137618,Fix image size in help-text for logo-images,2,3,2,0
+8c3ac46ddfb3c76b08839f0cd82a3aabf8e95cc7,1744031994,Fix bug in Question.clean_answer (#4987),1,1,1,0
+d8ec489b13b9bdf4603aad708027774552a4a59a,1743416865,OrderChangeManager: Fix for change_tax_rule and recalculate_taxes in same transaction (Z#23187299) (#4964),1,1,1,0
+d39a01af4df30f01f26d3e16247134d0975503e3,1743181195,Fix bulk edit of revoked devices (Z#23187227) (#4960),1,3,2,0
+a903cfa4d11d4d7f6b5b01309a65077d98d90ef2,1742917949,API: fix event creation sales-channel-migration (#4949),1,1,1,0
+695e817f9964a61b6b16267f36b96e5887c24f49,1742389841,Fix Exception when displaying mail_history (PRETIXEU-BB0) (#4934),2,3,2,0
+b7caf7769ef1041315073f67cb42f4e8f4c72e37,1742376397,Don't ignore free price input in the cross-selling step in an event series (issue #4850) (#4933),1,1,1,0
+7da03ac17c774da894e920b343f5af7b462d504d,1742289855,Fix concurrent login and duplicate UserKnownLoginSources (#4880),1,0,0,1
+0236911a8891980185e1a2d8130acae2aaa0d044,1742284873,Order search: Proper input validation with error feedback for advanced search (#4920),1,0,0,1
+fcd8c820929085bb8e610c15e1bd100499c40a16,1742284720,"Fix context processor crash on ""event not found"" page (PRETIXEU-BAS) (#4918)",1,2,1,0
+9ec9c67550382fa07987198110c8cc534e67b8b9,1742213146,Fix API cartpositions without answers (#4909),1,1,1,0
+f450abba245cbd99eb3122d9ae486e71857d4d04,1740495653,Fix crash in voucher bulk deletion (PRETIXEU-B0T),1,1,1,0
+fb6117a307da2b79522107f03972ac067739dbc3,1740413689,"Fix voucher application on ""free price"" items (Z#23183254) (#4863)",1,1,1,0
+4ad9bcf6e7dd1fda9946c833b57fb3f8a91e4f02,1739379330,API: Fix locale accidentally being a required field,2,2,1,0
+4b1bc39617b07c2bdd93ad6a3458f11538edf6bc,1739361077,API: Fix crash on invalid input (PRETIXEU-B7Q) (#4837),1,1,1,0
+cfae2c62c3e02e2add954ef234ac550b7b92619a,1738947886,OIDC: Fix incorrect error handling in server implementation,1,3,1,0
+9c781a174dafa9831768f9e2d8e825a980c7a277,1738934757,Fix Checkin logdisplay for deleted events (#4821),1,4,3,0
+f7cba6a2bdb010c94817361366b523df3930cec5,1738925597,Fix log display for checkins and order splits (Z#23181229) (#4818),2,10,5,0
+5d56cd3917b37c301dd3e3483438488f3de001d1,1738770998,Fix missing atomicity for handling forms and logs (might be the reason for Z#23178997) (#4755),4,0,0,1
+f6b0e35e40c4de99835391ddf565a989ec18cbb1,1738756220,VAT ID check: Include response in error log,1,1,1,0
+af3418db54abbfd17916c85079a8ce770bc68537,1737975339,Fix company & vat_id dependencies on is_business (#4777),1,6,4,0
+ca8d253114cdb3d0d7eaaebf029996cb834904cb,1737731995,Bugfixes for LogEntryTypes refactoring (#4778),2,4,2,0
+a6d1af01d25d61bae449b3cc1fab79c9238c3e0e,1737557867,Fix missing language info for nb-NO (default is just nb) (Z#23177041),1,0,0,1
+23e58996bc0478c0890beb43067e46f022cca3da,1737542960,Invoice preview: Fix missing delivery date,1,0,0,1
+e1d3f16819cba0400b894f48000d1ec5a843ca04,1737039821,Fix rendering of pretix.event.order.deleted log entries (#4757),1,1,1,0
+62c028d9acfc71466414cae5d95040fc114f4727,1736768989,Fix order availability with blocked seeat (Z#23178286) (#4734),1,1,1,0
+3ce603012273a1671d143dc0cadbabaf98d7ce5f,1736274771,PDF n-up generation: Fix ordering of badges,1,2,1,0
+d545b15d0dbda249bb87e8a829dde3ebd669f35c,1736259146,Fix incorrect language code for Japanese,1,1,1,0
+a56c6ae1e082cbcd38d2bff512bc4fb7d975ba6e,1735921272,Fix secret regeneration,1,2,1,0
+e74793994a9cfb433a809bf76c1266115da05242,1735914075,Fix invalid usage of re.split() on Python 3.13,1,1,1,0
+13c40f9bb7f4238e16e3816e5adc376028a18f2b,1734700150,"API: Fix sales channels when copying events (Z#23177154, Z#23169537)",2,4,2,0
+7525ee853bb3548c6f0e2e7b8258874d4f61dcca,1734611858,Ticket preview: Fix incorrect type of sample price,1,2,1,0
+ae8ec4290553e19075fdeb89720f0060a98bf905,1733743679,Fix backend validation if name is required as part of a required non-business invoice address (#4674),1,4,3,0
+70f06a8f4068a62933907ec0153f47f32bed0cbc,1733327998,Fix an incorrect exception handling,1,1,1,0
+d1989c3cd3651113752aea192eecbba159b5dcff,1733129193,Fix all-optional in address-form for resellers (#4672),1,1,1,0
+61cb2e15cff7c2a5013cae258293f51bed3faa29,1732907316,Fix validation crash of InvoiceNameForm,2,1,1,0
+7dd455ce15d9fe15ec7b5c8ea19b894ac0fe795d,1732638687,Fix #4641 -- Make usage of argon2id optional (#4643),1,1,1,0
+fcff5a522d96b30c305621cc896813624d2e97e9,1732030569,Fix inconsistent labels,1,1,1,0
+fe6fc8df32aff23228f2e0827b53bd5823ef7fff,1732029253,Fix placehodler sample in empty series (PRETIXEU-ATN),1,1,1,0
+c92bb9cb8bb5e01ba9419b75cf3d42a99a61871d,1732018672,Stripe: (FIX) Make MobilePay optional,1,0,0,1
+03d3c389da933517acc8f22bd7a932d942faf4e3,1731946889,Fix #1674 -- Change spelling of e-mail to email (#4636),31,49,31,0
+5e4e88c91dce765f049c772206ba886b01c05062,1731399745,Fix creating to many ScheduledMails on subevent creation (#4620),1,5,3,0
+4ca9a438904cab64f966593bdd150c323d9b1e64,1730892637,Fix performance issue in filtering checkin list (Z#23170917) (#4607),2,4,3,0
+9fcef2dcaa5fb8d997a2b342c3963df4b275f259,1730393044,API: Fix deleting checkin-lists (Z#23170525) (PRETIXEU-AS5) (#4600),1,0,0,1
+ee2bc93608d353be8ab85246d85c98f2455d94b3,1730197835,Fix handling of device_info_updated signal,1,2,1,0
+d97c983b6f7f2b30b66fb9e8e42738ff2de4a5b2,1730189662,Fix API serializer for auto_checkin_rules to accept sales channel identifiers (Z#23170095) (#4579),1,1,1,0
+cdbd220a1297b60ff130f024315c44dadb065420,1730134187,Fix time zone of parsed print log,1,1,1,0
+5795aa649233f9dfc5867ef10d9b22c993b8d9fa,1729886294,Docs: Fix various sphinx warnings,2,2,2,0
+0cd12906242fe8c5fe70458abe8fe9af14ad0b84,1729868656,Tests: Fix two flaky tests (#4557),2,4,2,0
+19175258fd9fb76410cbc6f442364341827b9167,1729693800,"API: Fix event cloning, limit_sales_channels should never be set when all_sales_channels is set (Z#23169537)",3,2,1,0
+22c36b89dae30a50cc35a5bf5c85390774a178f7,1729521992,"Show proper error message in case of add-ons that are required, sold-out and hidden (#4545)",1,1,1,0
+7607cc5d2f3eccab6d8155c004afea8bc3291c41,1728890816,Fix indentation,1,1,1,0
+8f0a277c7b9d3fdb883406d461aac83b125176e1,1728653287,Fix tax rule calculation of negative amounts (PRETIXEU-ANN),1,7,3,0
+d160c9fd67f0d98cc581ef8a4d42d3d5ae42eac3,1728486670,Fix crash in checkin list action view (PRETIXEU-AN8),1,1,1,0
+221f14cc2159b4bc2d4944fff5485090379831a7,1728469536,API: Fix crash PRETIXEU-AN5,1,8,1,0
+1dda2eb4fbe962547139839149109e929aefe94c,1728458689,Fix reauth loops with redirect style authentication plugins (#4512),1,1,1,0
+8efe276ed048aefbaee01a5682cf5fbd086b0471,1728454561,Fix negative prices in bundles when tax rate is 0 (#4513),1,2,1,0
+61b25acdd259e4f29d3c6672dd76345ab937d357,1728316480,Fix email confirm hash in templates,1,0,0,1
+827e127568cfdc51384df8f56c6ec058dc29e386,1728051472,Fix #4365 -- Missing date in timeline,1,1,1,0
+9bf4fb2d0f7fd51eeadd7bde3236a9a65acb8650,1727279733,Sendmail: Fix incorrect filtering of subevents when mailing to attendees (Z#23166274) (#4474),2,1,1,0
+b059995eff0a840847b49ebcfcc1aa7820a74477,1726587562,Widget: Fix waiting list disable time based on subevent,1,2,1,0
+100e8d0a4b8f1fcf28d784eb4c2cc0105218d318,1726572995,Fix #4454 -- Resolve deprecation warning from celery,1,0,0,1

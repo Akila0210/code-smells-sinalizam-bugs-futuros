@@ -1,0 +1,9 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+91fd37f96888213df9efa8d89e44996f71f1ffe6,1785413163,fix(util): reject tar link members escaping extraction target (#3330),1,1,1,0
+2a07dfb9d64a115d0561f797cb580af2176ecb47,1784712923,Fix StdScaler overflow for large-valued inputs (#3312),1,2,1,0
+4361c27ac54c154fbb62c190276512d6a6a8fb2d,1784651009,Fix dtype mismatch in PatchTST positional embeddings (#3307),1,5,2,0
+632e9f1d5663127db65b96e121fb766f8982d01a,1781634800,[Security] Resolve security issue for torch.load (#3304),1,0,0,1
+4d1f1f1e815ae4643bbf51d86d12a3ab42ebcce7,1778269020,Fix QuantileForecast for multivariate forecasting (#3288),2,8,3,0
+a0af77446bcf2227f5a0a835e10e5b348de2edd3,1773762982,Fix path traversal (#3285),1,2,1,0
+6c5d965e954cedaa5e548427de30c2ea3afb200d,1773750312,Fix type checking issues (#3284),3,3,3,0
+7c7ed7b8667231883092379bf2384d1cd387a803,1730809525,Fix freq string issues in datasets (#3232),6,12,5,0

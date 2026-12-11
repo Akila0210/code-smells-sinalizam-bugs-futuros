@@ -1,0 +1,16 @@
+{
+ "repo": "scipy/scipy",
+ "sha_T": "5815adb9d370db317d057293ea595d8092fd61cb",
+ "sha_fim": "f0371a854cc7031df9a1ff920c304979b8c7d93e",
+ "commits_na_janela": 4020,
+ "assunto_com_termo": 885,
+ "excluidos_cosmeticos": 142,
+ "fix_commits": 337,
+ "ghost": 44,
+ "taxa_ghost": 0.1306,
+ "pares": 1011,
+ "arquivos_T": 516,
+ "buggy": 193,
+ "pct_buggy": 0.374,
+ "segundos": 82.5
+}

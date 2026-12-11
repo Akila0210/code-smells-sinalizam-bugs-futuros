@@ -1,0 +1,16 @@
+{
+ "repo": "frappe/hrms",
+ "sha_T": "b91c4471440854f75bfc4a284d36e205f4b0f3e7",
+ "sha_fim": "83a5734c7a33222fff8b0a99e9eafd885712bbe4",
+ "commits_na_janela": 3764,
+ "assunto_com_termo": 2843,
+ "excluidos_cosmeticos": 56,
+ "fix_commits": 626,
+ "ghost": 137,
+ "taxa_ghost": 0.2188,
+ "pares": 1221,
+ "arquivos_T": 479,
+ "buggy": 105,
+ "pct_buggy": 0.2192,
+ "segundos": 27.6
+}

@@ -1,0 +1,29 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+d02ae35dc05f7f519288c38170f6d3a36c73101f,1769506026,fix(g2pw): avoid redundant download when model files already exist (#4141),1,2,2,0
+8f367b056f263ade12f3064f814bd8b09bfbbb49,1755155458,fix the dataclass error when python version >= 3.11 (#4108),1,3,1,0
+f032b3811a84cd754b9c64ceaad3d727d451b54b,1750913562,bugfix-librosa.resample-args (#4088),1,1,1,0
+563217abb0fed489918349d61b629b849247e6b6,1748228938,fix (#4077),1,1,1,0
+e154b8f926471c5b876856c46f2ba09cbb22a3d5,1747220530,fix (#4071),1,0,0,1
+290ce59dc767508e89decb022d2fd774e43a6b2a,1743392584,fix g2p model link (#4040),1,1,1,0
+05cdbd8d5ebd1189b32b059b76f6201495b56c28,1742297968,【doc】fix download link case abnormal traffic (#4020),4,147,30,0
+553a9db374b065737dc5dd80a723378e4c69f325,1736147832,[Fix] emb init (#3962),1,2,1,0
+8ee3a7ee40f528f5c81e59e5b391fd246ae6a235,1734330341,[Fix] fastspeech2 0d (#3951),1,2,1,0
+f0b7f5b995f6d1987b604d9e6e3da299f75c3fab,1733747360,[Fix] type promotion (#3944),1,1,1,0
+9d16002c235cb4240ca93d4384193be37f93273b,1733731042,[Hackathon 7th] fix aishell3/vctk vc0/ernie (#3928),4,5,2,0
+e3c4d4bd7e7fed5aae656f3a947bfe04a8b7520f,1733730770,[Fix] use reshape instead of view (#3939),10,203,14,0
+d17361cf8c44fe21cca444366cf35f45e9f84ccd,1733474897,[Fix] duplicated arg (#3934),1,2,1,0
+ff539ef007abbc64b6b6c9846bc0c0fb28203d23,1733402670,[Fix] transpose use numpy (#3933),1,1,1,0
+67ae7c8dd2317882806c439c038c4cdff3aba896,1733110396,[Hackathon 7th] fix Voc5/Jets/TTS2 with CSMSC (#3906),2,1,1,0
+c33d9bfb50be94119827a01857a17ec477b88956,1733110186,fix vits with CSMSC (#3920),4,4,1,0
+890c87ea93f3146666c6825306ceb8e21b18d099,1733108908,[Fix] import TimeDomainSpecAugment (#3919),1,16,1,0
+5b3612f27300fa5e7a2bc9e62cd85ba6c5c8c5b1,1733108749,【Hackathon 7th】fix whisper at Paddle 3.0 (#3880),1,5,1,0
+a397ebe207b8a0de2a490b4e2f95c3b8754075e5,1732879425,[Fix] import print_arguments (#3918),2,2,1,0
+7fd5abd75d16852c5d6c1ab385b37603d9be7c77,1732505137,[Fix] max between int and value (#3903),2,2,2,0
+89bfd4429349f37e4316b73229b95057fb11dbd9,1731914710,fix file name (#3895),2,13,4,0
+6f44ac92c8ff50e47fda3d1d19b366b2b4ee205a,1731584672,fix the shape error in layer_norm (#3884),3,7,3,0
+4fdb0647f4f2a2bb524925d2633045529d58d4cc,1731584644,fix type promotion TypeError in tensor_utils.py (#3883),1,2,1,0
+21b55419c7f2c9c4ff44413d4dedeeb503686024,1731295355,fix scipy import error (#3874),1,1,1,0
+5f40262a96f1fac361a8f8869f6fb38ff7647ec1,1731047547,Fix wav2vec error in Demos/ssl (#3872),1,0,0,1
+8279539978b29dd81afe78a58d06e6f6e3476861,1730874272,Fix a bug of streaming_tts_server (#3865),1,2,2,0
+6316514329764151e1a409f0a31631c51924920c,1730281277,[Fix] type promotion (#3817),1,1,1,0
+188444f77841725fd720cb1115fd700bc6363615,1727580133,fix (#3856),1,2,1,0

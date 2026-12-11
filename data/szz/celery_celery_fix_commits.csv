@@ -1,0 +1,120 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+535308894040fe861a4151edceff5afdd3284d25,1789558882,Fix celery multi crashing on a single node name containing a dash (#10643),1,1,1,0
+8244f0463fa3cf7c886235460802de86f5523194,1789300685,fix(backends.database): store task children with database backend (#8336) (#10606),3,8,4,0
+cdd516f71d98121d8a4a659d90d400a78b13dcd3,1789280508,Fix linked signature option isolation during deepcopy (#10594),1,2,2,0
+d98d4114e20bbd7ca83921652b427ea6b7862e80,1789273321,Fix argument forwarding through nested chains in eager execution (#10611),1,2,2,0
+0c950f6af4f4fd55d409e69077c9b057a51f0c22,1789269157,fix(canvas): propagate aggregate_duplicates through nested stamp merges,1,1,1,0
+28a3d87747aaace73d24ded5569a7f3ec7c3ecc9,1789238052,Fix Redis result compression with decode_responses enabled (#10612),1,0,0,1
+4d386839bd0bda0d2e15c3c9fb5f1dc92b141d0e,1789231801,Fix: query_task doesn't find tasks scheduled with an ETA/countdown (#5321) (#10535),6,11,7,0
+e48dc8e6d90addf9af41c7422f49324f9101504d,1788783846,fix(worker): bound already-open broker sockets before connection teardown (GH-9705) (#10570),4,5,4,0
+a8e89e5418b64be1c2b31a313dbe84e40558e3a8,1788783757,Fix Signature.clone() sharing kwargs with the original signature (#10571),1,0,0,1
+2c1439757140f8268d33fd575064b3ef03cca05f,1788767503,Propagate setup logging signal errors (#10568),1,0,0,1
+1c7a471327bf70a58c9ff5f91ed8a70d6e8fe4c4,1788687729,Fix crontab state restoration across persistence cycles (#10563),1,0,0,1
+b171416e02e721ed83c8a6701fe81422f814f0fb,1788685910,Fix --detach stalling in Docker containers with high fdmax (#9886) (#10080),1,2,2,0
+574f310917821a67243e7c3863e586c919456df6,1788600518,Fix beat sleeping too long when is_due changes the heap (#10558),1,1,1,0
+a7d9c79688d3b5dd527fe2b2228b3041a6a602ac,1788457049,[Bug] chord hangs when a member is revoked through app.control.revoke (#10527),2,5,3,0
+66d9602690081801e086541705d1ec4e1eb86ef6,1788252127,Fix: DatabaseBackend now honors result_serializer (#3025) (#10536),2,6,5,0
+777edfcb0de9621cc95bbb1061213bfdd37f9b4a,1788249029,Fix the delay beat returns when the heap top changes (#10531),1,2,2,0
+8ea291fb43965cd1d58ad4b5689d110bcd54deaf,1788247040,Fix DjangoTask selection for Celery subclasses without a custom task class (#10529),1,1,1,0
+e522ec899ebd78c3e8365cef5417f482736efefe,1788202478,Bound State._tasks_to_resolve to fix unbounded memory growth (#10534),1,1,1,0
+937b06654be48790b21e99af4632673848df9aa9,1788200583,Cache extension entry-point discovery to fix apply_async CPU overhead (#10516),1,2,2,0
+f37bb7350a50db7d2b37f011eff17e4485b4b93f,1787763456, fix: crontab.remaining_delta skips later minute slots on an earlier day (#10494),1,3,1,0
+7060cf041d45e60dfd4b9dd76bd623f169aa1ce3,1787762392,Fix KeyError in MongoDB backend for results stored without a request (#10503),1,6,1,0
+681ce00437f1be18cee07736f96e46b3586fc849,1787758310,Fix certificate expiration during verification (#10510),1,1,1,0
+4623c4c8493cde2ad049616ff346cf822fa1ef25,1787758233,fix: handle invalid worker environment values (#10513),1,5,2,0
+856df3cf617c0347095a1a1812053ed2882eb63f,1787757902,fix: preserve negative UTC offsets in LocalTimezone.fromutc (Fixes #10517) (#10519),1,1,1,0
+8d2bccca0478cad48f31a75eaebc0ce389f65425,1787408960,Fix TypeError when slicing a regen built from a generator (#10501),1,0,0,1
+91696a3d61200af64b3e7551e59568a5891c6e50,1787242222,Fix green pool autoscale capacity handling (#10361),2,6,2,0
+d35acd7f5bda45325616cfabd7a4a7b9fbddaeb9,1787238236,Fix Redis result consumer redundant unsubscribe (#10497),1,4,2,0
+2c42237d375718a84f01f3a7b4eb12a85e061e37,1787062937,Fix ineffective traceback clearing in timeout handling (#10493),1,2,1,0
+56d80409a6e9be90e415c82c004fcc43c1c63678,1786891937,fix(worker): mask credentials in alternates returned by inspect stats (#10485),1,0,0,1
+583fa06aff1b532bac61b6f897c3999b4990c95a,1786887635,Fix shared retry_kwargs mutation in autoretry (#10461),1,5,2,0
+f85031f61247dae1dcf19ca88cc057edba1534ee,1785160479,fix(events): don't drop buffered events appended during publish (#10435),1,1,1,0
+a094d2a891cb77dcaa6ee432a5102a4863e5beff,1784119617,fix(canvas): restore GroupResult fan-out in chain as_tuple() (#8903 regression) (#10408),1,6,1,0
+4886d5d0cfb1fdb2e2ee98ce4034a3f906c4d6ad,1784118871,Fix preload options for control command (#10403),1,1,1,0
+1432d9b6c6868a77e7ee2ede1650da00a8d187ac,1783607515,fix(canvas): propagate chained task failures to the chord body (#10323),1,4,3,0
+201573a11fb8c6cf8f712deea3b23142146b2cbb,1783351457,Fix pidbox consumer cleanup during reset cycles (#10363),1,0,0,1
+3f2cf57d395a105dda9179b203040a1471d40a78,1783247097,Raise a clear error instead of a bare ValueError when fast_trace_task's worker registry is empty (#10397),1,1,1,0
+2e150f8330df059858ff5d481390a29b73c59600,1782880589,Fix queue selection by alias to store the real queue name (#10358),1,3,1,0
+d6131816f172750f7ba6204f903cd2fc243853ad,1782559671,Tolerate task cancellation errors after connection loss (#10382),1,1,1,0
+7f9a6e5d02f3501dd1137e7024148330c6dce804,1781427073,Fix add_consumer not restoring consume_from for known queues (#10352),1,1,1,0
+d4eb32a781713ac3b6da3c61e49b21bfe936eda7,1781091078,Fix free worker stalling after broker reconnect (AsynPool.flush clearing _busy_workers) (#10346),1,1,1,0
+74a7a63bb4844f4f8e426fa1f6b6a073a89ef01d,1781089993,fix(redis): prevent _pending_messages memory leak in ResultConsumer (#10342),1,1,1,0
+ece6862996dd03181e0f5c996ab0def973f27fe8,1781080790,Fix Queues.deselect leaking routing-only queues into consumers (#10348),1,2,2,0
+477c816f9c6a4aa601825fa36d4f203dba375c48,1781080328,Fix: wrap new-style errback calls in try/except to prevent silent chain halt (#10214),1,1,1,0
+1cc9ecf430717b371892573ecad252929213e75e,1780937326,Fix Consumer.on_close() wiping in-flight reservations and breaking worker_disable_prefetch (#10345),1,3,1,0
+066e96e01c3eab72c1c4bf601d11c80b5ba876ef,1780471255,Fix worker consuming unexpected queues after connection loss (#10335),1,1,1,0
+8f0842b336bb95b38e436ca0739e9646ac016ae4,1778303761,fix(redis): keep _reconnect_pubsub compatible with redis-py < 5.3.0 (#10298),1,1,1,0
+03c79ac140b2098520011a94d2e9a52f83571260,1777880176,fix(worker): guard heartbeat control command against None event_dispatcher (#10295),1,1,1,0
+323f21d3f4b28d57d0e8a14aed9dfd8f901d3933,1777243427,"fix(defaults,rpc): RabbitMQ 4.3.0 compatibility for transient queues (#10290)",2,3,1,0
+d9b39790d526085b83770ee4de15fb0da14ee2e6,1777235083,fix(defaults): default to exclusive queues for RabbitMQ 4.3.0 compatibility (#10287),2,3,2,0
+4369baf040bff0ff8d9f645fd1d5646a783998e1,1776951346,Fix head_from_fun following __wrapped__ on Python 3.14+,1,1,1,0
+9c8145fc0d97b7304786c77cf16852abc8876d30,1776932967,Deferred ack synloop bug (#10263),1,3,2,0
+8b4b29c935db900b294122c7a751e93fb3f9d178,1776930876,fix(events): stop leaking exceptions and cancel stale Heart timers (#10280),2,4,2,0
+fbd01579c47acc8f1967ed8d5281bf41565dca8d,1776930582,fix(send_task): honour per-task serializer and execution options (#10217),1,2,2,0
+acce2acc7a7cbc17c681dc53178c8ba429d59318,1776854999,fix(events): skip publish when producer is None to stop memory leak after broker reconnect (#10277),1,0,0,1
+b313b6412b4fb382fe16471c7c437cc053290477,1776675845,fix(consumer): skip prefetch reduction when per-consumer QoS is in effect (#10253),2,10,2,0
+d68250e55d8baaf83b04d757a5ee2686d4b46621,1775725169,Fix warm shutdown not cancelling prefetched tasks in thread pool (#10183),1,1,1,0
+72e9240aa1e22b5a124534f6b469d32629a066e2,1775486142,fix#4834 (canvas): fix chord error handling when body is a chain (#10247),2,3,2,0
+1a39f8ca68a3a4c89a6d471f100cfe0b2a22e65c,1775477514,fix(base): add timeout to broker pool acquisition to prevent indefinite blocking (#10174),2,31,6,0
+feb789accf0dcbbe1323ab59148b9e8b1e363bdd,1775453065,fix: prevent graceful shutdown regression in connection recovery (GH-9705) (#10242),2,2,2,0
+0472aaccbfed884ddf96212f9b29da27ab8493f2,1775296306,feat(redis): support configuring additional connection errors (#10158),1,0,0,1
+7135768008f982f96cb11e6061d3b309be374583,1774972957,fix: send the task failure in hard timeout (#10226),1,3,2,0
+1fe2a08d0c71ec83a242e1032d48fb804f92337a,1774869048,Fix/10022 request time limits (#10206),1,1,1,0
+c167ccf4a12cc3fd11e8c31837a642e65fab6bbb,1774532995,fix(worker): add hub.reset() to synloop on connection error (#10204),1,5,1,0
+c38600d429eb0d457ce57ae4ec6b52fe9e40a28d,1774502677,fix: clear the timer while catch the exception (#10218),1,0,0,1
+b8f85213f45c937670a6a6806ce55326a0eb537f,1773571864,Fix: prioritize request ignore_result over task definition (#10184),2,10,4,0
+658230391ab71b6a1a5e9823c6cc20e9372352cc,1773570782,docs: fix duplicated word in bootsteps comment\n\nSigned-off-by: Rohan Santhosh <rohan@example.com> (#10153),1,0,0,1
+7735d2ba9451bcfe3fd905942f95cd85e049cc3b,1773242114,Fix#9722 friendly status errors for CLI (#10190),4,22,5,0
+865922abda9551876c2fd6cd7fb1ce59e7f2291a,1773054387,fix(trace): dispatch chain/callbacks on dedup fast-path for redelivered tasks (#10159),1,35,6,0
+df57d9ab919945fee49403c640f5a8c0a7c69cb3,1772968232,Fix O(K²) message bloat in a chain of chords (#10171),1,1,1,0
+e49270e35bcb27e0aa6c3cf3e1103a3e56cb7571,1772967794,Fix NameError with TYPE_CHECKING annotations on Python 3.14+ (PEP 649) (#10165),2,2,2,0
+6b20dcd2d16b360bb4c4c7bf01a2c0c72b204517,1772940340,Fix #6912 rpc backend reconnection error (#10179),2,1,1,0
+2b3c6fa38c6c470c52480e3a94baa13f9ee1be8a,1772339388,Fix/10096 worker fails to reconnect after redis failover (#10151),2,34,14,0
+63f70cf9ef7de9934f74eb96719e697bac562288,1771759899,Database Backend: Add missing index on date_done (Fixes #10097) (#10098),1,2,2,0
+eea90fa8030f8e3ec7331678078f7aa395f1f793,1771689680,fix(beat): correct argument order in Service.__reduce__ (#10137),1,2,1,0
+0348d6425d6ca72007b7da93645eb12037c91dec,1771254751,Fix 10109 db backend connection health (#10124),4,3,3,0
+67b328abd7d1cbafe7393081609552aab3948204,1771172824,Fix warm shutdown RuntimeError with eventlet>=0.37.0 (#10083) (#10123),2,2,2,0
+26dab80cb26ca05f47ff96463394fca27f1e61ed,1771163772,Fix/10106 onupdate col use lambda func (#10108),1,3,1,0
+134e3b89e96cd56e94d8c860e277a3459deca46c,1771055487,fix dusk_astronomical horizon set to +18 instead of -18 (#10121),1,1,1,0
+1690dd3acc4de2cc123a71dca8f9df53b65b401c,1771054962,fix(asynpool): avoid AttributeError when proc lacks _sentinel_poll (#10086),1,4,1,0
+41bad6f22b66a4e510a58bf7130935cf0916f9db,1770813018,fix: avoid cycle detection in native delayed delivery (#10095),1,1,1,0
+975840963757cf77a22d803ab75439c183f684e6,1770810995,fix: register task cross-reference role in Sphinx extension (#10100),1,1,1,0
+8ea903b6ddadcdf34e50e117e6761f8e10f7c622,1767638520,Fix Django worker recursion bug + defensive checks for pool_cls.__module__ (#10048),1,1,1,0
+333a82f746734151c5cbe848916085455b0a3748,1767528716,Bugfix: Revoked tasks now immediately update backend status to REVOKED (#9869),1,0,0,1
+9d6ab110d947270c4edf0b42454266d2954e653d,1767510856,Fix recursive WorkController instantiation in DjangoWorkerFixup + AttributeError when pool_cls is a string (#10045),1,3,1,0
+cc3350ef9867a34b1f3563222bd015d123ef1ad7,1765275426,Fix: Avoid unnecessary Django database connection creation during cleanup (#10015),1,1,1,0
+ab711a0b2de8fcc5aa8ec6701cdcb0530d6daebb,1764911342,Fix: Broker heartbeats not sent during graceful shutdown (#9986),4,20,12,0
+9f0a61c61ff7e6a7280542a03895e6fa7cb80552,1764756346,Fix Redis Sentinel ACL authentication support (#10013),1,1,1,0
+7aaab22da15d6b07299c9cb79cfd69dba2af09cc,1761976645,Fix regex pattern in version parsing and remove duplicate entry in __all__ (#9978),2,2,2,0
+2aebae52ebc9b5156faa040fe957fb8ef5421556,1761460346,Bug Fix: Nested Chords Fail When Using django-celery-results with a Redis Backend (#9950),1,1,1,0
+88f3cc74d98d75ab0c23d21ca5e9513bd28dff90,1759578541,fix(): preserve group order in replaced signature (#9910),1,1,1,0
+8063230bba321ddda3a8e0549f1f4c86ba3b5469,1759212798,fix: restrict disable-prefetch feature to Redis brokers only (#9919),2,1,1,0
+e7a95502fa81bc47d1bdd7d9d893fce35d254e6b,1759080701,Fix broker connection retry attempt counter in the error log (#9911),1,1,1,0
+c276fed72cc18b5e88077004124eaad0327ac666,1758466643,Fix arithmetic overflow for MSSQL result backend (#9904),1,2,1,0
+246bca18e3c65e6881a4a8fef89dd15e1b506a5f,1756631742,Feature/disable prefetch fixes (#9863),3,0,0,1
+6804ea8615afcdbc95ed68e95b47ae623080fa2b,1756620962,fix: prevent celery from hanging due to spawned greenlet errors in greenlet drainers (#9371),2,27,5,0
+166f705adcae57a43423b0ae7286ab828b55b244,1756616421,Choose queue type and exchange type when creating missing queues (fix #9671) (#9815),4,11,7,0
+31d05ed4d52807422dd0f8ba23345beba4ce28a1,1756181613,"Fix `AsyncResult.forget()` with couchdb backend method raises `TypeError: a bytes-like object is required, not 'str'` (#9865)",1,0,0,1
+7adc9e6afc132c5ced1678fb7b8ed09a8a68f07a,1754897334,Fix pending_result memory leak (#9806),1,0,0,1
+46443dc86df23fc2c0aacadbb98ce14160fc58ec,1754251367,Fix Python 3.13 compatibility in events dumper (#9826),1,2,2,0
+4c7443d1c36e826d109cf69320cd86ae5be12ad7,1751861311,Fix memory leak in exception handling (Issue #8882) (#9799),1,21,9,0
+6fca4fb03a29f394d787f11491c2287086626154,1751695984,Fix #9794: Pydantic integration fails with __future__.annotations. (#9795),1,2,2,0
+a83070e5ec748c32325332db422756cfdd709aae,1751513575,Fix #9738 : Add root_id and parent_id to .apply() (#9784),1,0,0,1
+9cb389d31ad838a42a1786df8a605c8991547cc2,1751444508,fix: (#8786) time out when chord header fails with group body (#9788),4,17,7,0
+2a030962ed36b8433a877032e1baf867f6468c70,1750743548,fix: (#9773) task_id must not be empty with chain as body of a chord (#9774),1,1,1,0
+b6cab29e6932f100c9f30706ce2600ccff5e14e3,1747542044,fix: resolve issue #9569 by supporting distinct broker transport options for workers (#9695),1,1,1,0
+f0c726121468f4368cc6d149a6370900d1b0dbf6,1744930181,Fix calculating remaining time across DST changes (#9669),1,7,5,0
+62b368404f6aa1de4220e2d795992051fa134cf2,1740432312,Bugfix: Chord with a chord in header doesn't invoke error callback on inner chord header failure (default config) (#9580),1,0,0,1
+821e6557ae18a5ec163f7e4da5a1b50f3e047937,1740411557,Canvas Stamping Doc Fixes (#9578),1,0,0,1
+35cca09a8bf7fc076b81dbb182867e96284fd025,1740356649,Fixed bug when revoking by stamped headers a stamp that does not exist (#9575),1,1,1,0
+dbf2de8d13d0469b5df36d517579bc51f0f88826,1739338697,Fix send_task method when detect is native delayed delivery approach available (#9552),1,2,1,0
+32574874d61cb6dc101c68c59be5a67d5bdac23d,1739261834,fix(crontab): resolve constructor type conflicts (#9551),1,7,2,0
+78d847666b114acaa23a5b918b2f352e6d22b58a,1738161347,fix(django): catch the right error when trying to close db connection (#9392) (#9529),1,3,1,0
+7315c436c194ed23f7620448f902924733b5fcef,1735150145,fix(django): catch the right error when trying to close db connection (#9392),1,3,2,0
+1fef0cc4add1c771f172e5c2bfefc8a0701ab157,1734960640,Fix cassandra backend port settings not working (#9465),1,2,2,0
+3baea167a301ca4d2d6163ff44574736586cdb53,1734029740,Bugfix: SIGQUIT not initiating cold shutdown when `task_acks_late=False` (#9461),1,1,1,0
+1fc305837a785dda8ed8cb196aec654427fe433e,1729190593,fix(perform_pending_operations): prevent task duplication on shutdown… (#9348),2,2,2,0
+a353854f50b714f0ca326b60f8c96e42665b6045,1729078502,Fix `celery --loader` option parsing (#9361),1,24,4,0
+d8c57584efdeacbcf76d380eec5113357cd5b5a1,1728413621,Fix: Treat dbm.error as a corrupted schedule file (#9331),1,1,1,0
+6c2a779fc09133e76efacb0e87a6b1f3f908fa4d,1727517899,"Pydantic typehints: Fix optional, allow generics (#9319)",1,3,1,0

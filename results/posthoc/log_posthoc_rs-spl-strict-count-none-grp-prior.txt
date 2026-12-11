@@ -1,0 +1,12 @@
+fixes: 16157  bot: 122  non-fix type: 849  >10 files: 169  weak terms only: 1271 
+fixes kept (strict): 15045  (strict + strong terms): 14129 
+history rows matched: 35160 / 35160  churn reproduced exactly: 99.99% 
+RS: OR 1.27; IC95_inf 1.101; IC95_sup 1.465; p 0.001053; sd_logOR 0.3871; PI95_inf 0.5948; PI95_sup 2.712; p_proj_OR_menor_1_modelo 0.2684; proj_cond_OR_menor_1 13; proj_cond_OR_maior_1 63; LRT_chisq 55.58; LRT_df 2; LRT_p 8.519e-13; singular 0 
+RS done 
+SPL done 
+STRICT done 
+COUNT done 
+NONE done 
+GRP done 
+PRIOR base: 32462 files; with >=1 prior fix: 9980 (30.7%); Spearman prior vs churn: 0.626 
+PRIOR done 

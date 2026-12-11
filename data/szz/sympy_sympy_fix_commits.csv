@@ -1,0 +1,449 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+c3882307f7f31d977cfbf5c385ec8b02110d383f,1789557451,Fix algebraicity of negative powers of zero,1,1,1,0
+4e80192ea682399c0de72974b07995f63899ef54,1789419783,fix(dsolve): update Riccatti doctest (equivalent form),1,1,1,0
+f181c657158b9b730356d5caa4a794093cfbd7ac,1789417044,fix(dsolve): Handle general solutions correctly in ricatti,1,17,8,0
+d9c4af96d4cea4a6fc3e1ef06eb91719e45e0ffd,1788972082,Fix asech derivative for x < -1,1,2,2,0
+fb2e2948000491832f2b58712a8590bfe30d9d98,1788369517,array expressions: fix trace misidentification and matrix element rank,2,1,1,0
+87bd37a8512aacabb4ef3f00d3e0e8b2c92416fe,1788368700,Fixes following review by Claude Fable,6,63,20,0
+024191d3c79c74b20457d7e5534ae010ac171aab,1788368669,Claude Opus 4.8 bug fixes in array expressions module,7,15,6,0
+e944024784f975176919164699fa4ffaaf3c513e,1788294105,Fix apply_finite_diff to accept iterables like map() for x_list/y_list,1,1,1,0
+96198e27a9165f1bcfe836f94e4fc55debd4332f,1787772239,Fix numerically wrong rewrites of li and erfi,1,4,3,0
+6bc5cbb139800ad6bcb8b2cb7ec4e2b808783fea,1787759644,Fix precision handling in Li evalf,1,1,1,0
+4407e4fdebc3de7f1d1e72ee2feb3ebf5773ef47,1787758571,Fix order of besseli in the generic airyaiprime rewrite,1,1,1,0
+bde8a69ccd45575cc24d61e4c5821e39b9c06e99,1787753567,Fix precision loss in owens_t evalf,1,1,1,0
+adc3fb2af0dc132b4be844cf05f0c40fb7b316e3,1787588585,Explanation why Ars might be singular. Should fix #30298,1,1,1,0
+e8fe1d1b75fa1298f503fca98132c3fc728f4e22,1787535407,fix(polys): terminate subresultants_pg sequences on zero remainder,1,31,2,0
+a6480b514008628658215b41254fc537bb9c1481,1787483114,manualintegrate: fix quality test,1,2,1,0
+90079275dc63584561f3859852b75adb182f6965,1787332684,manualintegrate: fix in Bioche substitution,1,1,1,0
+78643ecdee06ae656128536506bcda152753c92a,1787255236,test_manual: fix owens_t integration rule to use a non-zero wild card for the coefficient of x in the erf argument,1,13,3,0
+ba2587f6ca60abb0f73ae6802a5cf3ffc7d6080d,1787143671,manualintegrate: minor fix + added tests for trig_powers_product_rule,1,1,1,0
+529c1856facb8dd82e9120d524f24c93dbde243b,1786896042,manualintegrate: minor fixes in chebyshev_substitution,1,28,1,0
+1f6f057570c27be28a26c38b793087135a2c0aa9,1786815419,Fix the primitive-but-not-log check in the structure theorem guards,1,2,1,0
+79389816140fac1f61083577d4eb544d400a1be9,1786722608,"ArrayTensorProduct: normalize scalar factors, fix Mul argument shapes",1,0,0,1
+2cc09add4442d2e1d6b87f7c5968079f84abfffc,1786721915,Fix invalid all-slot merging of KroneckerProduct sums in combine_kronecker,1,10,4,0
+8582ec7aff298eb13be14a6487223e6013805918,1786647960,manualintegrate: fix merge,1,49,8,0
+d843fa0266b3dd9879c4b57dd5215b8ff41c83d4,1786473610,error_functions: fix owens_t is_extended_real and evalf at h=+-oo,1,1,1,0
+fb1ef6bd7b8867fed20af880e45cfa5c9d18cb4e,1786296352,"refactor prem and pdiv to work on raw dictionaries instead that on PolyElements, and fix a bug in pdiv",1,59,5,0
+e8ddd53754c3d439d1bfbd58a8df025047a596c3,1785868300,Fix laurent_series() and recognize_derivative(),1,14,4,0
+4cb36bb9f8031a3eb7efa8120c712e1f0aa002ad,1785868300,Fix recognize_log_derivative() ignoring complex resultant roots,1,2,2,0
+5f3e16c8a87ac87b44aa491d0f1a37201e0012ec,1785868300,Resolve stale TODO in integrate_primitive() nonelementary branch,1,0,0,1
+7de10299ab3e62b5d8e4bb5ca47bb1fb73d3446f,1785864289,Fix rischDE() dropping the weak normalizer substitution,1,2,2,0
+c025c219df268d018b19e9ce9b3852ea36c41fe5,1785864289,Fix bound_degree() handling of limited_integrate() results,1,9,3,0
+5d5c2469c6cdfb96e0b47aabb26e2c3fcf1ab45f,1785777812,fix(lambdify): use scipy sparse arrays,1,1,1,0
+6c4d602aeb4a05874c5c96f807a390e687130fec,1785775653,fix: Use scipy sparse arrays instead of sparse matrices,5,15,10,0
+ca3da76027668cfe92e374810e398a3a734a29a2,1785479568,fix test failures,1,1,1,0
+7b6e4f5bacebf15338fba7fb95f4af1587fa2138,1784929014,Fixes detected by Claude Opus 4.8 on sympy/physics/units,4,28,9,0
+760b68678a205a50dcfe0db60a8000df4120eec2,1784656885,many more Mathematica parsing issues fixed,1,3,2,0
+9e16721c7fb8ec57da54d4e019bbef8ca6d9aa84,1784656000,many more Mathematica parsing issues fixed,1,18,6,0
+4d82b1f5e8d031a446f5a80fd450eb74a09eaf1f,1784653544,more fixes for Derivative parser,1,17,5,0
+8051d13ec13ecaa7feb4437efe356fd5c060146f,1784651986,more fixes on parsing of Derivative,1,0,0,1
+2750f0d9e9bd2193e7a5d299447a4be00d3fecce,1784567097,"Fix @, ;; (Span) and ' (Derivative); test all Mathematica operators",1,8,2,0
+af2c39e4262b5274d1ce2542a9bcda8c30ae3459,1784565003,Fix Slot/SlotSequence parsing to match Mathematica,1,1,1,0
+653ab3d9d759f1e229c914a378340e667f0a1c77,1784564491,Fix reversed // (postfix apply) in Mathematica parser; add pattern-head tests,1,1,1,0
+5ab528a6d8dcc4ca349c804223c83a2ecc2b2ba9,1784539943,"Fixes rs_cosh_sinh so that rs_cosh_sinh(R(0), x, 5) returns (1, 0)",1,3,3,0
+9c4965f412cf254aba8b2980f728088118b6c0aa,1784530195,fix 'Therefore' INFIX RIGHT operator,1,1,1,0
+430cb25dfb79160485162c3a7f051c27b136894e,1784454573,"Fixed rs_cos_sin so that rs_cos_sin(R(0), x, 5) returns (1, 0)",1,1,1,0
+6fc22da5925633ba905fd300c1f2e8c47f8ab3f8,1784277050,manualintegrate(trig_cmplx_exp_rule): fix edge case behaviour,1,14,3,0
+21af0b7bd803883123bd72ff34424c9f060cf78c,1783533959,DOC: Fix a simple bug and consistency issue in the docs,1,1,1,0
+f8e69e7c09becf5f7d5994eba98e35045da3f1ec,1783423298,"polys: fix construct_domain so that construct_domain([x + oo]) returns (EX, [EX(x + oo)])",1,2,2,0
+85ddaf0e0eca1476302270595f0abf0774144275,1783201134,manualintegrate(pull_out_dv_rl): fix type checking for polynomial degree,1,1,1,0
+774c64aafd72e3ae0196baac71be17aef489cf77,1782991265,Fix compatibility with llvmlite 0.48,1,2,1,0
+3d83c5082fa7c5789009af0a01b0cdd691856b31,1782887035,solvers: fix solve_linear to accept plain Python ints,1,0,0,1
+6a25ea2c8b2bc81e517f8926014aac2724f9f155,1782844927,manualintegrate(parts_rule): fix type check in pull_out_dv,1,1,1,0
+d38576b32e012e50bed29aa6f77a2cf0ada1c20c,1782722868,Fix Mathematica codegen for lerchphi (maps to HurwitzLerchPhi),1,1,1,0
+89aa94c2837658b789443a7f0467f58894c2dda4,1782472713,manualintegrate: set dv = 1 for special error functions,1,1,1,0
+2f97383839be190dbcd146d8b6a82eff6c60d58e,1782403817,manualintegrate(parts_rule): avoid trading one special error function for another,1,1,1,0
+0bd56ddb7c25d47ee902f6ba65c900742f4c0678,1782246887,BUG: real*imaginary is imaginary only if args are non zero,1,1,1,0
+0b657c7705b4024371ae3a1fc3731f1d590b5a5f,1782245554,BUG: factors must be nonzero for imaginary Mul check,1,1,1,0
+c994d2ad4a08436ff0599d7008a959e1341882a9,1782044124,logic: refactor dpll2 to fix failing tests and added a test for lra,1,3,2,0
+630ecffa124b8d76bfabde9daf193ed7f981eb5f,1781904005,radsimp: fix a fraction() bug when strict=True,1,1,1,0
+2bf89eb8c8a7eec74f287f3015d07b4067d6a61f,1781589777,Fix bug that did not handle systems with only holonomic constraints.,1,2,2,0
+e54e0df2883a1c1fe819e23999b0d46b46e36603,1781549193,Fix PygletPlot.__iter__ (Python 2 dict.itervalues),1,1,1,0
+a997d1389ef88242a37185b577330f01a8d2563d,1781543555,MNT: Fix a useless self line,1,1,1,0
+2c9aef2047e7b3e0fbc5a475253f41d7d2d1552b,1781343048,Fix cross references.,2,9,4,0
+1d66a549775161d2d18a2d71f5117f7f978900a7,1781268693,BUG: Fix a case in P + (-P) for Elliptic curves.,1,1,1,0
+301aa35b33dcfeee83387c7026b414a73a1c1109,1781100728,z3_satisfiable: Fix ignored negated predicate bug,1,1,1,0
+89573c7587e0785ebc2cd8505aa3d7692cdb4faa,1781082431,polys: fix cross-type comparison in,1,2,1,0
+5c9ec28783f13bd97314e8a5ccf331e9fe066a94,1781078300,fix cross-type comparison in `normalforms.py`,1,1,1,0
+b0e41731b6ec8d88103bece61d97f1034f13c82a,1780826890,Addressed the issue where `dsolve` does not output constant solutions,1,14,5,0
+4f5c422bfd6907e9f25850df42a6ef7689b84e06,1780817334,Fix spelling mistakes.,1,2,2,0
+3d7535a55539cea4e8e8291be138f087e9de919a,1780642280,Fix cross reference.,1,1,1,0
+4b4bfee4412f57736ded1886bdf4c604198dcccd,1780370451,Fixed cross references.,1,2,1,0
+1d7401f0f0f1ff7cf8a90e81024f2a282efe6ad6,1780349715,typ(core): fix type inference for Expr + Expr,8,80,21,0
+da51c45c309d1c170fe2f3d9513d20e7ad0094d1,1779973885,Minor fixes for `lra_theory`,1,8,4,0
+e09d9400ae45cd84fd084a5c199c853267393bbf,1779544519,fix a NotInvertible error when using nonlinsolve,1,3,2,0
+74fe70799dce03892a239c755d8e3329c3d2337d,1779538517,fix: pass rounding mode to mpmath's to_float,1,1,1,0
+c7eb0fed8475377415bc5f6fd13bdceb6db404b4,1778936450,core/mod: Fix `Mul` in mod evaluating incorrectly.,1,2,1,0
+28c00d486fa4fc153f3e39e1871618cd6379f12b,1778874894,Fix code quality check failures,1,1,1,0
+1b6aae759af6c6944fa147bd9694519dc693fd56,1777762568,satisfiable: Fix theory backtracking,1,1,1,0
+8bcae4d922403a254a70bd2e506bf6253fd1c080,1777146844,DOC: Fix LaTeX markup of f(x) for several distributions.,2,5,5,0
+6c62e6e720c7876a67d76c3d4b32358e69f31fae,1777036809,fixed positive return for asec function,1,1,1,0
+fd09222d368c8aaea1c7520693367f9bcbc03040,1776429145,fix `assumptions.lra_satask.WHITE_LIST`,1,4,2,0
+eb0842453631e7ffb1e9927200a74df94b2c66bb,1776147758,Fix invert method to handle identity element in homomorphism,1,3,1,0
+8b97062195d1b9e2fc820310604f18f9223c3116,1775020911,Fix Matrix.eigenvals(rational=True) returning floats for numeric matrices,1,3,2,0
+e4742ca253eac19aa9fffa478959e675e2893595,1774985064,Fixed show_linprog None input handling (#29577),1,10,2,0
+25e52fdb2fc9dddb2f159c053ed94027a297d81d,1774626605,lib_interval: add more messages for errors,1,11,2,0
+8c2276cbc16f0d0c9908eb961ea9a15efb9c6b4e,1774626601,lib_interval: raise error instead of returning,1,7,1,0
+deeeb3ba23c54164d327bc5627e20abf4ed350de,1774624838,Tensor.commutes_with: raise error instead of returning,1,1,1,0
+0d3eff4eedee01658a324b9d6773d44db9cb5236,1774607253,"fixed incorrect magnitude's numerical data, caused by imaginary parts",1,0,0,1
+92c0c8b916f0393045c091389ce893a6ea2ae768,1774288451,Made the bug fix more readable and added more tests incorporating new changes,1,2,1,0
+9943144c66ccdd18b6d9cd622376258501d44ac6,1774188890,More aliasing bugs,6,14,10,0
+1402dff92c5f33722da879a5f8604f58ed0e2636,1774053950,fix LaTeX printer for ordinals,1,3,1,0
+330fa2e69018baf124cf1b386055d33fe0e9bfcb,1773993736,Fixed bug in sat handler for Mul for irrational numbers and added tests for the same,1,2,2,0
+b4d02dcd82dfb81b0b73f27119d398b86bb80ada,1773928423,fix(ntheory): make ntheory mostly thread-safe,2,73,25,0
+ee41da61d14fd12c81fee253eb753d73e957a28d,1773443062,fixed improper printing of UnevaluatedExpr objects,4,12,10,0
+17b504059af73c86fe5ec3c1969d50bec50322c6,1773226366,manualintegrate: fix wrong indentation,1,3,1,0
+66ee6e06934fede513c7504413baacbf80917186,1773117460,linprog: fix ValueError when A is omitted (fixes #29368),1,1,1,0
+2907e5dc83b1a8d68f793fa6045f155b4390f9a1,1773076462,fix some spellings this is from a quick pass with codespell,7,10,8,0
+a2b101be9365ea63dc82cf9f4bb10df2cf5f39ff,1773075547,Fixed that `PermutationGroup.is_normal` always returned true for abelian subgroup.,1,1,1,0
+75c34c870538fd8c2d0f4daeaaec932278fae618,1772734241,docs: Fix cross-reference syntax,3,6,2,0
+ce9874bf2caf018645ee16779e6a153f459153a2,1772029295,fix(mpmath): fix deprecations for mpmath 1.4,3,5,4,0
+ee7f29179b7c62290d1888fa6b29943ccd64590f,1771790377,assumption: Fix nonzero handler for Pow function to correctly handle Pow expressions.,1,1,1,0
+b34c58931eed08b935e886b456578a3cac6e1937,1771561188,Correct a small bug in fix and add test for it.,1,6,4,0
+6779b648948af5f7940bf117e349556c2656ee02,1771560492,"Fix: ask(Q.real(sqrt(x)), Q.real(x)) should return None",1,5,2,0
+3b19f0328340c188f52ec24da60c9782f48aa2e3,1771508071,Raise error on symbol clash in Plane.equation,1,0,0,1
+323113390a3ac123cff13448ed83a715c2c912ba,1771358131,fix(simplify): remove dummies in trigsimp (#29121),1,1,1,0
+abc9076687c674008c243caa130facf8d7cbd448,1771050801,"Implement latex printing of FreeGroupElements, fix #29079",1,0,0,1
+53cf18d1a750a7575c17fb73f09a6c90a11e0da9,1770832667,Quality/flake errors,1,1,1,0
+427c22d6e8463289820b026f174635cb8a3c90aa,1770592137,Fix duplicate import,1,1,1,0
+5c09b2bc7ed9b30d59e9029ee9b6e9e4ae9fb167,1770590416,typ: fix type annotations for python-flint 0.8.0,5,23,10,0
+474fcf983f093628289bec0ed5921d1790e7eed2,1770499798,Fix errors,2,6,3,0
+42869fd021e987c27eb5ad87ec500d4ed31d8ab0,1770421849,Fix nP to raise ValueError for negative k (#29119),1,0,0,1
+a05b0f138fef94aae2f173ebf13c7af7b1db958c,1770346788,Fix RecursionError in GeometryEntity.subs when substituting Points (#29044),1,1,1,0
+1fdc9112629e0da6945e2dca6c62c7c299901561,1770346589,Fix casus irreducibilis crash. (#29085),2,1,1,0
+009d683188486e6553d2f88172e2486f08684b38,1770312007,fix: enhance surjectivity checks in homomorphism and add corresponding tests,1,11,5,0
+3e8d2c3c7f92181556b2b040a71cc014400def7b,1770307774,fix: improve kernel computation for surjective homomorphisms,1,7,2,0
+818afa61ff3f37b1342326ab22592054f16bdf0d,1770145292,Codomain fix,1,3,1,0
+3f85e3e323b4fdac30049eb23dfb36b756f21d18,1770143766,Update error message for kernel computation,1,1,1,0
+638dfa48a48adc6a0147a4ec720fecc000c567de,1769972485,Fix UnboundLocalError in centroid() for mixed geometry types,1,0,0,1
+7008f0776e29cdb8a45f37313d098de5aaeef54b,1769863956,"PLT: Refactor adaptive sampling, fix NaN checks, enable 3D adaptive",1,116,3,0
+d4f08f8a21b78e55c0bb32cd68813170bf592897,1769781565,Fix how cyclic operations of FreeGroupElement treat identity,1,1,1,0
+bc96460512561ebd0e7535339441c8fd9f94b765,1769711163,Fix hash collision of `FreeGroupElements`,1,1,1,0
+31aeca011f34f8c93a547431af663303d73e3dff,1769615800,Fix how QR decomposition handles rank matrices with symbols,1,5,2,0
+fb09eb4bcf238357f509197d4e334f092839cc80,1769538867,Fix logic error in geometry validation checks,1,4,3,0
+d019bb54f8dab43491d7e7c8e063f0c201adcf9c,1769526938,Fix interval return type in RecursiveSeq,1,1,1,0
+6e676c87adc241e28d45ad320ea44e95b89197b3,1769454051,Fix handling of identity generators in PermutationGroup with dups=False,1,1,1,0
+fa9496e759b525f296247388e68ae875f54e980c,1769446685,Fix error message in docs,1,1,1,0
+4b6ff19bdaba4371a6f8f435e86a136c1b6eab85,1769438437,Fix boundary check in Permutation __call__ method and update tests,1,1,1,0
+d696c93fbb25f062f963b58a98c0ac1a07fec3fc,1769371970,Fix nonlinsolve incorrectly handling Interval solutions (Issue #28970) (#28985),1,1,1,0
+08e73e6bd6a5227e9382ea313715b363c06e88ad,1769361703,Fix exception handling in singularities.py (follow-up to #28590) (#28990),1,4,1,0
+44493b2a61b5c1e942b9be67d6819edd24c323c5,1769206362,Fix: Fixes Doc Build Error because of `sphinx>=9.0.0` (#28995),1,1,1,0
+c6d85c1ede8f8e7f99530f86a08a898672e46d97,1769060780,Fix: fix reviews to remove `evaluate=False`,1,3,1,0
+baf03926728ec92f66fd466742aa2fad2270d28b,1769022486,remove vectorize decorator from ode module and fix resulting regressions,2,8,6,0
+7b4068e04fd13f26a89ccf27144efb2ff0177237,1768908149,series: fixed direction handling in `pow_heuristics`,1,6,2,0
+5f8bf9bae0df5e425da0c402fbf95dea75ae7dca,1768660721,Fix Pow.as_real_imag assuming real result for zero base and add tests (#28956),1,0,0,1
+c63b1509d8af32b3a46a1d508effe78e495c1320,1768069799,Fix branch cut error in sqrt_quadratic_reduction_rule,1,6,2,0
+83be1add7075edefe774590b4da65006d4a5cee2,1768049342,Fix AccumBounds error message and remove TODO note,1,1,1,0
+9aa740f1b33ad095bb913870f0b41fc4cff1f8fd,1767993897,ntheory: Add fix return logic in primetest.py (#28831),2,24,13,0
+fd5d037a88634b39ac4ba1ad1a66dffa3aa24669,1767711480,fix(core): don't differentiate non-commutative powers (#28893),1,0,0,1
+bacc59eea1a8b4fd44173eb87afc683818fa07dc,1767625093,Fix doctest: Symbol.is_real returns None,1,1,1,0
+9f17fc33ad3f42bdff7698584ae9730aa165d730,1767603092,docs: fixed trailing white space,1,4,1,0
+95e1ca626ca14ead6fcb6608fcee50b0606ded72,1767602650,docs: fixed extra spacing,1,0,0,1
+4c6f64fb8fd8560bc54715d078a050f95db0e816,1767349303,fix doctests,2,4,4,0
+4730d498f89210c3c9aacee8d30cd383988a13ff,1767112307,Use get_ndim internally and fix rank deprecation warnings,2,18,7,0
+253955e71906a3cbfce5fbd68b556f2281f7befd,1766946560,fix(simplify): handle simple integer strings in nsimplify (#28844),1,8,4,0
+27c2a5613e5dcb6bb5c0c43f412f4afe4c807f1e,1766926182,Fix infinite recursion in lambdify with JointRandomSymbol (#28846),1,2,2,0
+bc771c7398b17cb19c19b8000c168c72317b32c8,1766781723,Fix simplify_logic ignoring dontcare argument,1,4,4,0
+240e395f69511cef4d4fc7b2f7d5a13b54790076,1766774988,fix(matrices): permanant of an empty matrix is 1,1,0,0,1
+af838d955f422e08b49e5aa0c41e04996a101eaa,1766773619,fix issue about matrix determinant in non-matrix expressions not supported by matrix derivative algorithm,3,6,5,0
+ced742d34817cd6d79e3ba6acd7e854a1b8b2669,1766691047,Fix bug with flattening of nested ArrayDiagonal,1,19,2,0
+d69c084ee4e4cb50557446f07aa42528efb93600,1766596062,Fix: Replace '== None' with 'is None' in truss.py,1,2,1,0
+b2a1990450c87599286797e675c6a79549116523,1766484366,fixed bug with express and variables=True,1,1,1,0
+bdd31cc3350b67ba6960a15afafb3e505452f4d1,1766414272,fixed scalar_map for non-cartesian coordinate systems,1,7,4,0
+0f39fc1bf4d00d1bccf77fdb7255076887f8baaf,1766378834,Fix tests: Use symbol x instead of internal dummy _x,1,5,1,0
+b4c508ee694d091a80520d06840decf2c525af23,1766267597,fixed doctest,1,1,1,0
+12d43cf8b2ba95e6f3b756210a6717df8da9b986,1766266844,fixed doctest,1,2,2,0
+afb25b0d7db12d0a3e327daafd15c7cbb520aaf7,1766264914,fix(matrices): handle repeated eigenvalues,7,43,16,0
+3b8ed81aaea6a8ed9c406358557acf0b9e0bdfcf,1766126442,Fix nonlinsolve to raise NotImplementedError for Abs equations,1,1,1,0
+3c23cee1b6090c788c5a21822671e8072d668107,1766079643,fix:fix precision loss in evalf_log for args close to 1,1,4,4,0
+89e779168d1b24721bf0f2d4d66bb75acc6b549a,1766068305,fixed doctest output,1,2,1,0
+11147ed90419738408abcb9cd6da1ad8b71c527c,1766057978,fixed doctest output,1,2,1,0
+c6d71c4fad7842b3fe51d67bdeb5a300dfb34e24,1765834909,Fix incorrect computation of transformation equations,1,2,2,0
+3e381a9eba985c388cd96d4b280ad24491f6f974,1765735167,fix(mpmath): use local context methods for mpmath functions.,5,47,10,0
+3f403e3e69524817bb001b1e7000b0811ccf1433,1765733490,fix(evalf): use the correct contexts in evalf_integral and evalf_sum,1,46,11,0
+07e6fa7581c6a4eb32d5d06bc9874161ef80ab23,1765732029,fix(matrices): fix precision in eigenvects,1,6,5,0
+4ca913de868bb1f39c4240a9c2ca19ae00d94d9f,1765730450,fix(mpmath): Add the interval context for IntervalPrinter,2,1,1,0
+b0dd3aee8dd8bc02e51051db12348b1ab964b97c,1765721451,fix(external): tell type checker about fibonacci,1,0,0,1
+591056516f7cd83a46a9c1dc4a32a5e8b79a605e,1765720449,fix: centralise all mpmath.libmp imports,8,76,29,0
+f9a6c6dda7c2dd7c1c2a77c2a791e7c46c1244ca,1765720258,fix: remove all imports from mpmath.libmp submodules,4,28,6,0
+5a5f28708096a60b053007fd7e1726cc4552020c,1765720194,fix(polys): use correct precision for nroots output,1,4,1,0
+301cfdbb86ef6fe05a14bfbb84705598de107012,1765719809,fix(polys): use a local mpmath context in nroots,1,26,10,0
+f1b4be1bf83baee7e9ac116e81cdae1f30c5d1cd,1765585923,Fix inner Mod square bug (#28744),1,1,1,0
+3d361028aea054c928845fddfa60d4bde64bba0e,1765570895,Remove unnecessary _verify_invertible check from _inv_LU (Issue #28723),1,3,3,0
+0eb43346df24c904b702b1d85655dbdbd1d90e72,1765372553,matrices: fixed matrix summation over null range returning Zero,1,2,2,0
+5c0798563b000ecead731e371f549b359d6e1191,1765255549,latex: Fixes recursion error in latex with unevaluated expressions,1,1,1,0
+4d1788cd846f4a5660df4c4db0b735bb0d49a393,1765224939,Fix nonlinsolve returning wrong results for non-zero constants,1,1,1,0
+d11cbb8e465faeae522d3380f28526d75437e836,1765193492,Fix non-deterministic ordering by removing FiniteSet.compare,1,2,2,0
+2b0fbb6baadb53e68ca8e070c1c3bb19ad661af0,1765102460,Fix nonlinsolve KeyError with trivially true equations,1,1,1,0
+68ce9cae4d84580a579057c096ede60bc39118a0,1764872602,Fix is_monotonic to reject functions with interior poles (issue #28578),2,25,9,0
+b126ba2a7a10352d3a8102d8f590e0e2dc1c4f5b,1764756144,"Fix for issue #28686, with additional test case",1,1,1,0
+fb45f88d43be3488951981b0bd9fedafb0bc3e8f,1764495341,Fix nonlinsolve TypeError from polynomial domain confusion,1,1,1,0
+805bc13717796348ab09723673ce01c7b2c5c3e2,1764258230,"fix alternatingGroup(2) , so that it is the identity permutation on 2 elements instead that on one element.",1,18,6,0
+9d16993f3bdd54a2ca0d3888b038e9e966a51757,1764247502,"fixed invert for Fp groups, preventing it from crashing with key errors, and added image membership test for Fp groups and permutation groups",2,11,4,0
+70e0aca96ffd44bfdbee6bd2159d3f3f9b4a868b,1764169850,Fix Cycle().list(size=0) returning [0] instead of [],1,1,1,0
+e2eefc9cac5466bb0302a7824604184b6d38d270,1764166207,fix(polys): Do not duplicate roots in ratint,1,4,1,0
+937378cd1e88b2115cc50025899296ad5c5172fe,1764163016,Fix induced_pcgs dropping generators at final depth,1,3,3,0
+ce05c14ea0b217fb677d2beca30c5b8e55705b85,1764071529,combinatorics: Fix AbelianGroup(1).random() crash with empty base,1,0,0,1
+537435ba82f85acc1e70b62adf964a91d5d1d7cf,1764061650,Fix Quaternion.log for purely real quaternions,1,3,1,0
+bf803ffed9269bc550fee99e6725443db6340d15,1763988812,Make check_dimensions error message deterministic,1,1,1,0
+fe97fe9879946f06d60ec548aabf99be401087b1,1763638328,fix: always compute intersection in AccumBounds.intersect,1,1,1,0
+1a58e9cbab94da27cb2e3ff2b19b82c23bd8f396,1763575495,Fixing gradient of Frobenius norm,1,1,1,0
+600f81dbb78ed8c2e845becc8904347393a5b39c,1763486554,Fix Plane.projection IndexError with extreme normal vectors,1,1,1,0
+caa156a74f2a86767020b7f0c1c89431bd997fc8,1763307482,Fix Python 3.9 compatibility: Replace bit_count() with bin().count('1'),1,2,1,0
+950e6a919f3102a5c2b29df11255b4faafd10752,1763140339,Fix #28393: Optimize to_dnf performance for XOR expressions,1,32,10,0
+695fb1f51d6ab8c6027fef689b309d4609bf72c8,1762653955,fixing is_isomorphic,1,1,1,0
+fd5fc5b874f715083904a593c1f446f4c9581a20,1762634033,Fix EllipticCurvePoint.neg to return canonical infinity point,1,0,0,1
+5ac0484c401317fe5ff2e29430eb689ecae283f3,1762595116,Fix CoordSys3D simplification returning 0 for derivatives,1,0,0,1
+f892f57a8afa8aae17517c7eb505c61f4768f9bc,1762588830,Fix TypeError in Limit.doit() due to missing cdir parameter,1,1,1,0
+446a27a95fa11e240aaea0c404ddb933a389180b,1762153027,fixing minor issue in MatrixSymbol derived by MatrixElement,1,1,1,0
+3ce68d7ab869a2375f4574e52d4a1ff77a90df47,1762127689,Fix _eval_interval in Piecewise to handle NaN correctly,1,2,1,0
+4516dc9ef675a3fce52ff03a8705b90a122a2088,1762035591,code quality fix,1,1,1,0
+c57830d36fc06ffba49a1c1da152c1ee7b24764c,1762035374,"fix MatPow with negative power, fix derivative of MatAdd by MatrixElement",3,7,5,0
+687d78fc60ac244be1578ed434369f62d9180001,1762014210,fix issue with derivative of MatPow,1,2,1,0
+417aae431e957e169ce2191f05d01ebf0be79542,1762010226,fix conjugate of MatrixUnit,1,3,1,0
+a246b6c61f50b8f5190bd6aebcc033a9a1727879,1761294597,Fix FiniteExtension domain exquo implementation,1,2,2,0
+584f16faae19d9e58443197ded0c4d7fc192b416,1760967351,parsing.mathematica: Fix KeyError for '!'.,1,1,1,0
+892b6d131413acf11a0498ce652803633e80cf82,1760479274,fix(printing/rust): Correct precedence for implicit TypeCast,1,1,1,0
+64f6d2cb04c8cc264a8e6698b99fadbcd301968f,1760469655,fix(polys): fix matrix-scalar multiplication and elementwise multiplication and add tests,2,6,2,0
+2aef124e9d6fbf27ad58035333bf00e3a139494b,1760206052,Fix blank line spacing,1,0,0,1
+65afd23be76f2037a4de216602dd0934888c538f,1760022363,reversed load fix,1,27,7,0
+16e769b26d1a1a363ee07136a2ae21c2b3110278,1759584260,Fix error in example,1,2,1,0
+476d2e720a6c3948ee01b79e0b3085bd61d81b52,1759343477,fix(core): fix is_integer when dividing by even integer,1,3,1,0
+348ca2de75885d4826702c0ba70b375add617ea2,1759129178,"sympy.solve now rewrites Max/Min functions as piecewise, per https://github.com/sympy/sympy/issues/28331 and https://groups.google.com/g/sympy/c/ghwniVSFyY8?pli=1.",1,1,1,0
+ebe821fb675bfd1ee9f7c1fd9b6fa8b57f10f5ec,1758111267,Fix: taking diagonal of an empty matrix now returns an empty matrix,1,5,2,0
+c6bd1553f2eeafbdddffbac13cdde3b8ce09444d,1757935095,fix: _op_priority mechanism for TensExpr,1,0,0,1
+c9a10004a848f42a9a8d12b1028c1c7f32ed6602,1757883314,fix(polys): use dup_exquo_ground rather than dup_quo_ground,6,27,12,0
+145d9b2b689f4595c139a4a88be440351b2626b1,1757684072,Fix singularities,1,2,2,0
+2b608f82b40ad3e4c209f8e056cffd7067a31893,1757647133,type(polys): fix annotation for dmp_lift,1,2,2,0
+abfed2004a489964a73748ef1ed2f76f76e08241,1757281886,LaTeX parsing: restore error to NotImplementedError with same indent,1,3,1,0
+7a01db233c8c67c6ae23c9bbccf3989f0d293bd9,1757125306,fix: simplify atanh(tanh(x)) (#28376),1,10,2,0
+c15d0c030d4a97daefed06bb28d477fcfe86f6c3,1756934313,fix: Move piecewise printing fix to AbstractPythonPrinter,1,7,1,0
+668d5d5e147e4a299a8d5f0329dc7e3a484a01cf,1756854516,"fix(printing): handle python printing of piecewise with ""assign_to""",1,0,0,1
+e2e0c879ca98a5f8bffbfb13766752320b12fa1f,1756713018,Fix docs rendering of central Beta function identities,1,3,1,0
+4ad789e671dfea17d3c0cf0d341b2f0ebab41a8c,1756702082,quantum: fix doc tests for spin.py,1,10,3,0
+66c954636e527bab02786d0f93d753f9724ae50f,1756584307,fix(functions): don't evaluate atan(zoo),2,3,3,0
+6c5daf2687b0a701f51f63a5285f27bc80f4933e,1756415173,fix(polys): add missing domain parameter to dmp_zero,10,161,42,0
+2d74869870f5db3c9fe4b60804b54e3ba6cf74ba,1756229892,manualintegrate: move error functions up the LIATE IBP heuristic hierarchy,1,2,2,0
+87abf73ad092cc79f79dcbcb1be0d142949e2749,1756048289,"remove TElement, improve the types, fixes to improve add routine",1,0,0,1
+abc1c937d745136b2afec77aecda91bbeaf47783,1755994367,fix(ntheory): remove unused import,1,1,1,0
+9013995f3dfccba7acf25df14f7d936a0bf2ce28,1755879257,added docs. fix type issue. add the method power_series_ring in domain class,1,0,0,1
+db634b7626aefe5ad2230456cf4f9899bc13a71e,1755863554,"Implement new method for fraction free routh-hurwitz. Fix a bug in routh-hurwitz for EXRAW, implementing inequalities",1,3,3,0
+62106cfc0e544ab7cd2d055eb65a6662656aa058,1755801398,physics.control: Fix bug in Series.doit(),1,1,1,0
+873bc681d93d87adf3e3dacd605d438ec53b07b6,1755747158,Quantum: Fix printing of tensor products of bras and kets.,1,4,2,0
+8b5ba0d56459bcb2f41aa529bd3f5b3e953bc943,1755727781,permutation groups: fix data corruption bug,1,1,1,0
+9ec791836eb50ec5781065832108e07defd1ae86,1755629974,fix(polys): fix domain in test,1,1,1,0
+2931ca668bc5d504c136e2c8e0a09cec301283a7,1755609327,fix(polys): use correct domains in densebasic,1,3,2,0
+05cf69433fe8e4b4efe614f5bf3d9d327af0b291,1755608628,fix(polys): remove special zero handling in dup_to_dict,3,46,12,0
+4b026be2b21aff79f479b711ea78140056513309,1755600158,error,1,3,1,0
+2fe1ebf84e441c5f4b17b5bda45090a4cd9ea7a3,1755447203,Rename routh_hurwitz_stability to routh_hurwitz_conditions and fix some type annotation issues,4,17,4,0
+340b5d6a45d363e122c7b27f0e45336a3ab1f73b,1754856011,"Update tests, fix bugs",1,5,1,0
+f8a84525bee62c98909543dbd30a34ff3ebeeba1,1754756012,fix(core): Make int(expr) more robust,1,0,0,1
+b713bef8226bb9d54a03a8b4a19a18153f2f640d,1754745980,fix: remove unneeded imports,2,3,2,0
+2fce8f60d07f34b6d8dbea227c2f28bc6e29f9cf,1754745980,typ(polys): fix protocol definitions for RingElement,1,28,2,0
+a9b67b2a10637bd81300c3657791539dfa90aaa7,1754634937,fix(polys): fix PolyElement.__rmul__ to use domain_new instead of ring_new,1,2,1,0
+2a7a7add740334a40c32e14d117ccd5f6e882129,1754631575,polys: Fixes made in ring_series:,1,4,3,0
+e4164b0b88610efb1df98791afbd0450177e6ec5,1754500321,"Fixed GE Inverse for noncommutative elements, added test",1,3,2,0
+db05b1d0bc75c4951e6921ab9af09c3d77112ac3,1754482547,Fix central calculation,1,2,1,0
+05dc83ff76587531cd7db3452f2eea88ea05cea5,1754230434,fix the bug cosh(0)=1,1,1,1,0
+f8d9c3edd5a3608849a45a25977799303d7d46f2,1753661265,typ: fix type of dup_from_dict,3,18,9,0
+b402c09265fb7786ef5ecc4d4507081a630d60bd,1753601199,"Fix ""Function is not callable"" type issues",1,1,1,0
+dc6e9dac9f71f70aff0aa66186b9c60b2fac4ba6,1753521069,Fix incorrect doctest output,1,1,1,0
+41aeb06cae6377dae9081536ce5d4801b7b4f86d,1753245159,fix: add make_args in _print_Mul and _print_Add,1,2,1,0
+a5a5595ffe91105923095f86a6527f41a3f08029,1753162425,test: add tests for cases environment error message,1,2,1,0
+92b14f7e7f60e4a5ff5ac66ba21fd7d6a483785b,1753156990,feat: emit better error message when parsing cases environment,1,0,0,1
+ee51e1336cf8113d0336a577e727cc4b4e6e1771,1753034357,fix: make srepr preserve structure and update corresponding tests,1,8,4,0
+1e5862e9e35ce4c8a86a6893731f3f9db1d7044a,1752941148,Fixed printing of Indexed in PythonCodePrinter,1,1,1,0
+a83bd3ebf7ebc54b1532fb4b3bc8e04a71a2acd7,1752902347,Fix code quality warnings,1,2,1,0
+62f39a1695620224d6eb6697fd80eb025e6e7852,1752499574,fixed docs,1,1,1,0
+28925076a4ca95eec8e51163f5f3e212adf42c78,1752255606,polys: fix type annotations for python 3.9,2,1,1,0
+2980b86eaef850394fef203af9b2710a309ea7f4,1752254036,polys: fix doctests in densebasic,1,7,1,0
+64c73a6f09962d20890549ca828bfe63319b1320,1752183793,core: fix rounding for objects implementing __int__,1,0,0,1
+44e760e51b4e992eb1c528246d0ef02e88bd532b,1752155480,code quality error,1,1,1,0
+d7cf47c6679e01259682e99a1845e3027ad411a8,1752084117,Fix: Invalid inputs in BlockDiagMatrix (fixes #28225),1,0,0,1
+cb6457ef955e01c047aec9046d46f83f2c358507,1751901177,fixes karatsuba algo. Seperate base and karatsuba algo for mul. Added base case upto n<=4 for fast reversion compute. Improve test coverage for all to operation to reach and use karatsuba mul.,2,38,4,0
+ceceb8b88ce56b5d1c80bb2add1a1689bceec23f,1751801391,"fixes dup_series_mul, dup_series_compose",2,34,3,0
+e881a18247c5069b6faf8e9f5c55aeea7c15cd36,1751634593,fix the truncation. Added better test case,1,4,1,0
+77a21a2fa104e0909cad8ddb625091e5d9253fc4,1751562300,fix docs,1,14,1,0
+a5393cc00e3836c6104a2d8ac21c2a929820185a,1751322259,Fix duplicate keyword argument error for evaluat=False,1,3,2,0
+f11538052e1b0683eb8ec8be77094f6e7ebf9c6e,1751267098,Added validation checks to make the Beam module a bit more user friendly avoiding wrong errors,1,0,0,1
+12a3421622378137c9b9922a9b17409606cc0702,1751227702,fix(polys): factor the base in roots_binomial,1,30,4,0
+9bef76b40d39842c063599e98b919c0b3e09fee7,1751138124,fix(integrals): don't lose roots in ratint,1,39,10,0
+bf73700c2b32fb27859e0c42bec97b3fb95c8d24,1751054661,Fix import Y_lm error,1,0,0,1
+b3b3a5edee2098eeae02e7625ee4962336ed5e66,1751052423,Fix import error,1,0,0,1
+2b33d86aff4af2806372a693aa54c2209419fa07,1750960980,Parameter consistenecy in rings.py dunder methods tested by dynamic calling pickle and serialization support tested conventionally cleanup quality fix,1,327,15,0
+7f22ca0ce126314802149cf3f972d1f2349da31c,1750810751,"ANP normalization when init, fix #28182",1,0,0,1
+d53b58a165c3e70040de58b02566c8800c3b0f3d,1750553510,matrices: fix doc build and test,1,1,1,0
+37db26829bf6ee664fe33aa072fca930155d347b,1750497282,quality fix,1,0,0,1
+2b361b67f60c94ca51fa9dec55dc90e5b37a2603,1750321649,Fix trailing whitespaces,1,2,1,0
+a6123e46ddf17a730f473756a35a6229440a4a53,1750270161,Raise errors for malformed Mathematica named characters,1,1062,1,0
+a22cbe1a72ecb360c43426496a96c6587b454d92,1750193777,Fixed _from_mathematica_to_tokens() function to correctly parse greek letters,1,2,2,0
+05132f9ac9cf9b8533b03744e1265f3a36a638bd,1750160067,Fix #28156.,1,14,2,0
+4bea7952f85f70ffab2894af93c49147fb900865,1749909114,Fix limit evaluation for 2**x and E**x at -oo,1,3,1,0
+8bc6c3a6040ac1010d42cf988e7b33eb2aa27f12,1749600759,Fix nc_simplify incorrectly treating adjoint powers as regular powers,1,2,1,0
+dbdfe2c256cdb6eea8ce40350306b1ae2c8d5d5d,1749498192,Use a better error message and exception type for Q.ge(x),1,1,1,0
+4f4ae36737d19d21285dc00c8d8b7fd3258c9e48,1749310939,Fix Mul.is_zero returning False for unevaluated zero products,1,1,1,0
+5241ece079e5f5bad37092951134d2a25f14544a,1748728164,Fix bug where _simplex gave solutions with Python zero instead of S.Zero,1,2,1,0
+a7436438e8b3b773fc7d0e1db9dbebfd50e009e9,1748728084,Fix simplex bug causing infinite loops on infeasible LP,1,11,4,0
+9a78e41ae2fe5cca1690af13114301af82ada9b9,1748609032,fix: convert precision using prec_to_dps,1,2,2,0
+84a23d2eab7538f7fc41fe6a10c2c0c7d0d645c6,1748503381,fix-domainMatrix-subtraction,1,0,0,1
+719ad9b53cc326679438ca2bec4dbb087c49c070,1748440451,Fix the Float error,1,1,1,0
+68ecac0a4069aa525e04d6919e3256f2a337872d,1748438749,fix the SIM101 error,1,1,1,0
+8d6c611a1facb91f8b85ac1a360f7187da5c5c27,1748020998,Minor fixes,1,1,1,0
+b0833108b169b56c72afd5ea42f7cb6cfb6d5164,1748006040,resolve failed test,1,6,1,0
+cbe324b3619a7d4dde69019a8f3a1399c91d71c5,1747942347,Minor fixes,1,4,2,0
+e5369aea85bf9ca9cf1533181cd92b352aedb24e,1747924397,codegen: Fix order parameter handling in reshape function,1,1,1,0
+f87b72708ec9029f4b9dc338ab89b28ac7eb7c9d,1747776756,fix: min/max for torch lambdify (closes #28076),1,3,3,0
+02e55da6a9ef359546766123407fb1975aee4a09,1747752546,Minor fixes,1,1,1,0
+461b382786be52e141c68daffbe0758d076c44d5,1747493788,logic: Fix upper_from_neg bug in LRASolver.reset_bounds(),1,1,1,0
+74be13f6b3084c85db97c6a5ed4dc98cc6121075,1747330847,Minor fixes,1,3,2,0
+f29a06fa6963bec757bc2f14398469ad119d1f32,1747059199,minor fixes (3),1,1,1,0
+ef8d7ccc3ee8049bd183867cadeac6a29772bbb0,1747058863,minor fixes (2),1,10,1,0
+d075a389b8f7c4fca61d17235208f5baff0963be,1746986945,Fix issues with logical evaluation,1,1,1,0
+e9d1022a6b938ab3d7b72b0df67e80452f62b9cf,1746984469,Fixed issues with evaluate=False not working with Xor and Equivalent,1,22,10,0
+e0a7d9121432ce94bd2cf90b4502abed34231d88,1746918789,Fix syntax error,1,1,1,0
+55078ef5aecb4dd353a3326bbee477b012897cf2,1746624913,lambdify: simplify 0d array fix,1,9,1,0
+c4bffebe2f2820acf07b6e20c12651563f18df91,1746624902,lambdify: fix unumpy module sometimes returning 0d array instead of scalar,2,1,1,0
+3d669b44cea0edcb63ea9b3dfdd6cffa6b48f523,1746599383,Fix PEP 8: update comparisons to None in simplex.py,1,2,2,0
+5a4f42efec7d712e22829dffb176f1ba0759f514,1746318296,Attempt to fix cross-links,1,4,1,0
+412ef048d2da9c7557e3590915133ff26ff38a7e,1746316292,Attempt to fix cross references,2,11,5,0
+4380d0982149729abe090c1dacc8132d3bbe9f3b,1746196966,Fixed some issues raised in pull request sympy#27671,2,18,1,0
+9f3ee499335be5d4081ae848a2c644d17064f917,1746191945,"Added three functions for computing pade approximants (issue #27665)     1. sympy.polys.polytools.extended_euclidean_algorithm(f, p)",2,0,0,1
+8afd9242bfa472f2505337d0b4b7c1994b7434f9,1746188139,Fix PEP 8: add spaces after commas,2,10,8,0
+af23394e5c0a9c83853f0dd7e2470338e6300e41,1745978255,fix doc,1,7,2,0
+4a9cc39672ef9acf1fa55050e4e8287fc412a4d6,1745910863,fix doc,1,5,1,0
+5c02bc5178748973a779071e98c7bb64b270d207,1745896523,fix doc,1,1,1,0
+1ca23f8830187f0c7927493bc5749264563531a9,1745768681,physics.control: Fix documentation,1,3,1,0
+33af96f40846320daa2a6797a087d57c563225bd,1745679460,docs(beam): Fix grammar and punctuation,1,13,7,0
+b1fca209cdeaa64725d1e39671583a015b6ec248,1745627498,fix spacin,1,1,1,0
+90f0c3bf3571eb790094484e6b4567011b977235,1745627341,fix spacing,1,2,2,0
+4623f8f7f6669e1a1b665089022f873eb8f36918,1745167037,fix(ode): simplify the dsolve factorable method,2,25,7,0
+bad3358f7d26ebafd0705c580eefe78a378cf3d6,1745160396,Fix: AttributeError for rsolve_hyper from hypersimp,1,0,0,1
+a0514dfcdfc0dca12bcc45e90cf7efbb2943d594,1745160379,Fix `FURB136`,8,12,10,0
+d8f84e97922fb66fc550e3078b2c18fefdf82819,1745160244,Fix `FURB132`,1,2,1,0
+7a54113689f05214fdb505703c80b2dd97652ce1,1745156909,fix code quality,1,0,0,1
+197e8b1dd0af8bc05e73ac477a3cb552c4c2f3b4,1744986537,fix wigner_3j,1,44,6,0
+396c95e75016abf64a859b97866a6b056703427e,1744877040,fixing wrong quantity scale factor computation in units module,2,9,1,0
+46b672faf68f7d65a04513c48667c7806057eedd,1744800749,code style fix,1,0,0,1
+3fd558e4aa6546662142bc2ec551c56ffb840ec4,1744553206,fix(test): disable doctests that give warnings,1,1,1,0
+3caa7242f3fe49cb51d70c0c23c4753417786b72,1744519151,Bug: None Check added to rsolve_hyper,2,2,1,0
+6a1aeccc82365cdb60acb4b0e352017d488c3c3c,1744512341,Fix: AttributeError for some hypergeometric expr in hypersimp,1,1,1,0
+969158ce8b19fdfe242ba049b1095cdb4e59de7e,1744358596,Raise an error for matrices with symbolic shape to prevent infinite loops,1,0,0,1
+a059e6a16db9aabae56af5e025b096078b810fcf,1744034004,"fix the ordering of sin, cos in rs_cos_sin",1,6,1,0
+888c6942167dcea42eedb88fe62d726d207ba17d,1744031318,Fix `FURB156`,1,1,1,0
+7d329b6a9cadd4c420d9939f274e30328c9adb38,1744030871,Fix `FURB154`,3,6,4,0
+9a489365d23c6e6534f438857bae5586f73e7d7e,1744030526,resolve merge conflict,1,1,1,0
+54f6216f04134f650c4bd49a7ac12faa03120784,1744029027,Fix `FURB136`,1,1,1,0
+17ca57d8d67445c0a0a7d214a3b870ec31edc7a5,1744028896,Fix `FURB132`,1,2,1,0
+dbeabb6217c38be78a1c71e5dd64084b489bad1a,1743957771,matrix: Fix is_hermitian for block matrix handling,1,1,1,0
+ea204f4686d2a656fd7cf9f87b53663fd493a0ac,1743854986,`FURB188` has been fixed,2,6,3,0
+544b7d049c0e69657e4441d590eafa49ec7e3813,1743415471,physics.control: Refactor is_stable method to improve error management,1,8,3,0
+339ba66276ebdfc84a10fd4ca991e1ff00bce4f4,1743382380,Initialized variables in stats/rv.py to fix failing tests,1,3,1,0
+db017b3ef0ffd00437ebd6d7cf3b23becebf1212,1743299746,Remove old type annotation syntax (Issue #27845),1,14,1,0
+e09c079dc2137204768364fb006003636ade89d2,1743299745,Update old type annotation syntax (Issue #27845),1,28,3,0
+1cd1b53325fbf173a7ac768aa94cd914425508fa,1743299744,Remove old type annotation syntax (Issue #27845),2,3,1,0
+e8030dd02e88da1f4783d1d3ce61ea16aef9e64d,1743299742,Remove old type annotation syntax (Issue #27845),1,1,1,0
+19ef3ef3566dacc2f713c3db98f1abf8019dba7b,1743299740,Remove old type annotation syntax (Issue #27845),1,1,1,0
+712eb9193284f3e9b7feb8aab46f771ade1152c8,1743299737,Remove old type annotation syntax (Issue #27845),1,3,1,0
+a07ff7ac5fd5a7f7b849ce0471703494085ee892,1743089379,fixed odd function logic,1,2,2,0
+a5c6557b884b0b2ed477ecbba7b6289bc6aaae9b,1743015447,fix code to pass all the test cases,1,4,1,0
+df0ad48a7695ac57345d0390bb3e3440b135d517,1742926560,fix code to pass code quality,1,0,0,1
+4e6ac53cf8e283ebd4ae773956f882a5b6d2020b,1742805380,"add fix to pass all the failing test cases, add additional test cases ,add name and email to the mailmap and fixes #27812",1,8,2,0
+8fcd3ac17435863ffe007ee62e7e8aca997e082b,1742741612,correctly resolve non-SI reference units in Quantity conversions,1,0,0,1
+1c03ff526461f9cb65d35526d0138406335f8710,1742633613,"ensure primitive_element returns canonicalized minpoly, fix #27798",1,0,0,1
+e61f3b326ac2d5a0ccb58c190ece38a08140f165,1742560939,Fixed a bug where `Mod` returns an incorrect result,1,15,3,0
+6a36956e9fcf910159f93be330af79a228bc5421,1742390953,Fix type for ObstacleSetPathway,1,1,1,0
+029f4e2449140d8ebfef3bce448b569b8562220a,1741867398,fix(euler): Use mpmath for complex Float evaluation,1,0,0,1
+77dde9dddd5cc5cc5f3aca40c59f475a18469cec,1741732723,Fix Rust printing of sympy.sign,1,1,1,0
+e88b4cd4e42005bc84650a20a0b7f0d5b6dc92f7,1741648606,satisfiable: Fix infinite loop in theory conflict clause handling,1,0,0,1
+a16c542f0f6796d452c76b817e1dd52490e160c1,1741400840,fixed logic: do no return true when Q.algebraic is None,1,1,1,0
+f6e0a3ac5d3403a66487096991dc8f201cedd79d,1741356021,Fix for typographical errors,63,71,58,0
+93f4486d6694389649260d9239be628a7ea38a49,1741332131,Fixed incorrect conditions,1,1,1,0
+321704efc966f1f4cbc638e6d2e7ed2b6ea33d60,1741324020,Fixed incorrect condition,1,1,1,0
+0669110307d3002f362799ed63d0507f1a7d0c7e,1741179432,Fix `qs` to store vectors as integers,1,82,5,0
+bddbcf83145b2c7e15e38e0695eadb69d310adc1,1741036500,Fix the existent order of input checks in discrete_log,1,2,2,0
+fe0229206b48890d6a97134a79f8920f2beb4923,1741018600,Fix posify to Preserve Matrix Structure,1,1,1,0
+cead89e17133c1f5bf371fb8cfd7cb22b3008a42,1741012277,updated the lti.py and its test for few other edge cases --- physics.control: fixed a bug in rewrite of tf to ss and revised tests,1,4,1,0
+5dce6e4af4ac7931fa8feec6d9086277584e6d12,1740913671,updated the test & fixed the code,1,1,1,0
+6efc56fffaf0f3b445b3e2f14a2d2be89bb20466,1740906903,Fix discrete_log for modulus = 1,1,1,1,0
+48043c4cff3e9d1f395ecbcc72333a10d29ca688,1740752484,Avoiding errors when `N` is large,1,11,5,0
+5155a8ce2d0dae18f0b54b606632127e3b205dd2,1740727045,Fix recursion error when applying floor to Matrix objects,1,1,1,0
+26b330341270dd1a237e1bd24de0ef505a96b160,1740582505,fix(stats): Don't do bool(array) with pymc tensor,1,1,1,0
+3c789aee9659520230307c3440b4a7e246d86c13,1740580118,fix(matrices): Fix Matrix.inv_mod for composite modulus,2,6,2,0
+d1c85e547709eab536b614b7bce7e6942970b4e6,1740543670,remove unnecessary else statement. Added bug in xfail test,1,7,4,0
+ac98a35ecde21a5d817ea06485f1e07bacaf959e,1740489588,Fixes to `_initialize_first_polynomial` and `_initialize_ith_poly`,1,19,4,0
+0afd454007b8ff8686b235707b50e0ebe1c1820c,1740304388,Fixed conditions in sets.py for non algebraic base,1,1,1,0
+ed1de5332a1cf14581121e05a1d31e69750f4307,1740298178,physics.control: fixed a bug in rewrite of tf to ss and revised tests,1,3,1,0
+4a7def16a8556f09bf279c86af5ca6c388571054,1740228958,fix(simplify): Change a == b to a = b,2,2,2,0
+6cae00ad5f829ff075a3a4a890e78acf4f0897c7,1740200076,fixed issues in sets.py related to base -1 and added tests,1,2,1,0
+041bb723b0bf619162ecbc672d6534a95e22c3d8,1740143088,fix type error when n is even,1,2,1,0
+1c223b43f08fc4a6fd1a85ed39a36a2397d7c49d,1739782541,Fix handling of NaN in `_NegativePredicate_number` for assumptions system,1,1,1,0
+766b9872e5f44ab7597375599898664ef536ef8c,1739601538,Fix inconsistent behavior of primitive method for zero polynomial,1,0,0,1
+74789aec397511d3a48ea06eb04cb70d9ebf2839,1739205656,Fixed Miller-Rabin even number issue,1,1,1,0
+857ca2ba78d0023e39868c4cba0d675544183beb,1739126784,fix(integrals): Fix PRDE inexact division,1,1,1,0
+2ae217ac68e413f513f7264107ff07ad4947d492,1739122356,doc(polys): fix docs build for PuiseuxRing,1,2,1,0
+027cfd3e32caa358bd2d89672a0a2a8577fb1e1c,1739114886,test(polys): Fix ring_series doctests,1,20,7,0
+f615057a712cb7eb55db150c4ec0029fd6f85404,1738975263,ask: Fixed prime handler for integer exponentiation,1,1,1,0
+4a6a1c7ba2125c4a31005bce91ea974e8582dd9d,1738857065,fix(stats): correct interpretation of parameter p in NegativeBinomial distribution,1,8,3,0
+0a1766f930a6fbbb911796df92764c17fecdd706,1738540306,"Fixed algebraic power handler bug, added additional checks and regression tests",1,1,1,0
+438abaf5d0ac687ebe5dc48ff1c82fab0ac6b2bf,1738366811,Tweak .core.relational._canoncial_coeff to fix gh-27538,1,0,0,1
+7ed11b6829d13208f45843f930a2879d678e617b,1738315598,Fix tests,1,2,1,0
+eac9a55bb69f8cca9f45c18abedcb8554231c916,1738169799,fix(polys): PolyElement true division now uses exquo,2,12,5,0
+890e15ff748126b753d8a64723a870285ab1bb7e,1738160605,polys: fix domain of PolyElement coefficients.,4,10,3,0
+328a905e378423bcbe345ad3796b767858ad2b4a,1737826189,fixed precedence_Mul function,1,2,2,0
+7e199b5229824c2b516751d07302c5184a29a122,1737694618,ask: Fix exponential query time growth for multi-variable expressions,3,64,5,0
+dd17c25092f35b2516f27292dec52bcb804f5541,1737657758,Fix #27498: ZeroDivisionError in inverse_laplace_transform,1,7,1,0
+7f2a30d8f4252181df6df1efc3dce0d9a1c8b98c,1737573817,change to avoid numerical issues,1,1,1,0
+d87eb676d767d11da943c61d2839ff1993ef7615,1736516599,fixes issue as float 1 simplification regarding division,1,0,0,1
+d6dbeb44f60b790f6053c31a9b8e52dec2431b1e,1736406730,Fix composite predicate to correctly handle y=1 in ask(),1,1,1,0
+6f7ab76225c746bc69fbbd8160613a2138db9b68,1736378460,Fixes #26855 translation of 'Not' in pycode printer,1,1,1,0
+0a97ead061876745cfee41589f47eea566c4ed78,1736036741,fix LU solver with noncommutative entries,1,3,1,0
+a16a2a4237f5a413331883d04df9db0d2f5b501c,1735946853,fix(solvers): fix cnf2dnf in factor_system,2,70,2,0
+408ec6dc5fc0a8503baefb40611190729556876f,1735448872,quantumm: Fixing doctests,4,23,3,0
+92793578a9ae7a555a86c9392c6ff2cf2b35741b,1735434770,quantum: Fixing more imports.,2,7,4,0
+71f659698f66d041847dec4a593c544db00db331,1735409629,quantum: Fixes in qapply,1,32,3,0
+641768cb9ae2416358ade62d91d4575568ec9675,1734970216,quantum: Improve error handling in qapply for Operator cases,1,4,2,0
+8fe9852e4fb6f1d5cb5b0933aac1bc1048e9c74e,1734923994,quantum: Fix free_symbols on QExpr to enable Sums over quantum expressions,1,3,2,0
+2466fac803a5ac3ec35b9ff23a85f5d61d5ee9fd,1734881453,doctest code fix,1,1,1,0
+8ab1ce4952ce744b5632d47e227db3aff4aa710a,1734879598,doctest fix,1,2,1,0
+28655a113cfb1fd2559ef764ce84e7289c799cb4,1734809996,documentation fix,1,1,1,0
+b2fdfe72c165abaf4abe6c891d0f3b11b66cbe83,1734806278,doctest fix,1,0,0,1
+2bafa38bfbab818359d2fc6c37ff9aef77720962,1734805480,Fix floor/ceiling inequality simplifications for real args,1,8,1,0
+459f8defdd9954d666ce7dbaa70a853f4118180f,1734333178,"bugfix, remove unexpected import of bpython",1,1,1,0
+623c470ca9ba923d918d9ff593c9be4ada0363ef,1734137649,docs: fix reference to Matrix,1,1,1,0
+d5bd9fe4847f522429a139e6729067b84018ad7c,1734136612,quaternion: fix to_euler formulae,1,7,1,0
+604d61af24994fe1b49c891aeb0b020a3e799308,1733228703,Fix: rewrite(abs) to call rewrite(Abs),1,0,0,1
+d08239ff31e449e27c9d96df2df191783da8acdc,1732395328,printing.julia: fix the printing of sinc (Julia's is normalized),1,1,1,0
+8873f1feff88e2909b6101c273027712b64fd020,1732389140,printing.mathematica: fix output arg order for two-arg ArcTan (atan2),1,1,1,0
+754e4e2c06c3e1bcd59d7512b52e49e23f2b1dc8,1732076058,fix: Added check for infinity,1,3,2,0
+5b6c7215c0263bda183cbde361e430cab8c4a4ae,1731611369,solvers: fix broken links in doc,1,2,1,0
+ab061ffbbcb463402efb7b27db479c3db461c547,1731412951,Minor fixes to `perfect_power`,1,3,2,0
+de7f7749f427d04f9cf6df3c8788b3aa0d86a7b4,1731351903,ntheory: Fixed bug in perfect_power implementationthat was causing 	 inaccurate output in case of negative ints.,1,19,2,0
+df2461eeb9a28ae387cbb2e27e561b9929a8c015,1731231952,Fix TypeError: 'Axes' object is not subscriptable,1,1,1,0
+3d94ebd2f00da6661d25f1d7d3fb20011e06f4d2,1731093011,fix(sets): simplify imageset intersection handler,1,102,12,0
+a1140da6a83d8c7ffdaeef25ec52f2556ccbf623,1731091635,fix(sets): make Interval.is_subset comprehensive,1,12,3,0
+5fe1607d721a8393f6590ccb02decab4c9250fd3,1731091635,fix(sets): Use three-valued logic for is_superset,1,2,1,0
+3cf37cb0fa1318738466906393658b12d1d0efcc,1731091635,fix(sets): Handle infinite ends in Interval.is_subset,1,1,1,0
+f45bcfd35bb403c3ffe3a08e4caae4e6095d6af2,1731091635,fix(core): catch CoercionFailed in Expr.as_poly,1,2,2,0
+4236dda95dc2ab23cc439065fb11b9722c99a9d7,1731091635,fix(sets): remove intersect fallback in is_subset,2,3,3,0
+8c5ca9882ca1145f2eb2c18577f5383d3be32770,1730675065,fix(docs): add workaround for sphinx TypeVar bug,1,2,1,0
+27704272090fe48d1824674154361424957edebf,1730635924,fix(core): cleanups in basic.py,3,75,26,0
+4f24d1179ab09a6191a6d2a87058363f32fd5ab6,1730035098,fix(core): don't extract Float from Pow of Add,1,13,4,0
+550280f5454d984e0335415dc78c62e8da4af1b3,1729363458,fix(vector): don't drop terms in VectorAdd.__new__,4,4,3,0
+5f1439a2b427dc60a2e2b4223593dbf5f5f76560,1729344592,fix(core): make pattern matching purely structural,1,21,4,0
+1be9bb89f78c56ac667a0bab3a9fa15a859e4a45,1729302620,Fixing Float zero divison error,1,2,1,0
+d60d9fe5655a376e9cf3d476a77f6340fc4cdfae,1729173014,Fix the multiple of the indentation,32,150,39,0
+af2630567ebf8dee168f00a8977c8b5dce848db5,1729091537,"Fixed bug in real Gaunt coefficients, and use greek mu in documentation and code to better reflect notation in literature",1,43,1,0
+e43bb161881bc72359c7ba30d63402852e232aa7,1728814305,Fix lambdify for Sum employing nested loops,1,1,1,0
+e11dac5b3d1d0639bbb9d4cba2ccdd2631ee3a34,1728598181,Fix numpy and sstr issues of printing ndim array,2,5,2,0
+3b7be79a57d8305047edede9b4195e555537e1f1,1728479198,Minor fixes to `groups_count`,1,4,1,0
+de96ae10297511be0c395769c28980ccac292402,1728216889,Fix non-exception errors for vector,1,2,2,0
+de99fd78fe565fad8d5d5aeb8363512f10eb99fe,1728083713,Refactor tokens and fix elliptic functions,1,104,15,0
+14b19fde605322317f176ffb6d71d0771d68cb40,1727787198,more errors corrected,1,0,0,1
+36c0cb905006850ea4a877cb216687799002379f,1727783224,corrected some errors,1,2,2,0
+fe831a6aabca54f331219a35660f1017aab83129,1727781274,"speed up calculation of velocity constraints, raise error if nonlinear",1,26,10,0
+5bc93c44a51753268d57e47670772f4a6cd1b76d,1727120317,Fix measure_all_oneshot (Qubit(0)) that yields |01>,1,1,1,0
+a77ec3f2eee05d24b2e337f655cdc30f293a82b8,1726993007,TensMul.contract_metric: fix an infinite loop,1,1,1,0
+3025bf88537f8c05b5b4331b084090f5647324d4,1726388376,fix(quantum): sympify inputs to clebsch_gordan,1,3,3,0
+328e2bd74a7bbd186fddcfc88150f12d837361f6,1722355342,fix(core): fix pickling of undefined functions,1,0,0,1
+a79f58bb2487c0606b71407681195b4fcfd45ae2,1684534136,Added fixes to many issues,9,13,11,0
+102561dc02e43aa5180d5fde7963d56bacdfc1a5,1684256421,Fixing bugs reported in the new matrix derivation algorithm,2,2,2,0

@@ -1,0 +1,488 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+c2f1003c0886b36e71b6319201a9465d63945fec,1789576238,Resolve UC trace location in model serving without local-store validation (#25884),1,1,1,0
+7e90050109819dff7e0a0404cd12f3849c6fac10,1789524033,Redact tracking URI credentials in the `mlflow-artifacts` scheme error (GHSA-c8c4-r4p8-p4m4) (#25874),1,1,1,0
+25b1af31437bb69d7e5e73597b6e0f05e4b632d0,1789382229,Require USE on the gateway secret for `issues/invoke` (GHSA-2m86-c5q7-rxgr) (#25848),1,3,2,0
+02178c744985c05d7eb82e398a12830c38f05ffb,1789151081,Fix S3 multipart upload encryption arguments (#25772),1,1,1,0
+bfab11cb7eaa98312e82c2961e2f32bc428315ea,1789047274,fix(gateway): stop forwarding client auth headers on passthrough routes (#25129),3,0,0,1
+68b7f57ef2ba2e88dc53f154086b0e3d61dd8571,1788939805,Fix `evaluate` list input normalization for NumPy targets (#25623),1,2,2,0
+4da1f3f64725852c437d2094d2b02ca8ebb0406d,1788916081,Fix the documented default `--backend-store-uri` for `mlflow gc` (#25583),1,2,2,0
+5392fc2b7e0aa5358a43c3211a0d504a0a49ff6d,1788837687,Fix `ModelVersion.to_proto` dropping `deployment_job_state` (#25635),1,3,1,0
+ba90604190a7eaa5d4bed9d516ed04e46054eb96,1788427349,fix(prompts): log Catalog Explorer URL in `register_prompt` (#24778),1,1,1,0
+a79c7cb07e0f6915d935e14113b2d48c02f56804,1788314681,[BUGFIX] Preserve empty webhook fields in partial `update_webhook` calls (#25509),1,2,1,0
+39dc558e4ba73f29d0d5adccd1de810b1855db6b,1788138038,[BUGFIX] Preserve status in partial `update_webhook` calls (#24842),1,1,1,0
+0572b16ac9e9c98a02df9df40ad3e48ce3b7c588,1787811520,"Fix pyfunc load crash on ONNX `(name, options)` provider entries (#25310)",1,5,2,0
+19ea186d46d4a1515f02e46160130e078c8300c8,1787811208,fix: use chunked I/O in HdfsArtifactRepository to prevent OOM (#21941),1,4,2,0
+479bee3e3dfe941d3f5203a4fa9479f6cb60f451,1787808163,Fix Windows CI failures: drive-letter paths and OS error messages (#25382),1,0,0,1
+6363c26181e97ddefc73359a49945b623d060348,1787807130,fix: Add `@overload` type hints for `search_runs` `output_format` (#25374),1,2,2,0
+998bbc12b04b4031d70dd9fea2a4029faeb8c8c1,1787645758,Fix scorer experiment_id VARCHAR binds on PostgreSQL + psycopg v3 (#25315),1,6,2,0
+1b231080de4ea4a2ad0d0c7ded645d6cfc7cb1dc,1787639389,Fix  streaming passthrough skipping fallback (#25268),1,2,1,0
+e9138a4111992218a4559df72027075877fd2921,1787606296,Fix basic auth overriding Kubernetes auth in Python SDK (#25131),1,1,1,0
+ac9005c2d5f47d0771670732702902fc9c9dd33f,1787379793,Fix $0.00 cost panel for bare Databricks serving-endpoint model names (#24620),1,0,0,1
+8dd281a04af46e1acf2ff1ac358cc583cc38aeb4,1786718493,[3/6] basic-auth: gate issue routes on experiment permission (#25067),1,1,1,0
+76dc7883998a6949844aa3e3d713c277e1bcf234,1786701195,Fix mock assertions that never ran (#25109),1,0,0,1
+659bfcedd120ab583c0cad42371c857d9071a274,1786594205,[tracking] Fix system metrics resume step without metric history mate… (#23401),1,9,1,0
+e6a3c7130936493adc148e111cfae0e9c0e712de,1786554186,fix: Stop `SearchUtils._get_value` from silently dropping dataset IN clause values (#25045),1,3,1,0
+0e7cb0d7ca5b3604ba01077ee320f750e37fed79,1786525602,Fix PyFunc artifact path collisions (#24681),1,14,4,0
+e6713e4b97647a8f55366552090fa6c7f7ac2bc3,1786515209,Fix remaining `torch_dtype` deprecation warnings on load and save paths (#25017),1,7,2,0
+a399ba55819af574d4741fa860b701dafddeb2c2,1786501124,fix(gateway): preserve provider usage extras (#25010),1,1,1,0
+e80938dbc8d601eb33f24398ba1f42c1ff3c3f55,1786480291,fix: Serve FastAPI-native routers under `--static-prefix` (#24511),2,6,2,0
+76bde43d80f90021de48aede00d50398d24af3c3,1786443190,Fix Windows separators in pyfunc artifact paths (#24432),1,2,1,0
+40c146a23518813e8488e55fc9752e08c3a8bad5,1786440444,Fix cross-batch deadlock in concurrent log_batch latest_metrics writes (#24941),1,4,2,0
+512320c5a1a30b83ca0e75117ff3dfea2e80e803,1786332455,Pin `nltk!=3.10.1` to fix the Windows `textstat` import failures (#24987),1,7,2,0
+5bccdc775b7b6fd115ea3f874bc8578cede96963,1786146106,Resolve UC path from active experiment when using `get_trace` with a plain ID (#24700),1,0,0,1
+a0524ee8189cfc89ac178157d839bbd29f7a394c,1786143014,Validate trace exists in link_prompts_to_trace (fixes #24067) (#24303),1,1,1,0
+8e7b8329575250ca1d03e0578ba9d08512a5a0e0,1786095287,Fix Bedrock gateway grouping of parallel tool results (#24309),1,18,2,0
+204019343bd4af670836a8717a4e65ec7559e593,1786071663,Fix: Add trace completion buffer to prevent online evaluator from skipping long-running traces (#22006),1,0,0,1
+d207da82d96371c93afe7a01155ac518fe6448a5,1786023465,Fix `torch_dtype` deprecation warning on transformers model load (#24929),3,6,3,0
+2b7c75d7fce65e106b76ae2b80553e8706b306f2,1786022717,Fix basic-auth after-request handler registration (#24322),1,0,0,1
+061b29cfe020c3964656f56c7ace4d4e5a39a9ae,1785994620,Fix model-metric-dataset association broken by stale cached `ActiveRun` outputs (#21855),2,4,2,0
+c5be75fb9727a9fd4b07f33a4f5832dc7379a483,1785903795,[fix/CI] Align `runs.status` constraint metadata (#24890),1,1,1,0
+ab16e5cfeb1bfe4b04be30bc4a726f65666a54b7,1785413434,Fix model version string to int cast in registry stores (#24565),3,6,3,0
+be138ab3087174b41959d0218696d4394a9440b3,1785263852,Fix experiment GC cascades for traces and logged models (#24351),1,1,1,0
+3f5172a9b8b595034ab6acf3962482974602919b,1785250034,Fix workspace-enabled tracking store crash-loop when the default experiment is renamed (#24598),1,0,0,1
+c4a3fe486dcb574c782c4c3d5ff058f1baefe71a,1784928195,Return resolved MCP server icons on list and get (#24645),2,3,1,0
+bf49dd978336b57d341377c75fb9846f85eb0503,1784919256,[2/3] Simplify issue detection start modal (#24579),1,2,1,0
+f4f1a9c604e1eeab73b4eb2f46a3da212270e5b9,1784775007,[BUG] Fix otel parent context propagation (#24444),3,8,3,0
+5bac866bf1a32188aa99eccd21691f575e65a0b3,1784774782,[BUG] Enforce artifact authorization on presigned download route in basic-auth (#24571),1,0,0,1
+2f65592d3ed45ce3342a02cc4c06e3a14a2c366f,1784662116, Fix Windows path handling in artifact downloads (#20225),1,5,2,0
+0882b283166a41c6af57876d7bc715aa7f34d0b6,1784410919,Fix spurious path-traversal rejection for non-existent artifact leaf on Windows (#24521),1,1,1,0
+3f42cb5de14c2f405751f818120542b49b22da2e,1784325469,Fix LLM cost on autologged `ChatDatabricks` traces by preferring `ls_provider` (#24185),1,2,1,0
+1e17c160ff3573937369fe218b068fa9c89f7665,1784322242,Fix pytorch `pt2` export for batch-size-1 `input_example` (use `Dim.AUTO`) (#24494),1,8,2,0
+bdc41820cd97c1613c9aff28cea5419c96f5a456,1784306703,Fix double-counted trace token usage for rollup parent spans in `SqlAlchemyStore.log_spans` (#24339),2,56,14,0
+0a6761707cb15c4ceb1cffda2239c902f75f0b4e,1784260137,Fix `llama_index` streaming trace finalization and `model_dict` key handling (#24480),1,8,2,0
+fb4ec7c36c53242257e3b55b1f0fef3105d8bf7e,1784035853,Fix async trace export dropping workspace context (#24093) (#24275),1,1,1,0
+4c5548c39787524b2338cb5f0d9c578406067a35,1783937541,Fix Postgres deadlock between `start_trace()` and `log_spans()` on trace metadata (#24338),1,39,8,0
+20858c9426a9644dfcf9545a92cbb534376779eb,1783709580,Resolve workspace context before running FastAPI auth validators (#24368),1,2,2,0
+3134c00f4bc571c7b222971cb216260257f599c6,1783684543,Fix `RecursionError` corrupting deeply nested traces (#24362),3,14,5,0
+e4c9b7e49b8044e06e195b9e7dc0807e148780d0,1783651432,Fix basic-auth before-request validators invoking view functions (#24354),1,0,0,1
+d9b364075e5f2ea20bde45ea5f79770e513fdd3e,1783580534,Fix `spark_udf` `InvalidVersion` on Databricks Serverless for `{major}.x` runtime image strings (#24336),2,5,2,0
+16b408ce39345a999381de30b00f5178f2539501,1783524511,Fix trace OTLP encoding for lone surrogates (#24318),1,3,1,0
+b567ee3812181137ad4100937bc201bba874b607,1783431310,Resolve experiment id from workspace-prefixed artifact paths in auth proxy (#24214),1,1,1,0
+bd0304ff6d1593cc4f0ca5c7a3255b9076501371,1783390796,Fix `DatabricksSDKModelsArtifactRepository` auth on serverless executors (#24247),2,2,1,0
+6dcba5418220557ca2256ac4252cb6b58aad89b3,1783077875,Fix tracing provider thread leak and `set_experiment` silently re-enabling tracing (#24267),3,21,6,0
+4cabefbfe7498c5b6b7b680f8de1a0ec1cac9205,1782987940,Fix core tracing tests broken by opentelemetry-sdk 1.43.0 (#24250),1,0,0,1
+57f040cf699cc1465176d6e9adaf0fe8e33864f8,1781512854,Review queues: surface action errors as toasts instead of inline alerts (#23990),1,6,1,0
+61afe4ba020fd511cda38599be2f4d9406fba4d1,1781250343,Fix `metrics/get-history` returning empty results when `max_results` is omitted (#23917),1,1,1,0
+8009f13feeedfb50961d271cb9d01b44d383a277,1781233376,Clean up review-queue items and assessment errors when a trace is deleted (#23913),1,0,0,1
+170c67f8faec185d97a188e510fb4c8c76b333c7,1781152656,Fix AI Gateway SSE large-frame read limit (#23880),1,1,1,0
+2ed7f380a621ef5b0c7df190421268f6c75a58ca,1781016349,Fix `_stop_listen_for_spark_activity` hanging indefinitely on CLOSE_WAIT socket (#23839),1,4,1,0
+614ede85234c5770029db90769522ef414ac396c,1780537538,Fix `mlflow.openai.autolog` span type resolution for `ChatCompletions` subclasses (#23759),1,3,2,0
+6a5fe19b7fa5b240388810b3262682c0d6837c8d,1780475547,Fix `mlflow db upgrade` on a fresh database (#23752),2,1,1,0
+9046a1cb97953549f56952d7fbb7e04e69b38590,1780365962,Fix `_parse_extra_conf` for HDFS config values containing `=` (#23730),1,1,1,0
+3c276eed09ed38b507886909f86d630487f4a1ce,1780013972,Forward OpenAI custom base URL in Detect Issues flow (#23650),1,1,1,0
+b37b43800472db5f2e203e7d17073da3276a19de,1780008954,Reword `FileStore` maintenance-mode error and document escape hatch (#23637),3,10,2,0
+ee08e0166786b105cd0d17430dbe404cd9a552f9,1779226706,fix(tracking): return `<console>` for `mlflow.source.name` when `sys.argv[0]` is empty (#23352),2,2,2,0
+78bd647bb5e5ecb698ad4d3dda8f9a8703872386,1779223673,Fix UnicodeEncodeError on artifact download with non-ASCII filename (#23241),1,1,1,0
+acb24815c11199308c91f68c0b8ebd7f16e442cb,1779221967,Improve misleading DB SDK auth error (#23374),2,10,3,0
+132b8da083d3761409aede9b1d55c576de965fba,1778681740,Fix llama_index cross-version test failures for 0.12.x and 0.14.x (#23173),2,6,2,0
+744ea6a95e97008383cbf1f978a269d6cbe88534,1778636303,Fix ended `LiveSpan` state mutation (#23152),1,0,0,1
+1334930a4df657abe4159924b108c08aae62945b,1778573804,Fix `AmazonBedrockProvider._build_converse_kwargs` tool-call history and validation for Bedrock Converse (#23223),1,2,1,0
+2f8345f1eea3729b979dd0dc894c5bce953047f4,1778472764,Fix `runs:/<run_id>/<model_name>` loading by resolving logged-model artifacts via `models:/<model_id>` (#23130),1,1,1,0
+2c7cae599d51d923ec8db042ae1ab527cd3162b9,1778250769,Fix nested array items being stripped from function tool schemas (#23053),1,2,2,0
+a968b7371c1c0069016c2018e1655d468c4d27f8,1778224194,Fix OTLP trace ingestion: double-encoded request ID and missing trace tags (#23067),4,4,4,0
+f9b1eb510478570609ef451984a255775aa4b937,1778203444,Fix trace API authorization vulnerability (#23014),1,14,3,0
+a3dde3f1a543d31fa75e023da5c15eac1ee0667b,1778152512,Fix `sentence_transformers` pyfunc predict for v5.4+ (#23108),1,2,1,0
+143cf828ac88b14b28e8fdfef90891d16a311bc6,1778129093,Fix Azure OpenAI streaming usage tracing (#23036),1,3,3,0
+39a00d1b6c67de25c47c37498db2d4898c3643bb,1777539466,Fix Databricks unified auth support when MLFLOW_ENABLE_DB_SDK=true (#20599),2,6,4,0
+5a36fcfa76d833f1e922cd1b76187f292b3396d9,1777355226,Fix uv custom index URLs omitted from model `requirements.txt` (#22921),1,1,1,0
+8aa4ff152c008441c08ce9232183830bf641d1f7,1777285276,Fix `delete_user` FK constraint failure when user has dependent rows (#22922),1,3,2,0
+8edd5b032d0806f25c0edfb2c76459258c970a71,1777090169,Raise error for filesystem backends with opt-out env var (#22773),3,22,5,0
+3be33ddf4f199d7532a857ed09271cb4922d6f61,1777044635,Add RBAC regression tests + gateway validator fix (#22862),1,2,1,0
+dc391d3b6f66ff30e95805b1d7af3fdb470fa659,1777033718,Fix `InferenceTableSpanProcessor` init for opentelemetry-sdk 1.41.0 (#22867),1,1,1,0
+19a810b508de9953e89bba2940eeb128bf27ec92,1777021780,Fix conflict between uv-exported and pinned requirements for packages with local version labels (#22615),1,7,2,0
+c559f5de17861254812f1bf2511fdbd70406595d,1776833486,Fix OPENAI_API_KEY requirement when guardrails use gateway:/ judge model (#22769),1,5,2,0
+076c047dcc0fa2d687edd8df0c59c1cb830a6e27,1776820208,Fix ABFSS URI double-encoding in `_parse_abfss_uri` (#22759),1,0,0,1
+b6215620f95580e7bd613cf4c3414e235df05b45,1776765857,Fix `ValueError: Circular reference detected` crash in `dump_span_attribute_value` (pydantic_ai autolog) (#22693),1,1,1,0
+aa3f3c22552c9356124c59ecfa60dd7860ebdbb8,1776758311,Fix `AsyncHttpxClientWrapper` `AttributeError` by avoiding `deepcopy` in `TraceJSONEncoder` (#22742),1,5,2,0
+f6b0891a4c0096080e4f2cedb298d584ac351a94,1776688202,Fix pandas 3.x `datetime64` resolution compatibility in `cast_df_types_according_to_schema` (#22705),1,0,0,1
+0f8c5f0bfd86ccb511b6db3c5bb2059b12d4ba28,1776677991,Fix Bedrock tool-use chat response parsing (#22677),1,1,1,0
+e0647fe306a414cd3ca9a189ae7523b402e262ed,1776670191,fix: Extract `cached_tokens` in OpenAI streaming responses to correct cost tracking (#22620),1,0,0,1
+a0baf6403662ae9599c8054140bba3e2f0ec7904,1776511455,"Fix `cast_df_types_according_to_schema` StringDtype downgrade for `TensorSpec(np.dtype(""str""), ...)` under pandas 3.0 (#22667)",1,1,1,0
+31c4867ba4b17b075ba51ba925451475b2dd6703,1776215911,Add `sqlstate`/`error_class` to `MlflowException` for error classification (#22334),10,12,11,0
+7153e16dec5db91c0bbeca09cda1a96fcb6372f0,1775878113,Fix pandas 3.0 `StringDtype` mismatch in `cast_df_types_according_to_schema` (#22537),1,1,1,0
+c1ede157d0e9570d452882cf08633795a7460821,1775827209,Fix exception propagation in `@mlflow.trace` within `@trace_disabled` context (#22501),1,14,4,0
+28216ffdcae5723c7f9a3e016c1d23320a8c895c,1775808390,Fix missing spaces in `AIGatewayException` 501 error messages in `base.py` (#22509),1,2,1,0
+bcac793de0c657fac9e9a992e44b695d162f00ad,1775783389,Fix performance degradation for single-tenant installation (#22405),1,16,4,0
+3b77dba3489ead4f076230cc7072e6658a9d6769,1775627515,Fix cross-workspace `copy_model_version` failure caused by `get_logged_model` call (#22262),1,6,4,0
+c20cb6b9051d48406bf22fa32bdeb5d9f30bb496,1775609752,Fix `rename_experiment` in `SqlAlchemyStore` to enforce 500-char name limit (#22418),1,0,0,1
+d1a798f0f029014c769973d5640ebf1b4148f4a9,1775569592,Fix download_artifacts and list_artifacts returning wrong status for missing artifacts (#22310),2,2,2,0
+173ce0e65a25210f62731f42838985c052a55cb1,1775469258,Fix `_lookup_model_info` all-provider scan causing network latency (#22369),1,14,4,0
+75e5f911d4e34b5d51251422a4a9af3237e459a7,1775226330,"Improve error message ""KeyError: 'x-amz-bucket-region'"" for AWS GovCloud use case (#22166)",1,5,3,0
+fafd7a8d6469c96dea44aa974f09c568a081ee1e,1775211365,fix(pyfunc): exclude Serverless from `use_dbconnect_artifact` path in `spark_udf` (#22300),2,1,1,0
+4d0fe19ca8228fedb3f484ce73538d873685d95f,1775186002,Fix 500 error in `start_trace` when merging traces with existing metrics (#22257),2,2,2,0
+34c01f7c1a872d7849d8679e82f91a9d7950ea3b,1775185768,Fix `_all_tables_exist` to derive `expected_tables` from `Base.metadata` dynamically (#22128),1,50,11,0
+dbaeb3813c80531d3d34f055a58bb0bd40aa5502,1775125638,Fix mlflow-skinny: guard numpy-dependent imports in mlflow.types (#22211),1,10,2,0
+cfe82e52c7b9cb7a86c795bebf2683dd9afe33e6,1775113273,Render endpoint on issue detection run page if gateway endpoint was used (#22200),1,6,1,0
+efe7db08aeb3f24031bab266db986b4aad260b90,1775041039,Fix `gateway:/ provider` routing to use direct HTTP calls instead of deployments client (#22173),1,8,2,0
+00295d4c11cdc7bfdb4fa12057bfd2de02cfc26f,1775040042,Fix cost tracking for gateway endpoints in issue detection (#22193),1,2,2,0
+87c006f8bdf6eb00fddfcf723a99c5087a03948e,1775020618,Fix `log_image` with slash-containing keys: replace `#` with `~` as path separator (#22172),1,1,1,0
+79cc90788804ba1bc6b3416cf84885e8e164b19f,1775004723,Fix `--static-prefix` not applied to `/api/` REST routes (#22159),1,1,1,0
+ab5dc289b1e5e00efea449af5c2cc926857066d2,1774925843,Fix discovery pipeline `_call_llm_via_gateway` to handle `gateway:/` URIs (#22153),1,2,2,0
+dc8ba01672b144e6462f5b365025e38991dc02b7,1774851146,"Fix misleading `""Discarded unknown message""` log in Anthropic gateway provider (#21942)",1,2,1,0
+68da545fa00f207e0aa32108179dc310db7f2319,1774601711,Fix trace export DB contention by disabling incremental span export for gateway (#21721),2,0,0,1
+9094508ad4a5f3f7abc6f74c1ff97044eda66683,1774580471,Fix `GatewayStartEvent` to fire at startup instead of shutdown (#22000),1,2,1,0
+e39a9ce87cd12d565ab35589214ae676c58005fa,1774579137,Add issue detection and management to MLflow demo experiment (#21860),1,0,0,1
+3603f1e3bbb1883169604f1e5174fde3e609d996,1774488960,Fix Anthropic structured outputs compatibility in gateway adapter (#21922),2,12,4,0
+520a21ba71ad950b7b740b07e62933772fe71add,1774252914,Fix tar path traversal vulnerability in `extract_archive_to_dir` (#21824),1,13,1,0
+cd2cea0d7acf7d47f4fbd8f94e7da0844a89e76a,1774234398,Fix Starlette 1.0 compatibility in `mlflow/pyfunc/scoring_server/__init__.py` (#21908),1,6,2,0
+7aea9316a3903ba33da0aa16e02aeb44263e521f,1773911264,Fix llama-index 0.14.16 test failures for flattened workflow span inputs (#21810),1,1,1,0
+9a2ae39b851c4a96c549c95a92af4957d48936df,1773898877,Add optional `trace_count` field to Issue and `include_trace_count` parameter to search_issues (#21746),5,7,3,0
+876fe0f13301153a237e69d90aecc5f55a1fcfb8,1773890025,Refactor issue detection job endpoint to general job API (#21718),1,6,1,0
+61e6d9982986f4e5f4911a9928990d0a05eb4cd9,1773837356,Fix autologging overwriting user's `warnings.showwarning` handler (#21707),1,3,1,0
+c23f3f2c41064a13eb5d02951b629582ffa5e848,1773814975,fix: accept `Sequence` instead of `list` in `to_chat_completions_input` (#21724),1,1,1,0
+bb089d7f856e957cb2b9bd37e917b9dcf8a56c6e,1773656927,fix: avoid deepcopy in dataclass JSON serialization in TraceJSONEncoder (#21668),1,2,1,0
+6255750d81176755f2ef24382f9c048a15826e01,1773648931,Add issue detection handlers and job execution support (#21589),2,0,0,1
+4f5c24c5efe9c90fa9cdd1b2785c7b32b720282c,1773645794,Add category filtering to `discover_issues` API and improve issue detection (#21655),1,6,4,0
+0641b7e9e31fdc7283903a7b863796125bf23def,1773397258,Add categories field to Issue entity (#21654),5,0,0,1
+d4aa646eddb7a64a91c05fa2d421778dbcf807f8,1773352557,Improve trace location linking failure error message (#21632),1,2,1,0
+35e8de1dc23544cac806409a02342114c8e42466,1773309897,Sort issues by severity in `search_issues` results by default (#21588),1,0,0,1
+eea5a865a25ebe8c85a30996ffa1579bbe686e16,1773293176,Add issue management APIs to tracking REST store (#21578),2,0,0,1
+4edbe340d98c9229d7301e7043020f5c7c32981d,1773233047,Fix trace assessment filtering and MSSQL pagination syntax errors (#21273),2,0,0,1
+802c68e22c5b0d5d883738b64dd7837aed08832f,1773213649,Fix trace sampling to ensure parent-child consistency (#21524),3,9,4,0
+3f91636411fc666a0af9f38049fb40eaa58a5dae,1773211935,Replace issue severity string type with `IssueSeverity` enum class (#21536),5,13,2,0
+78d76dcbf08869d6084294788ecfe0c715ce1d53,1773209106,Fix scorer re-registration raising RESOURCE_ALREADY_EXISTS in auth layer (#21560),1,1,1,0
+29333b2ee054c40f11419fe870c4f626bbb49a38,1773202655,Fix trace ID collisions when random seed is set to fixed value (#21418),2,1,1,0
+1c335449236c306f5b541abea0043ff11ca22987,1773132225,Add support for filtering traces by `issue.id` in `search_traces` (#21363),2,1,1,0
+5e4fdefc3f735d82d5a2169f8289c3abf72f9f87,1773123340,Rename `confidence` field to `severity` in Issue entity (#21502),4,16,4,0
+1861d33f8454087e0968534b89aa4d5a5363dada,1773119495,Add `mlflow.log_issue` API for logging issues on traces (#21491),2,0,0,1
+43146731ebafbb267d4a37b73f699985d8e6ae59,1773100882,Add server handlers for issue management APIs (#21361),1,0,0,1
+21076aa9230ac87122dc95801456278e2e6bfe55,1773039795,Convert issue status to `IssueStatus` enum (#21360),4,13,4,0
+972f12f47b1605187e9755837b46706873d03cba,1773030595,Add issue search support with filter string (status and source_run_id) (#21189),4,0,0,1
+b88956a59d6b333d746d155dc937be3a25c2165f,1772790728,Add feature flag to control evaluation runs issues panel visibility (#21406),1,0,0,1
+424f5511a133dc637ab1fdfdaed360514807ffc9,1772788745,Add `get_issue` method to retrieve issues by ID (#21167),2,0,0,1
+40ab2aaaeb34b8b6f02351408b5efd64d7204fda,1772785182,Fix LLM judge authentication failure when basic-auth is enabled (#21323),4,5,2,0
+fa044501d922dae7507ee72d06a8b77dba4776e6,1772771211,Fix transformers 5.3.0 compatibility for removed pipeline classes (#21426),1,15,5,0
+0b1f8a9cfaba02dc80d2d1fa32a8f63cf69d737e,1772758100,Fix image artifact filename mangling caused by URL encoding of `%` separator (#21269),1,5,2,0
+ccb89fddd16c7502c4bf44a337d72e61ce5c43a7,1772719960,Fix: MLFLOW_ALLOW_PICKLE_DESERIALIZATION=False safety control is ineffective for pyfunc flavor (#21188),1,7,2,0
+8f85439dbaca4f8ca4c4d361e53d991123d2dad7,1772713830,Fix span type not translated for OTel spans when MLflow SDK is active (#21307),1,0,0,1
+fb4cd080e2ccd621aa39c6bbfe5a7fd5faa78fb3,1772711857,Fix `flush_trace_async_logging` to handle exporters without async queue (#21286),1,5,1,0
+6e565e840ffdf293355d7215d5faca207dd4ff29,1772693636,Fix Mistral autologging compatibility with mistralai >= 2.0 (#21374),1,2,2,0
+18463e1f0d85d10279680a3fd02ba6dfbbaebb16,1772681938,Fix stale prompt cache after prompt deletion (#21381),1,2,1,0
+9d871632c59796e58eca68cff65aa7aa269940f7,1772680916,Fix flush_trace_async_logging AttributeError with non-default tracer provider (#21105),1,1,1,0
+93d9238efb29e58f7f2572380bbbe79231922f69,1772624845,Add `SqlIssue` database table for storing experiment issues (#21165),1,0,0,1
+35d7671efb99bbb522af4aee4a04d7727c432be3,1772621415,Add `IssueReference` entity for trace quality issue tracking (#21164),2,2,1,0
+ef92df1a2b776d5acf8c18430276c9b715eb27f2,1772614961,Add `Issue` entity for trace quality tracking (#21162),1,0,0,1
+5d91ef7370d928cefe46fdb46e31899dd0b532b1,1772594269,Fix NOT NULL constraint on assessments.trace_id during trace export (#21348),1,3,1,0
+dc8ef3cbbefccf7384f4e3023492aae635c5d5d0,1772587346,Fix 403 Forbidden for artifact list via query param when `default_permission=NO_PERMISSIONS` (#21220),1,1,1,0
+19de9a15870a00fb85f14190f44df619f20f25e7,1772514290,Fix Run Judge failed with litellm.InternalServerError: Invalid response object. (#21262),1,2,1,0
+db2ac74950afa18588ba787bdd0a7244874fa736,1772467069,Support resolving Databricks runtime from DATABRICKS_ENV_VERSION and DATABRICKS_ACCELERATOR (#21216),1,0,0,1
+957917728f3ac910aabae2e67f6c1beb80191b0e,1772435139,Fix MlflowClient.copy_model_version for the case that copy UC model across workspaces (#21212),2,8,2,0
+64deb165b7211262671a18cb7f0b907ec1b04aae,1772240712,Fix single artifact downloading through `HttpArtifactRepository` (#12955),1,0,0,1
+0b0686a7026f7f8da204faf8cf3b90559f019d63,1771982730,Fix `_deduplicate_requirements` merging marker-differentiated requirements (#21098),2,6,3,0
+db32f84939431db2e89637aa34267ba438726811,1771547484,fix(tracking): Fix IntegrityError in log_batch when duplicate metrics span multiple key batches (#20807),1,2,1,0
+6e801f4259d96804c73107315b24cef0f6aa115a,1771310352,Fix arbitrary file read via prompt tag validation bypass in Model Registry (#20833),1,1,1,0
+1824478edbc7a117a612fbed371ea87fa3e0563d,1771295778,Fix `RestException` crash on null `error_code` and incorrect except clause (#20903),1,2,2,0
+05477fcc5d6f5d12dc0b386d1319a0c146930a2d,1771213794,Fix SpanEvent timestamp resolution to use nanoseconds (#20828),1,1,1,0
+b147981bea3384c212902cf70d1ca0e30dd19928,1771084301,Fix the demo generation and deletion when workspaces are enabled (#20733),1,1,1,0
+64aa0ab7207f9c649b59ba1a5f40d82196817389,1770968969,Validate webhook url to fix SSRF vulnerability (#20747),2,0,0,1
+24dcf3f8a9ef3c5161edb654ae3d435f693a1877,1770968806,Fix TypeError in online scoring config endpoint when basic-auth is enabled (#20783),1,0,0,1
+4f02e602543a5c49aa72fe340d0caee204d736cf,1770885106,"Improve demo experiment UX: set GenAI kind, switch workflow type, and fix default tab (#20744)",1,2,1,0
+1553561f604464d053a569fdf257402dc8c1d85e,1770869140,Fix: Do not emit pickle warning when user calls `mlflow.pyfunc.log_model` with `loader_module` param (#20727),1,6,1,0
+7f3a008415df02e8b82803044f5df198c3b673bc,1770711740,Fix type hints lost with @mlflow.trace decorator (#20648),1,1,1,0
+9b1725be86c8a69d0a01de39ad72b55623ef6c22,1770687798,Fix circular import in FileStore caused by PromptVersion import (#20677),1,2,2,0
+90ec4c4358600c73959a23b9b38b1ed5d398bfab,1770682671,Fix error handling for streaming request (#20610),3,8,4,0
+9ef0fd31b11427e6d73acac41deb857d7510d451,1770602670,Fix warning message: add space and documentation link for pickle security (#20656),2,4,2,0
+66405daf3d7183cc2b4a82f5c7c57f10eb89820c,1770388620,Fix SHAP compatibility for shap >= 0.47 (#20623),1,8,2,0
+080ea35ee3dab417a6e9849418c1cafe4bd620fe,1770376784,Fix the deadlock between run linking and trace linking (#20620),3,10,4,0
+2d1a4a23d7d5a6e55076f3e6307ac6aa4c6cac3a,1770376451,Fix FTP artifact path handling on Windows with Python 3.11+ (#20622),1,2,2,0
+a7d59a0a864ed6f0b34d84437f77672c32c133ca,1770358035,Fix span filter combination to apply conditions on the same span (#20540),1,7,1,0
+4d063c98f260aa8262cbcc91d467fc74f85613da,1770295279,Fix off-by-one error in `_validate_max_retries` and `_validate_backoff_factor` (#20597),1,2,1,0
+5b52a08e149f32cbc72f5f423767b0a23a02fb34,1770290176,Fix bug: linking prompt to experiments does not work for default experiments (#20588),1,3,1,0
+42a5ee0645f08d9473baf17f9a9dfd25f67d10b7,1770212610,Fix bug: linking prompt to experiments does not work for default experiments (#20562),1,3,2,0
+188813107c44e9441be330918d0c14aea6bf43e2,1770205636,Fix N+1 query issue in search_registered_models (#20493),2,12,4,0
+192d50272ea560a3fd6ecf083834ed52272dfa5f,1770187421,Fix optimistic pagination in SQLAlchemy store `_search_runs` and handle `max_results=None` (#20547),1,4,3,0
+eb422220bd4fbde7eade3424a96a36c6bea0efad,1769873230,fix: allow overriding notebook trace iframe base URL (#20485),2,2,2,0
+a7cf456a026017a5b4131a272246f203463444df,1769047334,Fix for SQLAlchemy 2.1 (#20203),1,2,1,0
+67c1fa59cebd6ebe94848dec3f835cbd4d039ce1,1769043587,"Fix percentiles support in sqlite, mssql and mysql (#20064)",1,1,1,0
+9c0d7b252e709aeeb6caf69818c3a5b196b40faa,1768987834,[BUG] Fix download_artifacts when run has no artifacts (#20130),1,1,1,0
+88e66c1bb30b5bc52298f24e5e23fc9597338fc5,1768899152,Fix DATABRICKS_CONFIG_PROFILE env var detection when fetching databricks credentials (#20112),1,0,0,1
+df645374f8563bed620549ffca06001213f76bd3,1768871230,[BUG FIX] Add validation for scorer names on registration (#20132),1,2,2,0
+005f8b18186d254286a7d258a564b414f0ee0f75,1768791790,Fix passthrough path validation message (#20107),1,4,1,0
+e7eeb60c63d63c04e9d64a75ee6bc89360e3e4b7,1768539230,Enable WAL mode for SQLite to fix concurrent access issues on Windows (#20014),1,0,0,1
+bc3a571c3781bc1b46731397f0c9222dd206926f,1768197029,Fix infer_code_paths to capture transitive imports of functions/classes (#19814),1,0,0,1
+576844ea7b510df9ffda25088dd06030ebdcca25,1768194683, fix for addressing rest api call latency in databricks job run (#19886),2,9,2,0
+9ac33d9f64ee40ec57a976dd3c5f01d3036723cd,1767940265,Fix authorization header duplication (#19853),1,2,1,0
+8950895466208862e70228bba667fbe3b0a40118,1767895349,Fix Gateway error handling to translate MlflowException to HTTPException (#19728),1,0,0,1
+00c1b4d723a0f502d79cf1702b176f6772416427,1767835516,Improve error logging for 5xx responses in catch_mlflow_exception (#19806),1,1,1,0
+20b61c936b6b9e7a949aa924fe8b253050eea082,1767771858,Fix `UCVolumeDatasetSource._can_resolve()` raising NotImplementedError (#19790),1,1,1,0
+c5520668070de429baa1ea773689efd567132773,1767751294,Add debug logging for 500 errors in catch_mlflow_exception (#19781),1,0,0,1
+b7d187a279dd9e968ff413c86f1c8efe07ad5df2,1767660362,[Bug fix] Support search traces by string feedback / expectation values (#19719),2,3,3,0
+6b11eb48c5f3dd22b8d95ce424735e58210cb507,1767656706,[Online Scoring][1/x] [BUG FIX] Make temperature optional in AI Gateway requests (#19707),2,4,2,0
+90c69304c3a47327ca0ecb6a6558bedb45ced72f,1767651036,Fix scorer creation UX issues (#19756),1,0,0,1
+202fac4c83ccc8544c087c142b80196d0e60695c,1767591910,Fix Command Injection in model serving (#19738),1,1,1,0
+0e4b32d6291e71c8d50e0ef3a3174cdb482afd7c,1767238112,Fix type signature loss in `@trace_disabled` decorator (#19569),1,3,2,0
+2542403f137c16cdfb6cac4949a46495fc885b2a,1767035103,Fix register_scorer to resolve gateway endpoint ID to name in return value (#19668),1,1,1,0
+f5a172f99277410205f492bada88e9c567cd7ffa,1767025776,"Fixes Issue 19649:  MLflow GenAI Tracing, token usage is inflated for streaming traces (#19652)",1,0,0,1
+0557a080dfa824064fb2be80b437caad50502d1f,1766917149,Fix: Return 400 instead of 500 for invalid experiment_id (#19655),1,2,2,0
+ecec642297785b47cbfeefe7bc267fe7028a2ecd,1766805393,Fix schema enforcement for pandas StringDtype (#19518),1,1,1,0
+e491c6489a5b9029dd696d704301d88a38849a20,1766779174,Fix Python 3.12 `DeprecationWarning` from `generator.throw()` in tracing (#19629),1,1,1,0
+50b3d6bd5513cdac0afbdce099312aa6c4c4e81c,1766631362,Fix prompt registration with model_config on Databricks (#19617),2,2,2,0
+361b6f620adf98385c6721e384fb5ef9a30bb05e,1766567882,fix(security): prevent command injection via malicious model artifacts (#19583),1,3,1,0
+a8842b53ffa775aa40c55b3bfdef26cc3a94d38e,1766497262,fix: Add JupyterNotebookRunContext for Tracking local Jupyter notebook as the source (#19162),1,0,0,1
+82e916ca8423cf671341d91ff2dc231965434cb4,1766140076,Fix artifact download performance regression (#19520),1,6,1,0
+6bd4d3ff3e5fa1d45f470cc837a86658ac429e12,1766112554,Fix SQLAlchemy alias conflict in `_search_runs` for dataset filters (#19498),1,4,3,0
+3ce5cf5726c3d613c43cc6c3378523b3d4f6ae1d,1766104191,Fix SQL injection vulnerability in UC function execution (#19381),1,3,1,0
+397a55fc880e992cd8bd3dd01ff5c5ad5055f0fe,1765869092,Fix not escaping backticks in search_traces (#19418),1,1,1,0
+0a2647d75db783a08c74bdc828b4a060f310c9c9,1765864495,Fix SQLAlchemy engine connection pool leak in model registry and job stores (#19386),2,16,6,0
+dcc3b42f43e32f7aa83b03c254ffab66cf0c67a1,1765818194,Fix provider update and orphan keys issues (#19357),1,0,0,1
+7f5fcaa1f5e2d8b7cfef9ad18525c60bd4822685,1765514571,Fix and simplify Gateway store interfaces (#19346),1,16,1,0
+312edd5feb63a274e762cdde3c85f9e2bb074643,1765390488,Fix UC to UC copying regression (#19280),1,1,1,0
+5bf2ec2bd4222a18d78631183ac7f6b752afe8a4,1765384140,Fix artifact path traversal vector (#19260),1,3,3,0
+ff03ec9b1adfe8c0e5136d9b1347c5b0a1bb1522,1765313757,Fix issue with auth controls on system metrics (#19283),1,3,1,0
+c9e24ebe6fa80ecb3d0f4ff9fc546179787bc730,1764912596,Fix trace decorators usage for LangGraph async callers (#19228),1,0,0,1
+d4c23059b041fe7c135462be700dea32fdb24ba8,1764860309,Fix start_trace compatibility with old mlflow clients (#19183),1,16,2,0
+3c84207bf93ee2ccf730cc3bf72e778b250de7fc,1764808473,Fix routing conflict when invoking get_trace on older MLflow servers (#19130),2,5,2,0
+f0cd3e91d12c849653054deec0163f369771052a,1764726011,Fix shared cluster Py4j statefulness issue (#19139),1,0,0,1
+14a82eed5612b5306623d4c66f46266386fe7cea,1764664076,Fix OTLP endpoint path handling per OpenTelemetry spec (#19154),1,9,4,0
+399a401d1228175a5a00c3223f136e9ae7b3e082,1763953129,Fix otlp proto convertion for empty list/dict (#18958),1,3,1,0
+6e1b7a604d6564d27bb9261953a7e8b8a505a68d,1763946667,Fix mlflow gc to remove model artifacts (#17282),6,15,2,0
+43f06f91e1ce191da863bc13180a59c6b70a9c68,1763726583,Agno V2 fixes (#18345),1,0,0,1
+df8e75dbe7a8b91d6f35ee636f039ce3a2ecc629,1763638799,[Bug]Fix model uri underscore (#18849),1,13,2,0
+dc8d4ef85c727a9899e2dff62b6779b8267390a8,1763545163,Fix: correctly associate SqlLoggedModelMetric with experiment_id (#18382),1,10,2,0
+5cdb5057a3bb11f1aaa563ce65907333fa9465f0,1763173715,Fix Bedrock Anthropic adapter by adding required `anthropic_version` field (#17744),1,0,0,1
+08eb07d5f84963920b6351c53ff69fbc192ac349,1763114103,Fix misleading error message for `mlflow.start_run` (#18798),1,1,1,0
+1d36f00c7e349844a0abfbd620536ad27e322b06,1762921974,Fix migration for pre-existing auth tables (#18793),1,1,1,0
+a419a463de11204b2e50eeac6af4f80b23547085,1762494652,Support more attributes translation and fix serialization (#18661),1,12,1,0
+7b3f8b937acb50b3cc0f7f66220d40bdf9981a5f,1762477064,Fix async generator handling in LlamaIndex tracer (#18504),1,3,1,0
+59c979f9974b8dbad2948ff4bce308834a1ebf35,1762350306,Fix `mlflow.spark.load_model` to handle Unity Catalog Volumes paths correctly (#18672),1,2,2,0
+a6962c7ddd425d855307bad535a93a98241ba67d,1762341924,Fix `log_metric` to accept `mlflow.entities.Dataset` (#18585),1,3,2,0
+b527930301f0582b667b729eb0950f7578b84194,1762254480,Fix llama index model logging with objects serialization (#18537),1,2,1,0
+90a5f34a6bbb9ac5ee583ee574e507d41005e812,1762161409,Fix plugin incompatibility with circular import (#18599),2,1,1,0
+3a64544762d06261d47beab0b14a1752eec887d8,1761904991,Fix traces copy during GenAI Eval (#18603),2,5,3,0
+3cbc0a4cd8e8729be0cc05ebe67542de3d196cc9,1761817880,Fix handling of `pathlib.Path` in `validation.py` (#16660),1,1,1,0
+b018e557aee6b658e2f87c6568b6511fb6d8f4ab,1761805823,Fix autogen autologging (#18564),1,8,3,0
+ff83eb7ed3e95fffabae00834703b6180ef90889,1761637878,Fix: Update run to use the new run name when resuming an existing run (#18511),1,1,1,0
+97979209602594915d4c3cf91578520ada72bc1b,1761566193,Skip timeout test and fix sql get traces (#18535),1,1,1,0
+dae76db62acdcddb783c944cc4b943fcdd48849a,1761346923,"Fix update_registered_model with deployment_job_id="""" to Disconnect Deployment Job (#18488)",1,1,1,0
+ccb3276f79509d82b84cd54ae9c54ce07c9a6f80,1761304876,Fix `@model_validator` with `mode='after'` on classmethods for Pydantic V2.12+ compatibility (#18502),1,11,5,0
+b889f4a91a5fade23c6bb16797957470b26d0561,1761262722,Turn `PydanticDeprecatedSince20` warnings into errors (#18468),9,39,9,0
+881d1caa04f5d7098e4088c1a3fa387ba0ee454c,1761195085,Pin `cmdstanpy<1.3.0` for `prophet<=1.2.0` to fix compatibility issue (#18463),1,1,1,0
+edcbfa82f18f82fe45041650082cf6b73ea42532,1761087805,[Eval #1] Fix uniquness handling of trace linking (#18414),1,1,1,0
+981f81dc174d125e11f1ae580234d5d05304186c,1760726295,Fix serialization bug in file store (#18365),1,1,1,0
+ac9a363c901e9dc28b1b261c9e11d4a4d06dded6,1760682770,Pin uvloop<0.22 to fix mlserver compatibility (#18370),1,0,0,1
+ccfc641ce9b381eedd15d899ca4edf03a834c7fd,1760602648,Fix log_metrics slowness for get run (#18241),1,22,3,0
+466817d93d65ffacd74e5f41b92598368516c669,1760585169,fix-streaming (#18337),1,2,2,0
+d6c234f821e5339d5751afbc38fed9c85120dc23,1760582751,Fix the CI for ONNX (#18336),1,0,0,1
+0e87cca5f881528f4c2b556b00c65b199c8b487e,1760578883,Translate missing sql warehouse id error (#18315),1,1,1,0
+00d37d2b21f90409b8f72425549e959361336e65,1760510073,Fix prompt<->trace linking (#18279),3,54,5,0
+08297fb778428b1f75c2e4cacebb0627aabad8f2,1760433195,Fix ids in span to_dict and simplify search_traces (#18239),4,142,10,0
+ce6edebf9e28e70615cf2818138ef5a1fd138bc6,1760410411,Fix: creating model version from non-dbx tracking -> dbx uc registry (#18244),1,0,0,1
+affd30335da87095198cb8466a037cb3cfda5155,1760315196,Fix parent run resolution mechanism for LangChain (#17273),1,9,2,0
+f674b59de282bbca522ab7b52f6b8206dd87262e,1760093133,Fix trace_id for spans (#18236),2,3,1,0
+e350520feab7dfd70a4c8ba70e0993be4d8c378f,1760084258,Job backend: Fix job store sql engine race condition (#18233),2,0,0,1
+0a56f773f389ee8970dff7a1c240367c24328bc4,1760075634,Fix trace_info to dict conversion for v4 (#18223),3,6,2,0
+3580f6948f265d48244c8d1c4fee7c7b20be4536,1759833960,Fix Otel dual export (#18163),1,4,1,0
+e2dcc7300ef52ccdb9957b4a4874695b1f04453a,1759822767,Replace legacy `SQLAlchemy Query.get()` API with `Session.get()` and treat `LegacyAPIWarning` as error (#18160),1,5,2,0
+3c8a9b93eecdab3a569304243ffb83aee3af5301,1759804073,Fix log level for notebook trace display (#18155),1,1,1,0
+46ec5abc7368e3e751e4bac92a593ac7a2763007,1759803021,Improve error message for search_traces (#18153),2,0,0,1
+9f516bc21cd71e2694cc53740e7d94c487f00218,1759760930,Fix error suppression during prompt alias resolution when `allow_missing` is set (#17541),1,7,4,0
+e7ab7951ac5b83af003756c80ffb7f84d9a91805,1759703778,Fix an issue with trace ingest for outputs into merge_records() API (#18047),2,11,2,0
+968fcc903601cc9ee98758e5e0d640d9c6aff010,1759636046,Fix Dataset issue (#18081),1,0,0,1
+61dd55ed698bac4c8dc6d88d83f0c44e1a5ea373,1759632359,Fix Otel resource attribute failed to propagate (#18019),1,1,1,0
+16f390b903149560367debe8f7dc500e98dcd496,1759566971,Job backend: Support setting a list for transient error classes (#18112),1,0,0,1
+caf308bcfaefde656ec88f372b7b792704602153,1759389784,Fix Docker build failure by updating Ubuntu base image from 20.04 to 22.04 and resolve pip conflicts (#18075),2,2,2,0
+9fe7e53c0a6875f8a3de6a19f880e257cbdc317f,1759154357,Fix `mlflow server` exiting immediately when optional `huey` package is missing (#18016),1,3,1,0
+7d74144ef2143fee98616c8b640a619bc3da9505,1759129126,Fix registry URI instantiation for artifact download (#17982),27,67,13,0
+2c5d8dd89c57bf709bd79844bd87bf0835537eb6,1759120874,Include original error details in Unity Catalog model copy failure messages (#17997),2,2,2,0
+c23c64c700b2399fa1396028f15cde1d1559f9a4,1758976861,Fix usage aggregation to avoid ancestor duplication (#17921),1,8,3,0
+3a8fa69ab3a7e8f98da70c100c0b4dd970680900,1758268317,Fix TypeError in get_otel_attribute when span attribute is None (#17828),1,1,1,0
+bb70493ea9b35f4c30017b9338f341f83ccbc747,1758072870,Fix bug in Evaluation Datasets handler and misconfigured test (#17780),2,4,1,0
+661ac7ffbc87e1df4d5ea5e72a8d9390f18bb8ad,1758068568,Fix `create_experiment` to return `RESOURCE_ALREADY_EXISTS` instead of `BAD_REQUEST` for duplicate names (#17767),1,1,1,0
+a15cce96e10995a631c50dfe9fd588b24abdec92,1757528310,Fix --env-file flag to work with --dev mode (#17615),2,6,3,0
+c7889f7435ffe715290d96476a3ddb9effd110e1,1757388212,Tracing - fix server version check request timeout (#17578),2,2,2,0
+b040e762248dccc0a8532e0da4b46892e414572b,1757101064,Fix load_context timing in PythonModel logging (#17426),2,7,3,0
+98caac88d0b1d55abca8b1d9ccb270b708321513,1756936927,Fix basic-auth with uvicorn by leveraging env var(#17324) (#17523),3,3,2,0
+3b62673963511a13f8c7a1eca052c35b0fe03da0,1756857321,Fix Spark UDF `uv` env_manager (#17489),2,9,3,0
+70066f87fc8a3ddf4490b827342678cb261ddb6b,1756375830,Fix autologging slowness on databricks (#16870),3,11,3,0
+8d495776b0e42c8ccf529d20a75c8c1bfdf32e5c,1756266316,Fix: Update scorer endpoints to be v3.0 endpoints (#17409),1,5,1,0
+c3701a735c3284ad25417cc3c033e82d3324cf8e,1756265450,Add error handling for s3 client errors (#17121),2,5,4,0
+34e27602a47994015d50b02322becd086b4b9024,1756211806,Fix RFunc Backend for mlflow models CLI (#17384),2,4,1,0
+28a2cc4e29450efd257ecd37a824e2dff60ba04d,1755894029,Fix tests for GO backend (#17292),1,2,1,0
+bdee94b9796eebff9a6177e15717f82c42a172a9,1755874540,Fix tags endpoint (#17362),1,1,1,0
+80c84b3789bc450de0b7d1d3f0422b6ca8bbc202,1755598655,Fix create_logged_model event flavor (#17285),8,8,2,0
+052c1a12102d8cfbaaf16d0cfda4e453026aaad8,1755185306,Fix OpenAI Agents tracing (#17227),1,0,0,1
+4ac6bb0e7156df34f93581cb1e4477993b0913d1,1755091828,Fix missing source-run in UI (#16682),2,1,1,0
+72944f58be68b8036d7be56f6880b3d41c2a41f7,1755078052,Fix `test_webhook` type hint (#17211),2,3,1,0
+f5afce89557e9d7cb610581e3d272fd601074886,1755074945,Fix default value handling in `create_webhook` (#17205),1,2,1,0
+6027dc61c325be93ceb37deec2e21806cc0bbb90,1755058652,Fix run prompt linking (#17148),2,7,5,0
+d8703360a015a777bff8ac9aa18c2f3df8eec4e9,1755056120,Fix Databricks secret scope check to reduce error rates (#17166),1,4,1,0
+79044e8527993c1e8579c9355e2698b4bf6f45d3,1755044509,[Fix run page trace view][1/2] Add `searchRuns` as a graphQL query (#17128),1,0,0,1
+f97f2c8909a0635f926242df3d6da0a506daa238,1754544575,Fix Databricks SDK error code to HTTP status mapping (#17095),1,2,1,0
+4e9428faebff56a1e8d824646cbc7894edfae945,1754479111,Fix llama_index (#17062),1,4,1,0
+5f411f0f02b0c3e880f7709c70281b8335b4840e,1754367587,Fix chat rendering for some flavors (#17047),1,16,1,0
+04dae5e446fe194a786d08dd4e01ecf7dcbce01b,1754365399,Fix experiment_id type (#17035),1,4,4,0
+27c3bca89a5f5748406ab4497a351806c48e92b9,1754358240,Fix pytorch datetime issue (#17030),1,1,1,0
+38d28a0d4c012bb80553d4b3fe0a39e0df519a19,1754319670,Fix semantic kernel tracing (#17005),2,5,1,0
+58707a7a5bd62e2901dac2044dbc4b6694b53c6b,1754283057,Fix predict with pre-releases (#16998),3,3,2,0
+12c74323e8f5bda5ed470e48c33e4f7a44e7c191,1754026100,Fix set_destination (#16981),1,2,1,0
+caa743f904d8ee0355393f1e320928a7f8dde47f,1753953091,Fix invalid type annotations (#16883),2,6,2,0
+4d6350f7d7392065febe78dd4201db7311216d5c,1753933221,Fix doc example of make_genai_metric_from_prompt (#16969),1,0,0,1
+781cb185cfe6351b55d4830305b6f4e4374b3792,1753930040,Fix the doc strings for legacy genai eval classes (#16957),1,2,1,0
+e9d34c0f6e79377c93508573d465db6817b9b522,1753434954,Fix tracking_uri positional argument bug in artifact repositories (#16878),6,10,3,0
+4c14287b00cde9194badd807bbe70a92b2d7172d,1753425587,Fix UnionType support for Python 3.10 style union syntax (#16882),1,2,1,0
+c30602da0e1d2c6045344544ad41a67f9aae72f2,1753275671,Fix tracing for Anthropic and Langchain combination (#15151),1,3,2,0
+c0e3eaa42d7c1a1075d55d14cd0512c2729e7ed3,1752807233,Fix issue with search_registered_models with Databricks UC backend not supporting filter_string (#16766),1,1,1,0
+5f46f54f3de876a738b46535cd07f2e16bf0482f,1752670118,Fix: `KeyError: 'message'` on llm/v1/completions invocation in MLflow AI Gateway (#16754),1,1,1,0
+5f66414464059243be8621e7fb96c8c2b14e7aa2,1752656982,Fix error in tracing sdk (#16738),1,1,1,0
+0052ae8764e864d19e792113ef085a877376c101,1752510928,"Bug fix: Databricks GenAI evaluation dataset source returns string, instead of DatasetSource instance (#16712)",1,0,0,1
+64261386c2dd45a2a0182bbe42f895f96e6542ec,1752467005,Fix `get_model_info` to provide logged model info (#16713),1,6,1,0
+e2c211ed24e988a010dcea2a73d8324641ad54fb,1752138150,Fix GraphQL handler erroring on NaN metric values (#16628),1,0,0,1
+de182788be8721d557b90784f1064d255c6306a1,1752068047,Introduce MLFLOW_DISABLE_SCHEMA_DETAILS environment variable to toggle detailed schema errors (#16631),3,8,3,0
+5f53ae07255d8f5f41d1c0317ffb5014c334468d,1752064661,Fix duplicate property names check in Object (#16656),1,3,1,0
+6527b5c020344ffadbdf0db5d00387584770b93a,1752022961,Fix the position of added tracking_uri param to artifact store implementations (#16653),4,4,1,0
+08110dc9aa34f6e96d20827e831bc3a2fafe83b8,1751933368,Use empty Resource when instantiating OTel provider to fix LiteLLM tracing issue (#16590),1,1,1,0
+263d87b5c43c6b899ec19065509a025073f84cf7,1751456750,Refactor: Replace datetime.utcnow() with datetime.now() for consistency in mlflow/models/model.py Resolves #16510 (#16529),1,1,1,0
+d7751bd0a5416577cfffae2c631116856da39910,1751443766,Bugfix missing metadata experiment Resolve #16460 (#16480),1,0,0,1
+7e678d02417ecf745c3b2077bd68828c736ba2f2,1751266689,Fix regression of destination file path of a single artifact download (#16443),1,1,1,0
+38e8672acbfc04d7a827511d17d8e79cecf4c5eb,1751264112,[clint] Add MultiAssign rule and fix violations (#16491),8,17,8,0
+4d66c309f674485a333c4dfa8fef21ac39d8331d,1751250962,Fix `download_artifacts` ignoring `tracking_uri` parameter (#16461),4,22,11,0
+69ca2eb3b5b39b90e13c86cecf907ebdaffd4efa,1750933239,Improve error message for datatime schema check (#16459),2,2,2,0
+3a2ca851dcace5dce7fdd954af9b4d0908dabd64,1750486322,[DOC-FIX] Fix broken models documentation link in mlflow.models.__init__ (#16326),1,1,1,0
+2626d4b9f1481024c1ac3196b5e6e9693c8fb690,1750399879,"Fix bedrock provider, configured inference profile compatibility (#15604)",1,3,2,0
+2c4af52fbfdc1881d1471de431ec33f22cb12588,1750311396,Fix clear active model (#16308),1,0,0,1
+e35501dc1c4c76704e97c01dd3817baed44a079e,1750288747,Fix: `mlflow.spark.load_model` fails to load a model from `dbfs:/databricks/mlflow-tracking/<exp_id>/<run_id>/artifacts/model` (#16279),2,4,1,0
+d3443b985e4d58a52fc5835ca049eff5166c678e,1750206461,Fix graphql batching attacks (#16227),2,1,1,0
+822d3c7b00417a99448f454aa5323951b716e7e3,1750164346,Refine spark udf error message when 'error return without exception set' system error occurs (#16293),1,0,0,1
+6d16f35d516ac31454b3dc98ac1bf65a8d915c0d,1749799839,Fix model loading error message (#16218),1,1,1,0
+702d579878850d3331ee78d3b1e8a9e6048bfe83,1749783330,Shorten serving input example validation error message (#16170),1,2,2,0
+23595f4df843fdb57e59cd36c68cabcdf18952cb,1749554323,[BUG] ERROR mlflow.server: Exception on /graphql when trying to open a run if auth is enabled (#16093),1,0,0,1
+caf1c4a5c7def000450ef461de8da05b802e4a6f,1749448896,Fix schema version returned when parsing MLflow 2.x trace with MLflow 3.0 (#15920),1,2,2,0
+80c537fce5872073181771cf278af2801084584c,1749435498,Fix: `/graphql` returns 404 when server is started with `--static-prefix` (#16036),1,5,2,0
+2840c47e6ca950125ace5db188fe27fbfc83776f,1749387271,Prompt Registry Client: Fix Existing Client Implementations & Clean Existing APIs (#16126),6,146,13,0
+bcf0861dc49f52241c87958d1c83e5ad9c62a520,1749202306,Fix tracing disablement conflict between predict_fn and scorers (#16103),1,0,0,1
+37f7f333d2dcbef8ad942e88604fadadbc9d4659,1749166348,Fix Client & Server Prompt Proto Divergence (#16099),1,22,2,0
+6ba05fe4192dcb882de45f5aa41a1a3df6d08296,1748928168,Fix: `mlflow.spark.log_model` does not upload model artifacts (#15966),1,105,21,0
+2ed06cbded0050c32cf2fd60362115ce0e932e7a,1748515125,Fix `register_model` to register model logged in MLflow 2.x (#15955),1,1,1,0
+9826911539fe25fee5ed6bf8646a33db04135be8,1747883904,Improve error message for artifact donwload failure with runs URI (#15822),1,2,1,0
+e7e0ff03bf486768fa449e99f9151db0e780d5ed,1747806883,Fix `Failed to log model config as params: cannot access local variable 'params_to_log' where it is not associated with a value` (#15821),1,5,3,0
+a44b5e13147776bbfd9854a9396f2113afb4b89f,1747753751,Fix environment variable name mismatch for `MLFLOW_CONFIGURE_LOGGING` (#15786),1,1,1,0
+d4c906e4b76c425a027badbb146b015983e4e36b,1747728660,Check logged model existence and raise helpful error (#15794),3,0,0,1
+9ac1ca06a71d306a1ab66bc0586b93da474f30df,1747699887,Fix test failures in click 8.2 (#15798),1,10,6,0
+7215c2f9ee1bb812b6abf31d788dd3dc1c2379e4,1747626896,Fix GenAI logging (#15615),1,13,1,0
+abeb8a145920bbef228d485cfed15921c6545a2b,1747392129,Fix update_registered_model for deployment jobs (#15739),1,2,1,0
+213310d6000f8203e9e4aa4be45190dc8c871928,1747381421,Fix langchain model serving (#15726),3,4,3,0
+fdd95e99c0e7a6e70ec10c3d3484575ceccd7784,1747374218,Fix active model in multi-threads and inference table (#15745),4,30,6,0
+3493b18501620ec778c23eb35df8a097a016f156,1747302755,Fix `set_experiment` to throw for unexpected error (#15746),1,4,1,0
+b70ef2974ccfb91f7dae9cf0a42f3f4aa518a12e,1747295799,Fix `Failed to flatten nested params: 'NoneType' object has no attribute 'items'` in log_model (#15748),1,6,1,0
+6d43bc0e059cbf65b5738570c0fcf6e2759e9d32,1747275928,Fix dict serde for complex assessment objects (#15735),1,1,1,0
+3045819a314ceaebb933508080baa47a8b0c231d,1747211504,Improve error handling if tracking uri is not set when running 'mlflow gc' (#11773),1,1,1,0
+37806b511ec0480f6ca1f810112041ec523345af,1747114612,Fix file store `delete_logged_model` to delete models with metrics (#15708),1,7,1,0
+0d69de412650848b15223ff79744376e58ac05b6,1747096215,Fix error when creating deployment jobs (#15653),1,1,1,0
+88348a351a41a8a3afe79b0aa93b2a81589faacd,1747033434,Fix set active model during model loading (#15623),2,10,2,0
+15e44fe7e50e7d55a073a91af51490a4218a98aa,1746805484,Fix Search Logged Models Fluent to use Max Results (#15616),1,1,1,0
+02cb0398b6c74efc57419f79ce8102d2598c8f68,1746797423,Fix logged model status during model logging (#15645),4,113,18,0
+d7df4e8a6eed183240446e7b0c4e0f1fe707f2ce,1746782193,Fix predict premission issue (#15612),2,27,5,0
+66dc6865899726de99ee5bca3813e371adea2d46,1746780585,Fix span event timestamp doc (#15605),1,1,1,0
+2a5106639f305965040da60752f454a4c4ff459d,1746132884,Client + Server Communication Issue: Handle New Response Proto (GetTraceInfoV3) (#15581),1,1,1,0
+bd6246865fda96a7801fe5caaae9e44d39232b31,1744856768,Fix `Model.load` slowness (#15292),2,16,2,0
+d4caa2292df9484a6916076fc6755752e693f7cc,1744689045,Move assessment error in Feedback (#15311),2,4,2,0
+83b9416cf1cf13216406c81842a5c98c5b1f06fc,1744356762,fix openai gateway adapter (#15286),1,3,3,0
+660a9058e0f7bac7e7145fe7b3447a9599323996,1744338715,Fix databricks-connect inference (#15251),1,1,1,0
+5cc7ca6f475a0bfb546cc0b246b201ed3daa8d02,1743642341,Fix spark ML save model error in Databricks shared or serverless cluster (#15198),1,19,2,0
+50203933b7b90d2cec351d4e7c5c8107343a07f5,1742893456,fix timestamp conversion timezone bug introduced by using datetime.fr… (#15094),1,3,1,0
+d7452abec25694535ab2c6fc75ed6726ef881021,1742885656,Fix Spark model logging / loading in Databricks shared cluster and serverless (#15075),1,12,7,0
+3ae2a2cd197f8a79b2e41044bd935b0f4861cd57,1742816693,Spark udf fix (#15058),1,13,3,0
+3ffb386c4aea3d032d6f5e6549248105bcb3e85e,1741921655,Fix infinite recursion error with warning handler module (#14954),1,5,1,0
+f173247398921235dbef7092ff7a057117df3bd6,1741883579,Fix duplicated run ID logging in a prompt (#14979),1,1,1,0
+234d02300333d6eac7c3faed8bd06fd98c578272,1741866153,Update Assessment to allow Feedback/Expectation to also have an Error (#14892),1,1,1,0
+1a64606dff05779175660bd67de4cd87fa0a6868,1741856241,Fix invalid type issue for ModelRegistry RestStore (#14980),1,1,1,0
+e376942420d0f2d083bb1b33ecd772b759413094,1741782038,Fix bugs inPrompt registry name validation (#14957),3,31,8,0
+a15f706900811ce3fb2f4412924ce8e2ab013ed9,1741755684,Add helpful error message for permission issue in predict API (#14956),1,15,3,0
+6c7391c0d8ce6877dd3076894648714e6488a7ce,1741737945,Prompt registry backend fixes (#14942),4,15,8,0
+c32e8352064432e82eb327495dd77bec2f1ff907,1741623151,Fix error message for prompt registry (#14929),2,27,2,0
+27ca47379d4e385a255ca64b239efae004557b8c,1741595826,Replace `__class__` with `__name__` in schema error message (#14904),1,1,1,0
+fc94da7b74a96d5e894f70e5aeab0b8256a6560c,1741263602,Fix false alert from AMD GPU monitor (#14884),1,11,1,0
+c1dc711bf78d50d6d4ea81edf8133eb625cf596a,1741235585,OpenAI token refresh fix (#14854),1,1,1,0
+8927fe3578a7ad47683a9baa1a9b93cefae9c046,1741138126,Fix `mlflow.doctor` to fall back to `mlflow-skinny` when `mlflow` is not found (#14782),1,1,1,0
+9d7dafd9f4e7a3724ed9019df10c08ef2acb2e64,1741136896,Fix warning for pyfunc decorator inside mlflow module (#14830),1,0,0,1
+8f9e2323604e30061e906db99b48624f53e9f0f5,1741086067,Fix `_get_installed_version` to return correct mlflow version (#14822),1,6,2,0
+04f09eddeaea42b06155dc6a2b77ae38fabfeb17,1740988246,Fix single deletion case for s3 repository (#14799),2,4,1,0
+fc19cde859e92b6e5dcc882a2742e4648e86b4ac,1740974918,Fix gpu system metrics (#14756),1,2,1,0
+cf38f82015e0ebc22cbdd9f2c1b31e0a0d833083,1740728197,Expand safe patch to the accept async function (#14748),3,67,7,0
+fcbb8f596a2c50c8fdc97f89cdbc67a6f42543b9,1740551546,[Safe-patch 2] Remove PatchFunction (#14666),4,162,18,0
+734b96d5d9ad4063ed59ea717d190a8d552a32d0,1740489008,[Safe-patch 3] DRY autologging event logger (#14668),2,65,3,0
+b3cd5643e2d1483be94fb99796565f354f799523,1740473613,Fix `RegressorEvaluator` for a regressor that returns a dataframe with multiple columns (#14680),1,0,0,1
+0c924d4fee3d0770880cb19aa5de755b01ab5680,1740309801,[Safe-patch] Clean up warning context manager (#14667),2,36,7,0
+d910c8455f0e33c3ea027cf17389bf1279c4c702,1739856598,Simplify LangChain tracing patching (#14598),4,189,13,0
+d7878262d5515f49467ac9c4cbc4dd6e021bb769,1739762933,Fix pyfunc infer_pip_requirements on serverless cluster (#14593),2,0,0,1
+46016a18aa117695725822f43231d8c562295cc7,1739545576,Fix Pydantic Models to support V1 and V2 of Pydantic and fix deprecation warnings (#14535),2,43,15,0
+fb58ed2f402e444a8fc159b8ce256ecaf858e9ae,1739320275,Fix spark_udf on databricks (#14518),1,2,2,0
+4940b99ea82b39fd4f4840f1004d6fa721be0f4b,1738944405,Fix scoring docker server test (#14506),1,3,3,0
+d92f02ba73f41fdc41e1f5e967621909b7a7f619,1738909280,Fix describe_run JSON serialization. (#14496),3,2,2,0
+889fa809a1146a7cdb6c4d7898fa11cb63349bea,1738821185,Fix `_resolve_api_key_from_input` to handle `OSError` when input exceeds maximum filename length (#14472),1,2,1,0
+8a1dcc45905714c6b13563660bd6427007cc6b1d,1738716777,Removed redundant newline characters in `get_stacktrace` function (Issue #14438) (#14449),1,1,1,0
+9ebc8f697f745ea1eedf8ad10b021b0022f21faf,1738663428,Fix pytorch-related test failures (#14411),1,1,1,0
+67fe5b2e76bd6a9b09421a2d2813e744a4196d7b,1738288686,Fix `OpenAIAdapter.model_to_completions_streaming` (#14381),4,9,4,0
+16e22ab725c5e8b4adc518e1ae3f3669a61e39c6,1738127334,Fix false alert for ChatModel type hint (#14343),1,0,0,1
+fb8651ef5270925faf879b312a723485abb87cf3,1738074185,Fix url parse logic for Databricks multi workspace usecase (#14360),1,2,1,0
+719e0d3f91eb4021ec95a02788dc8bf58a53f791,1738008273,Fix validation for rename registered model logic. (#14353),2,1,1,0
+38fb170b140b11fba6fe596785a2e2b8893de6b4,1737611402,Fix notebook existence check on databricks  (#14299),1,23,5,0
+0d5d5369bd393dfccdbd22755d6d2ddb7f477200,1737595853,Fix type hint warning when importing builtin class (#14298),1,5,2,0
+47c81ed7e3ff67dc8f0fad70b55bb64619435aa2,1737595396,Add link to documentation in error message (#14295),2,3,3,0
+11185f8c9545f4265a0fdacaf48a4e4302070aa1,1737528593,Fix filename encoding issue in log_image (#14281),2,0,0,1
+2f0217e54d21681969761f029452cfdbc92ba16d,1737499573,Fix OpenAI autolog (#14276),2,39,8,0
+78c3e4f5722597a3c9d8b17f98d44141cc51693a,1737351056,Fix set_tracking_uri (#14271),1,1,1,0
+6c46d1173c7095b8dc1f22ef25736c0cd26ddacb,1737039190,[DOC-FIX #14183] Improve documentation for 'artifact_uri' in 'download_artifacts' (#14225),1,3,2,0
+6febbdf23032fadb8dd91b8dc21f7da058e6e8eb,1736912804,Increase default max retries for requests from 5 -> 7 to improve robustness to rate limiting errors from MLflow backend (#14247),1,1,1,0
+d81addfdd0bc5fb24c441b8415c8f6bb435507e9,1736842676,Fix read example (#14234),1,1,1,0
+93106de7252fc8b56aa98e65d90db03386a09ab8,1736835715,Fix the faithfulness metric for custom override parameters supplied to the callable metric implementation (#14220),1,2,2,0
+aef060b6eb16dd9aa0d99321c4dd8dba72f453f7,1736828589,Improve type hints error messages (#14218),1,5,2,0
+daf81b02578d70e4cd56d3eb6260ff6a47a3d712,1736498859,Fix infer signature warnings (#14216),2,30,2,0
+afcaa5ef04cae31bcdfe4b698a2c32b8a9f9566a,1736253995,Fix uv logs (#14198),1,1,1,0
+3acc58777e2a604cd20d1b84b4409e83de520781,1736137560,Fix databricks utils (#14181),1,2,1,0
+c059ea6122e92ced3d0e475a519784a32d2098f8,1735637404,Fix transformers tests (#14177),1,2,1,0
+0562eb73d4bdec966cd3c0e7cf905c9570ef8fcf,1735212163,fix rename permission model registry  (#14139),2,0,0,1
+facda38aebcb458119ac2d9b9636f3b35b4105d2,1735181322,Fix log_metrics performance issue (#14169),1,14,2,0
+cdadc35f2c5ecdfb1bb7a7ac57e5f86dc9f554f6,1735039933,Fix hard-dependency to langchain package in autologging (#14125),4,59,10,0
+a1490a9369871936538703af406578f5ddae4ecf,1734927934,fix spacy ci (#14147),1,1,1,0
+32def7dd520d1a1d640fd0a21b00de0c9914c4a2,1734874179,fix unitialized loaded_model var (#14109),1,0,0,1
+216e430cb262103693428d7f71673664d970db1f,1734527472,Fix `invalid-type-annotation` rule (#14111),3,9,5,0
+f362d8182b13946eb2c03403794dcf4f0dd1b106,1733752776,Fix type annotations for list_artifacts method (#13948),4,11,11,0
+ba3c9417dedb7bed55b94e3f01280159ded3ace1,1733500474,Fix run ending behavior in context manager (#13998),1,1,1,0
+65f52be5dd4f9d2d522ac7dfb4cdee97ec4c50ce,1733393911,Fix request/response field in the search_traces output (#13985),1,2,1,0
+9d37381929a3afdd90e83bd970c0d03f7a66dace,1733300338,Fix input_example logging for chat model (#13972),2,18,4,0
+a38539ede81125c1524b4c28473232cbc5768a90,1733245368,Fix LlamaIndex module import failure after mlflow.autolog() (#13960),1,2,1,0
+29ec941d9b38ba65ecd65759946043774b8728fe,1733215068,Fix mlflow.evaluate() to allow passing in a spark connect dataframe  (#13889),1,6,1,0
+5a171e96c19720fa1476e5830065ea16d31cb1cf,1733107822,Fix pyfunc data conversion (#13917),2,2,1,0
+547efdc78b00c2751c14653971121a4bfe21922f,1733043335,Fix any to Any (#13929),2,3,3,0
+480087503403bc09591e1fbb8b9e165e8d411e68,1732874910,Fix slow infer type (#13912),2,55,3,0
+fabfcf33fda6cf2d9afe7ddfec60518298c178db,1732868157,Fix `mlflow.end_run` inside a MLflow run context manager (#13888),1,2,1,0
+c41378d28f6412d803e60674421bfc26e2506a15,1732858573,Fix type hint for _validate (#13906),1,3,1,0
+74e3a2ea2bc25d3ec1cd40573f5d24272e3a5f2a,1732780137,Fix spark_udf conditional check on remote spark-connect client or Databricks Serverless (#13827),1,2,1,0
+2ee3db71712d716bdc3dc06ae301dacf4f652712,1732520711,Raise an explicit error when 'databricks-agents' is missing (#13859),1,0,0,1
+19e2fecaa5f94f540a0ebd9a049e21e679791f6c,1731908336,Improve authentication error message (#13808),1,12,3,0
+e27ffeee72521b23d7c2fce3ba22a7d8156bede6,1731420997,Fix langchain inputs conversion (#13744),3,16,3,0
+cd6ea6b08dc93f6402c790058348deabb13af3a5,1731146241,Fix async logging batch splitting validation rule (#13722),1,3,1,0
+158f76cfdc8b629ea598e95d0db9becf20c8dd6e,1731037662,Fix Langchain Dependency Detection (#13693),1,1,1,0
+c363c673ba1d4509c1d178ebae0b74ea481316e2,1730965231,Improved the error message when model file not found (#13695),1,5,2,0
+269730e5df2f887878cf9c4f06e94a0915bdc20a,1730945131,Fix langchain pyfunc predict input conversion (#13652),2,53,6,0
+c16b90ed09409a159e3d0453ab15a9210c6bbf19,1730872219,Fix LangChain autologging thread-safety issue (#13672),1,6,4,0
+40d7bb67aa1c86e0b2b0624eba4f994d79af3aed,1730796095,fix Enable global-variable-not-assigned (PLW0602)#13634 (#13663),6,11,9,0
+03df4a99f60bc3a76295c9acbd85e871f2de22b9,1730361286,Fix tracing source run (#13610),4,20,5,0
+e9c59874321e9f024090399636c5ff5965504215,1730341269,Fix run ID handling in OAI autologging (#13611),1,6,2,0
+7a2f9548fb189e83e4db3880f4bff53a36e93181,1730335194,Fix RunnableBinding saving (#13566),1,1,1,0
+3c93e9ed1dda5374f05a00be83f0aacb41799907,1729833977,Doc: Fix mlflow-spark JAR URL (#13396),1,2,2,0
+44b80801e0011a1ad5bdef070ac71b4b83ac0c38,1729829371,fix recipes test (#13539),2,3,3,0
+156b39fbef6c21259f243e95809b2418eb43ebb6,1729823261,Fix update_model_requirements (#13519),3,15,2,0
+0b1e7ec2d1e031136f15338b216e51d309be48b6,1729813989,Fix mlflow.models.predict on serverless (#13516),3,46,5,0
+4870ef1cb0aa2e02565f9835120e8fce1f547d35,1729697366,Implement `__eq__` for `DatabricksResource` to fix langhchain tests (#13518),1,1,1,0
+73cf708804fc9f0c409d67cd113d2232c2509375,1729668487,Fix code_path handling for LlamaIndex flavor (#13486),2,17,3,0
+d42318527a7e64f0f0fb9591c9b95487f5838661,1729627048,Fix signature inference for subclass and Optional dataclasses (#13440),3,8,3,0
+97db6cae67507198a3def897948ead40c4619f73,1729585528,Fix base URL construction for OpenAI flavor (#13506),1,1,1,0
+a4fe64c8e6bc20cc4511385fb745ee13e8bb60d8,1729208902,Fix nightly eval instrumentation test (#13444),1,3,1,0
+fbaab628927e98b0ff0c47c6ef71cbdbc41f075f,1729151910,Fix default evaluator resolution for list case (#13450),1,26,1,0
+7b16d762d21b44791f097ffaae101a9dc7600a53,1729059050,Update to throw a warning instead of error when set_retriever_schema is called twice (#13422),1,21,1,0
+77e8cbbca2855556ceb502798da756b38b86a9ab,1728691930,fix(openai): remove unnecessary chunk_dicts initialization (#13390),1,1,1,0
+49e038235f64cee0d6985293b9e5a24d2718abab,1728615917,Fix presigned_url_artifact request (#13366),2,2,2,0
+33116b8afefe13b31c2ce13e8283727bf4940423,1728609068,Fix mlflow DSPy tests (#13369),1,5,1,0
+266db89edddf7e87d03eea5d7758100da97b559d,1728438279,Fix infer pip requirements for UCFunctionToolkit (#13295),3,8,5,0
+f75aa3908986785f909e177a2bb25412363fcc64,1728380399,Fix more `log_model` calls (#13313),1,4,4,0
+e1e6efc711e57caf5dc7dd90caa6e960204995bf,1728295469,Fix code examples with invalid syntax (#13334),3,7,5,0
+da33ce975013d0a8a2bb5d2fd04e8ad9dc03525d,1727378742,Fix LangChain model test for 0.3.x (#13243),1,2,2,0
+55348b8270ce80b21abbd3a1f92260f934b489e1,1727236207,Fix `_get_workspace_url` to get correct workspace URL in serverless (#13234),1,3,2,0
+0752148d4287aa2eb772b6e9dc446db956ebf67a,1727221169,Fix some of the D417 (undocumented-param) (#13224),23,66,17,0
+5da87886ab760e61b5add6e175b4490397378c80,1727149136,Fix tracing for LangGraph (#13215),1,21,2,0
+f312b603537f3a5a53e0bcaa0c5f1a59394d3abc,1727138405,Fix add_trace in model-from-code (#13208),2,4,3,0
+003362fbc5bafbf2905ba4180991dd3711920919,1726812609,Fix D417 (`undocumented param`) for public APIs (#13200),8,28,4,0
+32acbff28df1af9ea60f090219755417edd2e856,1726670465,Fix LC autologging not to require langchain-community (#13172),2,28,3,0
+2b05f5ab409422691237febe2193d362b0c1fa16,1726656548,Fix `is_dbfs_fuse_available` to return `False` if not in databricks runtime (#13184),1,0,0,1

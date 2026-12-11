@@ -1,0 +1,16 @@
+{
+ "repo": "ytdl-org/youtube-dl",
+ "sha_T": "c5098961b04ce83f4615f2a846c84f803b072639",
+ "sha_fim": "956b8c585591b401a543e409accb163eeaaa1193",
+ "commits_na_janela": 116,
+ "assunto_com_termo": 32,
+ "excluidos_cosmeticos": 0,
+ "fix_commits": 31,
+ "ghost": 4,
+ "taxa_ghost": 0.129,
+ "pares": 81,
+ "arquivos_T": 844,
+ "buggy": 6,
+ "pct_buggy": 0.0071,
+ "segundos": 3.4
+}

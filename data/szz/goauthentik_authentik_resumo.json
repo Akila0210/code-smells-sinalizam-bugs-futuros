@@ -1,0 +1,16 @@
+{
+ "repo": "goauthentik/authentik",
+ "sha_T": "6b94fecf7bc8d674e07cd9d229ca9651177272c8",
+ "sha_fim": "11954f4cd025454c8f8e04273a2f099d5c1fcb68",
+ "commits_na_janela": 8765,
+ "assunto_com_termo": 1063,
+ "excluidos_cosmeticos": 117,
+ "fix_commits": 251,
+ "ghost": 33,
+ "taxa_ghost": 0.1315,
+ "pares": 566,
+ "arquivos_T": 753,
+ "buggy": 181,
+ "pct_buggy": 0.2404,
+ "segundos": 58.0
+}

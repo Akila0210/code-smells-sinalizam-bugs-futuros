@@ -1,0 +1,40 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+48ace0a1b70e39b7975afa4fc6ddba11e3a88705,1786792664,bindepend: fix binary dependency analysis on OpenBSD,1,0,0,1
+f0383cadc2044dd27561dcdbdb7b19ac91f71c3a,1786792664,bindepend: fix binary dependency analysis on NetBSD,1,1,1,0
+c78e0a20e5475bdc199ab0ad82288b7491933317,1786661144,Fix `--hide-console` usage,1,1,1,0
+8af799925260c4ea606b1e9235409891c1abbd84,1785407430,rthooks: gstreamer: fix plugin directory name in GST_PLUGIN_PATH (#9490),1,1,1,0
+ece7422f7ec49f02cbc3f7100cd5dd77226469b4,1785103742,Fix ValueError on Windows if --specpath points to a different drive,1,1,1,0
+47745340110001c43d1165693f432521a65fc690,1782749331,hooks: _tkinter: raise build-time error for missing Tcl/Tk data directories,3,5,2,0
+cd6f34f41aa6ddd8bf65060651b49decedb3678b,1782582251,hooks: matplotlib.backends: use matplotlib's method to resolve backend module,1,34,4,0
+262e9511b19671bed6df06229df3cc8f9ffdcf48,1782582251,hooks: matplotlib.backends: fix compatibility with matplotlib 3.11,1,3,1,0
+aa832e62756258381df80e6ebc9400f890726447,1782582251,hooks: matplotlib.backends: fix module exlusion for matplotlib >= 3.9,1,1,1,0
+5a9f21030ed91f7dc394a24c4e660c742ad6bf07,1781248220,bootstrap: fix issues caused by encodings being frozen in python 3.15,1,2,2,0
+1c29fab7926c3ee4d185587f29ea015b41b955b5,1775900212,Fix multiprocessing with forkserver in python 3.13.13 and 3.14.4,1,8,4,0
+53671f209942ff2355c0cfbd639b7ec286fb6a57,1773871309,building: utils: fix `_should_include_system_binary()` helper for Termux,1,2,2,0
+e6843fcc80933f76400e8e85ef8e9db7b7158a08,1773871309,bindepend: fix match pattern for `ldd` output under Termux,1,0,0,1
+d0bb806b7cb2f8279fdb72316450fd8a2611c017,1772462640,building: BUNDLE: fix relocation of collected symbolic links,1,4,1,0
+680fa860de242192a7f15ed47cee8977ad764ebd,1766519766,utils: macOS: additional entry filtering in .framework-bundle-fixing helper,1,1,1,0
+6644627abf3b6b1912990ff0cec266c1749f8776,1766519766,utils: macOS: have .framework-bundle-fixing helper return modified TOC,2,11,3,0
+624f547560b9ba674fc9ab59efcc561241819c19,1764018608,splash: script template: fix deprecated `trace variable` command,1,1,1,0
+85c4e8e2610e93435f234773491c86126c4d1a45,1762914313,Raise error if PyInstaller is ran on PyInstaller,1,0,0,1
+0f481f93fea90035c4c7e9bf59a1b68ad7175cf0,1762914313,Raise error if ran on alternative Python implementations (PyPY),1,0,0,1
+e8a9f3acab2b9d095b797fe70b3db04a0db64150,1761060252,bootloader: fix x86_64 illumos detection (#9281),1,1,1,0
+506897b72bb5d543dd05093164c54ce48e44ab8e,1760556572,bindepend: improve error message for static-library builds on Windows,1,2,1,0
+54fa8355b279bc57803385f23c25477a7efe238a,1756648297,archive: have ZlibArchiveReader.extract() raise error on non-existing entry,2,4,2,0
+42cb5e5ca5df35eee7ecb3438670ba6e964864fb,1756648297,archive-viewer: break entry extraction on extraction error,1,0,0,1
+74c4049c1dc4edac09b0ec369fb472a79e707bea,1756250935,bindepend: fix new shared library search for POSIX Anaconda builds,1,8,1,0
+43d285d72c6f388b98c9fa3663783abb8fb7ca6c,1755302093,hooks: Gio fix collecting gio_modules msys2/mingw,1,10,3,0
+42dd4584c917242d41fe3303afe89c7504aadc18,1754210370,analysis: module exclusion: fix module name construction for relative imports,1,2,1,0
+1d7af141f581ac1d2af3f9bdafbd366f1be82e5b,1750276129,Fixes for compiling bootloader on Solaris 10 systems (#9171),2,0,0,1
+4a6e940618a54d6a49ff01fa56065f41258c099e,1746196044,hookutils: conda: fix path matching in collect_dynamic_libs helper,1,9,2,0
+a3e5ddad85dd6b0240b9c0c0af7d8df1b009d813,1746093604,splash: fix names of Tcl and Tk shared libraries under AIX,1,1,1,0
+7cc4b0f436dd274eb8522d2093feb9a2f90a048f,1746093593,build: fix handling of directories captured by glob in --add-data,1,2,2,0
+c5eb50cfb41eae75c9afc5535cd633e349606c1b,1744674292,hookutils: setuptools: fix detection of vendored modules,1,1,1,0
+0b2661012a1545351422d6391cbdf21088fa179c,1743845244,winutils: versioninfo: fix (de)serialization of WORD-typed fields,1,9,3,0
+6389cda05b76ac665a3083c82c6a98097f5d205d,1741809881,hookutils: gi: improve error handling in GI module info retrieval,1,8,4,0
+5e69425f3ea4ecea0226ca47f64eba185070440a,1740856583,Use ERROR: prefix on SystemExit()s,16,45,30,0
+07e7e700209d5775f4d97d32df80f3031a6cb8f3,1736072324,depend: fix ctypes library search under Cygwin,1,2,2,0
+6d529f42837b17cb808c08caa320ec3f693402d5,1734994159,hookutils: setuptools: fix errors with de-vendored setuptools,1,19,1,0
+e1b64906189fa20a6451e6f8162ff6dbdf722cd1,1734739406,building: BUNDLE: fix directory name mangling with nested .framework bundles,1,1,1,0
+25a87f6a83ca2c9c26c3ec84eafcdcab92ddb4a0,1730568474,_pyi_rth_utils: fix path matching in prepend_path_to_environment_variable,1,1,1,0
+5a58cc27c6241d8c3c03e75d943b7ff028a6faa3,1728388995,depend: fix binary dependency analysis for SYSTEM Windows user's home directory,1,12,7,0

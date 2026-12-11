@@ -1,0 +1,16 @@
+{
+ "repo": "rafalp/Misago",
+ "sha_T": "740710cd68738bfc16f06c56fb022dc3741c14c0",
+ "sha_fim": "d063c1d5dcbccdb4c3901eab2e6d1db6687a086d",
+ "commits_na_janela": 187,
+ "assunto_com_termo": 23,
+ "excluidos_cosmeticos": 1,
+ "fix_commits": 6,
+ "ghost": 0,
+ "taxa_ghost": 0.0,
+ "pares": 58,
+ "arquivos_T": 828,
+ "buggy": 22,
+ "pct_buggy": 0.0266,
+ "segundos": 1.6
+}

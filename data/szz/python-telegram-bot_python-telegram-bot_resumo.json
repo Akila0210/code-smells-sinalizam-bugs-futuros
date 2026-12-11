@@ -1,0 +1,16 @@
+{
+ "repo": "python-telegram-bot/python-telegram-bot",
+ "sha_T": "9248c539d08468f6a689a1530c72418b4c84eba6",
+ "sha_fim": "20dc55bad971c16329b5e54dbf8a6a94904ac783",
+ "commits_na_janela": 401,
+ "assunto_com_termo": 25,
+ "excluidos_cosmeticos": 2,
+ "fix_commits": 13,
+ "ghost": 0,
+ "taxa_ghost": 0.0,
+ "pares": 36,
+ "arquivos_T": 200,
+ "buggy": 13,
+ "pct_buggy": 0.065,
+ "segundos": 1.4
+}

@@ -1,0 +1,104 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+831893ed0411d45c20aacae88e067c9c33a89501,1788962299,Fix race conditions in freethreaded build (#13785),2,6,3,0
+6b470f4cfabb3d8ba27dc020c71b3b24720b3155,1788938556,Do not mention `MISSING` as a valid value in validation errors (#13779),3,36,3,0
+c7a192c57ae2ff80a9a00bfba541c76222076d7c,1788786505,Fix inconsistencies between constraints and core schemas allowed values (#13772),1,8,2,0
+b9361e8e715e9dadd67b9e75d541136f827ac378,1788767549,Fix supported constraints for types of `datetime` module (#13768),1,3,1,0
+7d8e596aeab128b54d12d9b0e4799ac8d975544e,1786911738,Fix application of other constraints in the pipeline API (#13659),1,20,1,0
+f7e30afbd959b3cf6401ebec3ed2a239aa1eaae8,1786539833,Do not error on unhashable generic aliases during core schema generation (#13648),1,1,1,0
+cc13d1b8c978eaf78ed5308329cd41f03ecc3144,1786456575,Fix JSON schema discriminator mapping keys for `bool` discriminators (#13632),1,0,0,1
+a20d9573dd19cc0ac5034a0801fecaf6e271e3bf,1786345634,Improve `defaultdict` schema generation error message (#13598),1,5,1,0
+9b4d952c59d64b940a0a2559299aff81243e1ded,1786180782,Fix support for callable discriminators with PEP 695 type aliases (#13604),2,12,3,0
+cac36dce9c5acb6389c0e87da3ee3726291c73f3,1785784823,Fix documented default of `ConfigDict.str_min_length` (#13575),1,0,0,1
+92c882024cc5b6fd13010b6948cdf36c8f159a36,1785760326,Fix serialization of `ValidateAs` (#13487),1,3,1,0
+63f2722f6bfedf0c5b645b348a62ca0ce0b5358c,1785600616,Fix documented signature of `field_title_generator` (#13565),1,4,1,0
+35b8d94c1435a3e78fc919cfdb439a1ef85a8d6f,1785334011,Fix `SecretStr` equality comparison raising `TypeError` on non-ASCII values (#13537),1,1,1,0
+a54529f06204ecb8f940d2506ff66dd1521917c8,1785317559,Don't error on unhashable generic arguments on generic Pydantic models (#13515),1,8,4,0
+60d4c4873e44d587c8d70d7a1c731f7361fe55eb,1785317458,Fix application of constraints in pipeline API (#13516),1,43,1,0
+05bc5da8b40540eee8491ec5e81622b36f7db12f,1785185030,Fix access of annotations in `safe_get_annotations()` in Python <= 3.13 (#13521),1,1,1,0
+2294b52862478f3ef0fa0afd3cfdc9acba3881b0,1784536987,Fix type variable substitution in `__pydantic_extra__` with subclasses (#13483),1,7,2,0
+220cd3d21c6192eee72ecf8a4d5636f6931fd7f8,1784234019,Fix `__hash__` in `WithJsonSchema` and `Examples` to hash the mode value (#13428),1,2,1,0
+3ce9b13630b42813ab9ddf5c58fce110541e83a8,1784234003,Fix `Interval` zero bounds silently dropped in pipeline API (#13452),1,4,1,0
+f59e929c999e8b2efc7b12fd0bc1685c1a186be3,1783730718,docs: add a troubleshooting guide for validation errors (#13430),3,0,0,1
+d398a5f601ee33f148bd09b7d117e430d761ee47,1783325080,Fix `json_schema_extra` dict being dropped when a callable follows it in `Annotated` (#13374),1,0,0,1
+85b70e919ec2738efd1d6ee1095dd24477454fbc,1783063628,Fix type variable substitution in `__pydantic_extra__` (#13391),2,6,4,0
+294f757c67c93704d1ed5ab53f1841b88cae8f79,1782721881,Fix application of nested operators in pipeline API (#13363),1,2,1,0
+8e168dee8afa69f00c775bdf535b25c3287667b1,1782720703,Fix `test_computed_field_deprecated()` test failure (#13362),1,0,0,1
+ab33bb7bbc62ad44575bde189d6d40a83fcbaab2,1780651009,Do not resolve recursive `'definitions-ref'` schemas in schema cleaning (#13276),1,4,2,0
+b1bf19445d8ac144a7a0e82674d2d87eebab6c18,1775844148,Fix model equality when using runtime `extra` configuration (#13062),1,2,1,0
+fc68422064fefb4414eb6c391b78595dddd67ac2,1772711734,Handle all schema generation errors in `InstanceOf` (#12705),2,3,2,0
+a6b0bb0aa9331699b550d1c21ec45af7111250cf,1772097838,Fix duplicated words in internal schema comments (#12864),2,0,0,1
+4f0ce4c7522824a78b867998bfe333e123fdf463,1772097774,Fix duplicated words in v1 comments (#12865),2,1,1,0
+f41d300d484a043d3a26d1d95383cd490bd9fde0,1771931445,Fix backported V1 namespace (#12855),2,2,2,0
+c763adeba844eb45c7bbad30adf631559dfddc0b,1771880634,Fix walrus operator precedence in `UrlConstraints.__get_pydantic_core_schema__()` (#12826),1,1,1,0
+fce3d034312b47a16b45b51d229e5107ca6b3bbc,1771880588,Fix `__hash__` in `UuidVersion` and `PathType` to hash values instead of types (#12827),1,2,2,0
+a2934a1225a86933459bf249df47e1e8cc7ebed0,1770291566,Improve ImportString error when internal imports fail (#12740),2,8,2,0
+950a1c9eadd9b050a0a21febeb360ed469e0afbd,1769505130,Fix incorrect dataclass constructor signature when overriding class `kw_only` with `Field()` (#12741),2,3,2,0
+710f8540c90111bb38b4099f9b25c60683a7db5a,1769422249,Resolve type ignore comment in JSON Schema code (#12743),1,2,1,0
+92d079e7a0e9d8e7e0574664d2a7bfbaa45a6ec3,1769074153,Fix type annotation of `field_definitions` in `create_model()` (#12734),1,0,0,1
+c9c31deb5b8b5dda8801ecdfd0aba93941d512ff,1762866223,Fix support for enums with `NamedTuple` as values (#12506),1,3,3,0
+ad9c3775fef295111c5fc1a37d1d0cc88e219c88,1762527682,Fix `InitVar` being ignored when using with the `pydantic.Field()` function (#12495),1,0,0,1
+f787c339795f75b9e6bb195d4c1955a50bf5874f,1762512215,Fix nested model schema deduplication in JSON schema generation (#12494),1,1,1,0
+3bcc454d132f65dcd9d524a6638ec003fb9771c8,1762507488,Fix `FieldInfo` rebuilding when parameterizing generic models with an `Annotated` type (#12463),2,19,5,0
+c8035874e61637aa8e3178e102265e898a4f0302,1760972747,Fix issue with forward references in parent `TypedDict` classes (#12427),1,0,0,1
+64fca3acd732b18fb840a1e5efbd3cfa223a3f51,1760452932,Fix issue with recursive generic models with a parent model class (#12398),2,2,2,0
+6448214c3e7b862b120f8f78e0e705ea7b992910,1760365393,Fix error message for invalid validator signatures (#12366),3,8,2,0
+05b973b30671795c19ee30ad90617186340b1ab8,1759323220,Fix `ensure_ascii` option for `TypeAdapter` (#12302),1,0,0,1
+eb2c860a0294974438965aea0705d861d7ec2aca,1757771041,Fix `ImportString` JSON serialization for objects with a `name` attribute (#12219),1,2,1,0
+df5d9cc97f399499c849a87c371bf23f1c5cc02f,1756366221,Raise error if an incompatible `pydantic-core` version is installed (#12196),2,3,2,0
+9c5eb6e59e3fe3b4f553929c62cd9f578cefc4de,1754042790,Fix `__getattr__()` behavior on Pydantic models when a property raised an `AttributeError` and extra values are present (#12106),1,5,2,0
+dac3c437870a056839c0a485ae3112c76d5e4a7f,1751482390,Do not emit typechecking error for invalid `Field()` default with `validate_default` set to `True` (#11988),1,4,1,0
+c6d94466a9f94c740f52d7824e28f3a0d7a6fe3c,1751375527,Fix Pyright warning (#11985),1,1,1,0
+0d33ece12cd7c03af997c2ecde6dd7718d1bd044,1746130994,Fix check for stdlib dataclasses (#11822),3,28,7,0
+14a239cac9a6bd9593f8a9411366f132e6302915,1745868124,Fix qualified name comparison of private attributes during namespace inspection (#11803),1,1,1,0
+455b43680c7c8b5ac21abee94d8095fe92fe4720,1745866430,Fix issue with recursive generic models (#11775),1,0,0,1
+a3f42a4d6e1765d03a9ad49f9f2ae83c4c525794,1744877886,Fix example in `populate_by_name` documentation (#11766),1,1,1,0
+a43b3467e544c2e94a47636ee0cebdeb9391c80c,1744118956,Fix ImportError message for `email-validator` (#11695),1,1,1,0
+ed2764b08076183f213dbc19807fb9e422a373ca,1743017587,Fix deferred discriminator application logic (#11591),1,8,1,0
+69b2b63aacfd2dee4a48a82ea303efbf710f11be,1742423573,Fix runtime error when computing model string representation involving cached properties and self-referenced models (#11579),1,1,1,0
+d85f5118e3b3a09544167bd31de471662359210b,1742204943,Fix `NotRequired` qualifier not taken into account in stringified annotation (#11559),1,11,3,0
+b257df40c957cae69ee563ab6868ff5c3fcd0f65,1740762022,Fix no cover coverage branches (#11507),3,5,3,0
+52fe6854ec3fd6440c8523c54341acb637ffa258,1740578624,Fix various CI issues (#11490),2,1,1,0
+67e4f597028635b73baaaf65fb50db7fda34c92b,1740411914,Fix JSON Schema generation with referenceable core schemas holding JSON metadata (#11475),4,70,4,0
+7ccad67149c3b97b7aa7d7c892a3e64db0d80e10,1739985151,Improve error thrown when overriding field with a property (#11459),2,3,2,0
+ff3789d4cc06ee024b7253b919d3e36748a72829,1739391698,Fix tuple serialization for `Sequence` types (#11435),1,0,0,1
+61feb9981777a0c2c10713bba05cdc8eaca7ba64,1738950270,Fix path serialization behavior (#11416),1,1,1,0
+a932510ecb63bec254af976331eb43564195cfd5,1738948254,Fix type hints involving `typevars_map` (#11409),4,6,6,0
+54710a1e7f44a9897f93eecd75fc9f1442c86e59,1738405918,Improve exception message when encountering recursion errors during type evaluation (#11356),1,0,0,1
+f5d1e3e7379ad59b3d674108d881c091abf5c879,1738402127,Fix JSON Schema reference logic with `examples` keys (#11366),1,2,1,0
+55dd8daeb6091b9317b92836765f3f1396b3e9ba,1737651909,Fix url python serialization (#11330),1,6,1,0
+8311d1ac6d23e82e96045c933f4d67ef2b2b5693,1737486005,"Fix JSON Schema reference collection with `""examples""` keys (#11305)",1,2,1,0
+db061c2c520568bdd19e00acc491da184b5ea3a9,1736847759,Fix various issues with dataclasses and `use_attribute_docstrings` (#11246),4,16,3,0
+5d92c05af13fc932c49a2d73ed74a4e6b5734c1c,1736351788,Fix url serialization for unions (#11227),1,3,2,0
+da0449e00fa1ed203c18e81adae9775c4bbbad6f,1736260875,Do not error if `PYDANTIC_PRIVATE_ALLOW_UNHANDLED_SCHEMA_TYPES` environment variable is not set (#11215),1,1,1,0
+aea47de182bbc0797446deaa91f7af7ddcfb0abc,1734770667,Improve discriminated union error message for invalid union variants (#11161),1,13,2,0
+95c374da590c6da9468ae29dcd2a93f49a560654,1734390924,Override `__subclasscheck__` on `ModelMetaclass` to avoid memory leak and performance issues (#11116),2,1,1,0
+c393317161f37675e1e440e651b38511af1ea431,1734084383,Raise a better error when a generic alias is used inside `type[]` (#11088),1,1,1,0
+6fa92d139a297a26725dec0a7f9b0cce912d6a7f,1733945093,Fix for comaparison of AnyUrl objects (#11082),1,0,0,1
+f5efa43b1a6be5c1b5aab3fc8aaa8ff67e4d02fa,1733236967,Fix url json schema in `serialization` mode (#11035),1,0,0,1
+aee6057378ccfec02126bf9c984a9b6d6b411777,1733179108,Fix host required enforcement for urls to be compatible with v2.9 behavior (#11027),1,27,4,0
+dd950718fe252875ea08b0d34f796413b407b9ec,1733154083,Do not resolve the JSON Schema reference for `dict` core schema keys (#10989),1,7,3,0
+a67002aeba9237f15b2fe58e657279cdc215c607,1732558711,Fix type hint of `Field.default` to be compatible with Python 3.8 and 3.9 (#10972),1,1,1,0
+ed29a35c17caae7c26ec648ece1b5fbdaf48e724,1732234030,Fix JSON schema title when specified as `''` (#10936),1,1,1,0
+309d4ed94df344e3839414558b4ff0dfd4b579bd,1732228556,Fix URL equality with different validation methods (#10934),1,2,1,0
+73509eda4ef49c90c699092788ee454eed29a585,1732211287,Fix url constraint application (#10922),1,51,4,0
+9915abf995f1315d6ee1e0d85bf40ffb6d765b2b,1732201356,Fix type checking issue with `model_fields` and `model_computed_fields` (#10911),1,14,1,0
+ac7d86a5739de27e05a5d2e1772a37e0e918a24a,1731527050,Quick fix for type adapter rebuilds (#10837),1,1,1,0
+ff4a325cb1a1d4e00584366d086c652463c1ea35,1731418920,Fix error when using type aliases referencing other type aliases (#10809),2,14,3,0
+96876ef7c81999b0cdb8a1edf7599e754e14a78c,1731363463,Fix circular import with `validate_call` (#10807),3,19,3,0
+a056abeebabe254c82f48a263a92c68383a61aa3,1730916743,Avoid type checking error when using the ellipsis with `Field` (#10781),2,0,0,1
+fba836a616d301b8dadf48d404bb4791642f1bf5,1730828913,Fix `isinstance` behavior for urls (#10766),1,21,3,0
+654263f5bba5f95303a5153ece685063fdd7bfd0,1730487163,Docs fix (#10754),1,4,3,0
+21563d72ef3ce3df232ebbb1ecc2cac3205c657b,1730300834,Fix broken note tag. (#10740),1,1,1,0
+6d3717c7162e3758158a919dc489469706380f74,1728894443,Raise an error when `Self` is invalid (#10609),2,0,0,1
+2b2dffcc5cf8cb01116a87c1c8072a6ee63ba159,1728818695,Fix `validate_call` ignoring `Field` in `Annotated` (#10610),1,2,2,0
+050972eb42e0d42fa5a7cf0da8cd480506e2af3e,1728570635,Fix serialization for IP types with `mode='python'` (#10594),2,6,4,0
+4e71e66cc59a552482aa9f45d99f117d2a857763,1728308342,Improve error handling for in-evaluable refs for discriminator application (#10440),1,5,2,0
+beda9c0257e1985d6b8df848ae87dc4427a615f1,1727787629,Fix warning stacklevel in `BaseModel.__init__` (#10526),1,1,1,0
+03276265596485cb15487df380e08c534dbe391d,1727714811,Fix `stacklevel` on deprecation warnings for `BaseModel` (#10520),2,8,2,0
+ebe80206074857d1c7ab41cfdbc6a74c9f9be621,1727714225,Fix handling of `Literal` in `has_instance_in_type` (#10514),3,2,2,0
+520495f0907fc2e3f91436c008ca08a6314035f5,1727292288,Fix annotation application issue with non numeric constraints (#10490),2,42,2,0
+c9190eedd8c536cd1445876c4a078c29b04d3aa1,1727279268,Fix representation for builtin function types. (#10479),1,1,1,0
+b195eecb21c1b392b4a89f4a9cf5a2f115de97b3,1727273704,Fix recursive arguments in `Representation` (#10480),2,2,2,0
+61818e281d3f4f1143ec6bb449615d4301c2894c,1726753360,Fix schema generation error when serialization schema holds references (#10444),1,0,0,1
+00b376218a7574ab2a4e9df80f5003fcaeda0ce9,1726583089,Fix serialization schema generation when using `PlainValidator` (#10427),1,6,2,0
+cf671c808fba1a78bc4995e8276dd9e48876f2d9,1726561669,Fix rendering of `StringContraints` documentation example (#10421),1,0,0,1

@@ -1,0 +1,252 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+877687b30e90e34990ecdc9e2b84c56a3490aa94,1789571877,providers/rac: RAC disconnect fix (#26207),1,5,1,0
+ffaf524175afe433e0663a6fe137f970a66f80d3,1789488820,policies: fix policybinding cache invalidation (#25989),2,7,6,0
+ac885ee5cce1313f8ee6c7ea8a017b59d3353cf2,1789390284,root: fix metric gauges for multiprocessor mode (#25882),6,12,4,0
+82ca0199ec9af9cd1eb8243bcd4b45bc242707ad,1789050524,providers/scim: fix scim user conflict resolution (#25998),1,4,4,0
+77d2e24442c3eb6e88010f40aa569a8bfb584f99,1788972570,security: automated internal backport of patch 1751-secrets-read-permission.sec.patch to authentik-main (#25970),11,4,4,0
+287ea13cdc23c378abc20a7b71c9c7919a19a89a,1788969193,security: automated internal backport of patch 1914-saml.sec.patch to authentik-main (#25972),3,21,5,0
+67e470dde8c81a40ee27ec6e178462368c561a60,1788967917,security: automated internal backport of patch 1877-group-hierarchy-roles.sec.patch to authentik-main (#25971),2,13,1,0
+a029f5372295bfeb1e334855f78601681cdc9a2d,1788967052,security: automated internal backport of patch 2190-libxml2-doctype.sec.patch to authentik-main (#25974),4,8,5,0
+006c0f335e5125c8b87d3b2e86f5ade54c8604f4,1788950061,lifecycle: fix server prometheus metrics getting registered early with pid instead of worker ID (#25883),1,2,1,0
+1358fda89ebf4d78caba688b9a8351da1a923248,1788776207,tenants/settings: fix `flags` response (#25616),1,2,1,0
+5695ed142cbc5b36ff3819355fc09245e30e5ea3,1788731257,core: fix bulk session revocation (#25816),1,1,1,0
+c759b3a3de8ce4f128dd9271b303cfe697b5a138,1788531520,enterprise/providers/ws_federation: fix SAML Version casing (#25764),1,3,2,0
+4a93267ad8f12dae317b3b0bced2585c42f7a655,1788531008,lib/expression: fix PickleError due to resolver match when using ak_call_policy (#25763),2,2,1,0
+eabea2097d2669160ef92729e76b34d2fe82598c,1787933132,tenants: fix base URL validation rejecting internal hostnames (#25560),2,2,2,0
+378a7c6c692b4a8102c03c7bd7d7ae035c5c73b3,1787661231,lib/expression: fix policy request context pollution (#25462),1,1,1,0
+9e4fffccf65206407472952b624657ad2dc588d6,1787658844,stages/authenticator_duo: return a descriptive error when the Duo API is unreachable (#24965),1,1,1,0
+a65f481cd656b0c337efe8580406f8d87b09d03e,1787574789,core: fix Provider serializer optional fields (#20289),1,4,1,0
+25395f273557e1aa29171f8dc90209e729bf361a,1787318403,outposts: fix docker controller for proxy outpost (#25353),1,1,1,0
+e1902ed53294936146cd13e9b5cc1de920af9a09,1786972857,sources/scim: return a SCIM error for unsupported filters (#25095),3,12,3,0
+efeee20ddcf528cc4dd2bdb4a450ee99b222ad10,1786630242,providers/scim: fix group membership removals (#25024),2,91,14,0
+971023d005c390d6b32d8699dde8b0ef29cf1b3d,1786376322,providers/scim: fix display of SCIMRequestException (#24832),1,0,0,1
+aca619f96148bb2c43de3af33e833364ea60cf50,1786375710,core: return the intended status code from error views for all request methods (#24902),2,12,5,0
+319797386b0ef73cbb904504b0303fe4bb059cfe,1786192816,providers/oauth2: fix client_credentials regression (#24900),1,4,3,0
+75f4d0644d8b97050975b3f9ab81e948b5f45fa8,1786017662,"providers/oauth2: fix missing authorization event for oauth provider, add tests (#24819)",2,3,1,0
+faf2211cc40180a875a0fcae149e9e893ad52a3c,1786014170,blueprints: Fix tags not being resolved when used for `!Env`'s default value (#20610),1,1,1,0
+ac985838b4559a13010259b094cde76740c350c7,1785765913,core: fix group source connection source object (#24626),1,1,1,0
+f9a3db17ef863588714aa69c92726d77be56a340,1785753854,providers/oauth2: ui/ux fixes around DCR (#24600),1,1,1,0
+94b42b52c0df86a04a79875b3136333ddd84b282,1785156421,brands: fix schema for current brand's flags (#24376),1,2,2,0
+328ccafacf16ebded9c1dc146af288ff9a1cf27a,1784981233,providers/scim: fix scim changed detection for nested attributes (#24332),2,5,1,0
+05128dd1b2631db691d30ecc95a0480aca64f079,1784911130,core/groups: fix n+1 queries for list groups when include_users=false (#23216),1,1,1,0
+f429aeac95f1d84d8feb9e96d694f37540993535,1784843875,endpoints/connectors/agent: fix auth schema correctly (#24327),1,1,1,0
+cb1d55fa001857faad0f6604a17b8f63a1b34c26,1784737985,core: fix object attributes not setting allow_blank (#24298),1,1,1,0
+eb78e27cb9ea7e004146d5b2ad435ac8955e8f07,1784643865,sources/saml: fix issuer_override default (#24221),1,1,1,0
+4a0d9ba7d4f1c26c8450e5544da2390f7e6e2646,1784563168,providers/scim: exclude read-only id from group PATCH payload and fix null-members add check (#23950),1,5,2,0
+67220075718a2edce751c37e9dcb59ea121f67bd,1784554495,blueprints: fix ignoring hidden paths (#24222),1,1,1,0
+9b7e720c905a457924e6c61a861791321aabf1a6,1784316438,endpoints/connectors/agent: fix auth schema for device endpoints (#24164),1,2,2,0
+2a324e9d43404802e06f0389591aafba6f3817ae,1784126466,security: automated internal backport of patch 1934.sec.patch to authentik-main (#24067),2,3,2,0
+b7eedb095e5cfc3033800dc782078cf7815de1b3,1784126036,security: automated internal backport of patch 1887.sec.patch to authentik-main (#24065),1,1,1,0
+7f93b885c2c51f873ab332fd870ebe2c77f71579,1784125975,security: automated internal backport of patch 1919.sec.patch to authentik-main (#24066),3,1,1,0
+685e6a403c7f1ffe94013af420a997f20013e3a0,1784033042,lib/sync/outgoing: fix discover running for each page (#24016),1,3,1,0
+2c22ee3c09dd7428cf8dd99fd679a920f67900b7,1784020764,sources/saml: fix issuer generation and change to issuer_override (#22177),2,7,4,0
+f8d267f2bda1ca5cbf0ad397ff331289ff7e2cad,1783955807,providers/scim: improve error display when error doesn't conform to scim schema (#23955),1,5,2,0
+1bab19af3f887efbde35e9d2434de2f2451d94b3,1783711350,blueprints: fix YAMLTag repr raising on unresolved tags (#23607),1,1,1,0
+b38ed7d14190c3ba4362df2e9ffee2f1139b4e15,1783607866,core: Form friendly error on uniqueness constraint. (#23864),1,3,2,0
+69b691aaf6bd630153f338dc8d8af737c0d30a18,1783511989,core: fix user_type check to correctly prevent internal_service_account (#23848),1,8,2,0
+8c702191314595a93dedb77f2d9f9bcc1259b9f7,1783431703,providers/scim: fix non-schema compliant group member removal (#23800),1,10,4,0
+1b67b55e3ccaa2129b5d5b385bacc0ead6ac48dd,1782834172,providers/scim: fix enum warning when de-serializing (#23553),1,0,0,1
+b8d547d97939c26657ccfe9c3eb64e12f5778675,1782828160,flows: fix flow executor authentication with jwt  (#16646),1,0,0,1
+02c136acd70e62e9f051cd69248cdf12d89bd0fc,1782756757,providers/oauth: Properly return error via post and for request objects (#23037),2,36,8,0
+42960643955193d5810215cd9210b1934591facf,1782482760,web/flows: fix race condition in continuous login and support source stages in authentication flows (#23049),5,4,4,0
+ca17660b510abbd1107e6af184624f60dd0df3d3,1782070364,providers/*: fix missing declaration for can_discover for outgoing sync providers (#23035),3,0,0,1
+5727ae4271967ba394cfd0c5a30ce000005d6744,1780923331,"core, internal, packages: fix British spellings flagged by cspell (#22819)",10,1,1,0
+a370d76d23c7de0fceed064ca322e33e6ebf0119,1779979415,security: automated internal backport of patch GHSA-c3m2-jqmq-pvp3.sec.patch to authentik-main (#22732),1,10,3,0
+8830a712b04e5a6a02df06b313cb8d78f90d879b,1779979166,security: automated internal backport of patch GHSA-xp7f-xjjx-gwm8.sec.patch to authentik-main (#22734),1,2,1,0
+3243c974b2c3f9c248e2ae149ccf0e9a3a3df367,1779979129,security: automated internal backport of patch GHSA-wr38-7xg8-fqxr.sec.patch to authentik-main (#22733),1,0,0,1
+7dd26c22614d9d98d975ad47553945e92983ea1a,1779914109,providers/oauth2: fix session decode when upgrading from 2026.2 (#22684),1,0,0,1
+5c1eb0e4498bc48f55e8138e0eb6372a32760d9c,1779903793,packages/ak-common/db: fix conn_max_age causing spinning (#22679),1,1,1,0
+7f31c4cf56029000dddb96a942142acf45acd29d,1779878215,events: fix Event.log_deprecation not checking that cause is a string (#22598),2,1,1,0
+d5fa0ceacfe2e9ee862f975d253e449ae63feba8,1779290768,outposts: fix stale version in OutpostState (#22487),2,3,2,0
+5053167a057ec7a0980d354b8911ca9cef1fde19,1778609756,internal: Automated internal backport: CVE-2026-40166.sec.patch to authentik-main (#22299),1,2,2,0
+f4e868210d65d6ef4e2e0b02afadf19ca6468eb0,1778609652,internal: Automated internal backport: GHSA-973w-j457-rp2m.sec.patch to authentik-main (#22305),1,10,2,0
+ee954d64f8febfc8e3cc243076f263ca39df1971,1778609512,internal: Automated internal backport: CVE-2026-41577.sec.patch to authentik-main (#22302),1,0,0,1
+31d8ddc88732ac707111a6902893a0b3addadefe,1778608012,internal: Automated internal backport: CVE-2026-40172.sec.patch to authentik-main (#22300),2,0,0,1
+c2636d72a46e1b9d45c4d5c4215ba20e9783713b,1778607432,internal: Automated internal backport: CVE-2026-40165.sec.patch to authentik-main (#22298),1,19,6,0
+886c494402ef25ae87d5ff80895f4d39c2524612,1778328358,tenants: fix system flags removeable (#22163),1,4,1,0
+34364f4accf9d14f17e27769c231c44863199618,1778261837,blueprints: fix mismatched API schema and implementation (#22087),1,16,1,0
+e220d8e29b4dadc5e87d2ae34ff5ac585bc6b0fc,1778253380,events: fix `destination_group_obj` not being nullable (#22161),1,1,1,0
+620387f294ff610169e4357bdb1e6c5938beef22,1777291200,providers/scim: fix vCenter compatibility mode (#21830),2,0,0,1
+b3e7a01f104ff2eb4c8b59a9f0f972a979484a1b,1776340688,sources/ldap: catch Google LDAP rate-limit errors during schema fetch (#21638),1,2,2,0
+7912a51188ce526907fccec19fcec4cef60bccb2,1776243459,blueprints: fix reconcile calling @property (#21576),1,4,2,0
+09637b73cd1fda334105d83375b07117462aad75,1776165983,providers/oauth2: fix time logic in refresh_token_threshold (#21537),1,1,1,0
+2b8313ee918ceaba3e33bf5eddd509bafe2eb48c,1775659140,core: fix policy binding objects not being nullable (#21421),2,6,5,0
+a6064ec3349f38c8291831b3509fbc3d93cb7e47,1774974456,providers/saml: Fix redirect for saml slo (#21258),1,14,1,0
+06408cba593a3aa73460b81c3cbb1edb5fc61a27,1774974442,core: fix provider not nullable (#21275),2,2,2,0
+416dd0cf86db37cf4f103459459baaa6c7816fb6,1774819811,"events: fix exception in volume endpoint, adjust simple table size (#21230)",1,1,1,0
+9fc8df083841eac8ae61ae94f981c2f2c2ecbda8,1774747503,sources/ldap: fix exception in ldap debug endpoint (#21219),2,2,2,0
+9a974f14c8ec5ad751ade85cecb578955a718148,1774704689,sources/oauth: Allow patching without provider type (#21211),1,4,4,0
+676189f640ac8b8654f98fa7beb0a6461e1f0a55,1774011704,sources/ldap: fix incorrect error response for invalid sync_users_password (#21016),1,5,3,0
+d9ae4837b573fff069b09c0db3e8fd7765e88842,1773678491,core: expiring model: ignore DoesNotExist error (#20922),1,1,1,0
+75ac350d489b5dc95f463ecc1c1fd7291e13515c,1772894312,providers/scim: fix out-of-scope users and groups not being deleted from destination application (#20742),1,0,0,1
+7f1f3de3861280f74b2c8bcf30a463388900b933,1772504859,core: fix get_provider returning base Provider instead of subclass (#19064),1,19,4,0
+ef51fbba8ab9498e4f5bc9cd7f7080eefcdfcb5e,1772203093,crypto: fix kid legacy signal (#20627),1,1,1,0
+edf5ec972f7902fe814ddccc6010690e69eca7e4,1771944432,policies: fix PolicyEngineMode ALL with static binding optimization (#20430),1,2,1,0
+52e246092736378aa8a3dcbc9afbb184e82694d8,1771854957,enterprise: monkey patch pyjwt to accept mismatching key (#20402),1,0,0,1
+2664ea7d2df1ed61b1cfccd72107382a065829db,1770640381,sources/oauth: Fix InvalidAudienceError in id_token fallback (#20096),1,2,1,0
+56361c2fbfd4426ea7d176dd4c758cd6eea06c41,1770322100,providers/saml: fix signing order for encrypted saml responses (#19620),1,7,1,0
+dbdf2cb4d0c2a2822bf21e88d7acc8abc4684ada,1770293013,lib: fix migration event (#20047),1,1,1,0
+a90870437ea4798acb4368f2babca66e98508990,1770214709,brands: fix Domain Matching in Brand Resolution (#19976),1,2,1,0
+1e354820fd048f928d35f1e2f928b5a55af2b63c,1770157970,outposts: fix docker_tls created files permission (#19978),2,3,2,0
+095ff25e6d896b6c075536738720f874df3c77ad,1770152388,stages/authenticator_webauthn: fix double JSON encoding of webauthn options (#19952),2,7,1,0
+12ebd3b5742f31d1e50253a4e8393ce938a4c21c,1770044369,core: fix non-expiring service accounts and app passwords (#19913),1,1,1,0
+9570de276e8da2c99e29381202105c9780f7b0cc,1769703883,providers/scim: fix email validation mismatch (#19848),2,4,3,0
+1ddf4f82474141a865399e1f9ac97532aa336992,1768921087,sources/saml: Fix signature verification order to accommodate encrypted assertions (#19593),1,34,7,0
+d1a909ac691d46f966210ed78da68181b0c699c6,1768921050,providers/saml: fix structure of encrypted saml assertion (#19592),1,10,1,0
+3693fcf38050f8a90c28fd2b2dcb490188b63e4d,1768917465,policies: fix Provider's authentication_flow not used when set (#19609),1,6,1,0
+41c24c6381602cd332bc9ad88a09eb6f91fa5d29,1768492430,endpoints/connectors/agent: Skip Endpoint stage on device IA & fix confusing identification subtext (#19482),1,1,1,0
+d7f9172539c79c455220bbe57294da1e7413dbf9,1767836467,core: fix read replica routing during transactions (#19086),1,3,1,0
+fdb7fa6a101a3c0b4a3f1459273b8dbc1fdaf78a,1767627844,lib: update error logging (#18628),2,0,0,1
+bc24815ae6c8181216b88daeb0e8825aa7b17f7b,1767603520,lifecycle: fix migration conn_options for psycopg connection (#19134),2,0,0,1
+fe0106886a5aabd05822a5c826e27451d800a201,1766774827,blueprints: fix deadlock and task context error in MetaApplyBlueprint (#19033),2,3,3,0
+1685f8f9ebfab6921c365f0e1a5881f097368c67,1766754087,lib/sync: fix sync_dispatch (#19053),1,1,1,0
+fa65d4730c58fa9de83d0b236ba660b1ce8d9e1c,1766414345,blueprints: fix flaky tests (#19002),2,7,2,0
+59460ac84045c9ef6a05002c87559f3b33b84c72,1766103692,flows/executor: fix KeyError when session has no existing plan (#18951),1,1,1,0
+48916303d808f46becf98da7e41e5087e0f6616c,1765984334,api: fix latest version for public schema (#18902),1,1,1,0
+3bd299d52a0f375f821cc4a231ca08de7d3959f8,1765983982,api: fix page_size with invalid query param (#18879),1,1,1,0
+603820854bc91fb1549499f0d07b7b19191e96f2,1765908648,stages/authenticator_*: fix code input field not string (#18875),2,5,2,0
+d219f72ed6d5be7276f3197c3f1d555511d869ec,1765893685,outposts: fix permission errors for related certificates (#18861),4,47,16,0
+60075e39fbda2ec9231febaf39a68cc9800651b9,1765800967,core: list applications fix (#18798),1,2,1,0
+379a9d09f1ff425cf2c536d69323f5a3c6960dd4,1765306009,endpoints: fix device access group missing from blueprint (#18703),2,1,1,0
+475ab76a5ecf38c85c0615b928428e15e6111c75,1765152809,"endpoints: fix UI bugs, add user binding, etc (#18609)",1,1,1,0
+6d7249ea5646f3c194b315628513759c518c0e87,1764957980,enterprise/stages/mtls: fix traefik certificate parsing (#18607),3,13,4,0
+a42fc4b74179fb97b42e35e1eeb9d3b39512672c,1764885050,api: fix IPC auth (#18612),1,2,1,0
+3ff7332742d63a95a879cb259c3c377f213271a9,1764598333,stages/user_write: Fix user attributes are not sanitized under certains conditions (#17890),1,2,2,0
+2145d9221a280acc14cc0bc3342085909e531f71,1764112354,providers/scim: fix PATCH for AWS (#18230),1,1,1,0
+8bcdf162a17153ed56bf3d3f60ffbcff55c01222,1764110422,enterprise/providers/scim: fix OAuth (#18358),1,1,1,0
+9dbdfc3f1be0f1be36f8efce2442897b2a54a71c,1763560866,internal: Automated internal backport: 1498-oauth2-cc-user-active.sec.patch to authentik-main (#18265),1,1,1,0
+6672e6aaa41e0f2c9bfb1e4d8b51cf114969e830,1763560464,internal: Automated internal backport: 1487-invitation-expiry.sec.patch to authentik-main (#18264),1,1,1,0
+0913b1050de090a526dabd4a17aa8def05e4f4db,1763485485,stages/prompt: fix choices with labels causing error on submit (#18183),1,1,1,0
+8ff1fc10cae6bf115fac0a111fc8f0b12a58b800,1762883362,events: fix timezone not set for log events (#18067),1,2,1,0
+221b8431ef603f92c3bd9e320dedfefe10c2e209,1762447641,root: settings.py: fix comment (#18006),1,0,0,1
+ddf463b2cdf2b794e4e7363cb399e6af249a2bfd,1762182782,providers/oauth2: fix kid always required for federation (#17914),1,2,2,0
+8926cadd7c45949b6b9c23c620b4e53a7aa3ceeb,1760635597,stages/user_write: fix attribute path replacement (#17507),1,1,1,0
+274b002043b4512b4d936ac30dc7c60735f4afff,1760395994,core: fix application and source's fa:// icon (#17416),1,0,0,1
+92edd1d2e59445b0f80ced3ad6d4e818b7ac8d21,1760106283,providers/saml: fix timezone naive warning (#17382),1,2,2,0
+3d489bd0e14c333c8b5a0fb2eebb293ac7dfa0e9,1760009468,enterprise/providers/gws+entra: fix group integrity error during discovery (#17355),2,4,3,0
+14bc8b8bd7c024ec7a78114a6c697e90b3136a8a,1759962079,enterprise/providers/gws+entra: fix integrity error during discovery (#17341),2,4,3,0
+89e907e7e7161b4e9f4c802e7435924b430d2cbc,1759934688,blueprints: ensure tasks retry on database errors (#17333),1,5,3,0
+84a3e9f372075ff77acf9cf3ba3ddf5e3c7072b2,1759871097,rbac: fix role search fields (#17305),1,3,1,0
+47683480bf0f8716c97f52c898fcd73ecc4599d8,1759767254,core: fix absolute and relative path file uploads (#17269),2,3,3,0
+5cdd4d6d54c9c2b5bcca39c8d2d562dc4ed8f0f6,1759155858,stages/identification: fix mismatched error messages (#17090),1,1,1,0
+e0f754c7899dbebd8e270261e7f41677c0c37d54,1759155767,providers/oauth2: fix authentication error with identical app passwords (#17100),1,1,1,0
+1790c7efed78a0eb7206d9e8f962c3a8211e033c,1758930522,tasks: fix logger name (#17009),1,2,1,0
+1028c962c70ee2270b8adb0707346d7875498a42,1758925094,providers/oauth2: only issue new refresh token if old one is about to expire (#16905),3,22,7,0
+df33b4d3e92e2e8b68cef92b4545d57f628efd0c,1758728913,website: fix docs links (#16926),1,1,1,0
+a648d00783a19b8a5e997b5fa5e5c65eb61085f4,1758130964,api: Fix locale propagation from ?locale parameter in frontend (#16857),2,2,2,0
+7abd287bd05eeedd1e26ef01bad84c20d58c37d5,1758042380,sources/saml: add default error messages to exceptions (#15562),1,0,0,1
+d8bc6e7d9be13abefffa22021b67016621fb87b6,1757608516,core: Fix middlware race condition induced crash (#16705),1,3,1,0
+3a978dc348a62272fe968894ed16787d33913e38,1757525756,core: fix description on remove_user_from_group (#16694),1,1,1,0
+46767c307d7d0cbc40f490680ab453607726632e,1757368774,tasks: fix status and healthcheck breaking with connection issues (#16504),1,0,0,1
+114eb7968ae49dabe028b95fe112d308ed142930,1757074343,providers/scim: improve error message when object fails to sync (#16625),2,3,2,0
+a1076d784f078f9a208b682377fe29d2f38d8867,1756909310,sources/ldap: fix malformed filter error with special characters in group DN (#16243),1,1,1,0
+1e0b7e461d7978000fa6ab15eed1c87762059896,1756907673,core: Mark impersonation reason field as required in UI and fix status codes (#16065),1,5,2,0
+180cec9d61d1bdcffcf118e90f2ee0dc294d2070,1756472861,core: fix client-side only validation allowing admin to set blank user password (#16467),1,7,2,0
+6b143e13fd80e8140a6b1081bd109c9a38227325,1756395280,lib/sync/outgoing: fix single object sync timeout (#16447),1,1,1,0
+bbc951e3cf872061c79d8ea45a7d091d8ad0b14a,1756330086,lib/sync: fix missing f for string (#16423),1,1,1,0
+e305c98eb8a5a5556997210a3188274bb0192a4c,1755871494,packages/django-dramatiq-postgres: broker: fix various timing issues (#16340),1,0,0,1
+287647beea5df359f09910ab6b386aeeb5ba2a3a,1755865909,outposts: fix service connection update task arguments (#16312),1,1,1,0
+b893305e5f7c6852a31db45ecb4da7c2591830e6,1755783790,"providers/oauth2: fix logout token missing sid, fix wrong sub mode used (#16295)",2,4,1,0
+d2aac457ef421d0aaf786aef531330bba43c3ab1,1755620868,stages/authenticator_duo: return generic error message (#16194),1,1,1,0
+20d068f767f9899cc5e7cd62967675eaaddd4162,1755262303,policies/password: Fix amount_uppercase in password policy check (#16197),1,1,1,0
+e36529614f5778eb035eee0587506c5771cca0b1,1755026414,website/docs: Fixed documentation issue for core_users_recovery_email_create (#16140),1,0,0,1
+08ddd3e8d76a1d49aaec687910471dc2fd1373f7,1754921820,providers/rac: fix property mapping expression not executing (#15819),1,3,1,0
+97a2e02dcb3420b2f4b577af98a2400ef76b7946,1754583340,web: Fix initial browser color scheme. (#16028),1,1,1,0
+8bc64ea478dad7e67fe71a288d5ac5a5cbf0b557,1754241877,core: fix flow planner checking against wrong user when creating recovery link (#15390),1,1,1,0
+790ee2d16f616620b5313db5bfff4d166ad9fdac,1753795569,lib/sync/outgoing: fix page sync task id (#15828),1,1,1,0
+ca75862dcb46368ad4df6790b1589aa5dbe3a2eb,1753448239,providers/rac: fix incorrect caching (#15779),2,6,1,0
+b541f0fa1dac3fb33c8f9b11f5ef38e31af900d1,1753390490,policies/reputation: fix updated for reputation not updating (#15782),1,1,1,0
+f00772faf1c28f6d9cef909659fbaab3d278faaf,1753371638,web: Font fixes (#15581),1,1,1,0
+7a4c6b9b50f8b837133a7a1fd2cb9b7f18a145cd,1753186865,security: fix CVE-2025-53942 (#15719),2,0,0,1
+910326a05a48db1d8164e7b734955610c22ace1c,1752694221,providers/oauth2: Add `cause` to debug issues and better tests (#15057),5,28,10,0
+63b1ccd4c31320a5749e898df173b921f3a9472d,1752617271,enterprise/audit: fix diff with update_fields (#15574),1,6,2,0
+63aa7f4684e619c0a9b69f9a81139eb16a7e309c,1752611817,enterprise: fix frontend considering license valid when it isnt (#15578),1,0,0,1
+21b6204c90375cc7f32d24f426c285b5b6092c19,1752444135,sources/SCIM: Full Patch support for User and Group (#15485),9,25,4,0
+29a66410fd8cacc79b96bfd5950121a81ebbaaa7,1752263985,stages/prompt: fix list policy for prompt validation failing with multiple policies (#15522),1,1,1,0
+7122891f0fd77064bf142e62cc964024f481f5e2,1752159995,providers/proxy: fix ingress-nginx proxy buffer size annotations (#15506),1,0,0,1
+1a6065f72ab78ce7d13d1b602c0c2a7678125cc3,1752011616,events: fix ak_client_ip not set in notification rule policy context (#15464),2,0,0,1
+8b7a53841925fcb0b748acd7e972ff75ac10190c,1751657367,stages/authenticator_validate: fix WebAuthn in android during google account addition (#15351),1,1,1,0
+6919838c1264a2acebb732dc50d8dce423bc54e1,1751571950,core: fix set_token_key permission not declared (#15384),1,1,1,0
+c7fe987c5a57439cb9a4e6191562239fca9a77da,1751311834,core: fix missing serializer on AuthenticatedSession (#15323),1,0,0,1
+7100d3c6741853f1cfe3ea2073ba01823ab55caa,1751030799,security: fix CVE-2025-52553 (#15289),2,2,2,0
+d09b7757b6192d7eeb1f51ba5bce0bdb98f806fa,1750797779,root: fix some cases of invalid data triggering exceptions (#14799),6,56,22,0
+f89cc9801457399c3bc4da6497a32c0a301411d0,1750776528,sources/scim: add group patch support (#15212),10,42,4,0
+f76becfd862b27441bd186ae66d58475a63f045c,1750458109,stages/user_login: fix session binding logging (#15175),2,13,2,0
+85985c36733ad1088fdd98212261a91a1c5acbee,1750419252,sources/ldap: fix sync on empty groups (#15158),1,13,2,0
+59a804273ee91f235345f43fa0a175247e117768,1750069398,providers/oauth2: bug fixes from conformance testing (#15056),1,3,2,0
+2aceed285ece46779328a8221d52b6c92bb15bfa,1749833660,providers/rac: fixes prompt data not being merged with connection_settings (#15037),1,1,1,0
+86dd1a96f635fae154abb16b77ef14651702bb09,1749568778,brands: fix custom_css being escaped (#14994),1,0,0,1
+52c35fab06c5f1bb8bd432555ed1699d861795cf,1748974970,lib/sync: fix static incorrect label of pages (#14851),1,2,2,0
+10f4fae711ec10a6d4b8c7e0bd92ce44188f91d8,1748430570,stages/email: fix email scanner voiding token (#14325),7,11,8,0
+0d18c1d7978244ef0ba316c58d1fa3732e1d9a79,1748364167,web: fix regression in subpath support (#14646),1,1,1,0
+67c31a8ac37ebb1d2a1c4c10abd3f0a0196572f7,1748001470,sources/scim: fix all users being added to group when no members are given (#14645),1,1,1,0
+fb53fe2b3e1a95697835fb9e5456a1a1412564d6,1747828419,providers/proxy: kubernetes outpost: fix reconcile when ingress class name changed (#14612),1,0,0,1
+7440900dac3f946596f39a3fc3970177fb71e4b5,1747312886,core: fix unable to create group if no enable_group_superuser permission is given (#14510),1,11,1,0
+427597ec14ca164e34b161936b267fd581fd9624,1747144757,enterprise: fix expired license's users being counted (#14451),2,3,2,0
+b448e76db4400bfb218fd3d1b625d2f5b1747134,1746806323,web/flows/sfe: fix global background image not being loaded (#14442),1,1,1,0
+51609d696d99d361fd58bb40569933389e571b57,1744818626,policies/geoip: fix result when only dynamic results are used (#14107),1,3,1,0
+c5045e879225aae51df45a41d876dfb393c93c16,1744040066,stages/email: fix for newlines in emails (#13799),1,0,0,1
+8b42ff1e971f1439d6ab3c9e2e810847991e781f,1743438974,core: fix error when viewing used_by for built-in source (#13588),2,0,0,1
+c06a871f61e95a85ebf709bc268e769bd1b28109,1743418683,core: fix double slash in cache key (#13721),1,1,1,0
+71294b7deb6eb5726a782de83b957eaf25fc4cf6,1743168009,security: fix CVE-2025-29928 (#13695),2,6,2,0
+63a118a2badbc41ddf98f3ff985de42821c75be8,1743167739,core: fix non-exploitable open redirect (#13696),2,0,0,1
+d9a3c34a4456503f001a94ba5c0c284ddce72772,1743166813,core: fix core/user is_superuser filter (#13693),1,1,1,0
+63835509146c900d0c0fee75482abbe6011fdca8,1742827340,admin: fix system API when using bearer token (#13651),1,1,1,0
+7653a35caa0a6293442bc5a2c27bb5ba53668d15,1742784664,providers/scim: fix group membership check failing (#13644),1,3,1,0
+b7dac0674ad927bc8132b0a5c57e409373c228f9,1742775045,flows: fix API not returning configured background (#13641),1,2,1,0
+904d6cd81b781a31a09ae7b6fc7ee49127337d72,1741967623,sources/oauth: fix duplicate authentication (#13322),1,2,1,0
+78a02ff1f0c74490d04a4b37419e60e74efc72f1,1741961352,providers/rac: fix signals and Endpoint caching (#13529),1,6,2,0
+46d8be8d20b884d01cae2e10f6da46d9e2bb5581,1741803041,souces/oauth: reddit: fix duplicate keyword auth (#13466),1,2,2,0
+1bc99e48e02584fb727959d3826e969762f7da92,1741388867,"providers/SCIM: fix object exists error for users, attempt to look up user ID in remote system (#13437)",1,13,5,0
+f08da8f295a6550478b06b403b19008ac1214d2e,1741269189,lib/config: fix conn_max_age parsing (#13370),1,9,2,0
+b16c67cc822dc0dbfd5e97888dcee6aef53f35a5,1741102821,providers/proxy: kubernetes outpost: fix reconcile when only annotations changed (#13372),1,5,2,0
+ae64d9f0fd2a122a90f79f0817093ed58384e51c,1740783190,*: fix stage incorrectly being inserted instead of appended (#13304),4,4,4,0
+ea55083929c93a02f8fcf3a1427aa9e8512cb79e,1740778985,enterprise/stages/source: fix dispatch method signature (#13321),2,5,4,0
+05cc64c434f3762c4f004b0b3eb9a19e99cb7fa8,1740598248,stages/email: Fix email stage serialization (#13256),1,5,2,0
+19fbc2a022a50e2ece1fb4e5b6fb39af8753c10c,1740090428,enterprise/stages/source: fix Source stage not executing authentication/enrollment flow (#12875),2,25,4,0
+38e467bf8e819631873263c5607d75a469dab1ca,1740090386,policies/geoip: fix math in impossible travel (#13141),2,3,2,0
+e89e592061faf18bfe85f82072cdbdc79e5c506c,1739796198,enterprise/audit: fix diff being created when not enabled (#13084),1,0,0,1
+1614f3174fd574931b32e81844a9f091b0c241f3,1739449804,web/admin: fix source selection for identification stage (#13007),1,1,1,0
+7d8094d9c43796743d7641fe4c139181dfa3a29b,1737685507,core: fix permissions for admin device listing (#12787),1,6,2,0
+4597ee45f8651b0a8c52071975aab9188a215e76,1737056589,sources/oauth: fix authentication only being sent in form body (#12713),1,1,1,0
+41aa36d06f1588b47f6549f2525b14e1f21844ce,1736962371,enterprise/rac: Improve client connection status & bugfixes (#12684),1,1,1,0
+5da02971ebcb52a5e447e7a5a80d6ac4cad9ce56,1736808641,sources/scim: fix user creation (duplicate userName) (#12547),1,1,1,0
+a19d915d2b11c13070dd1dbe5d4d28db6d125c50,1736788860,flows: fix history containing other plans (#12655),1,0,0,1
+774a84f9e627bdcb166042e74bdd7ecc1e7aac24,1736436031,providers/saml: fix invalid SAML Response when assertion and response are signed (#12611),1,1,1,0
+8938fa5a7ec86ac6429a1c066d43bd12d28d51e2,1735590803,providers/saml: fix handle Accept: application/xml for SAML Metadata endpoint (#12483) (#12518),1,3,3,0
+50db80428c2a5ca396f9ef1dca2ce489dc9c575b,1735152686,outposts: fix version label (#12486),4,11,4,0
+40b0f7df8d16edd6b323d8c08766de9259ef62e8,1734999678,root: fix dev build version being invalid semver (#12472),1,1,1,0
+d17f781d1179a932f2a9f7d2934d53752613ceb6,1734959322,web: misc fixes for admin and flow inspector (#12461),2,1,1,0
+0c296efede1ebb1eedb457f850464a7449cbc5e5,1734727550,"web, core: fix grammatical issue in stage bindings (#10799)",1,1,1,0
+6b8782556cb7d1f92c9c44d84050ed23c8a99081,1734661648,blueprints: fix schema for meta models (#12421),1,1,1,0
+8c4dab73994a992076e830f4ac2efbdb894d1aad,1734523637,sources/saml: fix redirect not kept through SAML Source (#12372),2,9,5,0
+9a5effae2c6d41f93949a92ca55d71faa6bf9cca,1734026032,root: fix ssl settings for read replicas not being applied (#12341),2,37,11,0
+69cd0ef565239e37986008cbb2a5ac57bf771b68,1733840204,stages/identification: fix invalid challenge warning when no captcha stage is set (#12312),1,1,1,0
+98c43447ffcd8f86ac9abe6bfd0a064792470dfa,1733522282,root: fix override locale only if it is not empty (#12283),2,4,3,0
+bebd4cd03f55ddf04f66bae6623aa99d0c2e1033,1732542965,root: fix database ssl options not set correctly (#12180),1,4,1,0
+a4b6fa17869316b122df1d49a846cd0471d61435,1732206076,providers/oauth2: fix redirect uri input (#12122),1,1,1,0
+2c0923e8278975ac9acb6e0bc9abb153b4481420,1732206066,providers/proxy: fix redirect_uri (#12121),1,3,2,0
+85bb638243c8d7ea42ddd3b15b3f51a90d2b8c54,1732196803,security: fix CVE 2024 52289 (#12113),9,84,30,0
+5ea4580884f99369f0ccfe484c04cb03a66e65b8,1732195468,security: fix CVE 2024 52307 (#12115),1,7,5,0
+e9c29e1644e9199b4ba58d2b10eb8c322138eea2,1732195366,security: fix CVE 2024 52287 (#12114),1,3,3,0
+14867e3fddff40edc7c50757e4e9beacc5519b06,1732134660,root: fix activation of locale not being scoped (#12091),2,6,3,0
+01fc5eb4ce1011f257465f7e5563aacd98e4db21,1732037224,core: fix source_flow_manager throwing error when authenticated user attempts to re-authenticate with existing link (#12080),1,0,0,1
+0bdef2a0f4bf33222ebc5daeabb3fc812827af99,1731676882,rbac: fix incorrect object_description for object-level permissions (#12029),2,2,1,0
+c9036f870ddb66b822c9e611f91bc85e8d57fd12,1731609935,providers/ldap: fix global search_full_directory permission not being sufficient (#12028),1,1,1,0
+a2547e928d048a8d58d008feb0c1594ca52e302d,1731594783,lifecycle: fix ak exit status not being passed (#12024),1,3,1,0
+cf6c3c6d3f3c1128ced8fa4c03cbcdd67ce1e043,1731530716,providers/oauth2: fix manual device code entry (#12017),1,2,1,0
+7352f37b05f9cef94b1df1e1f6330fea9f407246,1730745211,enterprise/rac: fix API Schema for invalidation_flow (#11907),1,2,2,0
+5198174e089b872b43a3d313676d3719ffc99720,1730739875,providers/oauth2: fix size limited index for tokens (#11879),1,2,1,0
+3b6d93dc2a1be0cfa073961619a7d18c7771049e,1729800070,providers/scim: clamp batch size for patch requests (#11797),1,0,0,1
+3bdb287b78410135ed4e1cfb1941539fd70420a5,1729711758,providers/oauth2: fix amr claim not set due to login event not associated (#11780),6,19,7,0
+f0e8ae8536ad9c5a553cb78801de3d1c37e82384,1729261919,policies/event_matcher: fix inconsistent behaviour (#11724),1,1,1,0
+6cc0a668e7db1ad927961a591b335bca8f4d8b61,1729091825,providers/saml: fix incorrect ds:Reference URI (#11699),1,3,2,0
+c42bfb09231889b0b63b2505cc3c36f2d651ad54,1728939636,stages/password: add error message when exceeding maximum tries (#11679),1,2,2,0
+77c595a0fd62ccb151ce2441ec4a6daf87518f08,1728649656,sources/saml: fix NameIDFormat descriptor in metadata generation (#11614),2,21,4,0
+fc7e78444f63f59bd5a090f6d0412645209796c3,1728649538,blueprints: fix validation error when using internal storage (#11654),2,3,3,0
+d636002f4d1cddbb7d5aee07f9236f001ae1b495,1728646524,*: fix deprecated calls to sentry start_span (#11655),9,16,7,0
+9f3909ad2f8b131dee35b800181050ececd42c24,1728573650,core: fix permission check for scoped impersonation (#11603),1,1,1,0
+ba28e6de419d4264e522e195d7d9e8cbd7c8b3b2,1727446717,security: fix CVE-2024-47070 (#11536),1,6,1,0
+97a36b6c4e84cec78dc7c77fc059e450042ca346,1727446627,security: fix CVE-2024-47077 (#11535),1,2,1,0
+4fd8b3c532b27d1d63784635b23893fca38f56fb,1727195945,"sources/ldap: fix mapping check, fix debug endpoint (#11442)",2,13,5,0
+ffcd146b2a2238d3400a4cd610a8559559db3f54,1727091127,fix: proxy provider - docker traefik label (#11460),1,1,1,0

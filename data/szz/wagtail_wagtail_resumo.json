@@ -1,0 +1,16 @@
+{
+ "repo": "wagtail/wagtail",
+ "sha_T": "a7ad9ba5f1ebb06c429d5a143b5413c0c1e752a0",
+ "sha_fim": "ef11ca9e6d6edc9eb3e6f0b1a7ddfd5fb0c29ce2",
+ "commits_na_janela": 2807,
+ "assunto_com_termo": 374,
+ "excluidos_cosmeticos": 71,
+ "fix_commits": 112,
+ "ghost": 15,
+ "taxa_ghost": 0.1339,
+ "pares": 224,
+ "arquivos_T": 555,
+ "buggy": 94,
+ "pct_buggy": 0.1694,
+ "segundos": 17.2
+}

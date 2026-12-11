@@ -1,0 +1,66 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+0598d553b7f39a3db433c693cd7117ad5c57ef14,1788376770,fix catastrophic backtracking in sqlite foreign key reflection regex,1,11,2,0
+004bab376fd769cb33efa128071459a0dd480eec,1788196448,doc fixes,1,1,1,0
+e31b2da8f35b7843d324a012a7114f6be2e15e70,1787865582,Fix get_schema_names() dropping user schemas with a pg prefix,1,1,1,0
+74f0734d1624bf6d587c69557005b5a728574fbf,1786458219,Establish the fixed set of loader path tokens up front,6,22,6,0
+ebb7993232721731c37e472c8ec42f9f40f19a6f,1786389654,Generalize SQLite paren counting to fix PG CHECK constraint parsing,4,23,2,0
+ada9d7fcd18d10ff101bf2e3b57e32bb06301605,1784556663,Improve ORM loader strategy error messages to use user-friendly representations,7,19,5,0
+bd0da4263052b4571f3b16eda3552e134b9b1689,1784404518,Fix ORM UPDATE..RETURNING cache adaptation with synchronize_session=fetch,1,0,0,1
+121a17bb32046b980f120abca4793aad116aa23c,1783551808,fix catastrophic backtracking in sqlite inline unique reflection regex,1,1,1,0
+6aaf1afe8e74c73694a63154d90baebbf63f47a0,1783551795,include rollback exception in closed transaction context manager error message,1,6,1,0
+295013ba17895cb925bef042b9ad70c80f1d19b0,1782485880,wrap before/after_cursor_execute event hooks in error handling,1,95,15,0
+8ba06dcce50d7f9f30f953a2961db020f1e42afb,1782242937,fix catastrophic backtracking in mysql index comment reflection regex,1,1,1,0
+695cbfbff2688618add13de21e850d21392592c6,1782237289,fixes for logging tests,1,4,1,0
+7a823b5f81c05407513efb84d13b67731635154d,1781734016,Fix is_pep695 misidentifying Annotated[TypeAliasType] as PEP 695,1,0,0,1
+0dcfa5e9ea49e481a7a35130f654cbdd3a8c1405,1781553709,Fixes: 13363 Process ORM result rows as plain tuples without Row construction,3,5,2,0
+f55d694e21bbe17be37070a094d99b3e5601e7e0,1781533736,fix backtracking hang in hstore literal parser,1,2,1,0
+c41f25b17031d8e9ca3d7e613c0d4dcd78b693fe,1779921551,Fix lambda statements with non-lambda criteria,1,1,1,0
+cf3cfa307f5b8cdfbd47b104db38c193503de1c8,1779919615,Fix subqueryload losing .and_() criteria when combined with of_type(),1,1,1,0
+cf2984c31d1f3edcfd26801a8ac560d95b52892e,1779308232,Fix ExcludeConstraint not forwarding info to parent constructor,1,0,0,1
+4ce719fbb3889765b43d7005954b4a8ae7de8c93,1779305176,Fix joinedload + of_type() + and_() invalid SQL for subclass columns,1,1,1,0
+f862a4534affcac0522832583e89c209ac58290f,1779305153,Fix floordiv (//) for float/numeric by int with div_is_floordiv dialects,1,0,0,1
+56edb237cb652bed221a377cdc2ae2b7b835dd61,1779299237,Fix trivial PyPy failures,1,1,1,0
+7e0ee8b2541856f50079adf4af95b7120f8d078f,1779115987,resolve table names using MetaData.schema default in declarative registry,3,18,7,0
+f1dfe10237d754ae25b9790c9a9e4d9defccb52b,1777568785,Fixes: #10673: make declared_attr covariant,1,11,4,0
+d466d375889ee266ef928b6fbb6d673bda6beeb1,1774634618,fix: Session.get() with with_for_update=False skips identity map,1,5,2,0
+1eff7bbc96014e6d0d6f0ac4d11c29c5ad187f22,1772834224,docs: fix RelationshipProperty comparator cross-references (#13155),1,17,1,0
+0f74af5c339d7f3a6412537571aa60c0180be426,1771881166,Fix WeakSequence.__getitem__ catching KeyError instead of IndexError,1,6,2,0
+e0f13cb6c1c3f44ebd110e8e32147d9f853146d4,1770132131,forwards-port cpython issue 141560 for getfullargspec,4,13,5,0
+39d31c5ea095577147a474be89e5d754a67aa514,1767286131,Fixed JSONB path_match and path_exists operators to use correct type coercion,1,0,0,1
+6f4440dd651980d82845865b872189ee16f9791e,1765391288,Fix return type hint for `Query.get()`,1,1,1,0
+e4a802f99a0bca813dd29e8dc88bb5e5aaddff93,1765307251,Fix adding property to mapper before mapping is complete,1,5,1,0
+2169a2950479873cd42d62c3f81a6bd7caa8aaeb,1764388060,additional fixes re: mariadb innodb etc.,3,4,1,0
+6ee4d884f04aa6bad21ad280a02441262863394c,1763666315,Fix parameter mutation in orm_pre_session_exec(),3,3,3,0
+a057c474bf84ccd0508b89aa5428f45c9a644ee3,1763561044,Fix type hint for with_for_update() to support tuples of table classes,1,1,1,0
+f4c08c07d0ea4d18d384925f4c7d46f05566f42b,1762269935,double guard import issue,1,1,1,0
+31c4d6c180f8e3592fe4990f97b11f6e8a5dd0bc,1762109650,fix versionadded for aggregate_order_by,2,2,1,0
+cdaf1824316ba6fa7b52164b50cd9fd4aeb2c41f,1761965848,"fix sqlite regex for quoted fk, pk names",1,6,5,0
+22ede6eedce8fefdb2b81265e93f82b0960a5a57,1760034826,Fix mssql index column order,2,0,0,1
+8a77dc640bb35902e4bf9ba47364f182e9ee6c71,1759253240,fix: pass dialect-specific kwargs to MetaData.reflect,1,3,3,0
+9a6854223c60b63a463d4b0ad79c990c0fd29630,1758309519,fix tests for aggregate_order_by,1,0,0,1
+d526cedef3cd742259af51dac7a8b35e6be6c9f2,1757944113,Fix get_columns sqlite reflection rejecting tables with WITHOUT_ROWID and/or STRICT for generated column case,1,1,1,0
+b5172fcdb7050c9ac7f94a40fd2076bd21d6228f,1754921712,doc fixes,2,1,1,0
+d8e6654427b5d24474e4d1825208991e5fcb5b43,1754915689,Fixes: #12711 Added sparse vector support in Oracle,2,21,1,0
+14a18d4591818bfa5081c4286881cbd017dc186b,1754420327,Fix use_existing_column with Annotated mapped_column in polymorphic inheritance,2,15,7,0
+d37d56c1ad04a8fb99ff8ed70973197907abf631,1754334407,Fix PostgreSQL JSONB subscripting regression with functions,1,3,1,0
+0620f7d35251befc72247370820e1ac9a931440e,1753720825,Fix reflection of enum named intervalsomething,1,1,1,0
+fc2debe97ed74a497fea0c8b1c56ef212e8a4968,1753545766,Fix rendering of a SQL example in indexable examples (#12751),1,0,0,1
+1070889f263be89e0e47bdbb9f7113e98ead192b,1748034643,fix missing quotes from cast call in mysqlconnector module,2,3,1,0
+aaa28f457eaa3f98c417666b4d0ad4d70ccb1ac0,1746707661,dont render URL in unparseable URL error message,1,1,1,0
+d689e465edf11308b0efba018aa84c3d79ccbaab,1746107009,fix sqlite localtimestamp function,1,1,1,0
+ce3bbfcc4550e72a603640e533bc736715c5d76b,1745681550,fix reference cycles/ perf in DialectKWArgs,2,6,1,0
+64f45d0a6b4ad41cf570a8f0e09b86fba0ebb043,1745253343,refactor(testing-and-utils): Remove unused code and fix style issues,2,2,2,0
+5f8ac7099641a6e78a1bafc00bb82e755c2003ff,1742241081,add postgresql distinct_on  (patch 4),10,12,6,0
+d5d4189ef63e7a623894ca7a148a92c716935960,1741285698,restate all upsert in terms of statement extensions (patch 3),6,92,15,0
+33be2722905f74562cb47cf6c23948065ae91e47,1741272940,implement mysql limit() for UPDATE/DELETE DML (patch 2),4,33,3,0
+8be3b096a6c6adc3e51b0b23d02568c9e6728253,1741208596,syntax extensions (patch 1),16,36,14,0
+48ad8c81115bd01d733fe1a4f78c8c30d7c2abbb,1740083051,"Fix SQLite error for table with ""WITHOUT ROWID"" & ""STRICT""",1,6,2,0
+ca092e73a254a3914fd93ca98340ba7762d4cee9,1739389391,fix(AsyncResult): Fix scalar method error due to missing attribute,1,0,0,1
+7bfb829f25c1bfe2139afe7875882298aaf345ba,1736267140,Asyncpg null query fix,1,1,1,0
+fd3d17a30b15cc45ba18efaeb24ecc29b0ea1087,1735748277,further fixes for _cleanup_mapped_str_annotation,4,53,10,0
+c6be0c1f205cf83467d68eb40fb650b9274519f9,1735211380,before_mapper_configured event doc fixes (#12200),1,2,1,0
+9eacf3408d1deeb42fc1ecc6002437b898ecc397,1733468362,Fixes: #11724 - PGDialect `get_multi_indexes` PGVecto.rs Bug,1,1,1,0
+44fa4a55bad2bc1bd20047275c366385ba3d4b1f,1730757907,Fixed: 12012: Add Support for `TABLESPACE` Specification in Table Definitions for Oracle,1,5,3,0
+6ae7f2378971b16f024eb5ab851cc4533bc4e61a,1728587264,Improve error in dataclasses with table,1,0,0,1
+5c48094cbde3cbfaaed0b137ced4887bef14dc29,1728387796,Apply fix to reflection of table comments,1,0,0,1
+40e990aab3f92051f3c693a81de938ab3b4eb5e4,1728114120,Fixed syntax error in mysql function defaults,1,1,1,0

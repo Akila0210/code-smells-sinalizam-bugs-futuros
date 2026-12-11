@@ -1,0 +1,64 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+47c478e6e118ae2d2ecb0c10c93b0a5a4a7ac3aa,1785704033,Fix novelbin,1,0,0,1
+abb28cccecb2946937cbdd13126d976a0f1283cd,1785703836,Fix 2 sources,1,2,2,0
+dffd7a5362e859acdb54e97f8a38cbec75fbda2e,1785659154,novelfull crawler is missing line breaks Fixes #3129,1,2,2,0
+26959b8df3a6493fdda049ed8fc2afff0795a75b,1785600849,"Fix 2 soource, add 1 new, reject 2",2,166,15,0
+2700809e78820a3319b07a4cf6bcf38d9505ea11,1785471677,Stop declaring requests directly and fix the sources that used it,2,9,4,0
+bbe572cce50032fd1401cc3b414b11f3c5c82c7a,1783944814,fixed source issue for novelfull half chapters being downloaded,1,1,1,0
+d0994f3ec81109a9fb09dd2e3a3fc9f187ac1bc8,1782800683,fix(lightnovetrans): stop prepending origin to absolute novel url,1,1,1,0
+2e171efc560592a35d31f302bc6a53843f79e29d,1782642511,Fix freewebnovel #3060,1,0,0,1
+d8cbc4b3163d5683ab5b97523d5e50685f64be1f,1782545946,Cleanup and a few fixes,1,0,0,1
+329aab6cb28e8ae2d26ed6db12789d88f5426573,1781603777,Fix issues with proxy,1,0,0,1
+ff8a3e080ef9b5da36a10b57f97e21ecc568d49d,1781281449,Turn off error stack for cover download failure,1,1,1,0
+5962c47fcd4f3f1889d7117046e10902f4c2042e,1779318704,Refactor error handling and improve console visibility in executable bundles,1,9,4,0
+3078c81d9c83aae39bb55eae330e074b950d12dd,1778890990,Fix app launch inside webview,2,13,7,0
+1bc553e15709621f0bcd304b3260195e52ef6ccd,1778628677,Fix novelbin and related NovelFull-based sources,4,4,4,0
+09d86b1a73478099ddbc018695a8d839f48c87b4,1778628578,Fix empty chapter bodies in novelfull template,1,3,2,0
+1e12d1e75315f392abc58818c5980a8cb3395c5e,1778524427,Fix index generation script,1,3,1,0
+86d256c286b41655f9fc8c799ad10bc9b2a1f847,1778119260,Fix executor initialization in CentralNovelCrawler,1,1,1,0
+8fe3b2a3731761503cbba70282d320359fdc9aa3,1778119149,Fix method call for initializing executor,1,1,1,0
+36d1b288e4a3a95fdcb7603e29d96a3a34ce0b22,1777234754,fix: update skydemonorder crawler for Livewire migration (#2935),1,18,3,0
+4d958c8d3619286a4b8db17b856a53cb6e2b5f46,1775455914,Fix WuxiaCityCrawler,1,13,4,0
+1e50940ccdd17ee2df25469b3275018a3d3f31f1,1775280711,Fix search,1,18,5,0
+ae9dd8231d468ece11e021549f7fb0f170561263,1759771237,Fixes: Stuck creating a new request,1,5,3,0
+83721545c800c5e6ce7e263b9f2eaaeec3ad004b,1755201395,Fix mutable default args in Args,1,3,1,0
+6e01f1cf5373feb4cfd371fb1f86bc829ccecd81,1751467757,Sources fixes,1,12,5,0
+9e1cd3dc60ff878855b1cf5ccaf564af01af4fc9,1751382647,fixes #2692,1,0,0,1
+db1db0d31135bded438a2b5a00355f87d9ad7a3c,1751382647,fixes #2687,1,10,2,0
+63510001cefb7af7610bfa35e228a504a4588c77,1750587218,Fix: Make VIP check optional for Discord bot access,1,1,1,0
+6c96f3e32fa720db63701adaa7086c98fe83ff70,1750058217,Fix chapter download,2,16,6,0
+04ef5c2c1eaa75e84d884e08e5adb17769bb8b92,1749748856,Fix hostednovel,1,16,2,0
+d1779b288f03886929c66d562460bd6994c85ceb,1749747972,Fix issue where image download was getting stuck,4,32,6,0
+0e3efefa27fbdb018c64738ca5636eadeab6cb1b,1749491032,Fix progress reporting,1,13,3,0
+371464ac561c6974da3ac96f71c4cd68d29d9adc,1749384282,"Few fixes: email links, user info, job details time",1,5,2,0
+6a83f69bf482569d2d7569a755ef59404fe577a9,1749199940,Fix issue where download was looping in unsuccessful chapters,1,10,2,0
+5baea6cc18f1c7f38f15a309e25afb1d8882d1dc,1749195526,Fix base url for yarn build,1,1,1,0
+4665072d4c64f688bb70c8c5fe741993a90265de,1749114628,Fix artifact creation,2,32,5,0
+5b58a7e11745761ce850f5637f4dfa3cac3afef4,1749051465,Fix archive generation of novels,4,38,8,0
+cee5bc8e8d9c9c7750af7130b7be2c9a2968fa53,1749050305,Fix metadata write issue from daemon thread,3,16,1,0
+491f35cbad9dfc7e61329d0ed75f3170db4d18e9,1748948876,Fix the output collection,4,19,5,0
+b523e56519f9573f9f7ef9de8d1966f3a7eb465d,1748925022,Fix unknown item id,1,2,1,0
+e614f4bf5b9a86d1915d54249303a6b9f43785c5,1748919694,Fix imports,1,2,1,0
+b85ccab6fc0b418806a26a3856654593599134fe,1748734547,Fix installer issues,1,0,0,1
+7f26fc78f7e6733d86e6cdab7b040f275a275761,1748691414,Fixes search #2649,21,204,50,0
+1ec9ba1795e54b243603a69e768d07498985bf2d,1748576754,Fixes 69shuba (#2639),1,26,6,0
+ff3fc3931b919b02e27882303423fe2671893719,1747586361,Fix types for 3.8,3,5,3,0
+43783202579c66032363194c3479312d37b1a38f,1747585601,Fix types,1,8,2,0
+5dc47a390d9d1e75ed620e4ee15850af7b2ba432,1747585374,Fix types,2,4,4,0
+107a344e069b8c41de08314b79b41f559c4b3581,1747388667,Fixed Wtrlab Chapter Body (#2624),1,24,3,0
+34bc595b57dc4195135eadc57e26b59eab56ec57,1747082110,Fix types,2,4,1,0
+3eea470f196c50291e1763c4d36f7725323f894e,1747081997,Fix chapter json output,6,77,14,0
+d2a2847658f0a29291b0f8158ef719ebac5e192b,1746057887,fix(reaperscans): update crawler (#2612),1,64,8,0
+27c8aab5bf239c1c514eff0c809517a5a5c2d0ff,1746057558,Fix fanmtl.com / resolve_future add exceptions (#2601),1,2,1,0
+1efcc1624e789f70838154d6a3de15f4b33d6ec4,1742988333,Fix NovelNext (#2595),1,1,1,0
+56bbfb57bf324a7bae0befe62bcdefe0e1308af2,1740686375,Fix webnovel source,1,3,3,0
+35d413c0c46e34e6ca77242cc3e36c246cf7a3c8,1739862604,Fix wtr for non AI translated novels,1,20,2,0
+bb7863ef3052efebf7d7b46d92f8c04f7bb8f10f,1736247017,Fix dictionary size changes during iteration,1,2,2,0
+6428e2aa2b33bf79b4add2019cc7b9794488f6f0,1735912350,Fixes mtlnovel,1,23,4,0
+d0b474d3c2ea2014326c27040e70f5671a63d6bf,1735848417,Fixed royal road watermark issue (#2538),1,9,1,0
+7133b82c9b82d279fc29987c688896989745606e,1735848417,Fix source syosetu  (#2533),1,10,5,0
+29971610d613faa803b172c0c1870c81399840b4,1735848252,Fixed royal road watermark issue (#2538),1,9,3,0
+3b45e387afcb32f145a333ce396b9cf9c8ef1e27,1735848075,Fix source syosetu  (#2533),1,10,5,0
+54749a9e7aff121f09688208145d03c7fea0f906,1735445519,Fixed royal road watermark issue. #2531,1,8,2,0
+3a8be58a341fe1f5cfdbe8d550dd23938eb0b88d,1733813100,Fix wordrain,1,30,3,0
+b4e27b3919d83ebc8f46b30c1ad679e3677c46ee,1730293647,Fix wordrain,1,30,3,0

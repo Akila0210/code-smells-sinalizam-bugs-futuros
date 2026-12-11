@@ -1,0 +1,16 @@
+{
+ "repo": "scikit-learn/scikit-learn",
+ "sha_T": "f6d6929f32e3eb7206719c4abde8addddd8a8f08",
+ "sha_fim": "4358542a1bd39af2e7e1cbace8b9fed067473c5b",
+ "commits_na_janela": 2308,
+ "assunto_com_termo": 559,
+ "excluidos_cosmeticos": 130,
+ "fix_commits": 255,
+ "ghost": 32,
+ "taxa_ghost": 0.1255,
+ "pares": 777,
+ "arquivos_T": 259,
+ "buggy": 117,
+ "pct_buggy": 0.4517,
+ "segundos": 51.2
+}

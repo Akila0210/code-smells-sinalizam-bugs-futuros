@@ -1,0 +1,16 @@
+{
+ "repo": "sktime/sktime",
+ "sha_T": "94e59e578889f1c35ad22798384db2524c1385bb",
+ "sha_fim": "67e4bcfcc299d7cfc5ba6a531986aae893c5adfd",
+ "commits_na_janela": 1547,
+ "assunto_com_termo": 435,
+ "excluidos_cosmeticos": 63,
+ "fix_commits": 212,
+ "ghost": 17,
+ "taxa_ghost": 0.0802,
+ "pares": 601,
+ "arquivos_T": 773,
+ "buggy": 203,
+ "pct_buggy": 0.2626,
+ "segundos": 20.5
+}

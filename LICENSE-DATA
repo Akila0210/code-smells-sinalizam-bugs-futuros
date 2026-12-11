@@ -1,0 +1,9 @@
+Os dados deste repositório (os arquivos em data/, results/ e validation/, exceto os scripts Python) estão
+licenciados sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0).
+O texto da licença está disponível em https://creativecommons.org/licenses/by/4.0/legalcode.pt
+
+O código (os arquivos em scripts/ e os scripts Python em validation/) está licenciado sob a licença MIT,
+no arquivo LICENSE.
+
+Os assuntos de commits e os caminhos de arquivos presentes nos dados vêm dos projetos de código aberto
+analisados, que mantêm suas próprias licenças.

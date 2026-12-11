@@ -1,0 +1,256 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+0f1488a12daacc54893bcb43d1fc2738ca0ad222,1789429793,MNT Fix _weighted_percentile with nans and average=True (#34959),1,1,1,0
+aa15a64112faad4c776f64d3fefaae5c2e3a19e9,1789046780,DOC fix MaxAbsScaler fit parameter descriptions (#34922),1,2,2,0
+f01834a2c74974fd58c8cec58e0c27f294c49f48,1789033859,FIX OpenML dataset parsing with pandas>=3.1.0.dev0 (#34902),1,0,0,1
+017c5be89e7209c981cbaa7d2d6b9c39916cc4cb,1789013151,DOC Fix wikipedia principal eigenvector example references (#34915),1,1,1,0
+2cc7893a2097be891426ca6a4d9ea2e14cf82b9c,1788863077,FIX OneHotEncoder warning for columns without infrequent categories (#34861),1,10,4,0
+cfb2977609132206cecb6000b2e0e27a04b5b983,1788787574,FIX: Fix `QuantileTransformer(ignore_implicit_zeros=True)` sub-sampling behavior (#32587),1,9,2,0
+af6b2ded95bc87cde6f62a328260deaf922dcd43,1788502381,FIX: avoid EfficiencyWarning in OPTICS with metric='precomputed' (#34692),1,1,1,0
+d3ad3637748e8b593a5b8bec68054aa99728037b,1787734093,FIX array API classification metrics with pandas  labels (#34779),1,3,1,0
+07d7c6f519c92433e9cb1a35fb3d29f254df4620,1787045844,FIX LinearDiscriminantAnalysis support for mixed namespace/device array API inputs (#34475),2,44,11,0
+845eaf3b5d4ee56d45c83f652cb3af14a7f836e1,1787044330,FIX Use check_same_namespace in PCA array API validation (#34493),2,4,4,0
+cedc9d8c5f868b70eeae8b18f18c83675cdd1a36,1786856607,FIX radius_neighbors with array-like radius and n_jobs > 1 for tree-based algorithms (#34341),1,1,1,0
+1752fca7b791c34377767c6e88f4a51c8d5f2d71,1786082180,FIX: avoid spurious EfficiencyWarning in DBSCAN with metric='precomputed' (#34399),1,1,1,0
+82cc705860c801129a3025b2c5959fda5fd50f37,1785853424,CI Fix scipy-dev remaining failures due to scipy sparse DeprecationWarning (#34632),1,1,1,0
+4347a16712cb2bfe51c376ff60ad9c033a689abf,1785505196,FIX indexable with dataframes (#34605),1,1,1,0
+63f2abff4003210103a0569664982ce384487dfa,1785385669,FIX Raise error for categorical features with criterion='absolute_error' (#34594),1,0,0,1
+76e81962bc4c9e048b0e12e66c781f33c0706990,1785365918,FIX Inconsistencies between solvers in `LinearDiscriminantAnalysis` and `QuadraticDiscriminantAnalysis` (#33626),1,7,4,0
+372c786e346dc40bee7aea553ec1e30a8076ecb9,1784878929,FIX PoissonRegressor mixed namespace/device array API inputs (#34480),2,4,2,0
+58a47d6b8e231d8800910d4c0ed8941e4c994ecb,1784737988,FIX Explicitly disable array API dispatching for reference computation (#34378),1,13,4,0
+ba726c5a88b7d1f6d812424248e21286eddec044,1784557100,DOC Fix seaborn warning (#34524),1,0,0,1
+667a54c3a9d901ddca36a081e5912ec1d335bc1c,1783956605,FIX avoid polars deprecation warning in `PolarsAdapter.hstack` (#34447),1,1,1,0
+f801a5e60f935e868b613ad58dfadb1325d32540,1783586078,FIX avoid torch dlpack crash for negative strides (#34380),1,0,0,1
+e59dde795c7c3dfb865943970ee0b5d81877b17d,1783528145,DOC fix incorrect default for n_iter_max in cluster.discretize (#34438),1,1,1,0
+ab3d39e9c73b102f87015881ecf1b46a371c494a,1783360429,FIX routing to composite methods (#30869),1,1,1,0
+70241a5094dfe97ce1d373604b5f57cf704373d9,1781273654,"FIX Set default transform_input of Pipeline to [""X_val""] (#34263)",1,9,1,0
+edbc1f689907f23b995a7a4dbe6d6561cd5b44a4,1781270835,FIX Stop copying kwargs in `_BaseScorer` (#34236),1,3,1,0
+744f521df6e55806a901a4e20cf4e554df49fbb4,1781265420,fix(datasets): retry corrupted OpenML downloads and report the cached path (#34262),1,16,7,0
+da47f5c033fa27e3af80d02a65ed9f88a32e3ff8,1781025406,FIX metaedata routing with dask backend on joblib (#34077),23,203,36,0
+962bb6eb4a42295855b56799c20616233d66fb13,1781010595,FIX Metadata is routed to default regressor in `TransformedTargetRegressor` (#34224),1,1,1,0
+6882ad065d4ee45e0f4d6f615cf4e6e89ef30945,1780909857,FIX `Pipeline` to use metadata passed to `transform_input` in intermediate steps (#34201),1,2,1,0
+802d917e802929dd62b9678b20e9bf021f6b1a99,1780490266,Fix metadata routed to correct consumer in `BaggingClassifier.predict_proba` (#34188),1,4,1,0
+93bdc13c788cebb0d041d07b3bf89e3b24f7548c,1780325180,Fix: Array-API - avoid failing for numpy fit + predict with sparse or array-like X (#34144),1,2,1,0
+dd3a56e2394b35e514ec8478ff2601dd82f4dca9,1780066590,FIX ridge validation of alphas with array api (#34004),1,10,4,0
+01dddb912c30e136464bb0d07718e51fc1b20fb0,1780055782,FIX check_array with narwhals.DataFrame input (#34051),1,6,4,0
+d07a6d706b7d9aa6839c4b424e287c91e0f05104,1779800883,FIX metadata routing shouldn't deep copy estimator (#33827),2,5,1,0
+9c2a6432ef36b9447c7ec9e87c48bbcacf272262,1779736407,FIX: HTML representation with nested meta-estimator (#33889),2,8,2,0
+b993527e332c32666774c47a58212362698d367a,1779702758,DOC Fix description of some dataset loaders return value (#34106),1,26,9,0
+07f42cca7580bd3b917860721e2e3344abca66e5,1779440443,FIX: `RidgeClassifier.classes_` should follow array API y namespace (#34065),2,8,3,0
+5b3f54b6011b736e21f4a43555e44b24bdf1d5f0,1779350012,FIX FeatureUnion for polars output with intermediate duplicated column names (#32106),2,24,4,0
+e4cc7800b708375ccdb92283cecf604cbf39f5d6,1779288134,FIX metadata routing in `learning_curve` and related module tests (#34039),1,11,3,0
+ffc6cdc20b8d5eb58e38042fd90a2aeecc33dfb8,1779202327,FIX `LogisticRegressionCV.score` and `_BaseScorer` metadata routing (#30859),3,19,6,0
+c3be4fc5cfd0cfec35ea48670b1f5a88fa85b1fd,1779197810,FIX (SLEP6) descriptor shouldn't override method (#32111),1,10,2,0
+33f94f4d51aa692ba29741fd87f85501332eb5c9,1778737703,FIX: fix array API support for float32-only devices on integer inputs (#33898),4,18,9,0
+c5ed67095f24955b9edb040893703fa6bc9edb17,1778712493,Fix *NeighborsClassifier with brute force for string labels (#33048),1,2,2,0
+43b609e6bdd97c4441059a3ecd7f9011360aeb9a,1778615462,FIX _num_samples was raising unnecessarily for pyarrow chunkedarray input (#33996),1,1,1,0
+a75111fe68986aa9f7a5f552f8b7bf7e411ac170,1778584171,MNT Fix NMF error with SciPy dev after SVD output memory layout change (#33260),1,2,1,0
+113ee7473f8344cee938384f0ef1a85c59b0654e,1778334880,"Fix TypeError in LogisticRegressionCV with refit, use_legacy_attribute False (#33902)",1,1,1,0
+e73515894a265663e8f0f83dcb55f23dc93bd3a0,1778008422,FIX Slice Y_norm_squared alongside Y in _parallel_pairwise (#33876),1,1,1,0
+db63de009088b65474ae130bf5a561a69217ae62,1777918369,FIX Unsigned integer overflow in label binarisation (#33441),1,2,1,0
+9be86a2ba065cc169302f08bad9cca8a543a1992,1777915720,ENH Improve error messages for missing columns in indexing helpers (#33628),1,2,1,0
+a63dda2b52f5d1ceac1d317a9f96aff4c3365c4a,1777912037,FIX: `TransformerTargetRegressor` HTML display (#33850),1,0,0,1
+15e9684cd23f6a13f2f5bfa8515bc78c5f8a76eb,1777896128,FIX BayesianRidge and ARDRegression predict to center X before computing std (#33918),1,0,0,1
+78d18857e4cfb0ec790a36ae276606725af0bb0c,1777657704,FIX Improve checking for string and multilabel inputs for classification metrics (#33086),3,48,20,0
+0f49acc1a5cf36b3eee129bd73ca5abc9b3b89f4,1777630488,Fix color conversion to rgb hexstring (#33845),1,1,1,0
+e7b663d0ff112f1ae17698830ef1e948ada99ef8,1777544121,Fix spurious dtype warnings in `pairwise_distances` with Array API inputs (#33873),1,2,1,0
+2c5567bb7936e7b5c75a8ad527528e64f11756da,1777286705,FIX use the correct base URL for openml.org API calls (#33868),1,4,1,0
+dfdda0464ec5a45db877493b99bf5e4408c504a8,1776957351,"Fix `check_array(..., dtype='numeric')` to raise `ValueError` on `pandas.StringDType` inputs (#33491)",1,4,1,0
+c054af352f2493fc4e16e1e237a912c4345c56fe,1776936127,FIX polars 1.40 deprecated dataframe interchange protocol __dataframe__ (#33789),4,26,9,0
+8ecc476dbf9bde1749204491414e3a6ae9863b22,1776895680,DOC FIX display output features in `CountVectorizer` HTML  (#33779),1,7,1,0
+9bfc879ad92d07d14588340acfb29d121d222f48,1776893354,DOC FIX - Add scroll to HTML displays  (#33821),1,1,1,0
+c8697f7a48d577f20b3ecb13c7beac08c4b6a8a6,1776434814,FIX handling nan during scoring of early-stopping in MLPClassifier (#33774),1,1,1,0
+4cdcdc09044cd71a4238b9ac2de30034de486981,1776269390,"FIX Metadata routing: register remainder when `remainder=""passthrough""` (#33665)",1,1,1,0
+c1e7857fd3717a5531124d845719afe561c01f19,1776258577,Fix allow_nan_estimators directive to check all constructed instances (#33749),1,0,0,1
+e56d43fdeaa5af7f8c707de15dc2e4a8f1b50867,1776250212,FIX Expose `cond` of lstsq solver as `tol` in `LinearRegression` (#33565),1,6,3,0
+45bad763f8a99404a99f1c0168b30e07e297a7ad,1776099382,FIX Add class-specific contour lines in `DecisionBoundaryDisplay` for `predict_proba` and `decision_function` (#33471),1,27,4,0
+e37e89f3518f26b05dfa5c05931a788176060fc1,1776082042,DOC fix link to plot_partial_dependence_visualization_api example (#33736),1,1,1,0
+6b7366ba21e02401395c4d31c5760cafbe525b0e,1775751910,FIX RFE use stable sort for the feature importances for deterministic results (#29532),1,1,1,0
+d9a1b74f0d39ed655d7ddfe2a4303f40002ec1f8,1775749968,FIX reconstruct_from_patches_2d when patch size equals image size (#33643),1,1,1,0
+fc8225ee5d38794c21d96ec3e79594e6def6ec54,1775738318,DOC Fix incorrect documented output shape for `predict` method of linear models when `n_targets > 1` (#29026),5,14,6,0
+237387b8e71e50d547d9130dd6a147bc83f37596,1775654943,FIX: StratifiedGroupKFold errors when n_splits > n_groups (#33176),1,0,0,1
+5a10bb798914191f7d22ffa4e5ed85c28ce4e137,1775517079,DOC Fix misleading parameter docs for `n_clusters` in Spectral Clustering (#33563),1,1,1,0
+6b034924aec3a755f6fc5352919986695dce2a14,1775499895,FIX Use check_array in inverse_transform for Power/QuantileTransformer (#33268),1,3,2,0
+cb27843bb533799aa7b9cc523f6d44dd636133ac,1775478736,FIX GroupKFold use stable sort to produce consistent splits across installs (#28464),1,3,2,0
+cb4ce6d5257378052fbe664b710084b2bb39fd56,1774349829,FIX ColumnTransformer HTML display incorrect when all columns are transformed  (#33531),1,8,2,0
+ba4734237af8fae6fe67094de2cc527fa3106204,1773940396,Fix `pos_label` validation in multiclass scorers (#33473),2,22,5,0
+e0b30df84edcf1c451403e90959eaafa8316598b,1773812674,Fix LogisticRegression with array API and warm start (#33567),1,4,3,0
+cbeeaeb399dc0b72d9b2f793204ed7ff39b80c70,1773716213,FIX revert pyplot import changes to prevent import issues (#33517),1,1,1,0
+4fdd24594e67ad2e4600e25bfd24b5d86cdb4007,1773420052,FIX example with OneHotEncoder involving int32 index arrays for sparse arrrays (#33530),1,0,0,1
+e3930505a79d6c1e59f2d77712fac5f7bd05b713,1773247044,"MNT Return sparray from older fixes of sparse eye, diags, random (#33516)",1,6,1,0
+f5cce5ca6e270de2011eb0ae595a0a8b1dff019a,1773207824,Fix wrong chance_level plot in PrecisionRecallDisplay when using Pytorch data (#33405),1,4,2,0
+1a4cadbeab062bc12c8e1c5d0e4e727ec857078c,1773058242,Fix: GaussianProcessRegressor optimizes the default kernel when optimizer is not None (#32964),1,10,6,0
+70244ed4f3f15e34a24f02482293b3f063dfee1b,1772560130,FIX always pass `fill_value` to `xp.full` as per array API spec (#33437),1,1,1,0
+2d59ab9c928d5741b7f72f83201bd0b9edc8511d,1772543034,MNT fix and refactor color handling in DecisionBoundaryDisplay - Part 1 (#33419),2,58,6,0
+5f0f25fe7c637394c736363c60c1a03f4e468842,1772529267,FIX Added sample weight handling to BinMapper under HGBT (#29641),2,18,10,0
+0731b161ada9ef8a610c70f20ce0a969fb949e0b,1772166586,FIX Correct validation in BisectingKMeans with custom init  (#33148),2,6,2,0
+57aa064e97fe18b18f57cdb994b6bab1f5e7332c,1772030532,FIX: Set `levels` explicitly to plot all classes in distinct colors in `DecisionBoundaryDisplay` (#33300),1,0,0,1
+361a8e1cc81418f3f19014752da4817b94f72657,1771866073,FIX make it possible to call `dir` on an empty pipeline (#33362),1,3,3,0
+ce4f2340fecb280fc33163a1437042e1d98f2356,1771842567,FIX instability of `_RidgeGCV` (#33020),1,231,18,0
+9292c213eb426810a0d06b36c85039d9ef58c224,1771675055,FIX LogisticRegressionCV with explicit scorer and missing classes in CV folds (#32828),1,8,4,0
+d16264e79dea5000acab280729508e93e705e4f1,1771494275,Fix MDS returning wrong number of components when using ClassicalMDS initialization  (#33318),1,1,1,0
+7e2a5414af9f0948169d59ff326dce3333749198,1771335452,ENH/FIX Array API in LinearModelLoss and newton solver (#33277),2,5,2,0
+ce6a5738feaeefb70423e08a73b9c57e54ccb7f5,1770891124,DOC Fix wrong designation (#33267),1,1,1,0
+0932d7e2b34fa9d86561e03b1b3b0c1f91776628,1770368925,Fix MinibatchKMeans minibatch_indices creation (#30751),1,5,3,0
+95f13b05c73466a322e3d2119f146f5e77a8ee3c,1770308409,FIX Remove redundant yield of check_class_weight_balanced_linear_classifier (#33197),1,3,1,0
+c27576ba8a69672817f026ebc2fbfeead9da3a8f,1770269617,FIX `n_classes` in DecisionBoundaryDisplay with custom estimators (#33202),1,10,1,0
+839d1445e8bf5a3a4f8b31e017890bbd421bf76b,1770027587,FIX _predict_proba_lr in LinearClassifierMixin (#33168),1,1,1,0
+41f1f34791bf72d40e70462d92ac50469b38192e,1770024915,FIX `predict` to also use `multiclass_colors` in DecisionBoundaryDisplay (#33015),1,43,5,0
+2efd6ad77b97fbd1d5fb7889d45d4dcc09aa8b56,1769504454,FIX: Fixed duplicate column error appearing with FeatureUnion polars (#32853),2,5,1,0
+128c88c4b91e0fad2bcc664e4c2300804859f981,1769504217,FIX: fix boundary 0-weight edge-case in `_weighted_percentile` (#33127),1,1,1,0
+6d1ce8ce15d942f4d2e99a92ca0a845de87db29c,1769020205,FIX Resolve precompute in enet_path when check_input is False #32989 (#33014),1,2,2,0
+3c5f668eb1131499e3db2fc50c1f99ee0b670756,1768915821,MNT Add specific error message to `get_tags()` when users pass estimator class instead of instance (#32565),1,0,0,1
+34653fe1a15a406b53fe31ba6e3601ea32145b16,1768819198,DOC/MNT Little clean up around the splitting docs and error message (#33091),15,45,12,0
+ce1b377f3bb2580e7cc1e35ba7eed2131e3b8e8e,1768572804,FIX Draw indices using sample_weight in Random Forests (#31529),2,151,26,0
+b76422979fc4d215d8063dc27e4b8acdcd33c60d,1768516143,"FIX: fix deprecation of ""friedman_mse"" criterion in forests (#33039)",1,0,0,1
+e96804eeb7604700b74270dfafe746d88bab7411,1768492623,FIX add actual class name to error message in class vs. instance error (#33088),1,2,1,0
+d1424602ff403b7e50e97dc145a60e8535c686ab,1768490967,CI Fix scipy-dev build issues (#33087),1,0,0,1
+255a5429bd2ec6d6e81864a37e9a8476c1748c26,1767866933,Fix `log_loss` and `d2_log_loss_score` type promotion mismatch (#33022),1,2,2,0
+938cd9798879757d8f681d5c82cdf0503aac96a3,1767709580,Fix make sure enabling `array_api_dispatch=True` does not break any estimator on NumPy inputs (#32846),4,57,13,0
+abcfa076153a841af6efcac7860338605b83a3d7,1767604300,DOC Fix truncated summaries caused by 'a.k.a.' (#32995),1,0,0,1
+e0c77885d7ac83c5cc9204fbe51044fc759fbcd5,1767358917,"FIX Error handling in ranking metrics supporting multiclass: `average_precision_score`, `roc_auc_score` and `top_k_accuracy_score` (#32912)",1,1,1,0
+04c9f3eee9dafa76b92bc589e55e700398ca6e10,1767194393,FIX coordinate descent alpha_max for positive=True (#32768),1,1,1,0
+03c1d566ee268b6029977b816e79d93403568e26,1767192247,ENH/FIX: make coordinate descent solver converge for ridge regression (#32845),1,5,3,0
+4be3e7dd5826babf25489318ab553475c5f3719d,1767183003,FIX `remainder` parameter for column transformer visual block  (#32713),2,4,3,0
+eec13ccc9c81027ce9387e1fce6f04fd22e80d4d,1766512858,FIX Correct the formulation of `alpha` in `SGDOneClassSVM` (#32778),1,2,1,0
+0e366004a64444c2ee7124bfc28d49d87faabae2,1766507308,FIX Avoid LogisticRegression spurious warning with `C=np.inf` (#32932),1,2,2,0
+485c7bc7d11ceb6e2c9219bbbd331f04000c1096,1766419430,DOC Fix response values shape (#32918),1,1,1,0
+8a98df038ce00a7c016f6ce4abdee1f53e81b811,1766288924,FIX array API support when `pos_label=None` for brier score metrics (#32923),1,2,1,0
+e4610c6ec809523d64ead99d68bba61d82be5167,1765807873,ENH add clearer error message when instance is passed instead of class (#32888),3,0,0,1
+92fb813359bf27a4abe8ac1caec0d9cad9256959,1765531157,FIX activate gap safe screening in MultiTaskElasticNet and MultiTaskLasso (#32842),1,0,0,1
+47621fec9c88727fcf06e1acfb9493480454edf9,1764953975,FIX Make `get_namespace` handle pandas dataframe input (#32838),8,54,15,0
+f1ad9f9498333cc71854cbd897f85f48450fbec9,1764943756,Fix `_safe_indexing` with non integer arrays on array API inputs (#32840),2,3,2,0
+ec4f93c3f027f8a8e97588d7e49d295c9ac7a202,1764930643,FIX Add new default max_samples=None in Bagging estimators (#32825),1,22,3,0
+6d602baf5553b659d3b4545d3c528889d5b4bf1f,1764669798,FIX: move_to should handle BufferError and ValueError to support PyTorch 2.9 with array API enabled (#32827),1,1,1,0
+045224d75335213d725727e3a94800b34a4822dd,1764663924,DOC: Correct many grammatical issues (#32820),7,5,5,0
+3c60f0437a9c3be4d7c8344e0dff1fa40fbcdc55,1764252900,FIX preprocessing: Fix OneHotEncoder handle_unknown='warn' behavior (#32592),1,6,3,0
+797e4c64819e58b9dcf0f001536c66a3f53708a5,1763869319,FIX classification metrics raise on empty input (#32549),1,14,6,0
+ff9da6428aafc802b6d3afe8df6b5cb75b2d39b0,1763714289,FIX LogisticRegressionCV with CV split with missing class labels (#32747),1,3,3,0
+5835ccc3ba9f978e4e2b56148bb727dc203888eb,1763392542,FIX: Only over-write specified default kwargs in Displays (#32313),2,7,1,0
+d5396757a97c622908f2649a0c01ecda986a353d,1762532762,Raise error logreg liblinear (#31888),1,0,0,1
+62b6acde1b5fefb9f7c09b8cf066b0df885896b0,1762421364,FIX: Reduce bias of  `covariance.MinCovDet` with consistency correction (#32117),2,16,6,0
+664ec17228e8edd8682b9307d81ca707c697bdff,1761887936,DOC Fix comment in `_median` (#32616),1,0,0,1
+70be2e25e1c5ee6b78d7c065512df3c81ca9a701,1761701421,FIX stratification in StratifiedGroupKFold when shuffle=True (#32540),1,1,1,0
+ce655eb1a4c75522875fe301f60db5af95ec34f9,1761563457,MNT: remove workaround for numpy bug fixed in 1.20 (#32577),1,2,1,0
+f0cce3ad8eb6a293c579fe4a95aedbb60b1780b5,1761289228,FIX Infer `pos_label` in Display method `from_cv_results` (#32372),2,12,1,0
+e44838d8c85a8063df9803924358f26bd985fef6,1760968115,MNT Fix pandas 3 `select_dtypes` warning (#32545),1,1,1,0
+428a8cbdcbc0241c40209ac68653ac11b9e9e505,1760792517,FIX Substitute validate_data when both _check_feature_names and _check_n_features are used (#32481),2,9,1,0
+56c74de012ab2c464824938b455e370fd58a34ed,1760695695,Fix pandas warning for pandas 3.0 (#32523),1,1,1,0
+3258ef8e7ec3c81c33ad7c1262a6e2d3acccfa9f,1759933805,FIX: handling pandas missing values in HTML repr  (#32341),2,1,1,0
+b2df9ed13121a63c4e3b7d1f2b7ed41268a016ec,1759841252,FIX ColumnTransformer on polars dataframes using transformers with sparse output (#32188),2,5,4,0
+0a96fcbffe6236305bfd2d373f45b88fa84ec361,1759827506,FIX normalization in semi_supervised label_propagation (#31924),1,5,3,0
+eb6dd0a9f8bf446b8adeb968d19ff978271df0e8,1759488368,FIX an issue with SGD models(SGDRegressor etc.) convergence criteria (#31856),1,2,1,0
+72a3122c656600ef1a205ee8f721aa67ad9a5f33,1759411354,FIX estimator HTML repr force dark or light color (#32330),1,1,1,0
+47cc69c52a62196e82d14c43a021638a73beec3d,1759396485,MNT fix mps error for and update some recent change logs (#32319),1,1,1,0
+5befb8d0bb08db1d30efb920d8966eb1010b2760,1759393141,DOC Fix broken link to Kernel PCA paper (#32314),1,1,1,0
+ef0fa0329d1986b6d97301f63be570b336233c9a,1759244053,FIX free-threaded failure because dictionary changed size during iteration (#32264),1,1,1,0
+aae146987f3ded82dc631dc1f194863917c575b4,1758969838,FIX deprecate `stable_cumsum` (#32258),1,0,0,1
+ce7b3fe4223d04082e343e461c98e659adb5501c,1758636107,Fix: AttributeError in str_escape when handling numpy.int64 in sklearn.tree._export.py in /sklearn/tree/_export.py (#31036),1,0,0,1
+92f14e24c9f529febabc961b028d41f92f30c427,1758616092,"FIX Repair PCA array API support tag for svd_solver ""full"", ""covariance_eigh"", or ""auto"" (#32198)",1,3,1,0
+8bdcb930aa99513f13a6aae868c136856e561e43,1757588396,FIX range (and default) of eta0 in SGD (#31933),3,22,8,0
+d80a24d553d0b8a566c9d605cbf765f63a2fd65a,1757419344,MNT Improve error message for binary/multiclass sparse input to classification metrics (#32047),2,28,11,0
+68218f7891d527e05aa39f08c37ca22208841997,1757405992,FIX SparseCoder now passes our common tests (#32077),2,21,12,0
+285883c039a2fda45ec303324812437dcb82d516,1756651677,FIX make sure _PassthroughScorer works with meta-estimators (#31898),2,33,3,0
+b10b73a9b982bbbc3240aa6f0ab6c8e2a2cbd302,1755789513,Fix uncomparable values in SimpleImputer tie-breaking strategy (#31820),1,5,2,0
+33a733ee407d9ad6b4ec5c7f352277719d2701e5,1755067112,ENH/FIX stopping criterion for coordinate descent `gap <= tol` (#31906),1,39,8,0
+24844a05117f7dac895990e9d4fe47df98805f5b,1754901355,FIX make scorer.repr work with a partial score_func (#31891),1,1,1,0
+217fe948d41b405f29ffba178c35d48bf9fdbfdf,1754900292,FIX LogisticRegression warm start with newton-cholesky solver (#31866),1,2,1,0
+6fd23fca53845b32b249f2b36051c081b65e2fab,1754650736,ENH/DOC clearer sample weight validation error msg (#31873),1,1,1,0
+52d93e141a5d874bd288f15cc1d8990f09721aad,1754304060,Fix requires_fit tag for stateless FeatureHasher and HashingVectorizer (#31851),2,0,0,1
+29b379a7624afe4de5fb62a2fc151662d2933c88,1753716275,FIX Preserve y dimensions within TransformedTargetRegressor (#31563),1,1,1,0
+ed5f530645d98e4a80a97475b0699b6c6105409d,1753484080,FIX OneVsRestClassifier to ensure that predict == argmax(decision_function) (#15504),1,2,1,0
+c84c33ecf1d22e3d69374a2ac3b51dd2b32ec519,1753467029,FIX Add input validation to _basePCA.inverse_transform (#29310),1,2,2,0
+aa680bc461a52301ff718cab81ce2be01dac2d04,1753353414,TST fix check_array_api_input device check (#31814),1,3,2,0
+3843f82258f364787457c3399297e54b119b8ebd,1753186641,Fix empty column check in ColumnTransformer to be compatible with pandas>=3 (#31807),2,2,2,0
+30eb7627247053b6f3b1019e37704bf3171b8bfe,1753163616,DOC fix metadata REQUESTER_DOC indentation (#31805),1,2,1,0
+6d2c9f20d135c2b31b578151c0407d47b9c5d9e7,1752961245,FIX Add validation for FeatureUnion transformer outputs (#31318) (#31559),1,4,2,0
+fe6960bac60a600479ea6d65f28a03115be7364c,1752584011,FIX: Regression in DecisionBoundaryDisplay.from_estimator with colors and plot_method='contour' (#31553),1,36,1,0
+e4b08493660f28065775fccacc78f404f79cfbcc,1752498161,FIX Avoid fitting a pipeline without steps (#31723),1,0,0,1
+9b7a86fb6d45905eec7b7afd01d3ae32643c8180,1752456118,Fix spurious warning from type_of_target when called on estimator.classes_ (#31584),1,1,1,0
+f187311fb7dbdf37f27868f9f054494171003068,1752250360,Fix `PandasAdapter` causes crash or misattributed features (#31079),1,1,1,0
+e4073eedd5fdcc399673e308276d1082ffa86891,1751879442,FIX Revert tarfile_extractall clean-up (#31685),3,2,1,0
+e9402fae0007f2b4b8f29ff38975c76453d4857f,1751477425,ENH improve error message for string indexing on axis=0 (#31494),1,1,1,0
+54751c505e349880a5fc638694b669cd76835de5,1751473092,FIX wrong >= in error message in `_locally_linear_embedding` (#29716),1,1,1,0
+b51965a1b38d5a0254af1e8083b1f0e7cf29c782,1750928800,FIX use pyarrow types in pyarrow.filter() for older pyarrow versions (#31605),2,0,0,1
+4daff41cdda332a54ce0fa811024b3edb6873406,1750925700,FIX GaussianMixture sample method to correctly handle mps (#31639),1,1,1,0
+0fc081a4e131b08cb6d22f77f250733f265097b4,1750344530,Fix `_fill_or_add_to_diagonal` when `reshape` returns copy (#31445),3,26,2,0
+b39ab8987b9538f1b416f80a26edfd97448b1aaf,1750324332,FIX fix comparison between array-like parameters when detecting non-default params for HTML representation (#31528),1,1,1,0
+107e00914692951944e64077398d74b1c5d761c7,1750251796,FIX set `CategoricalNB().__sklearn_tags__.input_tags.categorical` to `True` (#31556),3,10,3,0
+031d2f83b7c9d1027d1477abb2bf34652621d603,1750075991,FIX Draw indices using sample_weight in Bagging (#31414),2,50,13,0
+60928465d274ec5880c18d58b2ddbaf95bcda18c,1749801404,ENH Improve error message in `check_requires_y_none` (#31481),1,1,1,0
+d03054b0218a6770e552749d39ec699b53cfed8c,1749719034,FIX Remove `median_absolute_error` from `METRICS_WITHOUT_SAMPLE_WEIGHT` (#30787),1,2,2,0
+1fae098375f9670c5b472d5a3ca2d6bec5939b56,1749552930,"FIX: Change limits of power_t param to [0, inf) (#31474)",1,3,2,0
+c219a6b3c1a70c92e302b2485a62323aa04b8bb7,1748023301,DOC fixes for LogisticRegression newton-cholesky and multiclass (#31410),1,8,5,0
+8c508c48d5aefff5ed0b2d675672f4aeb23aeac2,1747053967,Fix do not recommend to increase `max_iter` in `ConvergenceWarning` when not appropriate (#31316),3,13,5,0
+acb3833375b54347fa4a2430d5e9d6b7423e714c,1747019419,MNT Fix doctest dict value (#31340),1,1,1,0
+a5d7f9e569c181fa9a3cf95316add5ac1dc0c26e,1746647669,Fix OneVsRest `predict_proba` is all zeros when positive class is never predicted (#31228),1,1,1,0
+bdef5aa4245278046b4e3854f10de5c1db2d28d6,1746613336,Fix ElasticNet l1 ratio fails for float-only arrays (#31107),1,4,1,0
+81bb708dc4c218f801b11fa2751c51e2ba3715b8,1746609971,FIX _safe_indexing for pyarrow (#31040),3,3,1,0
+7cf4e4209124be982450c7441520b5fc3141814a,1746514359,ENH Improve SimpleImputer error message for incompatible fill_value types (#30828),1,5,1,0
+c28588866c75e27c1ebe0c99370e3363c3fd1e23,1746448103,DOC Fix return type for `d2_tweedie_score` (#31285),1,1,1,0
+7cc6032940f88de614a34133cefea0c504f65c9f,1745412925,FIX ‘sparse’ kwarg was not used by fowlkes_mallows_score (#28981),1,3,3,0
+af7df5ced0eb1124df12dd389cc4ef7a9042837e,1745252186,Fix Improve error when categorical_features is an empty list (#31146),1,0,0,1
+9f3ca07560c5d0757b4093488f8a180b189f9d56,1744882083,FIX Add input array check to `randomized_svd` and `randomized_range_finder` (#30819),7,20,12,0
+ce8f23df3de9659efe146308b0639f5bc681b244,1744815935,ENH/FIX add drop_intermediate to DET curve and add threshold at infinity (#29151),2,8,5,0
+1ef751b0f879e1d0ef79d7842c1587ddac46e6f0,1744728336,FIX Error in d2_log_loss_score multiclass when one of the classes is missing in y_true. (#30903),1,2,1,0
+eec4449e2b36f051baabfb6d20c097fc9e83bf65,1744557793,FIX Raise informative error when validation set is too small in MLPRegressor (#24788),1,0,0,1
+b90e09dceb1fed6bdee9a90a3d8e3c183f311771,1744555580,FIX Covariance matrix in BayesianRidge (#31094),1,4,2,0
+d0ca47b4b201e1ca5ec7484feb196a470599aba6,1744387554,MAINT Remove scalar manipulation in `consine_distances` now `clip` fixed in array-api-compat (#31171),1,7,2,0
+75cb7c37cb7ef54a40b6fcaf99efd8e75fb0c4a7,1743693173,FIX Fix adjusted_mutual_info_score numerical issue (#31065),1,2,2,0
+efe2b766b6be66a81b69df1e6273a75c21eed088,1743582824,MNT improve UnsetMetadataPassedError error message and fix disable metadata routing in examples (#31069),2,2,2,0
+5f91dca9f0ded71df9f82e7f120f0263f15fb18e,1743413150,FIX Fix multiple severe bugs in non-metric MDS (#30514),1,42,12,0
+f4ba17bf88af25675c997400559f9e2e4c1cbe41,1742827728,MNT fix error message for UnsetMetadataPassedError in validation (#31014),1,60,5,0
+56ea300617daaf5a5a5cf5e206b08ceb708ab251,1741403893,fix documentation of clustering metrics (#30947),1,1,1,0
+7b09f959d3af4b70171a2c5f409e86c587fd2dd4,1741022337,FIX Forward sample weight to the scorer in grid search (#30743),3,9,2,0
+fa8c15f67fa557ce2ac92926d5c14a2c5de8ace6,1740405416,FIX unintentional sample_weight upcast in CalibratedClassifierCV (#30873),1,4,3,0
+243d61ac44f388b04c5bde0047c21c7afc667778,1740405201,DOC Improve the error message in TSNE to include the problematic values (#30876),1,1,1,0
+9523006807f220be3ef3326fc62dea887b6425ec,1739298000,"Fix linear svc handling sample weights under class_weight=""balanced"" (#30057)",4,7,3,0
+d8932866b6f4b2dee508a54b79f1122ff5f5459d,1739189019,TST FIX binary y in sample weight equivalence check (#30775),1,1,1,0
+1b7dea1d00fb1faf26588cf5fc23d12a4a03ba1b,1738986952,Fix sample weight passing in `KBinsDiscretizer` (#29907),4,27,9,0
+e43307ea99e880dba65fbe42b056b00206e270b2,1738867559,"MNT Fix misleading FutureWarning raised by check_estimator(..., generate_only=True) (#30776)",1,1,1,0
+f09c7d94c54abf8c546fa6380e219f9939279bec,1737433122,"FIX Validate estimators in Voting{Classifier,Regressor} (#30649)",1,1,1,0
+e36f66a1a083b7103a39e10900e4010db34a0c3c,1737379341,FIX Restore support for n_samples == n_features in MinCovDet. (#30483),1,1,1,0
+119ade27a6a2179bed33a73ef0d1f6b3db602d79,1737368683,FIX update deprecated param for example using class_likelihood_ratios (#30668),1,2,1,0
+9a53acff2bcef3e3723a70b963fffaa4250d54d3,1737097465,FIX Sample weight in BayesianRidge (#30644),2,26,6,0
+08eebc62a18eb532e9b61f337e1c9a7bc183ed6e,1736753165,FIX Avoid setting legend when labels are None in RocCurveDisplay kwargs (#29727),1,1,1,0
+3b1a8cae82425e116030781d5698b185d62d5522,1736750182,Fix bug with _transform_one() default argument (#30610),1,1,1,0
+bf52a0ae4445e31a2a251fe615c2a2c42d2dbc7b,1736170192,FIX warn if an estimator does have a concrete __sklearn_tags__ implementation (#30516),1,1,1,0
+191bdbf0984eb8d0ab7e7992ba744a686354fbbe,1736170147,FIX change FutureWarnings to DeprecationWarnings for the tags (#30573),2,4,2,0
+446adff13b9af38404c694fed409e83b70b9c300,1735819578,FIX Check and correct the input_tags.sparse flag (#30187),63,27,10,0
+5035b6df2b99924ae753b7f10c894b5bd0214726,1735817439,FIX methods in model_selection/_validation accept params=None with metadata routing enabled (#30451),1,0,0,1
+72b35a46684c0ecf4182500d3320836607d1f17c,1734690111,MNT Improve error check_array error message when estimator is None (#30485),1,2,1,0
+9d59e8ea7b6e2b9433405e01535a550819526931,1734501901,FIX Fix device detection when array API dispatch is disabled (#30454),2,3,1,0
+21c2d29cc1b343f34cb04dcd94a40751c8b81d98,1734291060,DOC sklearn/datasets/_openml.py: Fix spelling mistake when pandas is not installed (#30481),1,1,1,0
+4a7f96ea6c439f974702e932c99835f7661ab586,1733665355,FIX deprecate integer valued numerical features for PDP (#30409),1,0,0,1
+29f6ca36665b955598b8af66d9588f3bec04348e,1733329998,DOC Fix broken ref (#30407),1,2,1,0
+c9fa7d4d2662ff0ef22cdcb0bd50d3a98c58a679,1733319634,FIX KNeighbor classes correctly set positive_only tag (#30372),3,0,0,1
+1f593bfa435ced7cb141b96cb67cfd8c8ffced5c,1732821100,MNT improve error message in `_num_samples` (#30355),1,1,1,0
+a573692c6220f2f0d1cacdea51b3fbb4b891f9c9,1732015744,FOC fix link for dictionary learning paper (#30301),1,2,2,0
+3ec4457ebd5ac8738ce169b3732dc0dfcc8c4f88,1731428476,TST raise explicit error when tags are missing (#30248),1,27,9,0
+6ce072ab4177a5aa7610373ea5d6a6107d40a5b1,1731062620,FIX handle empty steps in `Pipeline` (#30203),1,0,0,1
+94f8875c2d8c977df7ce932136a222b82a845320,1730985524,FIX Remove unnecessary restriction on number of samples in IncrementalPCA  (#30224),1,4,2,0
+5ca2f4fc08f1cb3aa8dd113fae6b5915c391afea,1730983902,DOC Clarify RANSAC documentation and fix broken reference (#30226),1,2,2,0
+102663d6147e552a4e04dda66127e82d6f7e6e25,1730835592,FIX proper inheritance for SGDOneClassSVM (#30227),1,1,1,0
+a2448b5ce8778b76f8d8c6e7b0ef9b6cca9c7313,1730442238,FIX Make RFECV thread-safe when used with joblib threading backend (#30176),1,1,1,0
+fff920ebc6dcb6bc1f7b174b3dd6a2dd31d5d86f,1730223681,FIX roc_auc_curve: Return np.nan instead of 0.0 for single class (#30103),1,3,1,0
+e5075ae01fa7ba3d33b5d36660e90528c1b6f26b,1730206649,FIX min_value and max_value not indexed when features are removed (#29451),1,9,2,0
+2f8f9f3f8ee778711f98172cdd3ba0d51b3f25d8,1730204056,FIX Ridge.coef_ return a single dimension array when target type is not continuous-multiple (#19746),2,2,2,0
+9a7fe96899b7303787313ec50c1f5c533ae5d2ca,1730202087,DOC Fix documentation for lars_path to reflect actual behavior (#30117),1,2,1,0
+9238fe083d9c57928f137c1988d78146cc8a740b,1730147776,FIX escape double quotes when exporting tree with Graphviz (#17575),1,0,0,1
+d083972026dfaf14012d3d1752f0cced32645fa5,1729841730,FIX signature of deprecated classes (#30145),1,0,0,1
+bef9d1803d1f243e4d3f9e845fac356a4fc555a8,1729775852,Fix `LinearRegression`'s numerical stability on rank deficient data by setting the `cond` parameter in the call to `scipy.linalg.lstsq` (#30040),1,9,2,0
+39e1cc1645d5e04e2eb533db96374e138900ce71,1729505651,FIX properly report `n_iter_` in case of fallback from Newton-Cholesky to LBFGS  (#30100),1,2,1,0
+5879f2e8870bb887e05b37a042c9585718b20c36,1729236137,FIX pass xp to avoid redundant namespace inspection (#30092),1,3,3,0
+8b06fa6812c9c35a693c0ded614f36453c899c8e,1729197057,FIX handle aliases in displays when used as default and provided by user (#30023),7,35,14,0
+4dfbfb95f7b6e64d998155a2d5b3b5cf484cae36,1729173551,FIX pipeline now checks if it's fitted (#29868),1,71,18,0
+691b00f4b7d169d38cc46cf14668a5029b2df8eb,1728910531,FIX make sure that TFIDFVectorizer set idf_ dtype based on X.dtype (#30022),1,1,1,0
+ef784c807657dae420ea25a499137e52b039f989,1728907304,ENH raise an error when MLP diverges instead of crashing (#29773),1,4,1,0
+83417fbf895872d2d995f7b04448816d38ae0868,1728905182,DOC fix misleading versionadded in RFECV (#30049),1,1,1,0
+5fb9d486e86172a5f2c9453882838047480701c2,1728901761,MAINT fix references to sample_weight meta-issue in comments (#30061),15,0,0,1
+30f7d8a5fc6a8a020d2bd291fe8e79776eb06fce,1728853761,DOC fix back references to removed example (#30059),1,1,1,0
+2ca4eca20e2f611d5b2562331ca7189a2ea9a786,1728807690,FIX make `roc_auc_score` consistent with `roc_curve` with a single class (#27412),1,5,2,0
+eec6ef005c89335309a341fd8be6d89b53bf97af,1728567926,FIX make sure IterativeImputer does not skip iterative process when keep_empty_features=True (#29779),1,6,3,0
+e749dd99aea49c0ecb81a0263af3e9e872d160f9,1728317576,FIX add metadata routing to CV splitters in `RidgeCV` and `RidgeClassifierCV` (#29634),1,10,3,0
+9732b58a2718944433d693c39c2132c0915e7127,1728279518,FIX check_transformer_data_not_an_array for ColumnTransformer (#29938),1,2,2,0
+13de540b3aa773cdeda84bd9c9c83f118fc01d1c,1727107429,TST fix estimator checks when set_output is called on the instance (#29869),1,4,4,0
+69c1d79967ce1f6359a21d39a0c3a9a1bc65053a,1726683352,FIX scoring != None for RidgeCV should used unscaled y for evaluation (#29842),1,1,1,0
+25bc29ab9703e1c7dba2af29943c9cf616124290,1726674543,FIX RidgeCV works with multioutput and sample-weight non-default score (#29877),1,5,1,0

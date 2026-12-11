@@ -1,0 +1,16 @@
+{
+ "repo": "pretix/pretix",
+ "sha_T": "af606090ba2710fe1e0898e0861bebc86acd3e31",
+ "sha_fim": "7143b877c8ab1f1ddcaa8da2ba7aee136ab88e4f",
+ "commits_na_janela": 2870,
+ "assunto_com_termo": 436,
+ "excluidos_cosmeticos": 40,
+ "fix_commits": 236,
+ "ghost": 32,
+ "taxa_ghost": 0.1356,
+ "pares": 554,
+ "arquivos_T": 500,
+ "buggy": 144,
+ "pct_buggy": 0.288,
+ "segundos": 39.7
+}

@@ -1,0 +1,9 @@
+beartype/_check/code/codescope.py
+beartype/_util/api/utilapibeartype.py
+beartype/_util/func/utilfunccode.py
+beartype/_util/func/utilfuncfile.py
+beartype/claw/__init__.py
+beartype/claw/_ast/__init__.py
+beartype/claw/_ast/clawastmain.py
+beartype/claw/_ast/pep/clawastpep526.py
+beartype/claw/_ast/pep/clawastpep695.py

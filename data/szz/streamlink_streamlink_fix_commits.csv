@@ -1,0 +1,116 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+8f276a3362a2b9fbe3b3d822673524bbd0e95a32,1789515423,session.http: fix urllib3 2.8.0 compatibility,1,4,4,0
+4b99c64dde21ea70c24d9ffdbd15849b05f465c6,1789306711,session.http: fix HTTP redirects,1,1,1,0
+9d204e48be02a47455b35e5d440a189979f99c1c,1789210632,plugins.bigo: fix token,1,1,1,0
+9695e3b0eec892b32ec40f182d64b691ad8f4e9d,1789141848,plugins.kick: fix VODs,1,14,3,0
+ac59e463eb6258b5a3bad32e2b8768e23fef494e,1788947660,plugins.pluto: fix FullEpisodesData GQL query ID,1,1,1,0
+e69c3b1da9f2e5cbd41b6a560603d5aa2ff2b223,1788726782,plugins.zdf_mediathek: rewrite and fix plugin,1,69,10,0
+b3dd5f86c04a01c74492e4e09bbcbffbe628fbd8,1788660560,plugins.ard_mediathek: rewrite and fix plugin,1,90,7,0
+f63885da7718cba8197e05bf70078085c2572f7a,1788605498,stream.hls: fix 0 and <0 DATERANGE DURATION values,1,2,1,0
+db5da5dce77e2d62e75cf24d1b266ab44a790a1e,1788539414,plugins.tiktok: rewrite and fix stream data schema,1,48,4,0
+556a07e59ef19f062952a9c9099074b1b5619b97,1788528896,plugins.goodgame: fix sequence gaps,1,0,0,1
+7a5d918663d8a1e1d32d79e88a1d224a995e1da2,1788528896,plugins.goodgame: fix stream retrieval,1,17,3,0
+78531bad3048a1f2e3c0d0e7678425439b9f33dc,1788350626,stream.dash: fix t attr in SegmentTimeline,1,1,1,0
+358f1c727393a3366227494d54252c42cbc6d96e,1788034436,plugins: fix invalid protocol-plugin input URLs,3,6,3,0
+291ccea888f01ef04f6b0aaf0a2001800d3c0176,1787775967,cli: fix status code on setup error,1,1,1,0
+f14649243dc9856ba5181188c07764ac05af4c04,1787696085,plugins.pluto: fix URL matching and channel resolution,1,23,5,0
+5376d2e8851bd523e390a2141360afddccb5adba,1787335183,cli: fix bound ifaces of non-external HTTP output,1,3,3,0
+0dc3840594c1bc42c39bbebb8e9153b0ecc4d5a7,1786454482,plugins.cdnbg: fix player_url schema,1,0,0,1
+674e60321b1bc8a531458a7a710ec827a5648a73,1785852478,plugins.twitch: fix optional category metadata,1,22,5,0
+31fb1bd843c024b9f4f6afcd42c85c01a3eb7512,1781874172,plugins.radiko: fix live_url value,1,1,1,0
+d23faf644bae86d456656fa6288a2fbfc0da465f,1781443698,plugins.nos: rewrite and fix plugin,1,16,2,0
+cbebaf6dfba267d3e7f9d678ab266d7d2c350ced,1781443574,stream.hls: fix reload-time float user overrides,1,3,1,0
+3421db507c30cb6869059f50aecfe7e9b1b81fe1,1780432585,stream.hls: fix duration_offset_start type,1,11,6,0
+f93d61cd60404acda76ed592781522ae15819ce4,1779127969,plugins.douyin: fix validation schema,1,55,3,0
+adbe02024e691f14e79489d912b699c5f1aa17a8,1778693869,session.http: fix request exception context,4,6,4,0
+58abde8e08efa2ddf5e5a5617f9e7a3419bc8ca5,1778693194,chore: remove types-requests and fix issues,4,9,6,0
+599d5d8e6590027024d78676dd0f3d14f8ff03ba,1778693194,chore: remove types-urllib3 and fix issues,1,8,2,0
+a1875a2c85cef47ddf6b1375c3651d52c8e799a1,1778528866,session.http: fix default value of params kwarg,1,2,1,0
+0bffcf894f5997914f7fa3c6c245b5b7f8296f5f,1777730931,plugins.goltelevision: rewrite and fix plugin,1,12,5,0
+214571bb462a3faae69e92ea80158e5c3cffe26e,1777211342,session.http: patch urllib3's set_socket_options,1,0,0,1
+2b5ee2266239a968cc8ffe89628fa20008510dcb,1777211342,session.http: fix set_interface on macOS,1,4,1,0
+87afacf5540988dbb8d189d26dbe592c45ccd8c1,1776276897,cli.argparser: fix type of session-option mapping,1,1,1,0
+618e3bb51a362a09a261457b373eb7fcded94d3a,1775404504,plugins.cdnbg: rewrite and fix plugin,1,27,8,0
+512e58ad7ec5cec88eb84930d619a23f9e4ac61f,1774541057,plugins.radiko: fix HTTPSession.headers override,1,3,1,0
+90507f72fdf04fdc927256388bbadbaebd6643d9,1774541057,stream.hls: fix iter_lines() type in M3U8Parser,1,4,4,0
+4efa4b4bdfa22da54a6fb3eb9b437867c78bca86,1774087670,utils.processoutput: fix line-buffered output,1,13,4,0
+c2d2326c19e1f1323809df25e89396260184e668,1772393960,plugins.twitch: fix stream names on usher v2,1,0,0,1
+f13540dfc9307e3f242f00e717bb568f4c1c6360,1772289271,chore: fix UP030 and UP032,22,80,26,0
+457891502b85c731f98f4739cefd5ee2367f9dc0,1772289271,chore: fix UP006 and UP007,2,7,6,0
+801835ff9f9439514baab50ce7f2eeba288a7e70,1772289271,chore: fix UP041,1,1,1,0
+0da0be573f1c360908e380f0a60828e060200a9d,1772289271,chore: fix UP034,1,1,1,0
+bbefd92ac20ce89989b3b9fccc4d86e30a02bedb,1772289271,chore: fix UP037,5,8,5,0
+6b16d1e8a767c2696bd2cfe04e3a0e3e799d0a28,1772289271,chore: fix UP035,1,2,2,0
+0c8efb9abc0724a0a18bea0d7a64409973fc1e69,1771445079,plugins.ceskatelevize: fix sports streams,1,21,3,0
+64e9addb7bcd3ec4626e415038123aeaa2d67c7c,1771097712,plugins.filmon: fix HTTP error handling,1,1,1,0
+0595de7f53fd2c7c373b32208f5abd98678ce539,1771097712,plugins.openrectv: fix login validation schema,1,2,1,0
+b0ef8dd1a943bd13b12648d1e2d0330c183d1120,1770833030,plugins: fix stream imports,3,3,3,0
+b5f77e84c70315a56f46f2091f205049f53c6c23,1769863442,stream.dash: fix missing repr in worker's reload(),1,2,2,0
+35fe67a8cd039d6b7104f959648e998c0cedac9d,1769716434,utils.parse: fix unsuccessful encoding detections,1,4,2,0
+c4cb548f3817a7f62942198b7c831f023a5fa01e,1769455321,session.http: fix ipv4/ipv6 option unset logic,1,9,2,0
+1cdf1d3e867c13ce610dfbf727b7365961f356dd,1769455321,session.http: fix lost interface on TLSNoDHAdapter,1,0,0,1
+9b5b8066199b4f5d25249fefaa0302753c9b0db9,1768909095,logger: fix LogRecord func+sinfo init args,1,1,1,0
+35fdab2d0b6e2de9ff19da94a278b62f0aeae4e5,1768706493,plugins.youtube: fix live streams,1,29,8,0
+6c5cc774fb4f0f8ac1c0e9d5078a5b98f1925e1d,1768304481,plugins.dailymotion: fix 403 HLS playlist response,1,0,0,1
+c2a8c00d7e068918bb74584b9f1b8c10fb630935,1768225997,validate: fix various parse validators,1,4,2,0
+034e7e2faf62a53081c4ce22c5f0b47c8f3f606d,1768225997,validate: fix length validator,1,3,2,0
+8237455ba340f1a0a7b4bd43a84cb956af20588e,1768225997,validate: fix callable validation,1,1,1,0
+4442c1b1c909a5556676feee71c060bd1c4cd5c4,1768064734,stream.dash: fix DASHStreamWriter.write signature,1,2,2,0
+e5714ecf76781fed9714bd03a075195770d9d506,1767790191,plugins.pluto: fix urlmatchers,1,3,1,0
+f5ca1fb40a504f81278f118670ad3ce8b8b0513b,1766878171,cli: fix --stream-segmented-queue-deadline option,1,1,1,0
+b224e16600ecdc7cbb8527f6b1f98d62ed2d95a1,1766085993,plugins.soop: fix return_type for lg_cdn,1,0,0,1
+d7f616b750475431b31a2d4191c38172447bbe2f,1765317397,plugins.twitch: fix clips GQL persisted query,1,1,1,0
+ad219e9580fca31d952137c47e0b1c2c424ddb04,1764186389,stream.segmented: fix _queue_last attr init,2,3,3,0
+4214bcb8c87f695835b0605c7869a9416fda35ad,1763394510,plugins.twitch: fix redundant ad trace logging,1,3,1,0
+35627cb3ab05faa59a4d54b6abcb926762d29688,1762822435,plugins.twitch: fix clips metadata,1,34,4,0
+d4f13f64c43825a06344f8402b95b3b4b3418dbb,1762820641,plugins.twitch: fix live stream and VOD metadata,1,4,2,0
+ee1ae72a4698aa97cf3a2ae419f454e121359d55,1762597863,plugins.goodgame: fix plugin,1,68,4,0
+6f032370eb012cc5e83813a185a125da85f9b9cf,1761490356,cli: remove unneeded Path.resolve() workaround,1,1,1,0
+e9887be9a065eb246314f27bae088013f6ba6ad4,1760775424,plugins.btv: rewrite and fix plugin,1,31,5,0
+f5fbc136c32c401dfe9c814c70d56a73b3ecaad8,1758024734,plugins.aloula: fix livestream schema,1,7,1,0
+a0799d1bda195261f1c107dadcbcbac970ebb269,1756925156,webbrowser.cdp.client: fix page.navigate ret type,1,1,1,0
+24a33dc37e35533c018e72cd89a617890609c7fc,1756019753,plugins.lrt: fix channels schema,1,2,1,0
+417bc7b3592a19d4e28b881c38f9f58a00c8aa80,1754743669,plugins.mediaklikk: fix player data regex,1,5,2,0
+554a8536515f63e1811af1efb661af628d51b700,1754680943,cli: replace parser.error() call,1,3,2,0
+449f8c06657bd86158a6807255cffb000f83a838,1752421448,plugins.lrt: rewrite and fix stream URL schema,1,5,2,0
+1ad539be171830614717591dae34e8cddd1d4b2f,1750875513,plugins.goodgame: fix plugin,1,17,2,0
+31ae9f8ed4c8d11eb8f48b48dfc5b63461b714e2,1750414051,plugins.twitch: fix clips validation schema,1,26,7,0
+987c4176f5d23efb845a0c0b884eac926e650d47,1747938484,plugins.tvp: rewrite and fix plugin,1,58,8,0
+b9c4cc70c2e51ae88ab717440ee66721f3f8d2a2,1746303742,stream.dash: fix LookupError on period selection,2,3,1,0
+9f2d76e293551f6a025da53383ec461eb9dcc908,1745940512,plugins.picarto: fix schema and multi-streams,1,16,3,0
+8f330ba5bc82f58adfb1c07a86c6b1923f16106d,1745337191,plugins.twitcasting: suppress HLS errors,1,1,1,0
+2c353efa8520ec006e3d15df7790f3734ca0749b,1744389276,cli: fix ZeroDivisionError in Progress.update(),1,1,1,0
+c6528dae14b62fbadbc4519f8ceb8902df7354dd,1743443622,"plugins.kick: refactor, fix clips + 403 API issues",1,104,2,0
+49e5da18481249ae923e3cf74b279992e998a60d,1743074508,stream.hls: fix media name cmp in audio-select,1,0,0,1
+b8247ffb1a26289039d8e5c00e4d55c061d0c373,1740825987,plugins.euronews: rewrite and fix plugin,1,76,6,0
+9705129c764cbcaa77923ace6dd630dfcc37bc42,1739918709,plugins.tf1: fix stream matcher,1,2,1,0
+9a80290097aa107c225fb1ce128056cf46b9bf92,1739363931,"plugins.pandalive: fix user_id, update matcher",1,8,3,0
+e0eb8a675784d9c71eea8358070f7de66f85c2e6,1739106306,plugins.tf1: fix help text of --tf1-password,1,1,1,0
+0c6cf54154a0a0f88f684f66517d37423444ebd2,1739050728,plugins.pluzz: fix video ID schemas,1,48,7,0
+9a4e937d5961049a7796486aab934daf4c58cbac,1738591767,"plugins.nos: update matcher, fix validation schema",1,2,2,0
+7d79cdc77daa9f746a3fd5d2275f181202d536a1,1737242853,plugins.wwenetwork: rewrite and fix plugin,1,86,13,0
+6458f878255c275def67bf6e4287a25e8152474a,1736799425,plugins.ceskatelevize: rewrite and fix plugin,1,151,5,0
+ec30251e88e6f080876cb186f9edbf8ee24c4bd6,1736195596,plugins.nicolive: fix mfa login,1,3,1,0
+0c9536441ff25042f794f2bc8d550fbd0b30be1f,1736186569,plugins.kick: fix 403 error and VOD URL matcher,1,1,1,0
+f88dfae18f330659f69d6deecd3cb3e8bb095406,1736094164,"plugins.tiktok: rewrite plugin, fix live, add VODs",1,70,3,0
+794d96dd53f741e1466cf4b35dd51c26c69783ff,1735518262,plugins: fix broken matcher capture groups,5,17,6,0
+bf971e8a8f052f57ad9c2f7871ccf878f8b10008,1735488225,plugins.dailymotion: fix matcher regex groups,1,4,2,0
+edc47173ca5f7b76baa9f40f64069515b2b0c79b,1734196522,stream.dash: fix base_url input,1,5,2,0
+eb2fd5fd5a300e21274b64969481a91fa1b10a66,1733297463,stream.dash: fix segment duration in timelines,1,5,4,0
+64044625a54ff436921cf43e9998bafd55d1d681,1732949250,stream.dash: fix missing FFMPEGMuxer.is_usable(),3,10,6,0
+b2e7ef45ef9f5d717e6a0f366fd24e5f1d293f09,1732616600,session: fix incomplete resolve_url() docs,1,2,1,0
+90947b230bbefb3c68deda537be24cebf0a99a07,1732136431,stream.dash: fix joining baseURLs w/ query strings,1,1,1,0
+443cb5b6118539dfc0bf7c8747a0a6f32994d888,1732128909,plugins.welt: fix schema,1,1,1,0
+0b3b22fa3504cbfd998174cb2f2ee3ec70c4ab3c,1731866234,plugin: fix shared arguments in inherited plugins,1,3,2,0
+3327cdfe95eee2e46808412169016d4f31e52813,1731866234,plugin: fix shared matchers in inherited plugins,2,9,5,0
+50c6be3a940dca62e17ffc6ec965887a29ecce88,1730659519,cli: fix duplicate dependency logging,1,6,4,0
+aa2b4943379a15f8db70f212fedbcc6193f56182,1729797396,cli: fix URLs in usage and help texts,2,2,2,0
+d75341ab1eef76958347e0c7950433403be567c5,1729686323,plugins.ruv: rewrite and fix plugin,1,89,11,0
+269b2a66d5e804103b549356fb894ac479f3bff1,1729457795,cli.argparser: fix shadowed variable,1,2,1,0
+0cb18f40e78918730f101371e13465de1a8df1f9,1729457795,cli.argparser: rewrite and fix help texts,1,100,22,0
+2b523637be39beb0c89c42d82f104082d0b7a6ae,1729346753,plugins.soop: refactor plugin and fix issues,1,106,13,0
+23a98cc5c543fd2456a189d794ff135008e50bf6,1728656201,cli: fix errors on missing stdin fd,3,9,3,0
+50c38195c5e3ccea5a0baf0255e263fdb7a20c5a,1728317685,cli: fix help text of --output and --record,1,2,1,0
+05072640ebe4598b94223e3917bb044f8e86c7c8,1728254628,session: fix --interface on custom HTTPAdapters,1,2,1,0
+1e074ba54b7e33e4e9fdc323d3ffa8fc7580d374,1727519257,cli: fix passthrough without player,1,0,0,1
+c22bab6233f89efa9a091c5d736e7c7b58199970,1727477385,session.http: fix custom SSLContext + verify=False,1,0,0,1

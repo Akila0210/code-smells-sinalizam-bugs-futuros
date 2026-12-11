@@ -1,0 +1,2 @@
+zerver/lib/event_schema.py
+zerver/lib/sounds.py

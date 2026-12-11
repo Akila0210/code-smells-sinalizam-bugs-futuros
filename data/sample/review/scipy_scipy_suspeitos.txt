@@ -1,0 +1,2 @@
+scipy/ndimage/_delegators.py
+scipy/special/_precompute/expn_asy.py

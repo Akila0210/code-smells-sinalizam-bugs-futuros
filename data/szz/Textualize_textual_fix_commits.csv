@@ -1,0 +1,277 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+e02c6cc01461d93141e9ef5dac5a6f029c6ef616,1782361354,fix screen padding crash,3,9,4,0
+508dbbd2a619938c7c3b17e4129b4d612f1b7f25,1782197979,Fix parsing multiple keys,1,27,12,0
+913f5d28cd4aa423f5d9fb9a967cebffa41646aa,1779087109,test fixes,1,3,2,0
+6be292c40f04432e77d9e4c3618471bb067c4f9c,1778839057,fix space,2,10,6,0
+35452692c46be734b4332dcd02bd187407756a0c,1778660702,fix markdown context,1,3,3,0
+dc9653961a525ce3edc125742e8261193d77964d,1778497045,fix shape,1,3,3,0
+cccc299e06cb894862983283f85e1242aea79bf7,1778317464,fix ordering,1,6,1,0
+21c1776f7fee051ae53d01674faabcb5bd9609d4,1777958677,offsets fix,2,8,4,0
+d77d0e744dfeece6118da0abfb0bc51222adb3c9,1777213370,fix tooltip remove debug,1,1,1,0
+12a52d9e24f1d47eb680e814527fac6ee004e573,1775368665,check screen error,1,3,1,0
+c349351edf426ac2a69e93e72c9cb04239cb4cac,1775368215,test fixes,1,0,0,1
+04793617a00af2721226086b29e38d67da9d10b2,1775212876,Fix size error,1,1,1,0
+da835deb8a3cd2f3ce4c2c058eb5ce40814c6baa,1774753409,fix selection disappearing,2,3,1,0
+a211e1e6a317246c042fa05bdcb79646ab930aa2,1774600835,test fixes,1,18,2,0
+d4dac52c8a332b5d17ea85057ed2f575241c8d08,1773115751,fix on complete,1,3,1,0
+4413df00bde0ecdbffce947494febdca7a833aea,1773052057,test fixes,1,4,2,0
+c257c6cc0c35c9a5f6b5b8225c766f5e62ca7c88,1772566747,fixes,1,8,6,0
+83dc54bd483b61a38ec8db615aa32d51eee33d98,1772204836,fix(pilot): expose button,1,4,2,0
+c8758cc9dcbdf9b7e020e7e3e5df4997493a1239,1771253141,recursion fix,1,1,1,0
+06a295a3e382bf4555a677090712b350dcc07b7e,1771179230,fix visual style caching,1,1,1,0
+267749b7cf3f54763320e1e1ac5eb42afe6128ec,1771077374,test fixes,4,14,9,0
+a06a834dcf031fa9220620e4139027d88cb33bd0,1769778336,fix out of bounds logic,1,1,1,0
+5b4ac03b36c80e4c8586a333da2566f81ff853a7,1769707388,fix tests,1,4,4,0
+a8cf1f7bd932bf1cfc447ee2033e2606ad683938,1769362301,test fix,1,1,1,0
+63efa67576fe97c606e463202fb9e71390efe7eb,1768492249,fix tripple clicks,1,1,1,0
+c933d944d75cdb9b9aa4f11101efacbf9b843d59,1768039079,fix doc,1,0,0,1
+acc23e2858a65b40cae91c9e980a580b81d24ca0,1767961122,actual fix,1,1,1,0
+4dc485fe8c299ae410be9a148b6726ad4985567d,1765106527,fix dim,1,4,1,0
+b74158a5427e51fc0a7f48c238c27661b6908e02,1765039354,fix early loading issue,1,1,1,0
+5786113e0ae5e136951343e103c8fb7cb4be4beb,1765036740,fix alt keys,1,1,1,0
+edf42f3fd6b96f1abbe7ac437cecdb91ce82a6f3,1765018689,fix return type,1,1,1,0
+dc6313891ad280e1d8c1f12a1c862ebc42b02075,1764954907,fix: remove `CollapsibleTitle` from `textual.widgets` exports,1,2,1,0
+56d7314672e455f51548f67b9c8fa24f0d7de03c,1764929786,Fix Input cursor visibility when in ANSI mode,1,1,1,0
+7592e8a6ba8d457dceb361dc9c2c2f9373148b52,1762951429,Fix double mention of DeliveryComplete,1,1,1,0
+ea8d69bf7e4355be3e36d0fef9ee5361c67ccbbf,1762793797,fix textarea scrollbar refresh,1,1,1,0
+a6ace862db29daf1c9a011665ba1fb62fd3e0e6a,1762623013,fix hover flicker,3,7,6,0
+16f0ac2bdc49d4f1dc8823122082cdcf6c2b036d,1762189658,fix prune issue,2,7,4,0
+7642f7798cacaedb057959f2c57c332a3ee5a716,1761685687,fix(text area): fix cursor display on wrapped line,1,1,1,0
+8bc1c65cba95db3f44ffd983bcf45f727bb1bc41,1761123913,fix for selecting cells,2,4,4,0
+49fc78d2a2cd93ee97058a247362ceb53b2ca83f,1759672379,Fix type hint aliasing for App under TYPE_CHECKING,1,3,1,0
+bf1d975c5ccaf75d30d5c6c7a8fc96299622a9ab,1759151631,fix wait_for_refresh,3,5,3,0
+43970ae19823324d18c0986cba2e38402a7cf6e0,1759087877,better fix,1,3,3,0
+5858acbd5078b56c75586bb47ecd0ca2b47bda37,1759080421,fix for setting the theme early,1,1,1,0
+5e610153b070acd408525714c116b7a7f32f3300,1759076731,simpler fix,2,6,3,0
+b4e0833a0fb5f43ebffd8ca7185439d72db67e20,1759075734,fix for progress bar crash,1,1,1,0
+1736cd1c09433b93c83460bedb7fd840dafc375b,1759060494,better jank fix,3,7,6,0
+1bdf38a34c05aadaf6f7cc490838c8bf8dfb63f3,1758745714,hover fix,9,41,14,0
+6bfb7e8ee683a78644e6683a1358cb790f606c4b,1758358296,Fix `DataTable.header_height` reactive visual glitch and crash (#6128),1,0,0,1
+8e67ce25d47031eb5d7232d38bb4463cd24f2423,1757239136,fix issue rendering strips with missing style,1,2,2,0
+2e2d5d588d1b57d159b052e5bcda44ee48810383,1757180307,fix stack error,4,3,1,0
+df7a3043ccc8ad6aa396271ddb8b6f9a04de6778,1757064575,start messages fix,6,4,4,0
+4474bbf67b334ef03334a5b8311b15e882590435,1756475991,fix(app): restore prompt correctly when inline app exits,1,3,1,0
+d7e91683d14586db17e83427d11a6c92d636925c,1756402868,fix(app): fix garbled inline app output,1,1,1,0
+0f1358319e186031ccc7eaef00c70bba1c2cdf7c,1756390535,fix(header): add compose return type,1,2,2,0
+132d56ecb6f4f2a22b8579791419fdd0227ae454,1756372702,fix is_odd bug,8,118,28,0
+0a5a540060fabb900939156f8854ec1aee68abfa,1755365799,fix test,1,1,1,0
+3d62d7d0d392bdd0cc93bed1284be6d264ae2cc9,1755365624,fix code editor,1,0,0,1
+4a203e92d61f4e908d7c3fe8d99ea0d184b537b7,1755364859,fix stylesheet update,1,0,0,1
+1caf75569e65d3d02c31cc71d950609092e6edaa,1755290647,Fix handling of Home/End keys in tmux,1,0,0,1
+e526daf945bd04abb5e61b36616530ad227e0fd7,1755091994,fix content setter,1,0,0,1
+7487410c9b554683dff1d30e4ed0904d187696ec,1755030273,fix for pretty,1,18,8,0
+ed69073a79c6bc756051ad3052c2890690dcacfd,1754908501,fix(pilot): fix missing return in double/triple click methods,1,2,1,0
+8431b9c8ec73a2c54db91e9adb5bb5273a48d736,1754421081,fix(slug): remove all Supplemental Symbols in slug,1,1,1,0
+39d95f69ee6339c54c49ff4f121203f911bcf06e,1753460152,fix last parsed line,1,1,1,0
+4d141b7ad3e5c4b352e9d32aed82dd96f149cd7b,1753459458,fix for table of contents when using markdown.append,1,29,9,0
+b32fff454a73b6fa9fc98929e0b7269171997329,1753433352,doc fixes,2,2,2,0
+56781bb849b8a7181201a57165a110fdec5ed101,1753425482,Stream fix,1,3,1,0
+6f1595b786c7549c046119d246f108f1b1be5eb1,1753425482,Fix for keypanel,2,3,2,0
+01aa3d33af54ed5ed5261edad7986be607bc698e,1753425482,fix source range,2,12,4,0
+312e5bc276b426b59fd31fe9c4534ec9909f6a1a,1753389179,Stream fix,1,3,1,0
+947ee5a191ac37100425edb953bc40511fe1006d,1753374999,Fix for keypanel,2,3,2,0
+8df2db8b089be711b1b2efde650d66bc3c331ca5,1753208104,fix(document): fix point range in query_syntax_tree,1,6,2,0
+4a0915d6fc6418b9b6184e4971755d4df9c0877c,1753191191,fix(tree-sitter): remove name argument from Language,1,2,2,0
+63af2661647a7149bfd2ad7ed71793c820a83046,1753028568,fix source range,2,12,4,0
+98afc2214b8ab2f3cdf995d8f1da32d44c763c35,1752931314,fix(text area): fix stuck background with `css` theme,1,0,0,1
+faab42d2fd3d0d4cae26fcf1ee40afdb85b250f3,1752692417,fix highlight,1,1,1,0
+fb062bc78761e5c9f51af639710068b926f6e9f2,1752596266,viewer fix,1,2,2,0
+9788045e2d6d036229551a3285de68d0e5042c8d,1752590509,fix initial markdown,1,4,3,0
+c1c19d2186e030ad69d596ccd7c066edd9931a6a,1752583104,possible fix,1,0,0,1
+51eaa06c79c7d0d7326e6ade22d9b15fcb54927b,1752501818,"refine markdown, fix test",3,47,8,0
+615163c23110da52224bffc2b182676718dfad2e,1752482389,fix edge cases,4,5,4,0
+2302516182e087aaee1e682a0742b4e1a8ab884a,1752310944,Fix truecolor dim style,1,2,1,0
+03b94706399f110ff93fa396d4afbc79c3738638,1752309366,fix error with selection when widget removed,2,6,2,0
+5b2b9fde3116fddbebf5bbfa81e72718c215bd88,1752134547,error messages,2,4,2,0
+8d599f98eae34872d402af899f109318e6f2a229,1752134078,error messages,2,6,3,0
+bf309889b4b2c22440ab16d6b5299d61ead5f38f,1752133820,error message,1,6,3,0
+e4197852806f20d18eb8eed94d5e3a2fc94cf0e0,1752133156,fix wrong type,1,1,1,0
+2469cf69261ec6d275bd279ee65c569ef7eb7876,1752132732,fix getters,1,4,4,0
+d7449c12aa207f6591736c4e674a1a40f27253cc,1752070322,fix: fix regexes for mouse escape sequences,1,2,1,0
+f4ef270f0621205f0f2d33e7ecf24d638c471b85,1751918521,Fix keyline glitch,1,0,0,1
+2af8f90d108ebbab76a9dac53d4d55543e301084,1751730383,apply theme fix,1,3,1,0
+8dbf0cbc82f85c2f97c4a4fe7e95daee5fb288ee,1751709076,fix gutter,1,3,1,0
+b729177680d06acc52578a181094688e67d9f41c,1750782345,Fixed CSS transparency bug in _style_properties.py,1,0,0,1
+4653f306c7efd5dbb2168828951a72ddb20f040f,1749137044,fix(text area): set attributes before calling _set_document,1,4,2,0
+6e36e9e93dfccb3353e586638fe28da78409d205,1749064816,fix(text area): fix initial flicker in rendering,1,1,1,0
+1df4fc43261b0b60bafd926c5f35f659b2309875,1748699986,f3 fix,1,6,2,0
+b148ab2aa9012c60632a6e0aaf2db5465b7a9b34,1748008864,fix(input): fix invalid cursor position after updating value,1,0,0,1
+54f420a384c17f6dcfc210b12e18ece32ea0f642,1746230907,Fix vertical_breakpoints won't work,1,1,1,0
+3745bbe9b8765d066476699b85e49df51a77ca05,1745687334,fix(button): prevent text selection,1,0,0,1
+bf5774f09fa4ed9559a73bcfc0b36da01dfe0c73,1745308653,Fix tint,2,2,2,0
+2df93d580b0bd82d60529fa0bf8c75f1baad0bf2,1745229420,Fix doc markup,1,1,1,0
+3003ac1d1f8f4eb066df27267db76401653a013d,1744446901,Fix a crash when setting a kaymap before app is mounted,1,1,1,0
+13be3739498d979b7f820e26d7082b52b0995bec,1744384657,Fix allow_focus,1,1,1,0
+5fc41eb58b1fd1d02f0cccb350e16027add893c7,1744383439,fix allow_focus override,1,1,1,0
+a2e8566411633ee77d1480ffb4da5cc3a397d994,1744369269,fix scrollbar refresh issue,1,4,2,0
+d3c5e787b21fcdd883153c6bb3a0eb63172066d7,1744299467,snapshot fix,1,1,1,0
+1f83f3ffba8c420759c933d2c5f4ec11488c6e45,1744291063,fix(option list): fix size when options cleared,1,1,1,0
+41a002080acf3c37f361c5a97a267a90c10cd220,1744286088,fix(option list): fix size when options removed,1,1,1,0
+fadefafbd37c16580dbd13216c12ed07cddfed8f,1743694884,Fix for auto height in collapsible,2,4,2,0
+3476b0a3110fd682566346db0907b280c2393279,1743514070,Fix for refresh bug,2,1,1,0
+55c5dea019a4252eefbe78a229fe4a0533848c3a,1743085900,fix table scroll,2,2,1,0
+415cf26b51fe481fd0cfd8ef50d305bc86a66869,1742902889,fix(log): add missing scroll_end to write_line,1,2,1,0
+180c52fe2b505bf328de4e4e539a29be3332f1c8,1742829781,fix for rich renderables,2,2,1,0
+bf4e0b9c62d9fec236db89224aaf2450ccf07c7a,1741951750,Bugfix Select.selection with no value selected,1,1,1,0
+fea87752200c09e76d243041bb962d05b1480340,1741773927,fix clicking on border in line api,1,0,0,1
+fe954735ca858bbff0f89109d88a98dec0de4fe9,1741512950,fix(widget): prevent click selection when allow_select is false,1,4,2,0
+04ba568b3dac92b764aaddb4a56b63eadbd79ce4,1740502206,fix doc,1,1,1,0
+17b4f429bc70e36a6c2026b7477ec2161f527e08,1740423226,Fix for fuzzy matcher,1,4,2,0
+a0969a67425a45fa94ff649a9908c3d1ebb13b48,1740381065,fix: Re-defined variable ('match') from outer scope (PLY-W0621),1,2,2,0
+02cbf0dbd659027e9675acbaa8603b815ce53690,1740380869,fix: Multiple imports for an import name (PLY-W0404),1,1,1,0
+950bbcc635122ff4b919bcadade78f041dc0afef,1740227643,fix index error,1,1,1,0
+465948fd34f2973378d066ae775a0e65bad511cd,1740166881,cleared tabs fix,1,1,1,0
+fe5fe7a2e8f4759753e11417401ea1ceb99e151c,1739819789,fix(border): fix flipped title colors in panel border,2,2,1,0
+baab54ccbeac86d913b2f9ddad562c7466fdede0,1739813910,fix for auto heights,1,0,0,1
+14afd4308fd7caca199e62a431ea8afcc323751d,1739809224,Fix detection of iTerm,1,1,1,0
+14532fb4aa65a5a8691649203d6c27d0aaf2d7a8,1739792675,fix smooth scroll logic,1,12,4,0
+4f40b62fb0ac0eae986d566bd4dc7e701ff1cb51,1739735036,fix options,1,1,1,0
+ca477665837402e7618460e3ec8daff9c698a7d0,1739719003,fix ol,1,1,1,0
+752b4ae24041302823541cf6e2e4677a43e34d1c,1739443444,fix dismiss,1,1,1,0
+0d2f74d4173990a073199ad7738e674b6fc34ad5,1739396706,fix refresh jank,2,6,6,0
+f24522615f3579b0bd09e0a05e95a8eeec2e0368,1739380222,Fix OL auto height,1,2,1,0
+75793ac8ad886f051bb26c1d0a77b1b717b9d91f,1739289831,fix for wrapping,1,3,2,0
+b433c0c3adfdb5aa19e6b5334941fae25ed510bf,1739286175,test fixes,2,21,5,0
+661ffd13ceb74471e0a405683a1f6035bc08a89c,1739217763,style and components fixes,6,112,23,0
+65eeb657425d26577f88f2627ab504e3989c255f,1738942462,docs: fix references to rounded borders,2,1,1,0
+bba0b4f466cf3756b6b845958b9ccd382bbeabf3,1738597901,test fixes,3,5,2,0
+649abb5d18e72844aef00bb3a3d4fac8e4f66244,1738584971,fix dim,5,11,5,0
+79734eef5255b5f9b996d9d1afae1b165ee6d49a,1737731898,fix for content,2,5,2,0
+ed79ffdd57599978cf5ac08629efb45ccc0751eb,1737573362,fix percentages,3,3,3,0
+48815bf3fe5d39f555544bfcfa86841057738fe7,1737559040,fix test,1,1,1,0
+b055673eda57f402362bdbbb831739ddbdc448af,1737221326,"test fix, fix outline",2,3,2,0
+7ee190b9adbc87d3acac62da5b992493ce72dfb1,1737149782,fix(datatable): simplify default css,1,1,1,0
+bc651bb0c2c91bae9e00b70b2a69687d702aab2b,1736520558,selection fix,1,3,2,0
+523ca0d377e99f367e79bfeb53f6b377427b4fc0,1736514211,fix exception on select,1,2,1,0
+53dca5dbba8ee162fa3588ab0503df6f3fbf4efb,1736510740,fix markup false,1,2,1,0
+8bb22917c0aa3e1102caa7c7794e8122ab24bd59,1736413767,fix(scrollbar): fix background alpha optimization,1,1,1,0
+f426c16366f79825223f8163c14a3a6ab403e3d7,1736373995,fix busy loop on lagging timer,1,1,1,0
+80175f0997eaf7458886b861dd226b16524a0fe5,1736360803,fix for datatable in collapsible,2,2,2,0
+70aee154d6ee5e770c014b670287d24d26ef342a,1736359904,fix(scrollbar): fix scroll background opacity,1,0,0,1
+3053f302b9f5c2faf45f828581619de0c386f5b3,1736257284,fix line api resize,1,2,2,0
+f7af710861357b15c13d1c5317a45a9c56ae7042,1736006722,fix snapshots,1,3,1,0
+458a8e5b540ac0a15ab4fd05297b0e5a82a5a4c5,1735992143,test fixes,3,11,6,0
+49d2a85d77001904a22d1e475bfd9bc05863a2bc,1735926099,test fix,1,16,5,0
+ccd54fd1bbcb17352181715de23a529ea7a81c37,1735812991,fix ansi,2,1,1,0
+de5dc5c94e994bbf94d0efe3fc4bd9a0308aaee9,1735665597,fix center align,2,0,0,1
+dcc24eae829b45a17a8c77ff312dba8281f580fc,1735590782,docs: fix 'into' grammar,24,7,5,0
+8bf172c491d9d58d6a191779e902c28c62d4d1ad,1735506638,fix grid sizing,2,1,1,0
+f52567df508bf73c5d05c2fba37cb952135b7933,1735506591,fix(stylesheet): fix last-of-type,1,1,1,0
+97d43cfa2a31c6d00060e3c8bad4b812020c20a6,1735506568,Fixing pilot times argument,1,1,1,0
+cb48fa9210109adde2151fbe0816c9e9deaa2d35,1735466709,fix grid sizing,2,1,1,0
+f9e27c39f175fec51ff0cd71fef525bc90192d56,1735319618,Fix the description for the left arrow key in ScrollableContainer,1,1,1,0
+5161cbc6ff49ce92e225ba71ad7372cd0adff86b,1734978701,fix(header): show command palette tooltip only when enabled,1,1,1,0
+43654deb92d27afc63e97b06c2afcb332d41d668,1734354541,Fixing pilot times argument,1,1,1,0
+fd79807eb7382e92233cecb2bf63327ac4ecb816,1734020830,fix(stylesheet): fix last-of-type,1,1,1,0
+8b2f056d66b82596c40121756a4aa56ee5259d1d,1733661406,Fix alignment in auto container,1,10,1,0
+004a62e4bf24d3de42ea027479c779609ce43f63,1733501205,fix key table,1,1,1,0
+3d21493d5b5d94a4a40d26f9c2a381050ca37e5e,1733416560,Snapshot fixes,1,2,2,0
+5c456566fa416a475e36c8c073901a7d344b7af6,1733397395,Fix scrolling with double width characters,2,3,2,0
+64adf927d095537002dc2567f0fc189c7854db46,1733396818,Fix MaskedInput,1,46,3,0
+02c67bf072fd1d5b18a95e13c8b950d4e6a94820,1733395606,Fix accidental multiple cursors,1,0,0,1
+0e0ca7c4f6224bfdbf65aa82c694d94130c682c6,1733335608,Fixes,1,37,7,0
+04b91048c72680db9b6db4990c26ce468ef731ac,1733243755,fix tree control select,1,0,0,1
+74bbf1a8131df1924f6f0c85fd5e5bd08512ee50,1733226801,fix selection list breakage,1,1,1,0
+8c4b1e0c65b64aa0d1f174e0ad824940720bc48d,1733157867,fix css encoding,1,1,1,0
+2acbc64d2b12836ae5612fb86a765e61f93c0bba,1732992581,fix select highlight,2,5,4,0
+a27210576ce2bcb0eebe3959c58637ba337277f6,1732983043,fix select,2,3,2,0
+faac1a3207e7d1e55f671f796d82f6f27e112bc4,1732983043,fix refresh,1,2,1,0
+bd3eef78e4490f6c41560612f70a9e634694ca19,1732979428,fix select,2,3,2,0
+2647d548f3ebc6e26c08a52b0dda3932bc99b096,1732978431,fix refresh,1,2,1,0
+8c8057b5b5fb1d8b9a66dc2ae1c975572cd3a97d,1732809652,fix(listview): update index after items removed (#5135),1,9,2,0
+79df474d1407a895420029de061a0bf4e21a3c65,1732804817,Fix ListView styling (#5304),1,8,5,0
+4b79e88c6680ff1aa9e0971ae34919e2688d55f0,1732638968,fix anchor,1,4,1,0
+2b9dee032e83604f1d5bebc0cd1f7000906713fe,1732480030,fix auto width select,1,1,1,0
+0d30e809b3c1961dbf1eab7493f7b7cecd7ab9e3,1732467326,fix for grid plus offset,1,3,2,0
+7279db8b77990d8b6ba5063fc86f15db54fb5999,1732449216,error message,1,1,1,0
+c0dc60b9f21acfc00ac542017665bc92766653be,1732205501,possible fix for option list race condition,1,4,1,0
+e60de71aac33f0f2ffb2e78c25376408a27ccad6,1732205112,Fix select constrain,7,78,12,0
+1aaa06978686c338269c9cd03b656edcbb82732d,1732111761,fix absolute offset,3,6,3,0
+fd1acb95776eedb5a90023a54c54a040f4acbcea,1732033595,fix broken styles reference,3,6,5,0
+ff061d180d985d127cced8b78cdae3d930e5eedc,1731939743,fix placement,1,4,2,0
+4c805bf4424bf151f924d84f7d800738ffd10a28,1731938633,fix for spatial map and layout,7,31,14,0
+98172d626e14af2f66f342c5aa800f9d8d7114d7,1731690737,fix(text area): fix mouse selection with tab characters (#5237),1,1,1,0
+a0d458789df52174c9dea99e95c506996fea3285,1731688926,test fixes,1,3,2,0
+d31b373d5d3301012507620823efe55f0d3a7bbe,1731618271,snapshot fixes,4,7,7,0
+201f106055be3de12eee9147d4313e2a74595b77,1731609556,test fixes,2,1,1,0
+d942e521400e277efda2a0dcff80cbf54cadf148,1731605637,"Fix snapshot, record theme_variables on App",1,1,1,0
+e82f6d5e5ef142fa228d107b6503dfd383c70444,1731600540,Fixing extra spacing between tabs,2,2,2,0
+7914cceff08cfc2bd527af88790786a0839531be,1731588428,Fixing switch themes on light mode,1,9,2,0
+1c909aaa93258753975d401afea76b80a9f1b043,1731586068,"Simplifying CSS, fixing light mode toggle button more",2,18,3,0
+a2407f9377b7d6c578909facdb1fbba92cbd7bfb,1731584344,"Fixing more CSS, particularly around the widgets which involve toggling elements.",4,58,20,0
+81bb260f8c19e23616340c6c2807c4b45784ff5e,1731531990,fix(tabs): update highlighting when tab removed,1,0,0,1
+b35b12872af21187a5cab4f2bdfff406476b0596,1731513553,"Improving textual-light, border fixes",3,2,2,0
+a5a6edca825f7905694d557b31249a485ba589aa,1731425086,iterm patch,1,1,1,0
+08c80b9063fc735e53b00f377edc4c0910514e9c,1731339831,fix defaults,1,4,1,0
+8905b661ccf4977914c8284a84b01b9f721581f1,1731330157,"Fixing snapshots, updating toasts to work better with themes",1,1,1,0
+fb7fb60574f5a338fde0ab7963e4d08222da46b5,1731328195,"Various DataTable style fixes - fix text colors, fixed header styling in themes",1,5,5,0
+c72ebcff6dd29667628c5542b7ce1f98a0c8dbb4,1731271676,fix border style,1,1,1,0
+f8b7daaea6d70f8176a77be1d99ec490bc1c202d,1731184208,select fixes,4,14,7,0
+bb20493838e006e1f47a4fedfc040a85294ab391,1731162851,fix option list content,1,17,4,0
+783b085c574b6e9481b3477cbd0c587ec4d3bb0c,1731098265,test fixes,3,5,4,0
+5d6c4d6d7ada53c143f6da0dc6deb01c21985dd1,1731064173,"fix line wrap, rename event to message",7,34,16,0
+a3fee688bbf7e0838f89c20068138c8b6eff8e17,1730975161,fix(help panel): prevent duplicated key displays (#5066),1,3,1,0
+b4f83474539ed6feba8ffd09984e2f983a57e22b,1730758740,fix: missing f-string in App._parse_action(),1,1,1,0
+29d0087d2cd394d663d85b6c333c304d2e3950f4,1730381270,Fixing RadioSet styles,1,14,7,0
+378dcd950e3a1d0bba0b194ebba64a5da31735be,1730307108,Theme fixes,2,10,7,0
+51da5cfcdb9526a89fe45825f8aef42026de8fec,1730299943,Testing fixes,1,1,1,0
+f9cc4b847c01eac1e9581605f642d3b045b7eab7,1730296678,Styling fixes,2,0,0,1
+12a83efa158b1948de8a1a620f0806ff45e7f9bb,1730294139,Fixing ListView item cs,2,3,3,0
+d2c588c90839490610e4ef1329dfa306088f0a1f,1730289183,Tabs hover styling fix,1,3,3,0
+6ec324753168fcfcb6ca77e720f505c81d80f5b0,1730209857,"sneaky fix, don't tell Darren",1,0,0,1
+de64fb8c485d8e3255e4bff9f05310acc8c9f14d,1730208915,Fixing additional variables not working,2,3,3,0
+54c6f78d60b78809c1fe0a648c92be1db4c14c95,1730200609,Snapshot fixes,1,2,2,0
+14159420c01069260fff61bef46f51cfb55a63d1,1730150289,query errors,1,3,2,0
+14c43ef758eb7d989e95edcddbe55eed418e0f3a,1730135910,fixed focus-within,3,4,3,0
+a2741290817d06d20c4208b37adb68842b0afbdd,1730132224,Fixing yet more tests,1,1,1,0
+62d2151db08a97f049db14efaa0945b17a2c32a1,1730128754,Fix some tests,1,21,1,0
+8c8a6add40467903f6124687a7487f3e12417ea3,1730112054,Fix Select widget sometimes immediately re-opening when closed with a click of the mouse,1,1,1,0
+b34be61d13a314ca319119ce800521dd2716d892,1730111616,Fixing Select widget styling,1,20,7,0
+902385992228dea2e1a0f41a10026bc398244eae,1729966894,fix encoding,1,1,1,0
+e76e42921f1f265b506f52431bb926f35083ea27,1729865254,can view fixes,2,7,3,0
+369a83290f79057a787d4279d40bbc3c4f41e749,1729863116,test fixes,2,3,2,0
+f5d6c81a018c89fa0c865ca4d0ed0044370d8a73,1729860303,sparkline fix,1,3,1,0
+f9d9f17fdef075643a093a491a2523950555fb67,1729781537,lazy scrolling fixes,2,14,9,0
+ab02cf75deb1956a33ef5cdcd4361ad0260e14a3,1729765171,list view fix,1,3,2,0
+d005b543717413d8d0199cacbbe24af1597406cb,1729706940,Fix list view flicker,3,49,15,0
+076c1078a90aa3364099a01e2469954d9dc3d181,1729695935,"Theme tweaks and fixes, swap primary and secondary of textual-dark",3,10,1,0
+bc69bdfca7e8bf5b20237e93197dc880e72e4925,1729693432,fix infinite loop in cropping,2,3,2,0
+09b636b257effef15bfd123dfa100e545608cc89,1729693432,tint fix,2,6,1,0
+55f267d7b48e83d7fbd0d8f27591ef6df167ea5d,1729595673,fix infinite loop in cropping,2,3,2,0
+f3271e03ab152bef3623b7f7959c33f3d2abf7c5,1729589967,Fixing Dracula theme,1,1,1,0
+c739b1fcd81d35368a92f8e472311bfaa304e0d9,1729587572,Fix SelectOverlay positioning,1,1,1,0
+0b7cd1cd78a4ab190f610835a56883b2a72a39c3,1729519534,Attempt (and fail) to fix ListView highlighted item style,2,3,3,0
+0d1def6f5481c901128267cb2a7f2e72d6f6acef,1729180173,Fixing colors in select widget,2,5,1,0
+6583c772bd1036cdc69c0d2fdc45711e26ca93c8,1729096456,Fixing theme weirdness,2,1,1,0
+c40c265c12a94fa156d63aa0a4493addd322405e,1729093294,tint fix,2,6,1,0
+c4b57ba09711b6e73899d2728a91b3947c22a9fe,1729084264,Styling fixes,6,12,6,0
+ba8432814e5b64e441b3be064c773ab3b8021862,1729069392,Fixing command palette colours,1,2,1,0
+d17812b33173eadef53b15f0a7131991b28804de,1728985096,Fixing styles on light mode of RadioSet,1,1,1,0
+b36ee03dc9b8afbc8ca0e3f4f730d44130231f46,1728921466,fix fr resolve,1,4,3,0
+4d0c91341a59f04dd5a0cd4ed7f5635b94fa2631,1728919504,Fix CSS in ToggleButton,1,1,1,0
+dd980b825a43770288834e474dea82d26e8f9fd9,1728906011,fix keyline color,2,0,0,1
+0437fdfea95caf76b5ccbdc13fe331f40576c0fb,1728899842,fix toggle button styling,1,0,0,1
+f7626e140e06f113b778b94511207df34036d494,1728896049,fix(radioset): make radio set scrollable (#5109),1,3,3,0
+88b492131cb6e443cac75c6925f11e98d9e389e3,1728566513,Fix scroll glitch,1,3,2,0
+b08a6aa7de8213c3b9c191d86f5bbfef4aad895e,1728561375,CSS fix,1,0,0,1
+6a248beb2f17fe5bae6c4c556bb89667a5c73c20,1728476747,"Fixing switch styles, adding subtle hover effect to suggest which part will move",2,17,4,0
+d619b8094c2bbc12d7718f29a80fd763827405e6,1728308538,"Updating change theme text in cmd palette, fix snapshots",1,1,1,0
+55b03a67dd8c40ec47776f1f7d348c78d7218079,1728246499,fix constrain,5,6,2,0
+edcf7061bcb2a6ec9e1984fd989ef8e8d74191a9,1727970885,Themes and test fixes. Reduce dependence on App.dark,4,20,11,0
+9896ff69c4858cf0f45df1955f1bad702d69da50,1727803222,fix is_transparent,1,1,1,0
+1c91ad6c4ff83dedd08e4d5f735f9663c39cd2d1,1727790856,fix for push_screen called on mount,1,1,1,0
+daf61e7855fbb490b3af3d81d994f81014c6e4bc,1727690606,Fix snapshots,1,1,1,0
+955d6aa5d94c82edce05643b91514e2ad7e2c47c,1727275092,fix cursor logic,2,2,1,0
+ba0b3accfa85f29d9e21433da4aa146aa60a94ca,1727273207,fix inline one line,1,0,0,1
+c7019a36d5e5e091da99787290ffd27870d2c82a,1727272818,one line fix,1,1,1,0
+3096f8ba98e01807340ec9db80b1bd093e8d8934,1727262377,fix tree issues,2,9,6,0
+c025124dc7057ac2bc74278fb47b9b2d47f7ff41,1727194956,fix missing new widgets,1,2,2,0
+88a8bd5d889f16a102b75a89b06f43d577d92389,1727174583,prevent error in constructor,1,1,1,0
+91fd7126465058952ee6f894127522341fe7ce09,1727115146,fix error exiting inline mode,5,3,3,0
+7c5b7823f302ec780c1e749d6c280c49bf0be5e4,1727100027,inline fixes,2,4,2,0
+cdacc36ca7e7fc9f76bdcf682114334be2bbe766,1727094944,disabled fix,1,0,0,1
+c4114e5c6dd75d111a5cc943e571c51860f42ec6,1727090830,tree fixes,3,1,1,0
+0687c53c90f5fb70ee39d45febb5f1d5c5cf3336,1726840814,f string error,1,1,1,0
+c83d22e5016e3402a141c8685828a7d99689543e,1726696380,fix(app): fix `inline_no_clear`,1,3,2,0
+16c4c39a722ee1c69b42cc1e5b6b03020eb04e50,1726591433,Fix output glitch with inline driver,1,13,3,0
+52796241e55765f952d30cafd991500c2c006738,1726479986,fix(tools): fix widget documentation helper script (#5002),1,1,1,0

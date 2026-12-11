@@ -1,0 +1,14 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+0758d90c8a544fe57b7312bb694739f3ae8ee6ae,1785143389,Fix improper Sequence check for empty string input in insert_defaults (#5308),1,2,1,0
+90f15e1767b0c841c44a17315780e09eb1b88906,1784694494,Fix PicklePersistence flushing empty data (#5297),1,10,3,0
+35810fe7d603fd7a07bfb6d4f3fb875c974c4f9d,1781728853,Fix `parse_lpo_and_dwpp` not raising `ValueError` under some circumstances (#5268),1,1,1,0
+20f457c9492283eca3f5e56556b4c523b18c598b,1767471572,Fix Broken Links in Documentation (#5080),4,9,3,0
+98d990893711bc35339deddae929a9e7c2e3f663,1762902555,Fix a Bug in Initialization Logic of `Bot` (#5030),1,8,5,0
+4bc2f1f60b871d11330c05add5f59131321d97e7,1758976826,Fix Handling of Infinite Bootstrap Retries (#4973),1,2,1,0
+19d891aceb6e1c2b558ac59272e2b477f42fe2c0,1755423241,Fix `ResourceWarning` when passing `pathlib.Path` to methods which accept file input (#4908),1,1,1,0
+22ae75c944cab85d4a1b389f580ff08754408af6,1751213195,Improve Informativeness of Network Errors (#4822),1,22,5,0
+d46ddf7318b80c8abe218594bf7227d59e49f20b,1750359403,Fix Handling of Parameters `do_quote` and `allow_sending_without_reply` in `Message.reply_*` (#4818),1,49,6,0
+1fbab91307105216de4dcfb80464eb14598668a2,1749063269,Ensure Safe Handler Looping in `Application.process_update/error` (#4802),1,5,2,0
+17ae6a7028fcd7638561d4daca2eb89cc94c3639,1745074963,Fix Handling of `Defaults` for `InputPaidMedia` (#4761),1,2,2,0
+2d5f4a68bbf4689103db596576f719f6237f3d77,1739632893,Fix a Bug in `edit_user_star_subscription` (#4681),1,1,1,0
+3c8f6ed42b6381339ac0c41f630d48ec9ab25fec,1730495834,Fix Linkcheck Workflow (#4545),1,2,1,0

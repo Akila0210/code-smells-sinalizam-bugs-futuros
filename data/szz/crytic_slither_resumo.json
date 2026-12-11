@@ -1,0 +1,16 @@
+{
+ "repo": "crytic/slither",
+ "sha_T": "2c5162966aef7d1daaae52cd57e21ac16a0d44c2",
+ "sha_fim": "eef5df948b8992eff85786b6b0bb4a193933e2c9",
+ "commits_na_janela": 431,
+ "assunto_com_termo": 109,
+ "excluidos_cosmeticos": 22,
+ "fix_commits": 65,
+ "ghost": 9,
+ "taxa_ghost": 0.1385,
+ "pares": 167,
+ "arquivos_T": 521,
+ "buggy": 61,
+ "pct_buggy": 0.1171,
+ "segundos": 3.3
+}

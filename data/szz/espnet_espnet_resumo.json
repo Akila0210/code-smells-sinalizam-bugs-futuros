@@ -1,0 +1,16 @@
+{
+ "repo": "espnet/espnet",
+ "sha_T": "027b5326c1267a5895fa95f7ace3060ed81f187c",
+ "sha_fim": "f67e92f93fa43727f6da259908000d0db6e814c7",
+ "commits_na_janela": 3468,
+ "assunto_com_termo": 1338,
+ "excluidos_cosmeticos": 75,
+ "fix_commits": 229,
+ "ghost": 30,
+ "taxa_ghost": 0.131,
+ "pares": 489,
+ "arquivos_T": 965,
+ "buggy": 168,
+ "pct_buggy": 0.1741,
+ "segundos": 12.0
+}

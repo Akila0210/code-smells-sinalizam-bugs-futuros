@@ -1,0 +1,268 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+531f80cfede1f2d2c63c5e798ff01989bc2a82ca,1789398942,fix(jira): correct the exception class the webhook lookups catch (#15931),1,17,3,0
+60a5fc0e70ce8f158cf25fcc8acd90baedf034af,1788964501,fix(notifications): keep a failed alert save from aborting scan import (#15896),1,10,1,0
+197572c6779bf53b8123281d3cc34e6c0a54b4da,1788540170,fix(importers): accept .spdx files for scan import (#15875),1,1,1,0
+f595d3e1758005bee53766472a834081c15bebf8,1788480849,fix(importers): accept scan severities case-insensitively (#15864),1,1,1,0
+d1f33f20496ef14b7a8bf41f182ecc9b1618aab4,1788475880,fix(fortify): only flag suppressed FPR findings as false_p (#15839),1,1,1,0
+81326189458c813f05cb1751821843f48c126ed7,1788015778,fix(auth): don't 500 on SAML single-logout when session user is gone (#15820),1,1,1,0
+96e054a6c52a05155415b15d98266c145bcae8aa,1787875633,fix(parsers): a unique id that repeats within a report is not an identity (#15817),3,2,1,0
+a152f2146ddc018dae655d0ece28ed5b783267ee,1787853403,fix(reimporter): drain the last partial batch however the loop ended (#15762),1,30,13,0
+3e4b3bbd6e020ecaaa409fa05f7f36cfa256e3f9,1787844955,fix(api): answer 410 rather than 500 when a v2 route reaches a deprecated Endpoint (#15809),1,0,0,1
+a73dc0fa1c076bb62d9f0f674768705002683848,1787244722,fix(finding): retry deferred-FK race on single-finding delete (#15748),1,1,1,0
+31f53fa3a868e679ef39ece0e965d471d5cdfa38,1787189097,fix(bundler-audit): reset advisory fields so warnings cannot inherit stale values (#15716),1,12,2,0
+f3e066855855e6a1d711d29f8e860842c315292b,1787070870,fix(dedupe): retry post_process_findings_batch on transient DB deadlock (#15705),1,12,3,0
+3013a2ce72b8c6d61da2fcf1d4a134bc7bf6a264,1786740586,"fix(dedupe): order locations/endpoints inside hash_code, and catch set-order leaks in parsers (#15513)",6,13,7,0
+66c4141550cbba1c9e302c4d989f6698da597ffc,1786740533,fix: retry async cascade delete on foreign-key violation race (#15665),1,5,1,0
+78fc314f76208a70221df01e63f2ec780697ed65,1786742199,feat(locations): resolve V3_FEATURE_LOCATIONS at call time via a hook (#15667),162,398,9,0
+428a04a96be2770377128f891dacf2a64aa3e8cc,1786740517,fix(importers): auto-creating the same asset name concurrently no longer 500s (#15669),1,1,1,0
+29d049d0e0e432a67dedcf7a02a08ff7a8eb175a,1786659793,fix(dedupe): give Checkmarx Scan detailed a hash_code field list (#15580),1,0,0,1
+886aed64cdb8fb57b8d3fdaeafd5b2567bdee39a,1786656413,fix(dedupe): hash Checkmarx One on the vendor id it already matches on (#15663),1,0,0,1
+e6e2a77069b7a6f88498fb57db3c49312fc711f6,1786646197,fix(scout suite): reset parser state so a report parses to the same findings twice (#15657),1,0,0,1
+90a4e56e5891f5a66e170f089fbeab6f23bbdb27,1786646123,fix(dedupe): stop Xeol finding identity depending on the wall clock (#15658),1,0,0,1
+c35b666a1feaa050d421918f150812006683fe9e,1786512497,fix(findings): retry bulk finding delete chunks on transient DB conflicts (#15623),1,6,3,0
+794b089be3866217c390835954dca4255e14f888,1786510634,fix(importers): retry test tag write when a concurrent import races tag cleanup (#15626),1,1,1,0
+36c315a1cec092812920f3fa7dda4db9187622f6,1786331422,fix(notes): filter note visibility when the caller already has a list (#15586),1,2,1,0
+d75dacf1cfa36bf99cf4a474cbdc54d6b52ae2d6,1786146206,fix(engagement): re-home finding endpoints/locations when moving or copying to a new product (#15575),1,0,0,1
+2a573726c49150673ae073e0bb397af9d3dc826d,1786115062,fix(tags): order tag-count decrements so concurrent removals cannot deadlock (#15486),1,6,5,0
+ba2295e5afcc3f0dd99bf7c0535652deb95d7c29,1786114378,fix(dedupe): skip findings deleted between the loop scan and the repair (#15569),1,3,1,0
+cd4dfb5048e5f8659ec99bfeef8dc2701ba979d1,1786072931,fix(dedupe): resolve inbound duplicate references inside the delete transaction (#15510),2,50,1,0
+58633e70897a7a1674b5447436b35673e554e5fc,1786072927,fix(notifications): don't send an empty webhook header name (#15511),1,1,1,0
+f1f8e6215d73c9a0c8d0cbda21e4a60ba5861616,1786072178,fix(importers): detect a deleted import target from the write-back itself (#15512),3,13,3,0
+810c453ab66c2202edc659fcaff3afcc4ddbe275,1785986262,fix(reimporter): always dispatch the final post-processing batch (#15548),1,32,13,0
+21f6490f9b071cef07318a078caa7f9df1b30e02,1785827715,"Risk acceptance: keep the requested expiration date, add expire/reinstate API actions, and fix broken links and the SonarQube status sync (#15500)",4,33,8,0
+410dd8352e088dff03c1d76b86688df6d595f364,1785806123,"fix: six bugs from the open bug backlog (metrics charts, Burp aggregation, file titles, risk acceptance dates, notifications, finding groups) (#15498)",5,6,5,0
+7c3a083138c61f33a6ba3cc76d26403d5c8ba890,1785764374,fix(dedupe): repair four split deduplication registrations (#15479),2,1,1,0
+91fcd3879fb96ceb44a649623ba0b05cf7ee89f1,1785763156,Merge pull request #15483 from DefectDojo/fix/govulncheck-nondeterministic-hash,1,3,2,0
+129279d799f6563c43d68b2bd03c4dac6d14cbe7,1785763034,fix(awssecurityhub): sort resource IDs so hash_code is stable (#15481),3,6,3,0
+72593aa400b3013becc3e0197cd26064415b632d,1785526363,fix(generic parser): ignore non-numeric values in numeric JSON fields (#15442),1,0,0,1
+c324dcb73d16de022b72bb632999876d658f45a9,1785526324,fix(importers): keep the reimport target test when a report declares no tests (#15446),1,2,2,0
+31bfe97950a55c66dc3d3ecb9cdc255739841710,1785526316,"fix(search): render result panes, open the right tab, survive bad input (#15448)",1,10,2,0
+78738cd91f2ff0f4cb87666a3a9a235a26f7bf10,1785454666,fix(dedupe): stable original across scan orders via content-ordered finding creation (#15222),1,10,4,0
+2ffcf761832cce31b7f82e64b1881192269edaa6,1785442475,fix(importers): skip child rows buffered for a finding deleted mid-batch (#15428),1,2,2,0
+5d52f9da74c4fde45a18fc30d87f309bde4bbceb,1785442452,fix(finding): clear M2M through rows inside each chunk's delete transaction (#15434),1,5,1,0
+3416ad822af0e2a3ca06fd73512e80ef185bf146,1785430765,fix: replace bare except with specific exception types (#15430),2,6,3,0
+7cb7a555aebf411067dd09cda48cc85590168336,1785430742,fix(importers): stop the write-back re-creating a deleted import target (#15427),3,5,1,0
+86f20f4d5344e40ea87ebe3db24fbb1acac60f9b,1785358814,fix(findings): clear review state when a finding is closed or reopened (#15394),1,0,0,1
+e2ce1d8b6f6764c1cee96ad392cfd13d793907e7,1785352435,fix(reimport): skip close-old candidates whose row was deleted (#15408),1,13,1,0
+fbbdffbad2a94dcc113b50e54698bae4eedc34b8,1785352428,fix(jfrog): stable reimport identity for JFrog Xray API Summary Artifact Scan (#15412),2,5,4,0
+14ffb2d69e3c73852691cb58bd07169d21650578,1785352415,fix(jira): stop assuming push_to_jira returns a tuple (#15411),2,3,2,0
+f537e2ffd35fb026100c36459967b811ae161ff5,1785352395,fix(api): return 409 instead of 500 on a unique-constraint violation (#15407),1,0,0,1
+085fd80ad7c452191310e0e3a7241ae6e1897d91,1785350839,Merge pull request #15391 from lxcxjxhx/fix/github-integration-control-flow,1,6,2,0
+3a4edad289ec037f90c93c4fa7fbd8ff905eb6a0,1785271695,fix(dedupe): re-point chained duplicates before deleting excess ones (backport of #15364) (#15383),1,0,0,1
+2e841bfe531a5aae1b5b186a33d278409e03bb16,1785269713,fix(risk_acceptance): stop the expiration job aborting on an unattached risk acceptance (#15376),1,12,3,0
+81a9f259b5747d278946b7ae512495cc9865f6b8,1785211550,fix(api): return a validation error instead of 500 when environment is omitted (#15367),1,1,1,0
+6182bf21ccc04ae14f523691fe0e280a593128bb,1785211522,fix(jira): stop repeating a known-broken project config for every finding (#15365),1,0,0,1
+880ed28f46047ff2cbaa06a5226f1ac46eb2d378,1785210129,fix(dedupe): re-point chained duplicates before deleting excess ones (#15364),1,0,0,1
+879464df6a42c7ab98d13c5d3ab42d551bc26d66,1784920970,:bug: fix kics severity mapping #15345 (#15350),1,0,0,1
+0a1d757f028830f257fd34a6c7c777cd56836e8c,1784822671,fix(api): don't scope serializer querysets by AnonymousUser during schema generation (#15344),1,0,0,1
+3a7757462e3294f1ba136868d91502742f7e86dc,1784522351,fix(generic parser): prevent nested list when cve and vulnerability_ids are both present (#15212),1,3,1,0
+85780abd10e1235b9bc4546076bbaba0a6a2474a,1784127888,fix(forms): avoid DB access at import time in Import/ReImport forms (#15233),1,6,4,0
+0f2a5af8459b7be82863f6a8a25a546b4b66803d,1783998450,feat(finding): copy finding fix + autodetected vulnerability id type + uniqueness constraint (#15145),3,3,1,0
+d45f29ef6bbcada446ec6c4210e1cbd8e991d2f3,1783970538,fix(watson): correct flush hook signature after bad merge,1,4,2,0
+49543657bcfcf20146bdfd1c1becf2e4419cb7b0,1783709101,fix(notifications): deliver @mention notifications and match full usernames (#15196),1,3,1,0
+22545c69e3ed872d62a12d1623da2c9134fe8eb7,1783624089,fix(importers): stop doubling the (scan_type) suffix in dynamic Test Type names (#15149),1,18,2,0
+fa72db57a8995bdd95af4e9a3ac848d10006d074,1783618511,fix(watson): only intermediate-flush the global search context singleton (#15187),1,0,0,1
+94990ac3367fe795ab8f47d2332f2173ff109d16,1783608014,fix(importers): dispatch post-processing with per-finding push_to_jira (#15186),2,31,6,0
+7857ff89a00d5e72f45fb85efe8106e76354a4d5,1783607976,fix(watson): fix + batch full-text index updates on Celery worker tasks (#15172),3,13,2,0
+9a895cd2d9be867a6103f6afdb173e588c8a8a9a,1783543550,Fix reader file upload (#15133),2,12,5,0
+01cd2e8f340b3319103612dc5c86a3ac2caf2802,1783493467,fix(jira): close deleted findings (#15050),3,4,2,0
+e702f12b7194d7325f1bc6128bf8995c98673701,1783492280,fix(checkmarx_one): handle explicit null scanner sections in filtered reports (#15159),1,4,1,0
+685121070f8477d10854ec946d7e546335fd9de8,1783027633,Bugfix: make jfrog xray impact paths deterministic (#15094),1,6,1,0
+70533a53e13dcb730f68c1572e134bdef2b4fedd,1783009721,fix: guard legacy endpoint access in mktemplate and merge under V3_FEATURE_LOCATIONS (#15139),1,3,2,0
+65c5f36167faa447c171472352b1f22d483fc610,1783009696,fix: relabel finding Asset-tag (AND) filter to v3 Asset vocabulary (#15136),1,2,1,0
+48f9809271f5ae4c4ed0478b53656d71e4aeb77d,1782943418,fix(mass_model_updater): read tracked fields via attribute access for skip_unchanged (#15114),1,4,1,0
+99df6c4ace3414e3447247c9e8c3a0890592b824,1782940515,"perf(jira,product): fix finding-group push N+1 and add case-insensitive product-name index (#15122)",1,1,1,0
+1de84a4ebe3c68bf1e928f476cb8f9a08b560a59,1782510608,fix(govulncheck): reject SARIF reports with a clear error pointing to the SARIF scan type (#15087),1,0,0,1
+c3bd9d677462486ce1c8f39086522a2876fd1fc4,1782510318,"Fix Xygeni SAST/Secrets deduplication: key on uniqueHash, not issueId (#15061)",1,3,1,0
+244375a12724eb810e4251e52da0a725b1ddf013,1782492712,Fix SARIF parser: unwrap BlackDuck nested fingerprint dict values (#15080),1,0,0,1
+8d27bd1bfedb191bab059692524a29c48d95a546,1781810970,fix: prevent TypeError in clean_tags when parsers emit None tags (#15006),1,4,1,0
+e8ee0b3792d6ad57d918c0e8116ed5016960fc74,1781717352,fix(findings): normalize blank components to NULL (SC-13073),1,0,0,1
+f2105ef3ba3f903dd51acfb882eea07450cfa813,1781715570,"fix: prevent 500 on org/product delete with deprecated endpoints, and point new-UI banner at 3.3.0 (#15024)",4,11,5,0
+7d63bb80c42e7709af8af967c786aed69c3719ab,1781715550,fix(findings): resolve single-location filter against Location model (#15023),1,2,2,0
+68a272f299d096249fd3ba9c2676bf69012857bf,1780627901,Fix for GHSA-w2j3-x3j3-mm43 (#14952),3,1,1,0
+75e7834824f9f1cabf5be0f031936aeadc7c9e1c,1780627764,fix(dependency_check): fold related dependency paths into description (#14941),1,18,6,0
+2da6cb62b47c1c69a386bd6ef7297c31c395c523,1780627538,Check statusCategory instead of the resolution field for Jira issue status (#14611),1,8,5,0
+7e381f5c0fc20221a87d6a163895eccdc5641d63,1779274085,Fix SARIF parser crash on empty extensions,1,4,2,0
+808726e580af82fd2cf863f527fdc238c89b05e8,1779245745,:bug: fix cyclonedx missing vector field #14874 (#14884),1,1,1,0
+3e672ff70a5d137e46c33773f20c81542a3099fe,1777680970,fix cascade delete bug and default (#14772),2,5,2,0
+8348cb65a065a041468df4e979b0e5f41311686f,1777660210,"Jira webhook: stop mis-mitigating findings on non-""done"" issues (#14716)",3,9,5,0
+8882c610d3447dae85f4c7ac64ce0229a18cbae8,1777573864,Fix #14623: Add created and updated date filters to ApiRiskAcceptanceFilter (#14754),1,6,2,0
+40e33d48e37d41c276638e6729c66e3dc531356c,1777512382,fix: align planned remediation version column in findings list (#14773),1,0,0,1
+2b7ae0131e582d339e62947d83e7281723a32064,1777448399,fix(sonarqube): mdDesc fallback,1,5,3,0
+88144dcced4214519646a7745b97b76a25b1e850,1777301780,deptrack parser + test fixes and improvements (#14748),1,105,4,0
+bf5998f20437685805483f213dd688c7e5c34431,1777063131,Dispatch create-path notifications async to fix slow POST latency (#14731),6,25,5,0
+2cfda15a5b59dfc1b918423ec9e3e2ebf851a3e2,1777063089,:bug: fix KeyError raised on Engineer Metrics #14737 (#14741),1,1,1,0
+f5ece47594d3810fdc63958c5c4511a77f15fa07,1777000208,Fix Contrast parser collapsing findings with the same rule name (#14714),1,4,3,0
+70d785c3b9ab24b869e13467753e17019eba4e83,1775717823,:bug: fix govulncheck ndjson ouput #14642,1,3,3,0
+f3f519d5e1945ec358d950dbcec796512cf61aed,1775245136,fix(github_sast): set unique_id_from_tool for dedup (#14591),1,1,1,0
+c374cfa8d8b7b0cae1cc3e5d01e379fe6170c008,1775156518,fix: clear all M2M through tables (forward and reverse) before deletion,1,3,1,0
+c1f254381295997ddc5923734b4a8a2d623d0887,1775074848,fix(reimport): do not update finding tags on reimport for matched findings,1,11,3,0
+6266610ecab3a73dfd9a6618de9f578266594fcb,1775073063,fix(parsers): use unsaved_tags instead of tags= in Finding constructor for performance,5,128,15,0
+dcc9a25d527f0b7fc0ede3e6c00f8587115bad43,1775069449,fix: Add file_path based detail mode for Anchore Grype parser (#14592),2,4,3,0
+fa5de85fc22cf76ce72dee76ad421af96a12921c,1774689609,fix(dedupe): prevent duplicate test processing in batch dedupe command,1,1,1,0
+f0f0f7f98ab1f43517083fde22e1918fa6cbc47f,1774641310,fix: remove django-linear-migrations (#14571),1,3,1,0
+0359bba969d398c1158204b21e793349bb4c21db,1774578777,fix: handle missing status_finding_non_special prefetch in reimporter (#14569),2,2,1,0
+7925a6f0fe0b4158ee1aaaed965ab74409e0fa6b,1774277627,Fix deterministic ordering for async_dupe_delete when duplicate dates tie (#14562),1,1,1,0
+8612ad6bd083153bf54ba3a082a6c63ef5205bfa,1773962984,Fix import-languages 500 errors and optimize DB performance (#14553),3,19,6,0
+2de94c96c37049b4fa53e3fe2e40b02335c71124,1773679573,fix(awssecurityhub): use parse_cvss_data helper for CVSS extraction (#14481),1,0,0,1
+ea86b72c266181fd05cf44b8ce378a2a5654358d,1773337040,fix: risk acceptance proof download throws 500 (#14478),1,1,1,0
+77887b078a67e49322396c5ad82864c518e8891e,1773336843,fix: wrap markdown_styles list in CSSSanitizer for bleach.clean() (#14479),1,1,1,0
+a58f1649c7e7ea5a8da869e1df94e3be37ae9f5e,1773336831,fix(metrics): use timezone.now() as upper bound for closed findings filter (#14464),2,2,1,0
+ad68fa535d454e24b71ef3161099c59f16a57ed5,1773336731,fix: endpoints not removable from finding via Edit Finding form (#14460),3,3,1,0
+797b40534fe6ff1e9a9b3ee9c2e389e5435f8901,1773198135,"fix: close unclosed file handles in views, management commands (#14446)",4,25,8,0
+9480d4efcce5e9027acb9108802b3f7ab40572c0,1772642297,fix(sonarqube): handle missing service_key_1 in test_product_connection (#14412),1,3,2,0
+399ff7edc1e09663ab59326adcc1c438e28df481,1772429261,fix: don't close old findings when reimport auto-creates a new test (#14396),1,0,0,1
+ea8321882ea9dc98ecfec5a7a95b42a5a23666c4,1772133934,Fix Finding_Group name truncated to 255 chars to prevent DataError (#14376),1,5,4,0
+4332b0b835e8c8188c4dc94ec5952a3bbba64f1c,1772133925,fix(trivy_operator): fix compliance severity logic and checkID comparison (#14359),2,7,2,0
+75888cc3a2c14cb1ecfd260a5387ec5ab09e2876,1772131583,fix: Add support to parse CVSSV4 findings for the Trivy parser (#14379),1,1,1,0
+a3c67b8cebb987da6aa22e68f64ffe702b271dc6,1771860873,"fix: dedupe command FieldError with only(""id"") and select_related (#14350)",1,2,2,0
+24369acc52d0345fa27b999898fc0396683d02f0,1771537596,fix for ms defender parser: use endpoint instead of url when not v3 (#14343),1,1,1,0
+a7aa119273bca09eee9b494af8630f736ae6f387,1771344434,Fix Jira integration error handling and type representation (#14320),3,55,17,0
+f414696573415184c19405a52493dcee950f0e04,1771344411,fix username logging in uwsgi for requests with TokenAuthentication (#14322),1,4,2,0
+0770034114c616e44542d4bb40ec3bd86f64a105,1771028893,Fix bulk risk acceptance for active findings (#14281) (#14292),1,13,1,0
+2b1cb44528e0cd53c88c6ca39a485fec3005cb15,1771028836,Fix #10268: Make Finding Group filter context-aware (Test/Engagement/Product) (#14271),2,31,8,0
+e9104004283274c5cc55ffb10d58d429719aed6e,1770868711,Dojo Meta: Fix response status codes and refactor permission checks (#14280),2,86,6,0
+53c631b8c392015b751b058916cd57726360177f,1770429761,Fix test name filter to use test__title instead of test__name (#14253),1,4,1,0
+5d63906332dbc454f0676ad6637303692f0ecfed,1770397693,Fix engagement retrieval in ImportScanView and ReImportScanView to use product reference,1,3,1,0
+bdd29d4213f69d719d54a64e11d29ecc455d04a2,1770311138,fix permission check,1,1,1,0
+5ead8259e74aadf9d22c149f5f539e716254ddad,1770311138,Fix risk acceptance API to link to engagement and add validations,1,1,1,0
+eb98c2d5a862c4f57e02f2913aae7493e936578c,1770245598,Fix finding counts showing as 1 due to subquery ordering bug (#14242),1,8,1,0
+b6e729e9fd8a12c8e482b82d9262512dff32e5a4,1770230650,Fix remaining dojo_dispatch_task call sites,2,5,1,0
+cf84c5b93061c0decc139d0ec40c4012e7cbe943,1770228172,Fix AttributeError in celery task dispatch,1,3,1,0
+a35ee1d5fd855eac338433f68e58553ed2e50edc,1769793979,Fix: Suppress expected JIRA validation alerts when pushing (Fixes #12988) (#13974),1,3,3,0
+08a503e839e3be691b170e97ab7dde309ac658ac,1769534920,":bug: No filter by ""Test name"" in the findings list for all products #14162 (#14167)",1,3,2,0
+770317a0e6b5d3851803082ea5a927e7bd96edfa,1769534875,":bug: Fix ""Test Type"" filter dropdown includes inactive test types #14161 (#14166)",1,2,1,0
+06609090bb45fe89a102359e44831255104d7d1a,1769026282,Fix risk-accepted findings not being closed when vulnerability is fixed (#14125),2,1,1,0
+eceb62069ed0884a922f96a042fea81a78f04e82,1768924958,"tags from parser: fix parsers, add tests and fallback (#14111)",10,17,10,0
+9831998ca2ed8240e42b84fa1296640fe4005708,1768924939,fix bleach memory leak & simplify git commit hash checker (#14117),2,9,6,0
+f6bf3f3a4ad3f45071472bf3a54aab5a2694e48a,1768924930,Fix Content-Type header bugs in file downloads and MIME type handling (#14124),5,6,5,0
+102636dd4d1cb83f1fac2eca1fb59c819ae83d58,1768362896,"Asset/Organizations Endpoints: Patches, permission checking, and API tests (#14080)",2,29,11,0
+498d07192eb2688d1cad38d1a03244c81acb42d8,1768362718,:bug: fix Nonetype in nuclei #14071 (#14072),1,1,1,0
+fa41926dfd9952b2c28de7c2621c7a3a07829975,1767907887,:bug: Fix multiple google cloud artifact scan bugs (#14052),1,3,2,0
+84fe6e4e23ea21c4fb4c66f9e28506364a4b0ed5,1767629012,fix: remove unnecessary blank line in sanitize_vulnerability_ids function,1,0,0,1
+f119474f71ca227942e5f2f9c4cc0eda0ba1b94d,1767027924,Fix: Apply tags to findings/endpoints when TRACK_IMPORT_HISTORY is disabled (#13969),3,25,4,0
+e95e4fa4dd467d71797769ee2cfe0645dccbcaa0,1767027917,Fix bulk edit validation: prevent duplicate findings from being active/verified (#13965),2,258,32,0
+c0d923015d408b6a61d8ea578934422a6efba47a,1767027887,Handle System_Settings errors better in middleware (#13982),2,3,3,0
+841dff2a75aa6e8feee0d52474b230699852df2a,1767023869,Fix JIRA form processing logic to not skip pushing new findings when finding_jira_sync is enabled (#13983),1,7,2,0
+9ca780c2fa72303be24cfd57e1fdbb41c733d9fb,1767023697,Fix: Populate vulnerability_id field in BlackDuck Binary Analysis parser (#13973),1,0,0,1
+3c7c4d54131aeab3761aeef468fb25e2258aef0d,1767023616,Fix FileUpload.copy() to prevent title length exceeding 100 chars (#13968),1,1,1,0
+fbbe894a7c058a307d018f7e8ea6be388127bdec,1767023593,Fix Tenable CSV import fails with 'Version of CPE not implemented' (#13967),1,11,2,0
+ea2acc43dac4eab8299aab98060fb667a4bc2ccb,1766002457,push_to_jira: fix pushing to JIRA during import/reimport in asynchronous mode (#13916),5,4,1,0
+7958337b236ba47f53ba2c00bbb3a7dde1c6e150,1765918901,Refactor GitHub integration error handling (#13913),1,17,4,0
+231cd1a7ad8ba4a24c363efc3ee02bfef8286b94,1765813589,fix logger NoneType (#13880),1,2,1,0
+8ec4c9013e3b41eb0a333fb8c62adb2d7b01c043,1765210238,fix: Add null check for engagement in permission validation for Risk Acceptance (#13832),1,1,1,0
+a3440510b94ad834d015b354b2380722d84d90b9,1765210203,:bug: Remove unselected parsers from filters and test types (#13767),5,9,5,0
+fac6fedab011f0cad811ea8dd7cf02902521c244,1764958727,fix(parsers): DeprecationWarning: Testing an element's truth ...,3,17,8,0
+883d16853b9637f7d3bc725d20328bd64872e1c8,1764611657,fix: Enable AND logic for Tag filtering in Findings (#13789),1,5,2,0
+99f1eb66e7d01d0629ccbe50b3a053e1702083d4,1763695206,:bug: fix severity order of trivy (#13736),1,7,3,0
+8e8a8fe18fa27570929c1068d4a451e4094b04ed,1763540743,:bug: fix create questionnaire with empty survey (#13728),2,6,4,0
+a616021fc6b48740f0f2ef4450b5c05051c54101,1763343355,:bug: fix finding closed with a provided mitigated date #13699 (#13700),1,6,1,0
+d9f61014bc7563324c364187e9386e1c4acd17d2,1763090604,":bug: add user mention notifications in note creation for Engagement, Finding, and Tests (#13696)",1,0,0,1
+0a3dda143766e598c0cce75834ce7b2be9e4013d,1763090565,:bug: fix DD_EDITABLE_MITIGATED_DATA close finding internal server error #13699 (#13701),1,0,0,1
+bd4de59010d4b991866948036d425d047c703bca,1762965070,:bug: fix nancy severity calculation #13656 (#13657),1,2,2,0
+a56d186917e9a90612e5ca0a48b9ff24e7d5fc17,1762798935,:bug: harden jfrog xray unified file parsing #13628 (#13632),1,3,1,0
+bf7cfc3f963827ecabd7f89344160cb585f6f3ea,1762552764,fix(tags): enhance tag handling in DefaultReImporter and add tests for additional tags,1,2,1,0
+2b98ea6578dae11b24d2ade24ceb62cef144c317,1762550350,fix(tags): improve tag handling in DefaultImporter and add tests for tag imports,1,1,1,0
+00b6cdde6e7b9545f2f54d47a679f41c9e81fb31,1762453796,:bug: fix TestForms date validation (#13624),1,0,0,1
+bb758766f1857f31bbd18c12e3ce96220474cb93,1762374731,Make Finding Group Push to Jira Push Push to Duplicate Issues (#13573),1,0,0,1
+e208ec16d8b67cc1380f3d66394f25f7724181a4,1762374713,:bug: calender: Fix incorrect end dates for engagements and tests (#13595),1,1,1,0
+c2e59714db0879659a4cf4eb33009ea2cfccebbe,1762334366,:bug: Catch AuthTokenError in middleware (#13608),1,1,1,0
+a5d4e1a84cb696bb6d4fee874fbc874c481c957e,1762186954,:bug: Robustify create_user to handle None value (#13572),3,1,1,0
+11af1a8661449018fa6d25722993f6e3d747cc8c,1762186921,"fix(CycloneDXJSONParser): handle missing severity field by defaulting to ""Medium"" (#13583)",1,1,1,0
+8a8c68118de57a10ca04262368bc1e502adef183,1761940076,Fix recipient handling in create_notification method (#13548),1,0,0,1
+91fa8ed6c31f533d01b024fb78e285f95826675b,1761844009,fix(FindingViewSet): remove prefetched tags to prevent issues with celery delegation (#13568),1,0,0,1
+a4429d34d10a925647917c63eb89a3a1f00c31d5,1761837951,:bug: add middleware to handle social auth provider unavailability gracefully (#13523),2,1,1,0
+1213ccb5d5f4368f2b44b226642fec03ec9cc8b1,1761584215,fix: ui must not overwrite service field from parser (#13517),3,9,3,0
+508905e54af46dc9aa65a2191d7e0e9cfff7e7bd,1761288349,deduplication logic: add cross scanner unique_id tests and fix bug (#13499),1,0,0,1
+ac9088a2d32020e933602a8bd3edef30c77b6fe3,1761288334,fix: implement authorization for class Risk_Acceptance (#13469),1,0,0,1
+d4ee19f90f260a447c0f0ba3b0563f3fd38761bf,1760722351,fix all top_ten queries,2,48,9,0
+a7b16e97a82b52a9bd58d4f620ecbd3df846f2c0,1760721833,top 10 metrics fix,1,11,3,0
+6d2dbca5b2c83cb5d42dc7e47ee182108b9515ba,1760719446,fix-loop-duplicates: optimize query (#13445),1,4,3,0
+6f1573d81471ff09fc270359e02f9711a8e3a7e9,1760719437,findings-report-api: fix 404 errors (#13446),1,3,3,0
+98cd98d28ab7ec17ae1a8ce69389e9ac7b30e7ea,1760719415,Fix DojoGroupSerializer to handle empty permissions list (#13447),1,6,2,0
+5ef910cbb9f607169ea4e25efd6ec1f300c57548,1759951854,fix upload error when finding groups disabled (#13334),1,1,1,0
+f0b09f143d8bee9aa88416e8f6477bac8c296732,1759951839,apiv2: fix schema for engagements endpoint (#13336),1,1,1,0
+10f9b8f5f31287734259b783197defbd755fe87e,1759951598,JIRA instance config: improve error handling on open/close status ids (#13326),1,1,1,0
+63d5ebc06edf467de8870b95ee718547166cb8b0,1759867655,fix:broken endpoint error in acunetix XML parser with unittests,1,1,1,0
+502e1368170aea9b1da60d5e00ff69e05218d1b6,1759546461,finding api: fix hash_code for vulnerability_ids (#13304),1,4,1,0
+21122f0dc0008f48f132a38226999d462b19b619,1759452380,"Snyk Issue Api Scan ""sca"" import implementation (#13263)",1,0,0,1
+fce12e96c6c74e497fe92e79dc423cb6546809d0,1759165877,:bug: Fix tenable CWE #13245 (#13252),1,1,1,0
+8e399fb9aa878b74dfbce2eab39b34ca04056586,1759165868,Bug Fix: improve Kiuwan SCA parser to support multi component findings (#12753),1,37,1,0
+e6e76978fb9ca74bf2649882ed163501cc832cf8,1759155119,Fixing merge error,1,4,3,0
+604f1093cd4c996d86f99ac18e0c2ccf8ee07d76,1758916979,product grade logging fix (#13268),1,1,1,0
+a3c87550bfd160cdd2a22d09a103ae517dc71618,1758076660,Fix naive datetime warnings/errors (#13170),4,35,6,0
+24f95404ccf6dee866da8ec5bd0ab5a74fb4fe87,1757187895,fix default order to finding_groups,1,3,2,0
+eb7e2cbe924ed873277d1c2bed4ec2226c16e52d,1757105771,:bug: Fix finding_group view (#13119),1,0,0,1
+7ebc7274d8a18e21b64a3b4ccc2b23c4d5490a50,1757098009,:bug: Implement Wazuh v4.8 (#12739),1,56,8,0
+d46de6c82c9973690b5551bf7fb1eebc5cc47d4e,1757015155,fix(product): Drop import_scan_results_prod (#13041),1,3,1,0
+1064bf4e29a4152224bb0332a7365b061ffb0557,1756315907,fix(eng/failure_redirect): Broken rendering when comming from product site (#13042),1,2,1,0
+cf313f0d1f6aa398af596460e1dd43b53f0df34a,1756287041,fix(eng/test-validate_forms): Show error if form is not valid (#13045),1,8,1,0
+9b09ec8ea6a355a1a4e666d8a2d8e48c39c8be70,1756022234,mend: fix handling known_exploited/ransomware_used,1,2,1,0
+e7e6b6c917d7506fcb5962770312350ef0863e85,1755828220,fix(timezone/commands): Drop obsolite 'locale' definitions (#12995),6,16,5,0
+4772fe9fca7f05238c7e1f2b704e20f48a5dec00,1755824184,API Docs: Remove space in `Defect Dojo` (#13011),1,2,1,0
+09f08b56b984981a19bced88f71467a2eb28bbfd,1754714651,fix async stuff in perf test (#12901),1,1,1,0
+ed23b761763ec7c279ffc853ae83eb30bf1272ba,1753917356,sysdig: fix severity mapping (#12873),2,5,2,0
+25bb50c3a0a82b44a38a881a7e8850c5affe741f,1753917326,perf1: test cases: fix caching of system settings (#12861),1,3,1,0
+a78a417ea4000b65c2917a04928afa7876671bdb,1753917301,Bulk edit push groups and findings fix (#12813),1,7,3,0
+24ab1a4ca8308c75ad07f09552b3a03a642d0633,1753821750,:bug: Fix db_migration fix_available field to allow None (#12817),1,1,1,0
+49a021de1c54a0e966485b187895e610099e5a1b,1753110925,bugfix: use subquery for (finding) counts (#12784),9,81,13,0
+7461919443327f7224267e59517858170e386994,1753110546,bugfix: twistlock: fix no cvss case (#12809),1,26,5,0
+995ebb73c1e2ec67f8249165e3318a040ead94bf,1752775403,bugfix: reimport: close_old_findings must respect service field (#12782),4,12,3,0
+b84cae1dabce89e89a220891d49d7a1bfbb38fd3,1751305102,Optimize queryset annotations & prefetches to cut DB time for test / finding / product views (issue #12575) (#12603),5,161,19,0
+d42c5757133ed28d2e623b68c4a1a66f3b6aefcd,1750462585,Fix Finding_Text (#12628),1,4,3,0
+a6dc9a175e338b94e04871ff21aa4694b5a10db6,1749769313,:bug: Nmap parser: Add url info to description #12411 (#12466),1,2,2,0
+5f91ea90714093f8fdb05efed2a96ab03f532436,1748448716,check for existing issue inside celery task (#12508),1,37,4,0
+b56c7250a28785979b77ced35be94e099b2a23ea,1748189414,fix: add CVSSv4 support to auditjs parser and improve error handling (#12391),1,21,5,0
+53c2590b79a91fb5505e1cb1fffbb2089220db5a,1747798425,:bug: fix missing CWE in HCL Appscan (#12469),1,0,0,1
+f6d422a8286c18b6d617c3bac98c69629e6c0e30,1747335378,defender: fix no vulnerabilities check (#12448),1,2,2,0
+7f1187bff9b4459f8a292f2dccbd7e3675852ff1,1746122624,view_endpoint: fix error (#12343),1,0,0,1
+3d218c2f3e0f744709863630269dbd7ad07ec92b,1746050600,Enhance OSV Parser to Include Mitigation Information with Fixed Package Versions (#11681),1,9,3,0
+ef5b7d83987200ecd3e8ec04f7759dc3d9172bfc,1745956726,Jira webhook comment duplicate patch (#12333),1,2,1,0
+5c5408d4e5565a336454b291c131854f50054338,1745956715,fix(api): Enable to set `recommendation` and `decision` in `risk_acceptance` (#12303),1,8,1,0
+28224b6c027954c89fec16db067e2f46053598f2,1745349320,:bug: Differentiate between slackware and siemens vulnid (#12251),1,0,0,1
+ff7249a396436a9ab51d2356eb1b18952fc215f5,1744434879,:lipstick: :beetle: Fix Aqua parser severity justification (#12192),1,159,15,0
+64fd1cabbd3652f271a2348fd21fcab846ec5321,1744064561,:hammer: RustyHog: handle empty reports correctly to fix #10584 (#12129),1,45,7,0
+daa1615710b75e1aaf47c397e5a31add01229092,1742938986,:tada: resolve todo in ort parser (#12082),1,4,3,0
+ae873bd844631482da6871c2b283d49b8b81b500,1742938765,:bug: fix gitlab dast to parse request response pair #12050 (#12057),1,0,0,1
+d4f522c9785e6866935cbc4540d81aaa6f8a5c7c,1742443219,dedupe command: fix NoneType on empty set of models (#11998),1,3,1,0
+8eaec448567008c3a929fe663a462ac8e69fed28,1741721672,fix(notif): Add findings_reactivated and findings_untouched again (#11963),1,0,0,1
+7a902785c84c0a166cc65b9a5868907a0909bfab,1741387661,:bug: fix benchmark internal server error (#11974),2,6,1,0
+a61f533a358f5db462ce2eefd31a11c55e0ae8da,1741282384,:bug: fix broken AWS Endpoints (#11902),2,2,1,0
+7ec83948a113a25bbc4a6589861a28d1f0cefd4d,1740621434,ms_defender: Improve reliability and error handling (#11898),1,41,1,0
+bafe506ba49fd2840f7c7267d4d2719978337fcd,1740514908,fix / cleanup paths in integration tests (#11809),1,0,0,1
+13fec29d77296290f70ba4e2798563472c11e895,1740414178,Fixing flake 8,1,4,1,0
+ea736a86877bedb068f2fb5437864d8be6795cc4,1740090918,fix(sessions): Clean old expired sessions (#11770),2,0,0,1
+67fabb153d2efe6c44ae47129c5059d1dfcb1450,1739480338,Duplicate Delete errors: catch IntegrityErrors (A) (#11739),2,13,2,0
+71fe2f39278e5b4908e3cb1676b09ae95d0c09c6,1739386431,Fixing boolean positional issue,1,1,1,0
+714276a630213a537a9d94b2ef0705cd4a8b54c8,1739324221,jira push error reasons should not be propagated to all channels (#11738),3,43,3,0
+89cbb2c263a72cdbb4d184b3280478f060464a6b,1739323839,:bug: fix Noseyparker description (#11726),1,4,1,0
+80b86b7c03ada79199dd040864f39bfd4528002f,1738093507,AnchoreCTL_Vulns parser: removes URL and corrects mapping if no fix for mitigation field (#11623),1,4,1,0
+51b01e08ec907927a443a34c6db7a7879c1b683c,1737737312,Fix Webhook notification test (#11629),1,16,5,0
+1c8760ff436fb3ee37156a8e07471222cc701d92,1737661512,Fixing openvas parser and including script_id for openvas and nmap (#11454),2,0,0,1
+3fd570bf266af70e4a8fd654c95c02b171b5366c,1737082117,fix(ruff_sim): Wrong handling non-file API import (#11561),1,1,1,0
+57852d1c0a6db6caac68bd8bdbabf52abfc7b626,1737057418,Fix unit tests (#11583),1,1,1,0
+bf0ff14e6df1e1c313f13363fdc17ff43c29b8d9,1736961806,"Handling ""requires login"" in ""fingerprint"" and ""lines"" fields of Semgrep JSON Report (issue #11480) (#11495)",1,0,0,1
+a64b3a1714930d8054f4a6b78e61a4c545aafaad,1734025740,fix(oauth2):  google oauth2 whitelisting. (#11372),1,2,1,0
+b4c93ee485d1f51858197389075d48022d604ad6,1733948614,:bug: fix RHS deduplication (#11385),1,0,0,1
+864ebe9346931ac7d24830d838056cb7f4201c72,1733241837,dissallow already linked issue (#11298),2,0,0,1
+c246db240e6f70365fea349c6b5937cb72f0c34d,1732759852,Fix sarif parser location files processing (#11265),1,98,17,0
+3782c67928bfe318f54ffa959f516a707010533a,1732253391,fix nuclei hash code computation - component_name needs to be considered (#11277),1,1,1,0
+97db5899d3753484a7b57a49f411ded782eb66a9,1732253371,Mobsfscan report files parsing fix (#11278),2,20,4,0
+94a02c543bc6495683ca0f863a6ee18399482640,1732253227,:bug: fix trivyoperator tags (#11276),3,3,2,0
+241a76715166d65072ceb23f8d00608caefefad9,1731686637,:bug: fix bearer_cli #11245 (#11248),1,1,1,0
+8ddc705ea6bddda13ca2fbdef9096120d4cd9135,1731455439,fix nuclei parser: expect invalid CWEs (#11232),1,4,2,0
+6d99eb3c3e4fbc16729e070a4e422870f13652d6,1731349543,:bug: fix semgrep severity logic #11218 (#11219),1,8,6,0
+9e33bced2c0d7423d7aa4b03ff5a1c2a612dff78,1731349195,🐛 Fix Defender broken Endpoint #11217 (#11212),1,1,1,0
+23e993b09e8dd73deb5fe5058c8a29fc02fc2a53,1731347446,FileUpload Base64 extension fix (#11203),3,16,2,0
+4252932bfee34f370997fc743c89781b6a142324,1731340526,:bug: fix Acunetix date #11206 (#11207),2,3,2,0
+95038a9b99be7e04c0e035bcb2717d9d034ec7f5,1730497483,:tada: fix TrivyOperator new report structure (#11156),4,16,5,0
+fb5e4f6727cf31a00934af5f913d400cd4e036bb,1730051505,update RedHatSatellite bug description (#11101),1,1,1,0
+95559afba2a7b2ca464bbdcf504cbeec85e6b898,1729983334,:bug: fix tenable #11102 (#11103),1,1,1,0
+f17b25a185ce33c8578f9deda23f699e5f9412ff,1729370530,Fix for issue #10207  non-existent env import (#11053),1,219,30,0
+8863f4cb340ea8d6e51f786d14f399bf94baffe5,1729370368,Fixing error in Excel Exporter (#11087),1,0,0,1
+2d360b4798e11869c57ff87531338633793bef51,1728659038,Fix for Findings count in Dashboard based on wrong date (#11040),1,1,1,0
+86c6ed7b863fccdf640ecb2bc8973809192b5384,1728310462,Jira Push All Issues: Improve help text (#10996),1,1,1,0
+74f27d4397ad363c1323f3d3bbbc01961a77b7f3,1727999915,Fix tag creation bug in FindingTemplateSerializer (letters instead of full tags) (#10995),1,0,0,1
+079bc89f46bb2970d14244ca7622cf89fcaf61c4,1727374157,:bug: fix AWSSecurityHub EPSS Score #10956 (#10959),1,1,1,0
+bbc38a76f279bf46b7f6523224afd179c59912eb,1727114047,Fixing merge conflict,1,6,4,0
+c1e0d501aac328a735b547055fa0e126a6a58b35,1726884138,Hacker One Parser: Add support for Bug Bounty Program reports (#10939),2,41,6,0

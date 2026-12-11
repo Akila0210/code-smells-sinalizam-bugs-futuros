@@ -1,0 +1,16 @@
+{
+ "repo": "zenml-io/zenml",
+ "sha_T": "c5f7aab81bf86aca2c7665a404e0c91b908d69e0",
+ "sha_fim": "cc064f1005e444fade353aa521bbce8988a45874",
+ "commits_na_janela": 2036,
+ "assunto_com_termo": 524,
+ "excluidos_cosmeticos": 80,
+ "fix_commits": 265,
+ "ghost": 24,
+ "taxa_ghost": 0.0906,
+ "pares": 931,
+ "arquivos_T": 891,
+ "buggy": 207,
+ "pct_buggy": 0.2323,
+ "segundos": 47.0
+}

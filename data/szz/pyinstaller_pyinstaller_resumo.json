@@ -1,0 +1,16 @@
+{
+ "repo": "pyinstaller/pyinstaller",
+ "sha_T": "87818abd5615003569029dab6ac45d520b6788b1",
+ "sha_fim": "d4ca809bf0e63bb6b373227a345ee21d5d4e0274",
+ "commits_na_janela": 668,
+ "assunto_com_termo": 91,
+ "excluidos_cosmeticos": 10,
+ "fix_commits": 39,
+ "ghost": 6,
+ "taxa_ghost": 0.1538,
+ "pares": 95,
+ "arquivos_T": 527,
+ "buggy": 36,
+ "pct_buggy": 0.0683,
+ "segundos": 2.4
+}

@@ -1,0 +1,92 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+8578ac67569a367f4f4039c2db9c426471747938,1787738024,Do not log 'invalid grant' auth failures as errors,1,1,1,0
+7a5738ece39a6741d67d388cdef4386d71e20db6,1786541597,Fix broken fonts in static archives (#7697),1,9,6,0
+784cbba06059da0185c9c7c9b830c89b9e5511ee,1786464245,Fix participant list view in offline site (#7696),1,7,3,0
+a9b3f4a3f2fbe85cca51d5e1af5e486cd655c161,1786377407,Fix offline site creation,1,1,1,0
+041990cb86cf597bce27fe3c23bba0e683b29933,1785837851,Fix race in webpack manifest loading (#7675),1,1,1,0
+4e036223df4277c2e76f72460337b3e1c0c677b1,1785238196,Fix creating label fields (#7667),2,1,1,0
+fc94f991b089c24fe6ee1be5b52f07f02a363a20,1784546825,Fix for plugins with missing affiliation PD field (#7654),1,1,1,0
+fa6c95d0b70ec52b2b800f6f96ea6b69e5b0e7bf,1784024329,Fix events not showing as favorited in user profile (#7653),1,1,1,0
+9cd99bfd4e804ddc8aa9e60d0b4ab7845d1165e7,1782148620,Fix internal name validation for new regform fields (#7592),1,9,1,0
+c4a8ff49c5bb58a2dfd75f4485796de0704c904d,1782119997,Fix reglist filters for single choice fields (#7439),1,3,2,0
+2458aa2940c6ca828227cc57131c3b8d3a7a6ea7,1781035353,Fix translated extra columns for registration list (#7557),1,4,2,0
+4c706171e684907abb2a5a032d81be1c10f919b0,1778580554,Fix custom column export in registrant list (#7502),4,12,6,0
+c8200c048e8f11d209fd81eda3d978c6a4f7fdf0,1778496771,Fix registration PDF exports w/ modification date,1,0,0,1
+8b786e1508cbc626a8339ed5b3359555e50502d4,1778324722,Fix error on contribution page while not logged in,1,1,1,0
+0e6d62500703d48f523f277ca828798a238ff067,1777906110,Fix file upload for registration_edit managers (#7497),1,0,0,1
+1d22da4a09452916ed316c31676bdc13479efa29,1777024128,Fix internal name check when enabling fields (#7485),1,33,2,0
+6175a5a797d3cb13199d480a1cd7dfd00422bf6f,1776843544,Fix getting mime type from paper file (#7475),1,1,1,0
+ba1cf099849fc98dca2f142bad58bb2ec5938648,1774520385,Fix draft contrib list access check (#7409),2,3,2,0
+8d574fb54e76e4540a8c171c6389cf034e7a1f35,1773271633,Fix submitting papers with a file name template (#7381),2,10,1,0
+0adb70f0ed66e129361d447868f5f3eb90dc5e96,1773223357,Fix LaTeX regexps (third time's the charm) (#7377),2,5,3,0
+fb169ced710c30cf792ce4b9f48688db0633cfd8,1772724035,Fix LaTeX regexps even more (#7373),1,5,3,0
+1dbb12525b3de14229bf4d1ae192988068f975f6,1772702720,Fix LaTeX regexps (#7365),1,2,2,0
+6db2ee3ebe5a4fdfb7b9a6fa5705bc7e5e4697ba,1772012887,Fix email check error in invited abstracts (#7340),4,7,4,0
+fb6d800fbab3ac987c642ad42b297ea3cdfc0593,1771963911,Fix access checks in event series API (#7348),2,11,1,0
+c31423b11f6e7ef0e6438964e54f1061bed71408,1771451658,Fix event role dropdown for contrib/session ACLs (#7339),1,2,2,0
+79cd78d441ebd78e4380899df05aa95a646fc9b3,1770830213,Fix CSP-related issues (#7308),2,4,2,0
+21248b31ffa83121a9efb1c28232239ff97bd46b,1770396814,Fix i18n extraction errors,1,0,0,1
+cc8212d11dcafb49b747dc9122aa06c1ea9f5418,1769702578,Fix unique title validation for disabled fields (#7277),1,0,0,1
+a9b78f98d8df572298b868e0d991208948d2c571,1768506693,Fix error from legacy redirect view funcs,1,0,0,1
+a6943f5d6901d46de4dc5ab3551f41add3712b27,1768316739,Fix recurrence in RB ical export (#7255),2,19,8,0
+22d9af1131779bd19e259554a4472d42eeb6b760,1767964492,Fix changing tracks for invited abstracts (#7240),1,0,0,1
+690538b83250f66019d665a1e1ca07dd01ee79cb,1767954787,Fix cloning event when no content is selected (#7245),2,3,3,0
+016eae0e5202770459f65ab555de7eeebf5030af,1767953689,Fix SSRF-related issues (#7244),7,10,8,0
+e28b1520fc2f6eb30dd16630092a812d1bc84146,1767713206,Fix rendering static items in posters (#7239),1,0,0,1
+18a2c40dd6fe6e22f4654d42576061b698a64e94,1767698032,Fix error in event time reminder placeholders (#7238),1,2,1,0
+7af9b4d3cc8045c3579423d447212f53d3d018ac,1765541280,Fix error in subcontrib material acl change (#7209),1,1,1,0
+2a4c8886b62377c93429229f6c89e05418f359e2,1765377364,Fix editing builtin menu entries,1,1,1,0
+ec8a0095f00fa24bdbddd02a95fac4076d238596,1764939322,Fix minor issues found by SAST scan (#7188),1,1,1,0
+28d08167143bdf32a19ab976ac457716467f98f8,1764076328,Fix generating excel sheets w/o column_formats,1,1,1,0
+94e87683e7e60d39aef1677afaccdb2955419ed6,1762530399,Fix passing forced download flag to storage backends (#7164),2,14,12,0
+43eb1da93762dd48df9531b5ebe173522174a147,1761043778,Turn validation errors for view-args into a 404 (#7139),1,2,1,0
+fe1b3692d92ad6570abb6c56b1bef41ee83e5351,1759412451,Fix reminder body validator leaking between forms,1,2,1,0
+ed6b9f3015bb853159e389ff69d8ef0c7dd2d2cc,1759225084,Fix checkin picture locator (#7106),1,1,1,0
+988ac6522bdd0326b7399a06704a95dd874d26f6,1757412773,Fix escaping of LaTeX math blocks (#7068),1,3,2,0
+dedfcfbefcf05a30ff8b3f4116315dcaabdfbe86,1756735995,Fix is_legacy_id check for weird types,1,1,1,0
+a8134e1ace0d99be28f4502d5c9c6fe0a9e90880,1756393135,Fix some legacy redirects (#7048),2,1,1,0
+3f0cc0a3b6bceb76bf789f85ae6910b1f877037c,1755957576,Fix sending plaintext-only reminders,1,0,0,1
+e7f266c96246212bff75d8692ebebee1b9c0fdbd,1755619999,Fix caps in upcoming events string in sidebar (#6976),1,18,4,0
+bea25d11cdc3a7b5215383dde2a9efbacfbdf61f,1754577018,Fix UTCDateTime arithmetics failing,1,1,1,0
+60e59767ce91e45ee0341ae14ccfa511266d1652,1754323444,Fix some cases of query spam,2,4,3,0
+aa4afa89d432df117feaba08a7dee98a0c62823c,1753974033,Fix moving timetable entry between year boundary,1,1,1,0
+22a3806978993da807e4d640c525a5a1afdaffd2,1753957589,Fix getting old price of acco field w/ no data (#7000),1,0,0,1
+7a84949650f50c98e6c9a8da163e706bf83e580a,1753711917,Fix badge field resizing breaking on lazy strings (#6993),1,0,0,1
+4e9d6bfd77802af1404d33b9e8d84d043dab97a9,1752504228,Fix error for weird ancient dates,1,8,3,0
+9532c8b9e09c76038aeb3625c90d1e0277c934a6,1752222539,Fix doc generation if transaction has None data,1,0,0,1
+f9d5455576c17b81b46a94598162c0743c64d03b,1751656669,Fix JS error when editing contribution from display area,1,0,0,1
+944233131a13043417a8150b577471bfd6e0c2f7,1751035645,Avoid line breaks in error email subject (#6951),1,1,1,0
+1fd92f4cb2fdbb5e3338f42c07ed689fa422089a,1750949124,Fix PDF timetable color and AM/PM toggle (#6888),1,0,0,1
+58dc90510c03e6d4cae78d974619b8b8fa8f9f15,1750788122,Fix expired regform filter (#6949),1,1,1,0
+ab51006883e4fc45c9dedcaee1e160447c97a85e,1750754605,Fix variable name,1,2,1,0
+471d6ef3da899eaa904f6035c40d4dfe41fad256,1750175280,Fix searching in user logs (#6936),1,1,1,0
+e2f23c95902289f35874150b686f0fd36c3c2cec,1749735281,Fix event privacy page not enforcing language,1,1,1,0
+7bcd04f50e943f0fbaa77b3127311ca943267c32,1749117934,Fix datetime handling in Excel exports (#6887),2,9,4,0
+e914d97109ae4b645a8d31163a7458d8e038f592,1748588288,Fix editable review reset after accepted by submitter (#6906),1,1,1,0
+de504af57a3f31806777167c7877f857b8ab7902,1745932261,Fix consent to publish resetting to `nobody` (#6863),1,2,2,0
+d9ab6edbd6df051a742d6259d616072a9cfd42bc,1745428853,Fix clearing title of event persons (#6859),1,1,1,0
+9163c5d79c662123b51cef5bd0940c03c17b4549,1744799940,Fix broken markdown editor during contrib creation,1,2,2,0
+c2c9805fb2652bece6f868be0ba3a1f309739ba2,1743695786,Do not log custom login checks as errors (#6834),1,2,1,0
+dc956ff3c4af9974cb72068e914f365abf6e8ab2,1742553752,Fix profile + event person updates,2,2,1,0
+206675cbf01a450d8ab7357c468a36eb0341db45,1742471639,Fix error with accommodation fields (#6812),5,6,5,0
+6a81577c0480d6f9ce5ad57daab49f4a4d592dd4,1740956462,Fix error during setup wizard,1,1,1,0
+20ded56141a214cd0de3b5ee0d52b5c942a23688,1740646756,Fix avatar when registration as empty names,1,5,2,0
+b53efa788eb749f935ebdee14f228849729dbc4c,1738927025,Fix error in upcoming bookings w/ restricted details,1,1,1,0
+9aff91bf0055ae5476565698c35bbdecd572ec04,1737997804,Fix moving category w/o request context,1,3,1,0
+b87eb651f81717c098dfdb9196fbf7bb977dd12a,1737537516,Show nicer error if ACL validation fails,1,9,2,0
+cb5286d743d4035deed5090e91136ca8c825da93,1737376968,Fix moving event w/o request context,1,6,3,0
+341c71a6ef4c4bf7d3476eec6ab3698744525437,1737198886,Fix missing locales in CI builds (#6698),1,0,0,1
+3b0bed7686df28f6e0c2605380b380be6e6da465,1737072493,Fix deleting category outside request context,1,4,2,0
+c0210fa239f0c422d8c6cd459e5e7de8f5a937e6,1736784818,Fix query spam during ical export (#6665),4,3,3,0
+c7429882388c2926237c5c0f46e2e2cee58e001a,1736414419,Redact session cookie value in error emails (#6666),1,2,2,0
+3e8192c4fdc2c1c5d397a4e97ff601bd08b456b4,1734094862,Use more verbose errors during rb moderation (#6664),1,0,0,1
+fcbcdc43da7116ca91c94e6f81a46542e219cb44,1733995505,Fix type annotation of `IndicoModel.get` (#6661),1,3,2,0
+8c0d81b926fea664e872c958aeb2a028b7f9a4a4,1733153501,Fix badge/ticket action menu check,1,2,1,0
+c907f97116b3d52ea1d27ca2a12b71aa4c448f0d,1732872604,Fix error on layout management page,1,2,1,0
+cc45e0f2497f5a067073bb32d532251998b33abb,1731404618,VC: Fix position of info box in meetings (#6611),1,1,1,0
+1ba036df833737f4facc0a902c219dd474e4dd88,1731335545,Fix filename fallback in secure_path (#6612),1,1,1,0
+792f03361b842570baa7b4bc6242a9530c497ad0,1731061729,Fix deleting events with obsolete VC rooms,1,1,1,0
+22b8a531e6cea1f84e5110675f5fdd778aea7d75,1728911896,Fix adding new notification templates,2,5,1,0
+ae2560c7818c0f197accc01706983efdf1a11fc0,1728032690,Show server-side errors in file/picture fields (#6569),3,5,3,0
+dbd1814495895b711d3085939b452bf8c2fa39b3,1726759997,Fix markdown code block display in survey sections (#6553),2,2,2,0
+333b889694a13e6e4c83c2331150583c7cdd3e9d,1726653509,Fix picture display in unmerged participant list (#6535),1,3,1,0

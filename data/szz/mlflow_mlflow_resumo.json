@@ -1,0 +1,16 @@
+{
+ "repo": "mlflow/mlflow",
+ "sha_T": "532381db1f357c18e2d616faf179cf6e35744e15",
+ "sha_fim": "e1668aca0d205eb17d95890287e072444d47f85f",
+ "commits_na_janela": 6983,
+ "assunto_com_termo": 1797,
+ "excluidos_cosmeticos": 113,
+ "fix_commits": 487,
+ "ghost": 76,
+ "taxa_ghost": 0.1561,
+ "pares": 1171,
+ "arquivos_T": 523,
+ "buggy": 206,
+ "pct_buggy": 0.3939,
+ "segundos": 165.7
+}

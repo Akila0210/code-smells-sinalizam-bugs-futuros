@@ -1,0 +1,16 @@
+{
+ "repo": "oils-for-unix/oils",
+ "sha_T": "ba2a4c1f8e93155dd1a9deeabbe05abb701ec941",
+ "sha_fim": "a681da6c12a1f6280539e2e2a068720ace54db07",
+ "commits_na_janela": 1815,
+ "assunto_com_termo": 408,
+ "excluidos_cosmeticos": 40,
+ "fix_commits": 188,
+ "ghost": 17,
+ "taxa_ghost": 0.0904,
+ "pares": 798,
+ "arquivos_T": 157,
+ "buggy": 87,
+ "pct_buggy": 0.5541,
+ "segundos": 28.1
+}

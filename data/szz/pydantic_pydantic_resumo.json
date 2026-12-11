@@ -1,0 +1,16 @@
+{
+ "repo": "pydantic/pydantic",
+ "sha_T": "2f4723f64b8e034fcc9c35eb756c8b4c724e3408",
+ "sha_fim": "1abf883f44091ff10915a4767c865b9a583f13cd",
+ "commits_na_janela": 2548,
+ "assunto_com_termo": 522,
+ "excluidos_cosmeticos": 103,
+ "fix_commits": 103,
+ "ghost": 19,
+ "taxa_ghost": 0.1845,
+ "pares": 172,
+ "arquivos_T": 102,
+ "buggy": 32,
+ "pct_buggy": 0.3137,
+ "segundos": 6.7
+}

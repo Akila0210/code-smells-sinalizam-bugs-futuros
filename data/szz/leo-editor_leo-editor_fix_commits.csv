@@ -1,0 +1,362 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+ed2f98c9a0cbff3dd74d87c0cc67afd2a1f5141e,1789221694,Fix misspelling,1,1,1,0
+2552c20558ce872fee3ba851a1fd71298dfce098,1788442814,Fix blunder in apply_declutter_rules. Add test,1,5,2,0
+9f4990599772583134bbffa7c5447ae4a62746da,1788437494,PR: fix declutter_replace,1,7,3,0
+34ec1a4d2e116555ff5085607b76986641e1278b,1788180423,Fix guards. Remove redundant code,1,7,3,0
+d4aa79f57cf21e29b2d43d05d65218f14d088979,1787657192,Fix the bug! Inject vars into decorator callback,2,8,2,0
+3ffb7502d4c7049fde85aaa3702ebeb1c92cf63e,1787654825,PR fixes #4949: missing qt_layou menus,2,8,5,0
+479fc90a6e86d947fa5052d7ad154d224c658051,1787573032,Fix a misspelling,1,0,0,1
+f37a60c180b95a24832ea25c9ee1052b14c07b4c,1787473040,"Re-enable ty in CI, fix the lxml diagnostic",1,1,1,0
+d786f995159c7da7c3c186b3c718ecce1d060ffa,1787403671,Fix toggle-status-bar,1,1,1,0
+98a3ccce2cf0bd0b396a8e74854f82df59a4abf5,1787403265,PR fixes #4944 and #4945,2,5,3,0
+64016876acef0b5328ac7124f32dc5b2f733dafe,1787394583,Fix some *pylint* complaints,14,21,7,0
+5352a64db8f2c4aa2a1ab74c2020b3b2e064ee1b,1787332901,Fix qt_frame.py,1,12,1,0
+270f65310c2339cde1b092873e91ff2584a788de,1787327938,Fix editFileCommands.py,1,4,1,0
+6a706f791c3ac47009355027371fe691e54eb0b7,1787326320,Fix leoConfig.py,1,1,1,0
+bc5f42499f2a634fb939f982d48d599fcf3ce28b,1787324055,Fix leoChapters.py,1,4,2,0
+758d8aa849a4e69587f6d92aeeb8c321e5c3ed45,1787323843,Fix leoserver.py,1,13,8,0
+28d84b2e1d4a9b2d29af9e4d3d9bb916aed2cd26,1787323608,Fix leoBridge.py,1,2,2,0
+5081b7a1d871293c32a102b17dfdde1b288dee0e,1787322572,Fix leoBeautify.py,1,1,1,0
+067bf3f2deb4a763c4357d8040501008a1b539b4,1787322426,Fix leoBackground.py,1,3,1,0
+494c0a2e674eee4c42b59d96d1483739350b93d3,1787322106,Fix leoAtFile.py,1,20,4,0
+ab51510fbbb033910b1de4e6404fe611b7baadc3,1787259863,PR fixes #4941: add ty command,1,1,1,0
+b6d97172e5044907e8d552246d3f62493e80d391,1786646354,Fix #4919: pin ty and resolve new diagnostics,5,2,2,0
+9d572b6de1d228dfbecfc98a9566855ac53fb144,1786471834,Fix documentation navbar controls,1,0,0,1
+fada2bb81fc23e927e0cedefa2eb90326943ec6e,1786464460,Fix documentation logo in dark mode,1,1,1,0
+ce2a7ad735433f72e0697f0548dc57360a530ed5,1786374091,Fix subprocess.run command strings,17,17,1,0
+1afee7ab663b3e40abf7c1faf2c8bf778a600d5f,1786331361,Add support for additional uppercase file extensions in LeoApp. Fixes #4894,1,0,0,1
+d62610b28f6d7c4c1e49d91d605bc1472a398218,1786220808,Fix ic.languageForExtension: '' default masked the extension_dict fallback,1,2,2,0
+9eb3c0cd9d72a77e1f7e6b0f5c985655eaff2e0e,1786195970,Fix the 'builtins' arg!,1,4,1,0
+a8ceaa0a601aa4f5feaa833e8c88cee66a20c65d,1786175540,Fix ty errors for optional enchant/jedi/nbformat imports (#4868),3,7,6,0
+dba6eb1524f6d8cf911179baea8e2af6fe4e733a,1786126579,Fix #4864: AtFile doc-part sentinels ignore leaf-local indentation,2,8,1,0
+e918040973a3d277fa2207c36a76da668d51a29f,1786123550,Re-normalize viewrendered3.py sentinel indentation (fixes leo-sync CI),1,0,0,1
+a8b025779d61afa3a67472ddde001e62e4f11faa,1786123130,Fix VR3,1,0,0,1
+bbf0980b9a8073ce9879933f9caeb10436f59ec8,1786103402,Fix all deprecated stdlib calls flagged by ty,12,28,18,0
+fb485854ee1293047c575543c72a2587a39f3b01,1785757591,Remove traces. Fix dirty bug,1,12,7,0
+5fceedc7cd1fe740b9bc7d178ae4a9d7b275f550,1785700520,Fix todoController._date & _time. Some tests fail,1,20,8,0
+e657851b4a44c170af77e7b69856483ba3ae12bd,1785422890,Fixed all datetime-related complaints,1,3,1,0
+d6783b62949ba12df1b692d46c74c0e7aa573d5a,1785400027,Remove useless conditions. Possible bug fixes,2,3,2,0
+31dbe7643b613f236366521e1d63edd554a8b38d,1785369781,Fix a few annotations,2,6,3,0
+aa811e7adc652504eb3906584b45e41e1d971126,1785367724,Fix an old-style super call,1,1,1,0
+94de88f8bb38159e7e195474154195639c51d3dc,1785362747,Fix errors: Star-arg unpacking after a keyword argument in three related plugins,4,10,3,0
+ddffa2a4dd549cb20230bc965a5fcf0b4a3be9f9,1785360390,Fix getattr bugs in several plugins,3,8,4,0
+ffaa923a57c81e765412c040c5d69ffcc053a79c,1785356117,"Remove B005 suppression, and fix the associated errors",1,2,2,0
+a1ae552555922016a86d3ecef7ae73dec9ace500,1785353473,Fix a misspelling,1,1,1,0
+55d03b5b49c1773f104623e4d7e29bc1cd3ed559,1785277524,Fix #4819,1,1,1,0
+4685886dd7a65947c127bcbea305e242b0a29db8,1785084141,Add new suppressions. Fix a few errors,4,13,8,0
+5e953ad8c4db2ca67bbe0eb9e48eb0584b0806a3,1784913948,Fix missing line-number gutter,1,1,1,0
+b3d57edfd78f7fa64a81b185946fbcc530258909,1784740530,"Fix leoPersistence, including real code changes",1,5,4,0
+5799c703aeb48ffbaeb0260a3dea16c7533ff762,1784739543,Fix leoMarkup.py,1,5,4,0
+b71a447ab0a70a6342bc0aa2e51ebe60174ad90c,1784734360,Fix recent blunder,1,1,1,0
+a8221090b1043da2ec512f860c223adcd73a8385,1784680972,Fix leoGui.py,1,41,17,0
+33105ca9354844d66385d47187450809702557f2,1784680206,Fix leoTest2.py and runLeo.py,2,7,5,0
+75325ec1ac43996c0611f9fbabd53798ac0dcd17,1784679020,Don't check leoserver yet. Fix leoTips.py,1,1,1,0
+ebb2d92e684240d1b2c6440d0b638ba685850979,1784678695,Fix leoclient.py,1,2,1,0
+9bbdfa9ecc66215357eda962ee2ea9d9999b2fad,1784678377,Fix tracing_utils.py,1,2,1,0
+81a705c20cef08ac602a4116ca8216769405fd06,1784678121,Fix leoColor.py,1,7,3,0
+502eb35e959ca3ff7e61267a561bc5e46e4f998a,1784538719,PR fixes #4808: g.readFileIntoString should return None,10,20,12,0
+4709e01557c9546f951e80c9c472d685e497d118,1784362097,Several bug fixes: use truty tests after calling g.readFileIntoString,4,5,4,0
+ae45c49b2921df96aef91b65d9cc3158e4f0edd7,1784300070,Fix an annotation,1,1,1,0
+bd4612f6c497cc64f3d78fe5c849efc726666da5,1783913962,Fixed getMenusList call in ParserBaseClass,1,1,1,0
+0359ce06fe51957795c89cd1f05d88ed56b77fbc,1783913126,Cleaned up Fixes #4797,3,18,5,0
+d5798d1d958da5b123ca80fe14d061f273a5318c,1783889127,Fixed local config using multiple @menuat directives. Fixes #4797,1,1,1,0
+ae1527beed29390afe1ba250884956238aaab906,1783643869,fix body save error,1,17,7,0
+794763f71fefea5198ce88ec68ede528266ac36d,1783595633,Fix more annotations. Improve guards. More coming,25,204,36,0
+547bc33f8fe486c9d1d81bb3e5248e1ab525935d,1783436982,Fix the test,1,1,1,0
+6746c6f64f0ce7935cdd6bc4531296fc0ed2df15,1783354846,Fix annotations in signatures. Revise unit test,1,4,3,0
+f384f32ecec1c272dc17aa74473dcff1c117076b,1783350595,Fix the PR tags,1,4,3,0
+b574a689fa68968b874a2e7fc2fe72d135c0369d,1783337783,Fix syntax in signatures,1,11,7,0
+acfe3439b598157185cd85d08af7ab58daad7595,1783329467,Fix external editor launch on posix,1,1,1,0
+3437655134f523af38382ecaa35ad6aa3ff12146,1783286258,More fixes,4,8,7,0
+82b8cf2412b66a869f50827cdbbe32b32d2ce5b1,1783285227,Fix two quirps,2,2,2,0
+56d65d1eaa0ee58eb8fba6c8bc17de9b1fda5d56,1783284915,Fix a quirp in LM.createWritersData,1,2,2,0
+0c101dea5c8bc786f67beed5eca9d2a88abc0296,1783282517,Fix git commands,1,13,9,0
+a94c91c8cbc631ab0d8af54818b24ef68653539d,1783251745,Fix all annotation problems in abbrevCommand.py,2,8,5,0
+059f4cad2362821029144f3ff44a4b449a82a702,1783250982,Fixed string-related annotations in leoExternalFiles.py and leoserver.py,3,13,10,0
+03784b1770ce1e25e3487907f5a21612f51d58dc,1783249467,Fix annotation of c.redraw(!!),2,1,1,0
+0bec7454e824e35e29dcfa66dfb11438bd9352c3,1783204820,Cleanup. Save the possible bug for another PR,1,2,1,0
+2cc7ae1a809cac2e672f48746ba8c0ac373afc15,1783192774,Fix the declarations in the Commands class,2,5,4,0
+b7d150d68934da262cb6462a62b4adfaaded3824,1783189141,change `str = None` to `str = ''` in annotations. 69 errors left,1,21,12,0
+cd635ff6822dbef870c7239c14afa5b1f9f50c1d,1783122538,Fix date functions,1,7,4,0
+dbe5d9750b7f4883c43ac6fa6e99259ebb054bb3,1783122142,Fix more functions.,1,13,8,0
+83fdda3a375c071b617c6a23602e70d39cfa742c,1783119796,Fixed four more,1,6,5,0
+bff211e62ce729dce656fa3b0b6c699b90f9a94e,1783119239,"Fixed several unicode-related methods, and cleaned up a call in leoAtFile.py",2,33,17,0
+8a1adc5b5ebf224ec51d54e565f687b478f3bc26,1783117845,Fix four functions,1,22,11,0
+848a475ba5ae1dddd5517607b85079f956ffe95b,1783107246,Fix macOS tabbed outline shortcut dispatch,1,3,3,0
+ccbaf934b675a81e0db4f35765eb9b37fee5840b,1783103153,Begin removing complaints: 162 errors,1,11,8,0
+998f796998dea12cf798eb1fbea09ff1ecebda20,1783100035,Require strict_optional for leoGlobals.py: 800+ errors,1,3,2,0
+7e57d8780ac0100b295da48e1faa94d92ce80172,1783028735,Fixed the last complaint,1,0,0,1
+167e2ccfe49d7f5f6b2494bfbb670873cef43e0b,1782910559,Fix a tag comment,1,1,1,0
+0c2ddf6c86df0068e0b6f95ca8193db5fc87b1e7,1782443300,Fixed changed external files list reported being changed.,1,4,1,0
+0c90eee75d2e1403b69542461c9c19d85b628f15,1782442433,Fix redraw logic in refreshFromDisk to handle invalid selection cases Fixes #4758,1,1,1,0
+ef642dde65dd00534b271ced0563ddfa27e6ac01,1782409288,Finish marking significant changes. Tweak annotations. Fix a message,8,22,15,0
+c9d45d405159beb644d36b91092edc5dd3aaaa88,1782295798,Fix annotation in MakeStubFiles,1,3,2,0
+885339e7edeaf2e57057b153e13ea9f772f3a86b,1782294011,Fix a nest of bad annotations,2,7,4,0
+e0c820ba4131ee17f327448e2f76956dfb06779f,1782292715,Fix LeoQtGui.createFindDialog,1,5,3,0
+f46a864c27c1682bc6ab11bf4e25d353791eac43,1782254197,Fix the incorrect annotation for getVr,1,2,2,0
+5e227f749e399b94ba145857a45fd7d162f7c1e1,1782253139,Remove more suppression. Change annotation of g.app.db. Fix create_app,2,2,2,0
+8f84ac35da7c94b4079e67e2aab08b56d67ef93a,1782234669,Fix an annotation,1,3,3,0
+e2ca8eb1ab8bb31465b4a12da88d83b90e457a38,1782234295,Fix annotation,1,13,8,0
+28ae2b4e98eeaaf38917e7baff062c9a293db81e,1782233639,Fix apparent bugs in cpp.indent,1,8,3,0
+bf4749fc68be28d3a2a55ebb6ce9447df7980518,1782232104,Remove suppressions after fixing annotations,1,4,2,0
+b67d64892fc86a9de25b489cfdc7a9ba738ade3a,1782231539,Fix annotation in c_oc.sortSiblings,1,4,2,0
+30b459b0206f774fceaa95f4cd2dbf3776a7d63a,1782230663,Fix annotations of two ivars and remove associated suppressions,1,5,3,0
+ded32cddad404ebef7ff0311105c288c02050c5f,1782147748,Fix the --help message,1,1,1,0
+3c1afd6d46c0d9615f171fcfffcf4491e252e5b1,1782047845,Fix a pylint complataint,1,0,0,1
+d2ecca85cae992c18b18ae3d5d62d4cbf575d48a,1781905019,Fix some hangnails,2,2,2,0
+c1c8d145be5befad75c47ad3610326bca8eee4f5,1781899422,Fix a blunder,1,1,1,0
+ad7ce53d9f85fc42b78ccd6235cb2c51abbc12a2,1781872562,Fix recent blunder,1,8,3,0
+839cf46ea9b5beff37a558b8e11fcf0cb7a81ba2,1781866903,one-line fix for issue #4738,1,1,1,0
+fefccfcfd85aa195c1534c02dbe134fb0fbb9217,1781490933,More fixes in 'help-for-abbreviations' command text.,1,4,1,0
+661b0a2a375eed293a9cba5c0907074ed78fc6b5,1781490408,Fixed text in 'help-for-abbreviations' to match recent changes,1,2,1,0
+ebcfa05ef707bfb21de781a1b645f23d67961c69,1780850940,Fixed duplication of the leoFind ivars.,1,15,1,0
+1aa74ee51aa4fd5936ad6d1e13a6eb5033ed6d39,1780797894,Fixed init_place_holder_search flags setup and made make_script_substitutions place cursor at end of substituted text. Fixes #4724,1,24,4,0
+12287e709a3629de1242f009921e9e3011931b32,1780190358,LeoFind.py: Improved _remember_settings and do_arrow. Also fixed find results in headlines and 'do_arrow' command for leoserver. Fixes #4710,3,9,3,0
+1b267e8b174f2f981aa3f72f1afd1b8a7d39bcbe,1780101524,Added do-arrow command to leoserver for find-settings history support Fixes #4710,1,0,0,1
+bacbc5fd7290356179e799e488bc6315f05f98b1,1779643119,Fixed global vars not being used. and f string.,1,1,1,0
+98353405e2d19fc4f4cac79510036b2885056b3a,1779584776,Implemented challenge-response authentication with hash+salt instead of direct password transmission. Fixes #4683,2,4,2,0
+42b9a40e87e89a9fc14b8056a595f9d1276f6016,1779574011,Cleaned up and made --password mandatory. Fixes #4683,1,2,1,0
+5578ad73a3a03bdac2347fad8992b5aee54d1171,1779509114,Fixed 'close server' bug and do not consider registered nor authenticated until passed the optional auth step.,1,12,3,0
+1335eeaa26ea09132b1f1d8d61b836e2c5df46ed,1779414234,Fix a blunder: set find/change text correctly,3,6,4,0
+d4ec948ae7f02698c8742d32fd92ba9321aca447,1779412119,Fix a trace in LeoKeyEvent.__init__,1,1,1,0
+4b88205ba3effadcafd362cb716eeb50179bf186,1779207714,Fix #4688,2,2,2,0
+26c54f975c4d6fd5dc8bdcfe3c156f16cc63d819,1779188181,Remove intentional pylint errors. Remove all #4683 code,2,24,3,0
+87c24ca8f5d764193e671d79968870eb8dd81c41,1779122413,"Add pylint errors, new code, and traces",2,1,1,0
+953ab48e7d3abf5394a9834e1cf2ec3ca365b9dd,1779070135,Fix new bugs 1 and 2,1,0,0,1
+5fd81cb5bd6d45935ddd89dd8235de04a2702ca6,1778934472,Fix argument order,1,5,1,0
+76e7cf5f5dd12857545ac6f0e9a998364f036441,1778779337,Fix annotation,1,5,2,0
+377718ac0399eba86c95c1c456d11a59ece57ef8,1778693731,Fix a headline,1,0,0,1
+eafbd17ac01b0476ee163e266603446e7089b723,1778692039,Fix bug in u.afterChangeTree,1,5,2,0
+06afd139e61cb1fa895a70c90ef13ee644001c52,1778670310,Provide settings defaults for unit tests. Fix other quirps,1,32,3,0
+8ec9fe7a96ad7aaadaa926b8219776a78e05f5ce,1778629435,Fixed help text in openMyLeoSettings's helper:  createMyLeoSettings.,1,1,1,0
+e2799625e4618b9976caa6e4a4bca802cf874243,1778621067,Fix bug: abbrevs do *not* have to be on word boundaries,1,2,2,0
+740fbfa2b298faad6facdf87d6ccb74d1a53c31c,1778592353,"Merge devel into this branch, resolving conflicts in our favor",20,430,89,0
+d95918ea715c04edb62717fd60628c936e0ff6dd,1778354064,Fix pattern: use escapes,1,2,1,0
+0e8a012f5d9213b04c92e9d934291c46546c1f05,1778320355,Fix a real bug in match_prefix,1,5,3,0
+0f1e56808cc42af64992351aaf70ddee9d0f3aa3,1778254400,Fix #4625,2,2,2,0
+443de81575d21b123c967b2292c98e4de533719e,1778095057,Fix #4669 and more,1,3,2,0
+459c92e8ac29c33c1a8e82f5df576584f7fbb527,1777997142,Fix a pylint complaint,1,2,2,0
+6caf8e593e126e52c52dd3aa940ae76941ac4521,1777996289,Improve error reporting,1,5,3,0
+f4bd34c2b3cc2fad44392f6448efd1dfc1d44f91,1777994119,Fix various crashers,1,5,3,0
+4cafe977cf1191924c3d2121da8f1895ffba5eba,1777896291,Fix _inner_search_match_word: don't do a second replacement,2,2,2,0
+796a6c5ca294470d19e3f94e92030e0779e5272e,1777895042,Fix clone-find commands,1,1,1,0
+87a88f651570628811dc6ce2f6c7700780cec0d7,1777883648,Fix find.replace_back_slashes itself. Add a unit test.,1,3,1,0
+2757a6e25263169d96618c2c8e8a0bfd56cdd7d2,1777807252,Fix when nodes get cloned,1,1,1,0
+677d673a93fefe04758cf3c8a7ab7519cd59c5a8,1777754109,Fix #4640: search *all* nodes,1,16,4,0
+f9c38e45141c2cfeed0d93204b8b22aca20fac28,1777718082,Fix the icon bar!,1,1,1,0
+803654b31bdf7d1ce66455a15608fd71d0f3993c,1777716049,Fix some oversights. Don't always print a warning,3,68,12,0
+599cc2081e85f034ad2d22954bc7a592fafd6210,1777550819,Fixed a pylint suppression,1,0,0,1
+31d020404970b65a9c7a03c3fdacdbb5834ff0e1,1777361326,Fix a crasher: add a missing 'c' kwarg to QTextEditWrapper.__init__,7,10,9,0
+c1db9e4963f83b50bf58fdca38cef5954b0ed3ef,1777296420,Fix annotations and remove dead code,1,3,3,0
+dac3b007c08f1bd05ebe5131bcd41c2fd2384d86,1777223961,Fix another evil legacy of #4623,1,5,2,0
+cb32a6d65b1cb3e05aae925c57a7478c5718131c,1777201988,Fix bug in BindingInfo.__repr__,1,1,1,0
+ca04411659ab2adfd4b44e08e67e5d2fc7362f5c,1777195393,Fix a crasher in LeoKeyEvent.__repr__,1,1,1,0
+00e097b6800ccd29025c4e79833d0bf361560bb2,1777065352,Fixed 'expand_text' method to not restore the insert point when selecting next placeholder that was found.. Fixes #4604,1,1,1,0
+cb33d2e89e81dcdcadec99e3931ebae5b2af98b2,1776932469,Restore annotations. Fix several signatures,5,20,4,0
+2ef15a2e35eaff170ed3551cb9a7a299dff57a8c,1776902504,"goto-prev-marked now tries to loop going up from bottom, instead of up from the top! :) Fixes #4632",1,1,1,0
+743f6e0a6945cde4ee37da8098f147846b1f000d,1776882714,Take 6 files from ekr-last-good-commit. The bug is gone!!!,5,355,59,0
+f61bac65a5c200956d10304e0a45cd840fb4da7a,1776790469,Defer jupytext import to fix ~0.7s startup regression,1,1,1,0
+cb6c0cc70bffaa9173b909ffd86beda130ec6bde,1776512256,Fix pylint complaint,1,4,2,0
+f755a4556f678f70adbdd05199d8b486e85adee8,1776280165,Fix the bug: set self.logCtrl in LeoQtLog.createTab,3,4,1,0
+ae6a4626d3ee391cdd8182c1a1848c4428d8431b,1776230690,Fixed expandAbbrev to check for __NEXT_PLACEHOLDER and if scripting is enabled in abbreviations before calling make_first_headline_substitution which is  a scripting substitution. Fixes #4590,1,1,1,0
+09cd64c8b0b9bd6916dd8ae8bfe5326ca620532d,1776166069,Fix an erroneous annotation,1,3,1,0
+bf82e4dfe9d4202a5a286f75e1910083b03c3abd,1775992480,Fix bug in i.compute_headline: allow empty block.kind,1,1,1,0
+29e74495dd45685ab046b64b1bb0d389c50b63a6,1775955812,Fix string concatenation in abbreviation toggle message,1,1,1,0
+6ca5393e3e3e4c4c7c38751b6942d5f3bc8e49c5,1775752604,Fix regexes and new unit test. All tests pass,1,2,1,0
+1049c2b23f8143b616155a3023e313342bcd1243,1775408331,Fix menu annotation and remove calls to g.check,1,23,4,0
+bb6b4c692df848411f5ecd6da0a9bb389450ca62,1775407580,StyleClassManager.update_view: fix annotation and checker,1,2,2,0
+96741ceab668c3a6d23da1c4c3691733c556d797,1775350867,Made the setup of doShowMarked uniform with the other quicksearch commands. Fixes #4585,1,4,3,0
+0413fb9d1baac139b545996706f9405423f0a104,1775253573,Fix computation of unseen classes,1,1,1,0
+f3cf532511f86aae084ad061a370bb0f5afda062,1775164794,Fix potential crasher in qtree.createTreeItem,1,0,0,1
+d1034f83c027e5b7102427b047d023f4aa26d062,1775091141,Tweak tests and traces. Fix two tricky annotations and corresponding check calls,4,22,6,0
+cf1757f37fe73acd827104d7064db3d73eb5f4d7,1775075361,Cleanups and fix crasher,1,5,1,0
+8d12af719be7413956842373a5b502aa79efee12,1774985417,Fix buggy annotations and one real bug,1,12,7,0
+278f1cf4265ac17598fdb32b50951781e217f10d,1774952570,Fix more fails,2,6,3,0
+25ee56c010f937d7e51773161b598c3f6c995033,1774792407,Fix import order,1,1,1,0
+0b268c3418a2ecdc80670d255002889b9ac48954,1774773400,Fix an import that prevented --gui=console from working,1,1,1,0
+ff8f1b2e2ebc9a5ea7527f1506908c1fd1b78cd5,1774737433,Fixed file type detection in 'ask' and updated the leoserver version of 'ask'.,2,2,2,0
+c7f7177be47d4a9ce56e9124b7d98e7bcd1ce076,1774705170,Remove an error message that pollutes Leo's testing scripts,1,2,1,0
+f37b5cd6347087589a25f4096b9e3bfccdcb1e28,1774684243,Fix #4577. Update requirements,2,1,1,0
+d7529aadb25bac2b5e333293391f326243be3416,1774661058,Simplify NullLog.__init__. Delete two unnecessary methods. Fix old annotation,1,9,6,0
+edcaa69853bc71b7794992f12d9a08fef46b2a98,1774640522,"Fix #4574, revise unit test, remove @bool indent-added-comments",1,18,4,0
+9a3b192903fe03647f3953112de273d1ca85ee68,1774542563,Add setting. Fix recent botch,1,1,1,0
+b4c297af0ece6cbb9ebd89b9f7bd5bf3deab54ac,1774504462,Fixed 'setTabName': no need to indicate that kwargs can be None.,1,1,1,0
+9927b33625de1622c1bf3e164a07f3488a2da45d,1774307160,Improved 'extract' to restrict finding defs  for JavaScript and TypeScript. Left comment/note for further improvements of the extract command. Fixes #4568,1,1,1,0
+cb6083fdae9295ba46f89f2cfa19d67ef948839f,1774201942,Made the set_name_and_title helper method also set tooltip on frame's tab. (setTabName now accepts optional tooltip) Fixes #4558,2,2,2,0
+ef6c8ad7bbffcdf2bccf70d7d4c341cae1acd7bd,1773330041,Fix quicksearch.py body matches for Python 3.14,1,1,1,0
+d7886c738c3e61567ff84385c6864781956d1721,1772186460,fix(adoc): << section >> body text double include in .adoc file,1,2,2,0
+8ee2e372d977aacd7e0452fed67999640b394558,1772179478,fix(asciidoctor): Fix not get rvm dir & without ignore head/node/tree,1,3,3,0
+0843c7aba0e3ac18df230c1e618bfbaff9d0e27a,1772021380,fix: Restore missing sequence check in JEditColorizer.match_eol_span,1,0,0,1
+6c835d2a4e3c73f8bf04fb629201a4325cb83245,1771262561,Fix a new pylint complaint.,1,87,17,0
+ee00fc531c2cbc72b5761f802889c2df45472a84,1771070550,Fix #4528,1,7,3,0
+8cf00b0bbd1b80e6bf48fdbd03df8fa2d97e595e,1769729429,Fix crasher,1,2,1,0
+a9cd8b7da7f9e92225b44db6844e67447cea6fcd,1769531310,"Fix #4422, retiring several methods",3,46,9,0
+b4b2ee1ea3b869503809181e1d07c770a823ca06,1768650396,Fix a minor bug in p.badUnlink,1,2,1,0
+bc856d5fb798a706252124e62d641b42a1348807,1768566097,Fix nits by adding fmt: skip or by moving comments,5,33,3,0
+a928fa9229cb90afd9095356330bf8abccf3dc55,1768543267,"PR fixes #4510: ',,' in link-pr",1,8,4,0
+ba74b3cf357698467bd1179021d8c9ac22dab3c4,1768477005,Fix recent bug in abbrevCommand.py,2,20,7,0
+dfced18b3ff8652a6d9da4898c3dfd228be33ec9,1768304691,More fixes,1,5,1,0
+7d84c13807f0f389fe33433eab6d5b8eee829493,1768304081,Another fix,1,1,1,0
+bbc209b03809b728dfc544d21f2f8833b90f3ed2,1768299526,Fix several overzealous line merges,2,9,2,0
+bf6c6bb761ea7828361defcc27359cf465c00806,1768297075,Fix table,1,2,1,0
+4843e6b54a86cd9483d762a6cd758eba2e0c5cf9,1768133907,Fix a headline,1,0,0,1
+134e73283bfdbbc2ac817ae34e2552e458e1dbbc,1764610086,Fix three more bugs,3,17,6,0
+660099d011adbd73d669cc8632670741cef474e6,1764608464,Fixed two more bugs!,2,2,2,0
+a9b24c3e838e0d08f2cd6b8e669cbc585d118031,1764607044,Fix three more bugs,3,8,4,0
+0886df38fe11cc03e3684f6aa995c7b05ecc94ae,1764589404,Fix yet another bug!,1,1,1,0
+1753590a1d7c094d69d90c394fea65656f634985,1764538808,"Fix yet another real bug: g.app.log, not g.log",1,3,3,0
+a7cbdb66beb181902dc51d06b2b08bfc5e0bf475,1764457220,Fix real bug in server.import_any_file. One bug remain there,1,1,1,0
+f99abf303ea5a3b8fc5f5e752c884d5ad388a037,1763467107,Fix @4476,1,9,4,0
+4c43edf4cf36c7d3ff58bdac1ef9e16aa58352fe,1762724935,"When importing, make sure adding @language and @tabwidth is not done at the end of a line of code, but instead on the start of a line. Fixes #4473",1,0,0,1
+b21957eb9b12de93081d494de3918f6ffbe88771,1758512969,Added 'leo_to_html_outline_viewer.py' plugin. Added it to default so its single entry to the Export Files menu is available out of the box. Also fixed menu bug in leo_to_rtf.py plugin.,1,1,1,0
+ba4f9ad996570d52bb2302915d569af421d28b03,1757388247,Add all_root_children to leoCommand.py's generators Fixes #4451,1,0,0,1
+fada5a4c2cd9dcdb659270fb64d119246989b0b0,1756833307,Fix the same problem in three commands,3,4,4,0
+49e802311f1a9e885cf8187dd7d4e93f7108b3d4,1756773633,Added support for @leo <path> nodes with an 'open_at_leo_file' method and improved the 'close_file' method. New leoserver.py version: 1.0.15. Fixes #4445,1,5,3,0
+c0a94d974cae4c91f0f44044c54982b6aca3b210,1756583929,"Right-click menu now deals with @leo nodes. (offers the open-at-leo-file command, and removed the refresh-from-disk, etc. commands) Fixes #4441",1,2,1,0
+0752358531f2fa3600a5865fb729e5d7c590df89,1755787818,fix(adoc): Fix to limited level from h1 to h6,1,1,1,0
+ad19458508c28774ab44474312355b85be37baee,1755750967,Set the external files controller's timestamp for external files when opening a leo file instead of leaving the efc's _time_d untouched. (same effect as leaving untouched if was not already opened bec,3,1,1,0
+30e8111ff626efbe9872167fafb346fe2b4504a8,1755744464,"Fixed saving with missing mod_time UA in @clean vnodes that were read from leo startup and left unmodified. (vnode's UA is now set to new_mod_time for a proper default upon reading, until possible fur",1,4,3,0
+afdcd63f021a1c2945b5c190c0c8a015f5a1c47d,1755618896,The acid test passes! Add i.lws_n. Fix python_i.move_class_docstring,2,15,8,0
+3954a75f80c1b71c6edbf85bdad4185824afae47,1755573403,Remove lstrip in move_module_preamble. Fix another test,1,1,1,0
+9c49eaaa4c3663a23d174755a8721130ad920aca,1755309759,Fix a python test,1,0,0,1
+9c2290c52ca3f5dc97c843ecdaf4dd6d0c548ef2,1755288076,Add i.preprocess_blocks. It fixes one unit test. Others will have to be revised,1,0,0,1
+b152ff4576d42015d324846e6456914f4a36f4dd,1755120351,Fix first failing unit test,1,33,10,0
+ffb5cc67d0983918db715d56ac7d15407d2a73be,1754827954,Fix one failing test,1,1,1,0
+392a26456a2a6bf487ca31e17486d90980a98b3b,1754769939,Fix misspelling,1,0,0,1
+895bdcd3f01c84806dd20d544b766643b5d04f96,1754664618,Add two g.app dicts. Fix some new pylint complaints,1,4,3,0
+e09eba1323a194106de120950cf1dcca668c395a,1754569708,"Improve parse-body, the unit test and error messages",2,8,4,0
+572d23618044baa52663a45b3113a66c1d226a4c,1754331373,fix show-fonts command,1,1,1,0
+f5b0ccd16e331d97a26412d333d9ad293d74d015,1754015910,Handle tstring tokens. Improve error handling,1,13,4,0
+b3d544beb3cd9d1e588bfa08e5ea2784ec6d2428,1753807702,Fix recent blunder,1,1,1,0
+83b08c17934c4b15962da23506f50f3483d26e5b,1753582508,Fix pyflakes complaint,1,1,1,0
+01b50d9692cc352807830a7333f38dad82feb2e5,1753576823,Fix recent blunder: at.replaceFile must always define old_contents,1,4,2,0
+78578927a6fe7b93f82e28b3acfe276323aa7aef,1753439390,Fix missing changed marker when updating. Add 'force' kwarg to c.setChanged,2,3,3,0
+2e49290a7c67548a500f0aa7bee859779abc9e24,1753376808,Add a guard and error message to c.redraw,2,0,0,1
+baf212ee244d668ba085662889f100775738d496,1752828223,Fix dubious pylint complaint,1,1,1,0
+984fca9c8157b8dcbfe222da4d6b4fec2a7a2e25,1752628391,Move a weird error message to its proper place,2,9,5,0
+cbf136d3dd0c08f8fb74d7b5d651aa8d3bc2a311,1752503467,Fix bug: do_changed_node must set treeType='@clean',1,3,2,0
+5f16b665cee391a183de9d70fd91b88499ea07e5,1752460707,"leoserver: Remove usage of 'packaging' library, and add websockets in list of Leo's dependencies. Fixes #4392",1,3,1,0
+120b91bdcae30d38ecec1cf7229b2a73586205be,1752404022,All importers call at.delete_empty_changed_organizers. Fix recent blunder in i.compute_body,2,6,3,0
+02c17ece0c5313cbb746be54042851334b45e106,1752368468,Fix a hard-to-find bug by *not* munging the headline by default,1,2,2,0
+cd6bf0e80ea966b7afbf2a9fa57af5dbd3a57fca,1752264531,Add traces to understand clone issues,1,4,1,0
+94c82ff8091aa53e26e06b3a1fffcc6b4534f2ba,1752241541,Fix crasher. Improve unit test,1,4,3,0
+6ad878eeeed5a5ed041f630aff56ff75eba676ad,1752170681,Fix crasher in g.objToString,1,4,2,0
+164f983a8747cbaf432091f9b5bdbc2ea8d09460,1752093190,Fixed for versions below 12,1,3,1,0
+5cd27c257cfa57da122c1f3c924f8543d64db63f,1752092147,Fix leoserver.py for support of websockets >= 14. Fixes #4388,1,12,7,0
+dba20fca85c14906562667566c92a1cfa3022d70,1751928811,Fix a bug that prevented yes-to-all from working. More work remains,1,5,3,0
+7a5dbf7fb4cf4e4bd8fdb8443aafe2712b90a600,1750867254,Hurray! A one-line fix,1,1,1,0
+5c2b356ceac96533cc80badcdb5e416ffeaea816,1750846221,Fix the bug. Add a unit test.,1,4,1,0
+57571b8e4ea712d1f36e26f3ad7705f3792f2c60,1750381275,change getPath's default to g.app.homedir instead of os.getcwd when the commander is new and untitled/unsaved Fixes #4368,1,1,1,0
+a4e553fcb6d44ed802bace380dc836cfd67dc058,1750329963,Fix ic.createOutlineFromWeb. Disambiguate headlines,1,1,1,0
+77221266ccd84d1c19384ac1dc8511c30ba49aa3,1749730085,Don't issue message during tests,1,1,1,0
+72429459193e5de673081859c4c0ab38714b9e10,1749344172,Improve external file change warning message in ExternalFilesController for nosent and asis nodes. Fixes #4358,1,6,3,0
+c36fe672800753b6395e3e55ff9dc368b74d2a42,1749270937,Fix node insertion logic to handle cases without children Fixes #4357,1,0,0,1
+ecb185ab30667d0063b99caf529be2053b1143f4,1749214874,Fix blunder. Thanks Thomas!,1,1,1,0
+95522048d5461baae723ef5016940fc6594d66eb,1749009249,Fixed show_line_in_leo_outline for agnostic upper/lower case drive letters support.,1,2,1,0
+652086b7fd2fd66628c8518c30be762eb77e8eb9,1746699763,Fix a headline,1,0,0,1
+70a29490c528ec90a62c916af2cfcbb7855bc173,1746551171,Enable E252 and fix code in @nobeautify nodes,2,4,2,0
+7656aaf347332a11bc308dd8eea2fd2920b7c758,1746550894,Enable E261 (two spaces before '#') and fix all complaints about @nobeautify lines,29,208,77,0
+55f30048eb429f62fa16c2b606463e9b7a573c70,1746544476,Enable E231. Fix complaints in @nobeautify in leoColorizer.py,1,168,3,0
+1e9a0d813b1f184b5cdc552bf4db63dc7a428c9e,1746486386,A mass update. Fix ws glitches in many files,21,6,6,0
+a8269c2dbd936d108761afd9d06ceaef35cd7140,1746484843,"Fix last test, but problems remain.",1,1,1,0
+f61e4cb6e0551fefddc25782e84448e3f967dc24,1746484088,Fix do_comment,1,0,0,1
+b2d97daf3f7c50eb764cbf6c5f40e7a68d13ec16,1746220980,Fix all remaining complaints running full_test_leo.py,6,22,12,0
+23252879c50b25905ae3f2262db7f6d72cd8bb16,1746220013,Fix remaining plugins,4,5,5,0
+6da8085d20ab4cedfec13a51833d653ff7951278,1746219735,Fix more plugins,10,27,9,0
+3b6ebfe4317c083dde602839cc8e6a62a36e02d7,1746217750,Fix quirps in VR,1,5,3,0
+12fa9253eb668936f0edd0b8848b050d8d1f68d6,1746217633,Fix global statements in VR3,1,7,3,0
+64d412365dd805d4f7aeef1c1c1d7dca9693b02f,1746181347,Fix an annotation,1,0,0,1
+16c1a6f8a6dd3ba1ec34ae08bb4997380ecd952c,1745831836,Fix a quirp in the SqlitePickleShare class,1,1,1,0
+c606a44819704e7ea2db52c1870867c00f25ce59,1745192154,Fixed 'show-commands' to leave the commands log tab selected (like the other 'show-xxx' commands),1,2,2,0
+ebaf4be0f97d28863b05df40a4796264d200ba03,1744595802,"Update afterChangeBody messages for convertBlanks, convertTabs, and deleteComments commands. Fixes #4329",1,3,3,0
+e737e8a2649563b4cb09723eefb9047d4c035a69,1744594779,"Fixed return value for functions being added to commandsDict (for doCommand, doCommandByName, etc... )",1,2,2,0
+b741add70d244c804b5d04b0ad91881c4f749f17,1744274796,Mark two bugs with # #<bug number>,1,0,0,1
+a8ebdc527d7dd411c34b6b5612245a36a59694a6,1743884425,Fix pyflakes complaints,3,3,3,0
+c0308b1271018c1d316e31ca4ab52c1150721474,1743847528,"Fix a long-standing bug in execute_general_script_command: test 'language', not language",1,2,2,0
+6f129832a813eb716ee2bf998c487cf8ac328817,1743526383,An experimental fix using new methods instead of changing existing code,2,8,4,0
+d90231253c759335d0b9d1fe933f0e9da7c5348f,1743344528,Fix a recent blunder: QtIconBar.add must return a QAction,2,3,2,0
+4a3f3a4fe56abfcaef077b95c2e3ac9418937ff2,1743169420,Fix blunder,1,1,1,0
+615d34db4c32621fe984f1d271bf6f1bc6ef3520,1743169046,Fix annotation in NumberBar ctor,1,2,2,0
+2c04938a54ac1796a47b53731230bf0391e4901b,1743160725,Resolve several 'Any's. Convert remaining to 'TODO',1,5,5,0
+24c22bec322038b44580d1f04b232288e01c25f9,1743160074,"A milestone: resolve headline wrappers properly, including in qt_text.py",2,8,4,0
+24783e42c76a7b4bf8a49071fda2472f8ed69f98,1743111524,Fix pylint complaint,1,1,1,0
+2605a0b222eeb11e6188bd9508c080d396300f15,1743110555,Fully resolve Item and Group annotations,1,8,4,0
+9cce3b5b8c48ff611f3f539d15e51adaf3b85115,1743081616,Fix recent blunder in g.plural,1,0,0,1
+02bd4211951f342ee6a43a6ec88c5c0f28d8baff,1743035505,Fix bug in g.plural,1,7,4,0
+9bbbe85001b49a9f9d8ce38077330929b3884bb6,1742807751,g.es_print_unique_message defaults to 'error' color. g.toUnicode calls it,1,8,4,0
+8852a5b74c5878ab3ece549cb37af1d66ef91adc,1742222376,Fix pyflakes complaints,1,2,1,0
+6aea811a0728c9708676f34753d2086ba1d24151,1742221968,Fix several valid pylint complaints,2,6,5,0
+0c9f8a93599f421babde21f786fdbe104c3a4081,1741902240,"Scripts return any value they may have set in a global 'result' variable. Also allows for scripts, @commands and @buttons, etc to have a return value If the 'allow-script-return-result' config setting",1,5,1,0
+10c46150734c148b245a80a028ed55133aab712e,1741898673,Replace 'Toggle-Split-Direction' menu entry with two new entries instead: 'horizontal-window-layout' and 'vertical-window-layout'. Fixes #4305,1,0,0,1
+410f27342c7dad250fa95b5a11f9e2ab45271851,1741827235,"Scripts, @commands and @buttons, can now have a return value. Fixes #4313",2,18,8,0
+6d6c5df0a74b451c0a446b3637a60c75856cdb36,1740602640,Fix last quirps found with pyflakes for python 3.12.4,3,5,5,0
+f43ea3502a2e18f2511f994570f5e2687e92b751,1740590000,Fix two more quirps,2,2,2,0
+029f0e01ca291161f48d2291c5866806cc12504f,1740588212,Fix quirps in leo/core,2,2,2,0
+2c3adec9fd7f50f8b7f62d8c4df0c9cbcab685ba,1740488658,Fix another quirp. Remove ### comments,1,1,1,0
+fea9fd6e7bc577b13a169c4f94dfaae2d25adea1,1739933907,Fix createImporterData trying to load '~/.leo/plug',1,1,1,0
+c008486eb2b647a41756e94ba3b47562716681be,1738497925,Fix the bug,1,9,2,0
+498c77e51317c637e4cfb6507ff9ed5868116a84,1736870958,Fix several problems with rust character literals,1,7,4,0
+da66e79e560a7e5487a0568259b59720a54fd0f2,1736857741,Colorizer character constants more carefully. Use 'red'/literal4 for errors,1,3,2,0
+e47b9e14a9340b1445708f70d6679cd61ca4a3e4,1736722824,Revise rust_i.delete_comments_and_strings and its helpers to fix form-feed problems,1,15,5,0
+7edc9feec03f8019550db7eb4648629b03f11f1f,1736691145,Fix handling of lifetime pattern,1,1,1,0
+b77ca41bca0e31d05cc1a2d9d0809a3b7a6416a3,1736690185,Fix colorizing of lifetimes. Fix two similar crashers,1,4,2,0
+01430600eeea982fa22ec63ef62089d6566cdbf4,1736675351,Fix test. Add comment,1,1,1,0
+56779e9063db2d898461011e6c9b4b38cefbca4f,1736674992,Fix raw strings,1,11,3,0
+9e1fa08278bfd118031f799e85f8d48e974bc96b,1736560973,Fix jedit.restartDocPart (again),1,3,2,0
+b2481c921cb5bb26b9ae1db6a6df389b94dd808b,1736550392,Fix recent bug in jedit.restartDocPart,1,3,1,0
+5033ecf0ca8841115d4d580b2429bbc9cd26b64b,1736532057,Fix bug in jedit.restartDocPart,1,4,3,0
+20e21bf0ddd6bfb29977db04a8a1b51ffa2e104b,1736452555,Fix pylint complaint,1,1,1,0
+33f49d8c31573d8691e08b79a932ee294af45065,1736367931,Fix a blunder in both python.py and rust.py. Improve coloring of rust lifetimes,2,10,4,0
+1d8df1e6f7d5b5fd0cd83017cb6a9b3063f8cc4e,1735916013,"Fix RsT image, figure directives for relative image paths.",1,3,2,0
+d698ca45e70a2725bad5db17790bae4a032eb7a9,1735738280,Fix #4256 by fixing a tricky test,1,1,1,0
+38cc43c316d451ce5f38f795d5dbd28fb2f5dd0c,1734010460,Fix a crasher in a call to g.print_unique_message. pylint should have found this!,1,1,1,0
+700f119cdfa0ac57fe87dfeb34629fa8e129aecd,1733569886,Fix focus problem. Clean traces,2,10,5,0
+a700f1bf2c626fa09aa465066828f141868a329a,1733502382,Fix crasher. Update test.leo,2,2,2,0
+2d40ea715d295c4ff00c3223270122c8ffdc7de8,1732954970,"Fix crasher in createTreeEditorForItem, which now returns None",1,9,3,0
+c027adfaaf9a6999c1dfd698568ae01c756426b4,1732789770,Fix recent blunder: state does not include angle brackets! Improve traces,1,3,1,0
+3254dd4f14a07e46868e24b84818d782943a5815,1732706184,Change version to 6.8.3. Fix misspellings. Complete first draft of 6.8.3 docs,1,2,1,0
+5b3c45ca056f3ff841b349c096660b782a405901,1732438467,Simplify conf.py. Fix markup error,1,21,14,0
+9a4cb0e12a0b14078d83f3f21e22d4f91a5a554d,1732285312,Give mode-related errors only during unit tests,1,4,2,0
+4a158485e03733788bb354922f72f618e36301d8,1732283401,Fix a failing unit test by removing importDict in modes/scala.py,2,3,2,0
+463f9b3911e4eeb4d1ef12bbeb5ce963a44b8b96,1732281270,Fix a confusing bug in (renamed) languageToMode. Add one-time error messages,1,7,4,0
+0f2212c0c40d214e503834f1e34aa2108c3f5bbf,1731941658,Fix md.py,1,20,4,0
+e03e8c9be72e8fdf00f14ec75dbd81ba75ff8475,1731925992,Improve warning. Fix clojure mode,2,2,2,0
+66c2969b4687bb86e4e182a6b58587751f7435c1,1731641191,Bug fixed ?!?. Retire jedit.colorize! Do all the init in jedit.recolor,3,49,14,0
+39c18bb940e2560f3971d091cd03bee2c7dd0c50,1731441894,"Fix bug so that the right ""kind"" for a node is computed.",1,1,1,0
+060b75580d1a3dc6b9923da7e225fb3b07caa5d8,1731398910,Fix ancient bug in jedit.inColorState. Don't colorize a line if @nocolor or @killcolor is in effect,1,5,2,0
+9e2dfbb6480ebfd630f79420acc098c56e233942,1731360022,Fix crash by renaming '_recolor' to 'recolor' everywhere,1,4,3,0
+3a1207dcd11b01494abe8e072e898d4c0c881d10,1731325410,Fix one path,1,1,1,0
+22c21f569b0dfedf45f99d1b0e62f9924a1a5c07,1731285727,Fix bug with minimal changes in colorize & _recolor. Remove traces.,1,19,6,0
+7f73f19ef8e1b3b804907f66351c43d833d61a0a,1731283773,Fixed the bug with two lines of code,1,4,4,0
+76d6a5f0ebf9ab82448040aeb16fb5b355f13ad5,1730875038,Whew: fix a blunder,1,3,2,0
+99ff7c36a093d0ac96a8011b1d07999d7c4f14b0,1730816028,"Merge ekr-4148-g.trace_unique_message branch, fixing the expected conflicts by hand",3,12,4,0
+c8124d8aebbd98754f9b6f18a5d77fb8a33cbc99,1730779748,More failed attempts at fixing @language jupytext.,1,1,1,0
+b3d598b49587a69fb243e20c59b0f172d4ff5483,1730730289,A milestone: bug fixed!,2,21,3,0
+29cb95c24d41fd50c8d32c0408eebc23518be3bc,1730517312,Fixed call to tinker_with_colors() to match changed signature.,1,1,1,0
+72676520b3874621bf75e1b31d00431df219a092,1729964504,Support @data jupyter-prefix. Fix a bug that ruined writes,1,4,2,0
+470382c2227763b414cf992e756211bbf9212c1c,1729874660,Add a guard that fixes an edge case,1,1,1,0
+71a025a473e6b4b95ac44d84210b305066b61569,1729740834,"Fix RsT  data: image URL not displaying image for ""@image"" lines",1,2,2,0
+a8a86d348bddd1a0e6739a36e40267c49f396cef,1728730082,Fix #4095. Support @bool diff-leo-files,1,2,1,0
+6d15569f93464c037d89300fcdfc268742594ba6,1728721268,Fix #4093 by adding two special cases for f-keys,2,1,1,0
+9fa7165fcf5316f939942872e24bfd910ff4c6e0,1728497052,Fix pylint complaint,1,1,1,0
+79708a6b39362d1deb78e7474ed733b9add0aee9,1728495668,Fix #4066: sanitize *only* blanks and tabs,1,4,2,0
+c9f5fc5592ab26d9e53898d9e649874df339c9c1,1728413614,Fix a logic error in update_rendering,1,3,1,0
+eb435bfe15effc94bda80bc2b23b418765097d92,1728411905,Beautify and fix all pylint complaints,1,3,1,0
+0419984431948c1661ffb40aa4e0c4f1f8a59f1c,1727752614,Correct subtle bug in find_widget_by_name(): MUST test widgets for existence agains None -,1,1,1,0
+0f9abc49b6cfc3af44cb41da2687858dec800d6e,1727619381,Incorporate code and code changes from branch tbp-cached-layouts and fix bug that prevented Leo from starting. Includes layout commands for two of the built-in commands in DynamicWindow.,1,0,0,1
+1bfc324c4cf1557b2eef8b9148e2e8446e0f835c,1727029064,Fix four valid pylint complaints,1,4,2,0
+f790fe2b6be506e90d6833dddf4a289ffb728cff,1726989025,Fix all import-related pylint complaints,7,8,7,0
+8d473113182a644b56ca9effa7ff69952cc2b58c,1726946352,Fix real bug,2,5,3,0
+963779b1fed62ae1784f5888740108356eae68d4,1726931599,Still more fixes,3,3,3,0
+42227a1db0b06560a0f518bdf83b4e89413e81d0,1726930999,More fixes,1,1,1,0
+812efb4a61bf7d56a09f50ed1e32442051e7a1b3,1726930409,More fixes,3,3,3,0
+72d45f6f413d90c6c25debc71000fbd3f2a0ed82,1726929391,More fixes,3,4,3,0
+c0754c7d51035fed2536d085622d5e47dd57b2b9,1726926575,Fix real bug,1,2,2,0
+630236706af72f3fbde9bca37686a86062fc5697,1726926045,Fix quirps,1,2,2,0
+d0d69957995f22cefe3986d1bd380ca28d61cdae,1726921753,Fix pylint complaint,1,1,1,0
+d560c0dad02fbb7429f16a946728c2ff9a79c80f,1726921563,Fix valid pylint complaints,1,5,2,0
+2e082eda22fae1a12fcce651979e498c8d2d942b,1726920779,Fix a valid pylint complaint,1,5,3,0
+ee0811b6dd1135e5e681bd7567c8cb002403d9d8,1726919977,Fix two valid pylint complaints,1,4,3,0
+e2cbbb8338775650244ff014cb34eccd8284a7cb,1726742337,Fix a headline,1,0,0,1
+6f4981a237fa1b1713b3146b2cf926e93ef3d20a,1726716939,Fix VR3 not showing Plugins/[module]/About message the first time it is invoked in an outline.  There needs to be a delay after the VR3 object is created before the message is displayed because its in,1,6,2,0
+dad7442ed8eef34ebfcd7d6d2ad505a3d2bc5022,1725216018,Fix quirp in help-for-scripting message,1,1,1,0

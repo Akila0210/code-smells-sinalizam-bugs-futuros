@@ -1,0 +1,113 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+14565f154f6115d60d01e1db4ca06dc68ae98800,1789497391,Fix copy/alias page history logging the wrong page as source (#14590),2,12,3,0
+22d4314b5129f04e8995f4ca5b7d03176ee710f6,1788794009,Fix excessive memory usage when copying a page with many revisions,1,1,1,0
+454773af9e08aa02c235f8229a6966a87cfb2560,1787750871,Fix ChooserBlock.bulk_to_python for custom primary keys (#14514),1,2,2,0
+333e3b56eba273330e0d93ed4f117f71cc432090,1787655303,Fix TableBlock API writing error due to API -> form serialization,1,3,1,0
+de1e3fd6863f21f2389763514686f4bf2d9db448,1787236372,Fix admin API not applying sufficient page permission checks,1,1,1,0
+2fdf85653b55e581e6eb3baa6c8cf76457dc9b02,1786581951,Fix clean_name not being set when field was saved blank before its label was filled in,1,4,2,0
+2b6ac009cec07559d318669e029bbd91b8783b30,1786526385,Fix model with uuid as pk can't be previewed on add,1,2,1,0
+f31ee9d380f08f740d4d13f1017a7f9821c7327c,1786354791,Fix permission check in generic unpublish action,2,14,3,0
+71326ecc75cf65726e39923850f9488e397ebdc0,1786345246,Stop converting AVIF and WebP images to png by default. Fix #11681,1,2,2,0
+ffc04e91a43d63af1967fa93161202c4987ca629,1785781670,Raise error when registering a permission policy after a fallback has been registered,1,0,0,1
+900019a7d45876cd58f68293c43bdd03fd0cda9d,1785781596,Resolve permission_policy for ChooserViewSet views from the registry,4,11,3,0
+d3030e9409a601ed768df5ba782c814b8a07f9c1,1785752482,Fix Sphinx autodoc references for methods/fields that are now in AbstractPage,2,3,2,0
+7e57aee44cb4489e5e794b103069e62d334869c1,1785752482,Fix hardcoded wagtailcore.page on PagePermissionsForm,1,2,1,0
+44c93c1c0bcc211c4a42dbe74070b42cc436f19d,1785752482,Fix hard-coded wagtailcore.page in admin.views.chooser,1,3,1,0
+02e6fa7900d607eff56c26c01fd4c2ada08a4bc8,1785752482,"Fix hard-coded wagtailcore.page in edit view, block migration and frontend cache signal handler",2,2,2,0
+a8e272ac5fc75f3d1f47cc1ff00a7b514862fbca,1785752482,Fix hardcoded wagtailcore.Page in field_block.py,1,1,1,0
+8ab1b71caa272a0d2d181238661aa0d63183a3f2,1785752482,Fix foreign keys to wagtailcore.Page in models and migrations,1,1,1,0
+f43d5d8a797f5b9a08e2f084447b9b5475d4c85c,1785752482,Fix Page import in admin/userbar.py,1,2,1,0
+8221913f08a9d43839cbe90ac6f100c7adb30bba,1785752482,Fix hard-coded Page imports that I missed when grepping,5,7,5,0
+caeefc98248ef85f36fabe75069d6f870f7228a5,1784888533,Initial support for patch update page in APIv3,1,1,1,0
+8ea40071a13ccb6fd0d09a427a5b069231c23e09,1781532357,Fix reflected XSS by switching URLGeneratorView error handling response to text/plain,1,1,1,0
+02bbb88c8ae99ba9b0482bc69bad4b21f7007581,1780972026,Add error handling for improper use of PageViewSetRegistry.as_view(),1,13,3,0
+9a060663687d07a10dfbe8b065ac4e648eb1ccd1,1780883231,Fix reusable blocks in StreamBlock and StructBlock losing their required state after deferred validation (#14240),4,8,1,0
+f98a72b26a98faebe8353e66da68b6484738d7a6,1780391107,Prevent error in usage views when using gettext_lazy for a model's verbose_name,1,1,1,0
+11c55a3dcec7636afba0a32a1a4c930d86a46c73,1779448193,Fix non-deterministic ordering of missing child blocks in StructBlock's form_layout,1,2,1,0
+112c87d2db3a585f58c5f76fb1f9d37ed5a44639,1778845673,Fix: Handle missing destination parent translation in synced page moves (#14084),1,6,1,0
+2f6e4e313e054c87cbe835695bea2fdb6e94cd86,1778775857,Fix ChooseParentView skip logic for multi-language sites,1,1,1,0
+6548de9921c826696cbb41f53ec2f058b5f1bbd6,1778597932,Fix AttributeError in workflow_action_is_valid when task is None,2,4,1,0
+10ca1bb5039693d6679694e2143b24c9eaee0d46,1778594609,Fix SnippetChooserViewSet.widget_class to return a class instead of instance,2,6,4,0
+e12e511685a11d76a3d48617ab2bd2f314a6d4a2,1777987326,Fix permission check on creating alias,3,2,2,0
+d63aa1dab2d592a1e9ca65d0f13ea5cbdcc01af2,1777987322,Fix permission handling on page copy,3,12,5,0
+7188f8c4d69822633ff31657aa21c271dd71b9d4,1776868163,Fixed #13646 -- Add routablefullpageurl template tag (#13647),1,0,0,1
+43468f890aed40ee667eca1256ce06e6c39e9eea,1776169539,Fix moving of translations under treebeard >=5.0.2,1,3,1,0
+ee64d8a50e05260ff0bbce8046d28724346a6976,1776153823,Fix StreamBlock group ordering to follow declaration order (#14062),1,8,3,0
+aac76d21a32352c7fe84c596e9306c8724c699a2,1775808078,Fix: preserve mailto links when pasting into richtext (#13967),1,1,1,0
+23935d582ba38785aab176f8ad455a39865e4bea,1774019738,Fix ChoiceBlock to preserve original choice value types (#13658),1,0,0,1
+efaf2a477b2cde9b76d9ded5f57287ded0ee5ccc,1773875458,Fix oEmbed when some response fields are null (#14012),1,3,1,0
+fccf7650d9709342882862c0ecd147428e98e6f1,1772550865,Enforce HTML escaping of all confirmation / warning / error messages,2,2,2,0
+9d8559dd3a203f7109c2036972d157a184ed5bf4,1771406635,Fix duplicate inline panel items when editing snippets with RevisionMixin and autosave enabled,1,2,2,0
+09ebbd52936ab5e794c6b432917c20c623650384,1769623742,Fix on_delete description for nested inline models,1,6,2,0
+b5c8e09ff69753c65d0479e77ca285f17299ee58,1769014418,Use snake case for error responses in JsonPostResponseMixin,1,1,1,0
+f0403735657babb60bf6b6c2c96269b13afe703b,1769014418,Change validation error message for autosave to instruct clicking save,3,2,1,0
+b55f21b2d7575337f05aa981f93c091f16dc1b24,1767673382,Standardise error messages for JSON responses in the editor,4,7,4,0
+4764086ca25d44546f7d49ac19c8433dd57c495e,1766082133,Fix StreamBlock diffs showing raw data in revision comparison (#13544),1,0,0,1
+408a810af3476b15ef4fb2ceaa4ffe2f3c6c6062,1765550260,Lower default AVIF encoding quality from 80 to 73. Fix #13432 (#13635),1,1,1,0
+433cc7877f38aa06592632cf05368b532c972df1,1765277225,"Change JSON error responses to return success, errorCode and errorMessage",3,8,4,0
+3ae5870c81b332b6807d30d722bd0b8cf214dd26,1763656880,Fix: Add extract_references to TypedTableBlock for media reference tracking (#13587),1,0,0,1
+9e18841ee63628ede097cea06a28ecd4e4d04d16,1762796831,Fix user bar failing to load in page previews with incorrect Site configuration,1,1,1,0
+b28c64df724ad46696e3765a7cae9654b752e83f,1762772806,Fix register_icons hook to pass accumulated icons to each hook,2,8,3,0
+8123dc621f6811b4fafa3e99d7f41df0c4cb913d,1762368988,"solved the twitter ""error"" issue oembed handling (#13530, #13533)",1,2,2,0
+4c15c1f33f6d18f0374c73fbe1d59ee109347756,1761770046,Fix avatar upload to resize large profile pictures (#13515),1,1,1,0
+c748363dccca19dd2c697e99bd84ef35da3e8316,1761672759,Don't try and resolve locale during fixture load,1,4,1,0
+dc5e9153849d7fc82732317d1497ee81eba01ed7,1761155760,Fix cache key prefix in CacheStorage.remove() (#13254),1,1,1,0
+2ac00460640c1be63520bf02bc491be3a6b381d8,1761139257,Add period (full stop) to the end of user facing errors,19,23,13,0
+38812ee006955d21803c530fcfc2896202fae708,1758556447,Prevent error when iterating over specific tasks with missing models,1,2,2,0
+1a7f986bf50749561294a0789cbab1cf1246c76a,1756398476,Fix crash when previewing a form page with an empty field_type form field,1,0,0,1
+1d04e4d0cbb65b7b80eb808464e21bd6469bdf50,1755819091,Fix crash when using FieldPanel with read_only=True,1,1,1,0
+01d8e70d8bbbd62b9ff9d5f3cb7356c4d4cd00b3,1755819087,Fix crash when using TitleFieldPanel with read_only=True,1,5,1,0
+014549fa2bddb69c6625b1056eee5c404a36387b,1755596646,Fix admin API renderer classes when rest_framework not installed,1,1,1,0
+82d7fb25f816af4bf2e8b3589aa1feeb8873483c,1753285976,Fix database backends failing on complex order_by (#12965),5,0,0,1
+590e3a2bbc785bf8f71059b33619150db53eeaae,1752058993,Fix not using localized formats in `human_readable_date` template tag,1,3,2,0
+2ecff7102d4602f3bfd7de3b7a5dd6a358b12b41,1751038386,Fix incorrect fromShadowDom option in Axe configuration,1,1,1,0
+e95b9635f24472c7a852ba254a51d3661a52a3a9,1750420975,Fix API multiple fields ordering with mixed asc and desc order (#12932),1,29,4,0
+125a5eafffebbe39047e5afbf7f41e35ff09aa5e,1750276262,Apply the same fix to documents,1,1,1,0
+d636ba4656852b0dfd4745122999a79832948d23,1750268065,Raise clear error when non-StreamBlock is passed as top-level block in StreamField (#13068) Fixes #13067,1,0,0,1
+ab9c24d3901254c5bdd06e57b26a1ad2391da4ec,1749720543,Fix handling of empty values in EmbedBlock.normalize,1,2,1,0
+ae551549a249a2348434c21a3e1566fdd14bb3cc,1749216537,Fix broken migration when ListBlock is defined with a child_block kwarg (#13151),1,0,0,1
+efd5d49438d90df5c73981983e873d31873edbde,1747929364,Fix error when accessing the submissions listing view with a non-form page,1,0,0,1
+e34451e233dbd6a6b4a17accdee35fcbf7419af4,1747312000,Fix CloudFront invalidation to include query strings in URLs (#12934),1,1,1,0
+e547b8e8fbb812d35218ba35e367cf33ff24838f,1747172305,Fix FieldDoesNotExist error for references via a ParentalKey with related_query_name,1,2,1,0
+f2c82c06ad76867e6faf27d8da9ab6fe9b946869,1746106059,Fix TypedTableBlock.normalize to return empty TypedTable for None (#12925),1,94,9,0
+c4e647b03280cd9c39721c9edbb5343902d6aac9,1746056577,Fix method override issue in inject_view_methods due to late binding,1,2,1,0
+a958edc53046bbde29a6b86d262e6b108bb9cd7d,1745617742,Fix handling of duplicate formset form fields,1,21,4,0
+1869a47f31298e67b486ae19424f588e191da1d7,1745589878,[formbuilder] Fix parsing of newline-separated choices with non-CRLF line endings (#12949),1,18,2,0
+07c925c0f07ad0353014b85a17bc8089b05c0dfa,1745589581,Fix RichTextBlock should handle lazy strings as source,1,2,1,0
+c91bff5d21f43a1d17fe8a8f964def5e83800dd1,1745407764,Fix default preferred language should be an admin permitted language,1,1,1,0
+0d7ae6776903ad2aa644ae33828f6bf44685461d,1745322040,New pagination UX with page numbers on listings and choosers (issue 12004),2,3,2,0
+c4922ccd39ba42ef07848c4d3bfdb1c595c35be9,1743918405,Fix privacy collection status label for children of private collections,1,13,5,0
+5015eddef3c82a45f0e81693ac1679b21107f45d,1742394165,Preserve required asterisks on validation-deferred fields when re-showing form after an error,4,2,2,0
+a983dc220ba5db46310d23f26045c077aaad9706,1742017738,Frontend cache: Fix n+1 query issues when batch purging page urls (#12448),1,17,7,0
+9dcdaeecfcc5aadfebd6b633789c632b4ab27476,1741563059,Fix the initial order of InlinePanel with min_num set #11889,1,1,1,0
+dbf920e00c77844152c51569de49d5543164edb0,1741195177,Fix incorrect column label in promoted search tables (#12941),1,1,1,0
+1c973a76059066912e63dabaffa1485ef0a98de1,1739981027,Fix 'in' lookup with an explicit subquery on Elasticsearch,1,2,1,0
+297a810d101b9082f2d9a28e31de9c654c71b7b8,1739981027,Fix 'exact' lookup with an explicit subquery on Elasticsearch,1,2,1,0
+bcf9f55b96d70bf49aaf64f011990b194e0c96e6,1739981027,Fix 'exact' lookup with an implicit subquery on Elasticsearch,1,1,1,0
+c865c8a1f37bceb3c3bb588cb322be21dacf03d7,1739456286,Fix handling of models with UUID primary keys in search indexing,1,1,1,0
+fcf3e257eca8da566b8736f7cba26c91a2e78340,1739454586,Fix handling of models with UUID primary keys in reference index,1,1,1,0
+3c81589250a37cca00f299550533226fa9173814,1739408958,Prevent error when filtering by locale and searching with Elasticsearch (#12862),1,2,1,0
+1aecddf34a17f79a7fa176aee0a6f757e91c07b8,1738842015,Improve unique constraint check error message for custom rendition models,1,4,3,0
+7722ffed1eae0a6572bc99dc84314db417f6606f,1738345768,Prevent syntax error on MySQL search when query includes symbols,1,1,1,0
+e4748e45de4fedc60cb428d91fa94d4cc24e410d,1738337864,Fix Block.is_previewable detection on blocks with non-None unset default values,4,2,2,0
+6489eae6cf7ba587cf84cba334dd66b0d6f0a986,1737994491,Prevent database error when calling permission_order.register on app ready,2,4,1,0
+1e0b0f3508c865853b94b6b8960e7cc42050a43b,1737373798,Enable alt text quality check by default. Fix #12636 (#12793),1,0,0,1
+3329e6dadfe848cce437c811919b6ad95e16f1b5,1737048914,fix: add missing space between two words (#12781),1,1,1,0
+7e1832a4ebf43157f61e49818547dacf6b1381cc,1737045505,Prevent error when searching and filtering by locale (#12772),1,1,1,0
+983a86b0b89d7c57aa2942328ecb5bd91c825d1a,1736773553,Fix missing heading and breadcrumbs in Account view,1,0,0,1
+c63ac0af4a88bf3972b3859a04f1677266d0acf6,1736770329,Add FilterField('created_at') to fix sorting by created_at when searching in documents index view,1,0,0,1
+9b3acffaacb7ae85904ccecc1d245405143db6f8,1736252606,"Fix crash when loading the dashboard with only the ""bulk_delete"" page permission",1,2,1,0
+d8d75bddf0d64781799e2c50890049b3efcf57ad,1736251391,"Fix crash when loading the dashboard with only the ""unlock"" page permission",1,2,1,0
+aa08e86cba0090a58e040538ad0ddc9571abbab6,1734473409,Fixes #3847 by adding page as a third argument to construct_wagtail_userbar hooks along with a deprecation warning.,2,2,2,0
+32417f9adca1d507bb4ca4880ee4d8879062de04,1733539756,Fix Missing Cache-Control Headers for Password-Protected Pages (#12465),3,27,7,0
+cd7977ada87d6717bd42fbceac0cd9f8e29295d5,1733301332,Fix image/document chooser using `MultipleChooserPanel` within `InlinePanel`,2,0,0,1
+246f3c7eb542be2081556bf5334bc22256776bf4,1730984600,Fix profile picture upload not working in account settings (#12548),1,0,0,1
+281efdbc8841911b8c8f8ef7254baf2807ee655f,1730834553,Fix - Ensure `WagtailAdminFormPageForm.clean` works for any related name,1,2,2,0
+9d31fd3fa5b587070a55f11334e505d19970f04d,1730834553,Fix - Ensure `WagtailAdminFormPageForm.clean` returns `cleaned_data`,1,3,2,0
+f08a947f8e1a4ec9adf534781f1aacdeaca8084c,1730230883,Bypass ALLOWED_HOSTS checks when resolving Site for request (#12129),1,1,1,0
+e7b4daaf3218c3143f9db2c79a35b3273543db03,1730064685,Fix StreamValue._prefetch_blocks() to skip manually inserted items,1,1,1,0
+d35eb68b7887686f2d0423d1f4740fd02d1bfdaa,1729549178,Fix: Update `can_handle` method to check for AbstractGroupApprovalTask instances,1,2,2,0
+83a390661fe30db9270c3fcbc07fe0f88f0095dc,1729524559,Fix child restriction admin form when ancestors page view restrictions exists (#12124),1,25,4,0
+49f9ae3a96dc9baf3e24ef6ad202b9a3472df19f,1729269829,Fix error in workflows listing with multiple snippets assigned on PostgreSQL (#12367),1,6,2,0
+15abe65eb4fcf2f4610a3b5d99784e55f672e71d,1729204111,Fix saving as .heic,2,3,2,0
+9a7427a589e641cb34cb04ff2b347d199cdc9ec9,1728913179,Incremental dashboard enhancements. Fix #12089 (#12233),3,10,7,0

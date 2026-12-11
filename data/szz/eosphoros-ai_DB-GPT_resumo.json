@@ -1,0 +1,16 @@
+{
+ "repo": "eosphoros-ai/DB-GPT",
+ "sha_T": "46605a90d4c77105e5298c2ae6cf7c5ba0a6d18c",
+ "sha_fim": "ca9f014cb3ead157ca2ee6ce645658f5fb55138c",
+ "commits_na_janela": 455,
+ "assunto_com_termo": 223,
+ "excluidos_cosmeticos": 9,
+ "fix_commits": 144,
+ "ghost": 18,
+ "taxa_ghost": 0.125,
+ "pares": 391,
+ "arquivos_T": 779,
+ "buggy": 126,
+ "pct_buggy": 0.1617,
+ "segundos": 89.5
+}

@@ -1,0 +1,338 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+aaf67effe289831880b6ba487654190248c6ba2e,1789476393,"BUG: interpolate: set extrapolate='periodic' for k=0,1 when `make_interp_spline`'s `bc_type=""periodic""`",1,5,4,0
+a7f1fa5edf926e4aac4c6fd70129b02dc45a044f,1789235149,DOC: special: fix branch_cut description in assoc_legendre_p (#26170),1,2,2,0
+4fe05c739b70795b595e1aee3bed87068463123f,1788955928,BUG: integrate.ode.set_integrator: add ValueError for method argument (#25727),1,0,0,1
+52b65153545e155d8b1a3ff58498eb470c8e2f08,1788779550,DOC: stats.sobol_indicies: fix rendering of returns section (#26117),1,2,1,0
+1b19efa4566fb436f210441fa9681e9b99735f16,1788722496,DOC: stats.sampling: fix accidental block quote for qrvs notes,1,5,1,0
+ac5ae744d67156e0ed833ad78cbd4f54a69fbb04,1788546777,BUG: optimize.milp: don't mutate options dict and partialy enable xfailed test,1,1,1,0
+324a300aff45a6d702fb87c1f20d8b4234050aa6,1788427492,BUG: _lib: fix OptimizeResult repr crash on empty-dict values (#25942),1,1,1,0
+b2adf6626c19fd17a55865a0a4a2a2e340d82c7c,1788261193,BUG: signal.placepoles: Always return complex-valued `computed_poles`. (#26004),1,3,2,0
+bf7fe3324b04a2981b1f5b68c1b128c5db9d6c9c,1788254829,BUG: forward options in firwin_2d,1,3,2,0
+8111651674a9c99a4aaca6b84116f799f2b00f17,1788201041,BUG: sparse: fix broadcast-assigning a lower-dim sparse array into higher-dim COO (#25989),1,2,1,0
+34d57a75ac3a7afa07266fb1e5b34cac19e9fd76,1787998732,BUG: optimize: defer trust-region subproblem creation (#26044),1,3,3,0
+0f0a3dd37f88ecd8c4d83a5913df56471274fefa,1787932277,MAINT: stats.kstest: fix use of cdf='norm' with args (#26048),1,3,2,0
+d9b45feb89659479d666e1818bc1aa556292659e,1787611731,BUG: signal: accept scalar initial conditions in lfiltic,1,2,1,0
+527ff56e32d851d20be172b90d6ae5b2102b206c,1787177489,"BUG: interpolate: fix shapes of {Rect,Smooth}BivariateSpline with scalars (#25542)",1,2,1,0
+7770a1022a3b85279f938f2a6d601f7bea5cd042,1787102041,Fix pythran warning in CIs (#25961),1,1,1,0
+ac499cafeb92f2ad112fe346b665dcc3941028e7,1787048657,"DOC: eval_sh_legendre, roots_sh_legendre: fix reference to Abramowitz (#25957)",2,2,1,0
+621d5ff0a3e4120ee27042adb072a8d29e93d24f,1786990360,BUG: optimize.dual_annealing: reject maxiter < 1 instead of hanging,1,0,0,1
+16ff066ebaaabbdd0bcad925181e5caa112fd7e6,1786599303,BUG: fixed zero-sized batch errors for `svd` and `qr`,2,4,2,0
+b92b297a5a0c372600bffffd4dc83513be9bfd39,1786542510,BUG: optimize.minimize: do not mutate the caller's Bounds object (#25880),1,0,0,1
+c1badd5cc66b2fc8cbb37b35992b9689f23cd155,1786019863,BUG: signal: handle empty input array in lfilter,1,0,0,1
+0a1995e283ca65f65a9b167592f48590a4242a0f,1785788958,ENH/BUG: linalg.eig: deal with b upcasting a for empty arrays,1,14,3,0
+fda2d0c37d9825920cdd6644015038cffd3bec04,1785739571,BUG: align periodic B-spline knot insertion and QR solve with FITPACK,2,6,4,0
+0ec904c5198d7b426025c46dcb9f21d29a88e8fa,1785739438,BUG: relax periodic check in make_splrep when s > 0,1,5,2,0
+31257c84f0e277f3662c12257ee6677f5cf52f87,1785237568,BUG: sparse: raise ValueError when indptr and indices dtypes differ in check_format (#25708),1,0,0,1
+e489adca50b758841a1b237d34106de211c8ca68,1785176526,BUG: `csr_matrix` and `csr_array` have unexpected fancy indexing behavior (#25589),1,4,1,0
+cb4abe47fde60777a4a07181369bdbbb19e190db,1784934062,BUG: portable `__call__` for `test_spiral_cleanup`,1,1,1,0
+52e053991b6aa68f57ac6b8fc467d96918257927,1784841177,"MAINT: interpolate: correct NdBSpline nu error message (""non-negative"", not ""positive"") (#25686)",1,2,2,0
+8e2ddfdfe3dd9a475721042268364276d988fdcf,1784818984,"BUG: signal.decimate: check zeros for complex coeffs, not poles twice",1,1,1,0
+f98c9c5fd32346ef28c5ac9efa1467158a10888f,1784726929,BUG:  interpolate:`make_splprep` does not validate periodic endpoints at `s = 0` (#25638),1,2,1,0
+f4248ec557012458b97131692dc2f09acade8b98,1784456173,"DOC/MAINT: Update ""API Reference"" start page and miscellaneous fixes (#25642)",2,48,12,0
+dc64429dc045e57a94cccd5afabe00b73c45fe0c,1784450008,BUG: linalg.signm: preserve input dtype for defective matrices (#25658),1,1,1,0
+ffbc56e19312de23247f3dbe854781a76f3ae13f,1783838851,BUG/TST: linalg.sqrtm: fix scalar input handling (#25615),1,1,1,0
+5c73fbe64f13d710c40cc98381a56380f543d535,1783835805,BUG/TYP: ``interpolate``: restore ``__class_getitem__`` methods (1.18.0 regression) (#25609),2,2,1,0
+173fcc9b944f517cada698f760a69189308818d2,1783248585,BUG: ``interpolate.splint`` did not warn when ``tck: BSpline`` and ``full_output !=0``,1,0,0,1
+8e93e0478ca5b6e0b51652a1395f54160be2a672,1783139359,BUG: Copy non-writable array when all bounds are equal to prevent `UserWarning` (#25541),1,1,1,0
+e1f86b389900eee16b75fe70b8924691864a55ac,1782942354,DOC/MAINT: optimize: Fix when legacy linprog methods will be removed. (#25550),1,4,3,0
+09bac46b69447b454b775eb2793f9fb848e4ec9f,1782811824,BUG: interpolate: coerce non-contiguous input in surfit wrappers (#25484),1,7,1,0
+ccdd7d782f4ce235ef09e287f06459984ab50642,1782756645,BUG: sparse: fix `get_sum_dtype` return type consistency (#24923),1,2,1,0
+f3ccf0730a70cedfceb057a613c96646eaa8a743,1782560394,BUG: Use forkserver only when available,1,2,1,0
+4157f09e0dd4007eb522c81914cd3240808a14f5,1782227275,TYP: stats.qmc: fix `pyrefly` errors,1,9,6,0
+34cb9084160ce2b54084185b71afae86f048da2e,1782141263,BUG: interpolate: raise ValueError for k<1 in make splrep (#25381),1,7,1,0
+c50ac566063d6952b9fad2fd9cb54772dd28d190,1781982338,TST: update dtypes to fix torch.float32 failing tests,1,1,1,0
+5318055d3cd1972bdc9378560481474d84f6f560,1781880090,BUG: sparse.linalg.onenormest: fix for pydata/sparse,1,2,1,0
+8a01f32944bd3be4466867fe00ae7958d544967e,1781645645,BUG: Validate inferred dtype in sparse constructors (#25295),3,1,1,0
+889d0e7aa3e9dec3de017c1058446d9735bd45b0,1781273813,BUG: sparse.kron: preserve dtype in zero-result fast path (#25344),1,2,1,0
+669b4ea119a5abcf7440f2e4511f197ae6258af9,1781269412,MAINT: sparse: improve save_npz error message for unsupported formats (#25366),1,1,1,0
+26d6b41593edc5ea3ce9db659777ecbbce18a55f,1780950292,fix array api strict,2,2,2,0
+75fa652835f799fa08dda6db37efe4dfac8c6c9d,1780926541,BUG: signal.hilbert2: keep Nyquist bin for even-length axes (gh-25176) (#25267),1,2,1,0
+f746bd993b09265cfbb1f5bc16d18076e1bfc81e,1780612257,BUG: sparse.linalg.svds: fix `random_state` regression for NumPy <2.2 (#25204),2,16,1,0
+5a8a90eadfbb161da3f36d17866ff841e224e149,1780353597,BUG: cluster.vq: fix calling deprecated `py_vq` (#25281),1,1,1,0
+debd06b3e835d802c32ba0e8ccb5f58d6d2c9292,1779996627,BUG: `stats`: `DunnettResult.__class_getitem__` dataclass field (#25240),1,2,1,0
+0fff486e03615415eb73c120a006228e9dc133a1,1779828367,BUG: linalg: Fix return shape of fiedler([]) (#25228),1,1,1,0
+aae76c7b4bc8e9319c9b65d6a548d1ab2226f883,1779828270,BUG: linalg.fiedler_companion: fix output shape for length-1 input (#25227),1,0,0,1
+2153f0f62a89b14f93dc680f0e7dea9923e16b7c,1779628511,DOC: signal.vectorstrength: fix references (#25203),1,11,2,0
+00d5e40ad40d69e6a4f5132e49925fc0bdc84309,1779139949,BUG: io: The 'scipy_mmio' threadpoolctl was not setting the version correctly. (#25168),1,1,1,0
+7b46701741de4f5d89f6c404709619ba9082929d,1779054070,BUG: io.hb_write: fill in default length when indptr is empty (#24221),1,4,1,0
+15d7f976e5c161740855113b63d15d082fd854ba,1779047146,BUG: fix lp2bp/lp2bs Array API scalar assignment,1,4,1,0
+96cd377d539cbe59d2534af95c8ca71915f9b505,1778775162,DOC: spatial: fix headers (#25139),1,3,2,0
+668b071b9c5f5a4415d748811b892aef767513a7,1777651035,DOC: special: fix formulas and examples (#25077),1,46,12,0
+8cb0471b49d50690b0c92aa40281fcea5a10870c,1777081778,MAINT: fix unpacking in from_derivatives,1,1,1,0
+763dbc855c539b5e286ed1b3abf88d644e66942e,1776692543,DOC: stats.yeojohnson_llf: fix invalid RST (#25048),1,1,1,0
+c5e11ad6f79123f310d0ce4be4474c47870235e7,1776692388,DOC: stats.binomtest: fix unbalanced backticks (#25047),1,2,1,0
+12f1365ad05b5af19b71ff08624efd9e6463d51b,1776692340,DOC: interpolate: fix imbalanced double backticks (#25046),1,1,1,0
+aef1890d151fbfcc17c6f15eee1a5c30b7500a46,1774947696,"2 part fix: make n_samples int64, avoid np.unique by using np.diff/nonzero/indexing",2,3,3,0
+a23989a51c17d0ebdf8d2d081330fa11224ba2be,1774814825,BUG: fix `cython_blas`/`cython_lapack` ABI breakage from blas_int typedef,2,29,2,0
+f251008d899b6abf9d4d2007cb59b6c8458015b4,1774655594,TYP: fix type alias declarations (#24917),2,19,5,0
+1733d53c1d50a5ebbc8c454b90fa57016a8d6973,1774565221,BLD: fix issue with manual caching function in `_generate_pyx.py` scripts (#24912),4,53,11,0
+55b83635033b6ab230ad5652a29e0118b8cc8a6d,1773941846,BUG: Fix thread-unsafe initialization of cKDTree.tree property,1,14,2,0
+eb4239abb0d3028e5b312b2439db442012c2f039,1773941427,BUG: stats: fix `ks_1samp` `method` argument validation (#24784),1,0,0,1
+5c8b07e5ab87f1558854f838289d19dbda5b1bb0,1773860812,MAINT: fix construction logic,1,6,1,0
+4ca1bf269dfd982c5d811c6e16c57af2159dfbb3,1773856006,MAINT: set up delegation for insert_knot for better error message,1,0,0,1
+76c10577342acb45e8a861cd86f631edc09fb4a1,1773827809,TST: linalg: fix tests re int dtypes in LP64/ILP64,1,2,2,0
+7fd52c61812ae3bfd010ab780013aa0915520050,1773783687,BUG: fix scipy.stats.describe() is failing on boolean arrays (#24855),1,0,0,1
+0a86361920dc920e8fe9089f5591a9f6ec76d657,1773755819,BUG: stats.linregress return NaNs in n=2 cases (#24742),1,6,3,0
+dd81d755967d0c20d2d3108741b41b96fa402f24,1773474991,BUG: optimize: fix incorrect variable assignment in `_trustregion_exact.py` (#20272),1,0,0,1
+dd4723ba8bedbe08dbd6d93ccd634c82ba56d9ae,1773442218,BUG: signal.minimum_phase: correct calculation (#24749),1,6,3,0
+bbf380b007aa4880b53505ad9d8d56fffdc6d09c,1773440971,"BUG: sparse.csgraph.connected_components: fix BSR blocksize != (1,1) (#24706)",1,3,2,0
+80bda119e6662a1389d1b673a8a6a31d0501b63e,1772994278,BUG: integrate: fix ComplexWarning in _sparse_num_jac with complex ODE (#24760),1,3,1,0
+2bf60f04a085beba378e81d6bfd54262c4005160,1772692296,DOC: fix missing documentation of parameter and enable validation rule PR01 (#24687),33,68,18,0
+80199e68a73bc4764297bf7c486b770a0601f3ff,1772482693,MAINT: stats.norminvgauss.cdf: fix drop to zero in far right tail (#24567),1,13,4,0
+201edb0a859d883facdfaeaad4919e9c6c207f15,1772352107,MAINT: stats.make_distribution: fix some issues with `rv_generic`s + array shape parameters (#24610),2,11,6,0
+d644bbda985abf552a8d87c9bfa77eb9d9b8bd82,1771984862,[docs only] DOC: fix broken links,1,4,4,0
+68d40e7cbe43370049c38bb6013e6b9e77415d68,1771684056,BUG: stats: Fix numerical instability in exponnorm for small K (#24597),1,11,3,0
+c998b5fcaf0654c7511cf9659beeba4780c7182e,1771627988,DOC: fix unknown parameters and enable PR02 rule (#24569),18,193,56,0
+77b6de57cf5642766043bc45dc9a92918884cbca,1771233343,BUG:sparse: enforce dtype in fast-path sum (review fix),1,10,2,0
+7eaad8645a3f204517f27562f4a0c906693d8edd,1770959915,ENH: stats.gengamma.logpdf: fix broadcasting bug (#24576),1,2,1,0
+a417678e65fa0ebe728d81f4d9e083f45fd3cdcf,1770938765,BUG: sparse: Fix CSR/C index broadcasting part 2 (#24511),2,11,5,0
+32619dc728cb52dbf7c9198e0c7bc4eacd84b5d0,1770855451,BUG: stats.levy_stable: fix PDF in Tails for `beta=+-1` (#24314),1,1,1,0
+8a5c3f251d906ed0e6c0c90def830acb1036133b,1770756312,BUG: special: get JAX delegation under the JIT to work with mixed python scalar and array inputs (#24557),1,3,2,0
+7bb09d7bd3b2e0badd62979ac7739f91af212096,1770748805,TST/MAINT:sparse: fix sum dtype tests and minor-axis comment,2,0,0,1
+18934dae87be4b98ce68131258169cb7ee22caf6,1770459950,"BUG: linalg: restore dtypes in inv, solve, det",2,3,3,0
+2b29ec5fa9ed7008ac364c4f6892a8ca4c982d68,1770324873,BUG:sparse: apply dtype before accumulation in sum,2,8,5,0
+23cffe5ff69956debee8d0dc0635042ad8dd00df,1770150498,BUG: sparse: Fix CSR/C index broadcasting  (#24499),1,3,1,0
+08912dfb9aff446922d1a64baa9c6c825e0fd272,1770048965,BUG:sparse: make `sum` apply `dtype` before accumulation,1,0,0,1
+c20e957d3c05b7632d582aac912ac1832ae25d8e,1769906908,DOC: fix ordering of parameters and enable PR03 check (#24478),18,121,51,0
+43c4c1fc5f885b1ae3a9e77a8de7adbfeb1e6d58,1769721468,BUG: linalg/eig: fix eigvals dtype for backwards compat,1,2,2,0
+30887077e7244ba8703be080a5094f4579e35229,1769721468,BUG: linalg: fix the aligned and native byteorder checks,4,22,6,0
+ca66ecceecd2e2959bdde95281364dfd89968685,1769682499,BUG: Fix interp1d numerical stability (#24282),1,2,1,0
+7399ad96c2bfbf1ac336c9a0fb398fabb6b83754,1769678490,BUG: Fix zpk2tf with complex-valued k and multi-dim z (#24426),1,3,2,0
+6ae734e9b9c3a02fa66e20172c02a8a039a0100b,1769576802,BUG: sparse.linalg: only use singular matrix branch for positive info,1,1,1,0
+587c257bb7058ff6f585de28d011c4e2c014ad19,1769559619,BUG: optimize.minimize: fix constraint enforcement during trust-constr optimization,2,11,2,0
+0b20cb99a540e59dfceb1d0443017447165bb832,1769463591,BUG: signal._peak_finding._identify_ridge_lines: correct sorting of lines by row number  (#24428),1,4,1,0
+da01db5c9c82cd75d1244fca05ef8179148d4cd1,1768922620,BUG: multiscale_graphcorr: fix `IndexError` with zero distance matrix (#24297),1,1,1,0
+d67b503312c9895bfe1e806806a81c7c7dab5bc2,1768769858,MAINT: stats.PoissonDisk: fix l_bounds bug,1,1,1,0
+1875094f5528c5de84d7b9c2944837fd4a366cf0,1768584224,BUG: signal: fix zpk2tf with non-integer gain (#24385),1,2,2,0
+6b57a7fea05a2f08c1e145687b3576f7d2dcd6ed,1768563101,"BUG: linalg/solve: raise errors for ""singular"" matrices of one element",1,0,0,1
+bb40a8dfa3c4ddbe51686e758e9de6e2a79faa87,1768512769,DOC: signal: fix _calc_oa_lens in2_step description (#24292),1,1,1,0
+a0cbdf309cc28067282a02d7428dae054b014212,1768382616,MAINT: linalg: fix batched SVD shape w/ empty arrays,1,5,1,0
+8a19f22a3beee780a11879c92b02b02efa287892,1768258361,DOC: fix ordering of documentation sections and enforce numpydoc GL07 (#24344),18,318,84,0
+092a41f57ba88952538abb600f4121ac78818cee,1768127349,BUG: io.readsav: fix for rectype `13`: `IDENTIFICATION` (#24279),1,2,1,0
+42abcd85c4772133f4b2bb3928556a13fc849c59,1768001317,BUG: interpolate.BSpline.basis_element: raise error for invalid number of knots (#24229),1,0,0,1
+d4551bd19964f3f37d64555409fb261c19335300,1767987677,DOC: fix incorrect block quotes (#24309),22,331,62,0
+9bc9295147040a06d00a00ce8b0ad180c66a2101,1767809625,"BUG: stats.pmean: improve accuracy for small, nonzero p (#24287)",1,0,0,1
+8b32878c0bdf7716c6c58973f55cbe8c2e0b5c3d,1767796713,DOC: ``signal.place_poles``: fix docs for returned ``gain_matrix`` shape (#24294),1,1,1,0
+bf32cdf2bbb8a99241b567f9aa16fe7337af2de3,1767741746,DOC: integrate: fix indentation of lists (#24288),6,97,27,0
+35f854a75e101028de8cf55789f94bc3ab366be7,1767720214,DOC: ndimage: fix example of 'wrap' mode for interpolation functions (#23631),1,2,1,0
+80932b94ad74209f737644858fb979fbe677aa4c,1767342188,DOC: stats: fix indentation of lists (#24257),12,122,28,0
+e5ccf400d3affa6924d8e51cb50416a79aae3dd3,1767026601,BUG: stats.yeojohnson_llf: fix precision loss and overflow (#24172),1,5,1,0
+ec4ba935a0ea06dfb883d142f765d10a360ffae4,1766773225,MAINT: stats.spearmanr: fix behavior when slices contain only one unique element,1,9,3,0
+5d63bbee9b91ab44ae9ba08de668fdc7f670f20e,1766550619,MAINT: fix scalar value retrieval from np.array,2,3,3,0
+5b2328f18fe7520efa2773f9105f8fc20db02f21,1766508238,BUG: cluster.vq: ensure `_kmeans` returns distortion corresponding to final codebook (#24230),1,1,1,0
+ef58998dbde267f7e24a5355d6e65f0c6e5a92d3,1766399906,BUG: sparse.linalg: Fix copy-paste error in get_OPinv_matvec (#24219),1,1,1,0
+61aece5e833e972217313125412182c9c0064d17,1766265671,BUG: optimize: Remove redundant conditional in _shgo.sampling_custom,1,4,2,0
+d92f54e6f606d43e5ceeb9a4dd3f157288883bb6,1766180307,BUG: signal: Control output dtypes in `abcd_normalize` by adding new … (#23554),4,70,8,0
+d640f3db938a76ca0fe54ef37c4b8ba80797314e,1766019764,MAINT:interpolate: Fix the private module name in deprecated import path,1,1,1,0
+59a948538c8e6b2006f0e318cf15c649c93e900b,1765836359,BUG:linalg.interpolative:Prepare nonarray args before sending to idd_reconid,1,0,0,1
+0b8b3d988b0646ab7c55d722d2303c7f07199ab8,1765541806,BUG: ``sparse``: fix ``coo_matrix.__setitem__`` signature (#24145),1,1,1,0
+d4582aa97db96da7f0518ac2959a8ad74b1ecf3c,1765384789,BUG: integrate: fix no module named 'scipy.integrate._lsoda' (#24133),1,1,1,0
+62e20932546f2d95c78ec01c172f951835d006c2,1765294495,BUG: sparse.linalg.lsmr: Fix bug if maxiter=0 and show=True (#24120),1,0,0,1
+e5f9d5bf860c2099fd7f62c39d9ae4e4033f59d8,1764247057,MAINT: interpolate/RBF: use fixed-width ints with pythran,1,0,0,1
+02d9a63b04b5a4c7bedd8c95e33dd6a8c20f1854,1763832925,DOC: optimize.minimize: fix `subproblem_maxiter` docs for `trust-exact` (#24044),1,0,0,1
+b4ff6e5d89d56725103647d5cff5c6622d41c4fc,1763761759,BUG: sparse: remove spurious CSC to CSR conversions in binops (#23923),1,14,1,0
+bcbb651baf982ccb7eb41b3d8f498b2569e02b87,1763702542,BUG: optimize: allow user callbacks to use lazily defined types,5,10,8,0
+2403c48e8e0add4dd7506ed282cf5cc25aecdaf4,1763546338,BUG: interpolate: ensure C-contiguous inputs in ``_fitpack_repro._validate_inputs`` & add regression tests,1,0,0,1
+d0315220a5bdb8a553a3a693d482962607e2007f,1763359768,BUG: optimize: fix refcycle in `ScalarFunction` (#24005),1,5,1,0
+9f95b35d3e22ee583235ae6131d5c7fdc9eb2798,1762974540,"Fix comb(n, 0, repetition=True) to return 1 instead of 0",1,0,0,1
+bb6b9da396f15355efdb2e28bdfa1aead105ce92,1762873487,DOC: correct grammar issues in code comments (#23887),15,16,14,0
+278893e7d06d125cc7ff21349bcf756653f368fa,1762717422,Try to fix out dtype for zpk2tf,1,0,0,1
+fb747bc9648a65e890356a7139b5f634f99c9409,1762294094,ENH:TST:MAINT:ODEPACK: Fix bugs and introduce performance optimizations,2,17,6,0
+5a0029d433a9750f66748cad64d33d2a46cff12b,1761994271,BUG: Fixes #23644: sparse: csc_array.setdiag() makes indices unsorted (#23676),1,7,2,0
+b898706f3afdeabff98c3f81694ba1daaeec8435,1761244047,MAINT: linalg/solve: improve error reporting for batched arrays,1,28,3,0
+4260668503a31a887d90ac73163068a788684999,1761244047,MAINT: linalg/inv: better error reporting for batched arrays,1,8,1,0
+b32d9e38966d8b858cd098c18ae35c45683de91a,1761165406,DOC: fix denominator in scipy.stats.kstatvar for var(k2) (fixes #23842),1,1,1,0
+d8e66be53c250b2f7788c7148187df1dd79a9dd6,1760777958,BUG: interpolate: do not mix numpy and other arrays,1,6,3,0
+948b32248db2041b60e02d3f41021cc002fae1ee,1760466451,BUG: odr: prevent segfault with explicit model and job=1 (#23763) (#23771),1,0,0,1
+7d63c6e085610d830d0ea371dc564c8649369a8e,1760431988,DOC: signal.hilbert : fix axis label in example (#23741),1,2,1,0
+cb0862c2e927ecc4b7ff1c779ec49ab869352cf0,1760318581,DOC: special: consistent modified Bessel order and fix Hankel function refs (#23764),2,6,3,0
+cf4db8b5caabc9ea5b2c501021fa549351ca800c,1760298809,BUG: interpolate.generate_knots: fail gracefully if all weights are zero (#23755),1,0,0,1
+1cc06fce84078f7ad48599ddb71a282b9b179610,1759993427,DOC: stats.beta: document issues with numerical MLE (#23745),1,0,0,1
+d46b9b31d3fb71b1e5fcd9bf9fa1e3a0b235c951,1759756420,DOC: special: fix misspelling of Riccati (#23740),2,6,3,0
+3c2bfa423581449e34a830292d47e72508dc7f40,1759423914,"MAINT: stats.rv_discrete.ppf/isf: fix behavior with array args, `q=0`/`q=1` (#23705)",1,5,3,0
+287cbe3206f33e1692ea3c03c0fa85da7277f5b7,1759298184,MAINT: stats.multivariate_t.logpdf/pdf: fix infinite DOF special case (#23706),1,3,1,0
+ae4f5467e8ad66835aba515ab5bd048aad3f09db,1759269973,BUG: linalg:solve...are: fix bug when optional array is skipped (#23681),2,3,2,0
+5f07547bff1fad8b89d376a5f7fa5c0b3dba30d7,1758962205,"MAINT: optimize: fix usage of `nextafter(..., where=)` without `out=`. (#23685)",1,2,1,0
+cda9a38e1c7155854726223dbc636763928cd07d,1758796126,fix: lil,1,0,0,1
+5cbe93673248c5b3a224d8d42d261612138e080f,1758124469,DOC/BUG: signal.firwin: Improve documentation,1,46,13,0
+7498bc0a1ffc6aea4ca2382dacd1f57000d089bc,1757954711,fix: remove erroneous import,1,1,1,0
+e7405207f1a6b6567d87c11ae5de9d33444efa45,1757954406,fix: use `issparse`,1,1,1,0
+adf68aa909a2cad1509789949743d0cf8bdf56d9,1757954301,fix: allow setting a singleton via a sparse container,1,2,2,0
+e15c99e07319fd0d36b97d3a96416587dca88155,1757861344,BUG: optimize.differential_evolution: fix mistake in partial import (#23617),1,0,0,1
+75412843e151556057eb536d3f8f13d0bd122c04,1757791267,BUG: signal.lfilter: More meaningful error messages for invalid parameters. (#23607),1,5,2,0
+923eb9f15a21ccf76a0d1b3f1dbf8f84ebe9ea9f,1757688307,BUG: signal.deconvolve: More meaningful error messages for invalid parameters.,1,4,1,0
+b5a6a28d9bd939e792284c60d70540724af12e3e,1757687463,BUG: stats: Fix incorrect handling of the trimmed mean in `levene` and `fligner`. (#23557),1,9,4,0
+32155ebb942fc6c0e8538cd43266bd3b0f191ba6,1756650311,BUG: sparse: nD sparse save_npz and load_npz (#23465),1,3,2,0
+52a3497ad508f55e0e66b27c34c8314a868d091c,1756362398,"BUG: shgo should accept args for fun, grad, hess",1,1,1,0
+0005d0f16bf1a35eaaf5a24c07e494621e9cdba4,1756346645,BUG: shgo mutating user supplied dictionaries,1,0,0,1
+51c848eb0fe71916c5542aaa007ebc933273dda7,1755795840,BUG: signal.ShortTimeFFT: Remove `@lru_cache` decorators,1,19,2,0
+e368cd42cee81df86c55d23d78380b83ca320306,1755557820,BUG: signal.lombscargle: replace in-place input adjustments (#23475),1,2,2,0
+2aa5509cc78470509f2a6941c43995c402431d81,1755336816,BUG:optimize: Fix the incompatible dtypes in L-BFGS-B wrapper (#23471),1,2,1,0
+bd66693b8aecc6f528ca9b1cfd6bb1f61477ca0f,1754539363,BUG: fix regression for non-integer `maxiter` in SLSQP (#23442),1,5,3,0
+fa4f00d896306fc5dd60ea55a857b16712652c84,1754383947,BUG: signal: Avoid unbounded cache for ShortTimeFFT,1,4,1,0
+a0520a1b6b4b3349b8e1fc4d879aae831ecfb193,1753714196,DOC: special: fix output shape of *_all functions (#23404),1,16,1,0
+7663bce95938d2db153546f43d360a7e6d4edaed,1753565015,BUG: ndimage.median_filter: single element array handling (#23293),1,1,1,0
+16bc9de45e4a34ec60dc5f012b3c5e1ea91e4ca6,1753133775,"BUG: linalg: fix `solve(..., assume_a='pos', lower=False)` (#23350)",1,2,2,0
+c25702007f6d022db7fa9efd0a0b4c40fea3a519,1752653145,BUG: linalg/solve: transposed,1,16,2,0
+f311a50667c5bf3ba96443bb5648139ce7306bca,1752157614,BUG: signal.remez: fix handling of `weight` array (#23266),1,1,1,0
+026fd3c6469e2fbc418b31cf76994b31276d8920,1751581821,BUG: stats.beta.entropy: vectorize implementation (#23280),1,14,2,0
+de19d499a5ea19b34ab764b37713dbf079cb87dd,1751397353,BUG: fix signature of ``@_transition_to_rng`` functions,1,0,0,1
+e3d8e0f3a465a6a4f78b0040323c5e7cca1310a8,1751361976,DOC: Fix dimensions ordering in make_splprep docs.,1,1,1,0
+e27d1de9e778d98bd6e42b124204bc9850c92601,1750875068,BUG: stats.differential_entropy: fix when `window_length=None` is passed explicitly (#23235),1,2,1,0
+9930630d65ad7167b02f10f750da91a5708ce844,1750672226,BUG: interpolate.Akima1DInterpolator: Identical Rearrangement Fixes (#23019),1,3,2,0
+8c0233d00af6c7b2803348d6f001d6f907cb8092,1750613767, BUG: sparse.linalg.LaplacianNd: periodic eigenvectors  (#23121),1,14,1,0
+5c4f3823cb4f8286a622e5f74b0e0d899bdd2467,1750583216,DEP: spatial: raise error for complex input to cosine and correlation (#23202),1,12,1,0
+1f67834f80dde31d5f81e17aa34d3a12c4972256,1750390914,"BUG: COO constructor must pass the copy argument to tocoo() call, otherwise TestCOO::test_constructor1_base fails ""not sparse_may_share_memory"" assertion for formats with default tocoo(copy=False)",1,1,1,0
+8d9c521d9fc9e7b3878d28644b37e64d34385ec2,1750112397,BUG: shgo Complex cache split_edge differently,1,2,2,0
+3905d029d3bb409d84a189831112b72c0cd576e0,1749007494,BUG: signal.csd: Zero-pad for different size inputs (#23047),1,0,0,1
+84fb75dd31700416da1064618b41d930354d4b78,1748923672,BUG: add test for eq and ne with different shapes. correct code (#23091),1,1,1,0
+763132e37044a822268201fae17a094a34ad0a61,1748780185,DOC: fix linalg overview for `cdf2rdf` and `khatri_rao`,2,1,1,0
+a3c73a5b9f2c508abd5eac024b46488e3be91872,1748708898,BUG: signal: cater for jax immutable arrays,1,11,4,0
+098ff00ce1cf370d7ad4e5575e251e82dcbc5d5c,1748019905,MAINT: ndimage.vectorized_filter: fix behavior of axes when length equals dimensionality of image,1,2,1,0
+5726f3a1279a8ec7d8663694687f3a2bb539ef6f,1747752736,DOC: scipy.signal.ShortTimeFFT.k_max: Fix slice index,1,1,1,0
+2efb7a66ca77bf0c2530cfce0f2907bb20f85327,1747491456,BUG: signal: fix issues for the float32 default,2,2,2,0
+ca6fc21e39cd6f63f5cf9deb7e0a44b392fc9cc7,1747491456,TST: signal: fix/expand firwin tests,1,1,1,0
+bb68857d7ef337f356a0d3ae502e1bb29a5fb69a,1747491456,BUG: signal: fix firwin for non-numpy inputs,1,6,3,0
+9b92c55c8dbf71ad01371d04c17a7c3cd5956613,1747415811,BUG: interpolate.make_splrep: raise error when `residuals.sum()` becomes `NaN` (#22973),1,12,1,0
+58fbfc8e5d0c02f62e5c9d7fb2dec903c451fa42,1747380693,DOC: signal.csd: Small fixes to docstr,1,3,1,0
+4c5e1ea1952f83208e0ca7843b23a47867f60202,1747161101,MAINT: stats.make_distribution: fix most remaining discrete distribution specific issues (#22969),1,5,2,0
+7bffa469bcb8545e504d89b8581cd5f432cf3a4a,1746726252,MAINT: fix regressions in array-api-strict after disabling np.float64 (#22944),1,1,1,0
+66651606d726b111a8d7ba52d7a8aa0cabe62d5e,1746611466,MAINT: stats.qmc.Sobol: fix stacklevel of warning,1,1,1,0
+4b8ae1a7a8df1d7d2f061d8c77dcc70f1510ee71,1746018035,BUG: fix syntax warning break in finally block under 3.14 (#22913),1,9,5,0
+ecbf201f261f0f489146b4c88e063f9194da6a0c,1745941662,MAINT: special.logsumexp: fix bug when weight of largest magnitude component is negative,1,9,5,0
+998093b06407e19fa2ee5a8dafd7880982c58a4f,1745862494,MAINT: fix `np.copyto` warnings on Dask (#22900),4,11,7,0
+378ca7a6b6c068e8ff0f45644377d36977983fee,1745679557,BUG: add a fudge factor for jax in findfreqs,1,2,1,0
+5bc3d8814d566ef328f41cfa69ccd797c68b0d02,1745221743,MAINT: linalg.svd: raise correct error message for GESDD when info=-4 (#22864),1,0,0,1
+052981390aeacc94a45c620e00a4b1e2224c0606,1744924637,MAINT: spatial.pdist: make dimensionality error more descriptive (#22855),1,1,1,0
+7cb4fff4e1735853854af030f4ed1bc097100316,1744821265,MAINT: integrate.tanhsinh: simplify error estimate (#22823),1,11,4,0
+d2b33f73193834383f134a9426f997ef7f30ae6e,1744494950,DOC: fix x_scale default,1,3,1,0
+d1a94a1b43b5908cd9012a0f307ae2f27b2738a2,1744287949,MAINT: signal: fix the next slew of lp2* related test failures,1,1,1,0
+c4cee6140ad521c54f5866c3e9886bfd7ff5fc81,1744277391,"BUG: signal: make normalize accept object arrays, fix _align_num",1,2,1,0
+2dc4dd29dcb6e3fb22515357dedc2597feedd74b,1744206467,BUG/TST:sparse.linalg: Transposed LinearOperator multiplication,1,0,0,1
+34cf1d9e168acba96d03afa8a22e8ab5d75c4a0a,1744116036,BUG: signal.resample: Fix complex-valued signal problems.,1,134,18,0
+f7d9e53aca0d741912790ccd1b665c9e5bd8ca84,1743788199,bug fix upper_border_begin,1,1,1,0
+4b2460eae7322870273ad3a3c39d0462fb09ec23,1743772913,BUG: `signal.windows._windows.kaiser_bessel_derived`: use `asarray` instead of `array` (#22801),1,1,1,0
+bc5d86a073786d18326ab95f3a46bc631cf56d75,1743765391,BUG/TST: `special.logsumexp` on non-default device (#22756),2,33,3,0
+27157ac1db4fc23bef76df50dfd8a4393453153c,1743751913,BUG: sparse.linalg._AdjointLinearOperator: Remove reference cycle to improve memory use (#22763),1,8,1,0
+b434b47b8a3eb765ca72b4e27d2ed36b92627b4f,1743749353,BUG: signal.ShortTimeFFT.upper_border_begin: Document parameter `n`. (#22792),1,4,1,0
+4d9f5e65af06d4cc3f770407f1a66a185675eea9,1743514240,MAINT/DOC: integrate.tanhsinh: lightly refactor error estimate and correct documentation (#22690),1,10,4,0
+51dcb507d2a774a6aeb8b51e06fe373f6aacc1c9,1743307741,BUG: VectorFunction.f_updated wasn't being set on initalisation,2,2,2,0
+b93e727892a39597b611b6318e886565fd6ec59b,1742960400,DOC: PRIMA licence and reference fix (#22738),1,2,2,0
+8a3c330b859b0e1171392925f8475d5eec490ca6,1742887776,BUG: scipy.sparse.linalg: Fix expm_multiply if both A and B are sparse (#22555),1,3,3,0
+89d9df4a04689101566a65adf6a892801ea57eff,1742766091,BUG: use correct default for VectorFunction bounds,1,1,1,0
+64619fc22ced56d466d7fbca6d83ec0d8df9c05d,1742751529,DOC:linalg.sqrtm: Fix code-block rendering,1,2,1,0
+5791cea612d9d4ccf605e61081c7be205026daf1,1742655364,BUG: resample_poly dtype preservation,1,1,1,0
+5322effba6cc08ca76f1a58f969d0fa7500afdb8,1742613437,BUG: more fixes to VectorFunction,1,0,0,1
+e4da29d52a440dc8ec8fc1fbb3c3d70251eee582,1742612130,BUG: fix VectorFunction issue  wrt jac_sparsity,2,3,2,0
+d180ed3af8aab3214d94282c15cc86524f062ae9,1742058981,Fixing the issue of note not showing up in rendered doc,1,1,1,0
+b1b61e55c0adeee54bf8f6033b28b7197d5239ea,1742051762,Fixed a grammatical error,1,1,1,0
+e8a26f037c70398ffc4df46880bc34a7e8d0a5e6,1741350499,BUG: `lfiltic`'s handling of `a[0] != 1` differs from `lfilter`'s  (#22554),1,7,2,0
+ceb1e0d1ef89bbdbde4c1b01fc1faa61184a03e5,1741264290,BUG: revert `import pytest` usage in `_TestPythranFunc`,1,11,3,0
+3191524ceb63a05f1d638ee20ee20d78ed31f49c,1741264290,MAINT: stats: fix CI failures and address a few review comments,2,3,1,0
+9f57d005c5dc29af54a5bafd6a8d7d6c0f6fa949,1741264284,FIX: fix remaining tests,2,6,2,0
+6bbaea78cf8330ef6a87cbffb0fb1bf9549be6e4,1741108328,BUG: stats: `kde.integrate_box` was missing an `rng` parameter,1,2,1,0
+4a42f1ce82f6b1b2093c0e9ef33211df585614bc,1741017366,BUG: `integrate.solve_ivp`: Avoid duplicate time steps in `ts` when `dense_output=True` (#22582),2,4,2,0
+4d4deb50af796d51556a9ac31e33353ea2851576,1740695008,DOC: linalg: fix inconsistent notation (#22537),1,12,8,0
+a00953f32fcd7529b3244b8bc964c8f05731093f,1740660516,BUG: Fix ArpackError default argument (#22600),1,2,2,0
+62c4fecd1ec0ab86eac469921bf8cf709fceddbc,1740242900,BUG: sparse.csgraph: Added support for casting coo array to csc/csr array in ``min_weight_full_bipartite_matching`` (#22511),1,0,0,1
+272577c8801f2d56f00ec436b81a130f70afadc1,1740152417,MAINT: optimize: fix `bracket_root` termination check and default initial bracket. (#22567),1,3,2,0
+1336806190a3810342a6cd74e3aee49d49e3ce20,1739432455,BUG: sparse: fix spmatrix indexing with None and implicit padding to match matrix behavior (#22472),1,3,2,0
+6171a3bed2b46678831851b6377e8266955bd014,1739274021,DOC: ndimage: fix wrong return type doc for `ndimage.minimum` and `nimage.maximum` (#22459),1,2,2,0
+5f41b874664726fc5728b578e57fe967f43bb89a,1739053260,BUG: _lib._make_tuple_bunch: pretend to be namedtuple harder,1,0,0,1
+26a09b305430c96410b7776e73bb115ccb1e0406,1738872509,BUG: fix `make_lsq_spline` with a non-default axis (#22481),1,0,0,1
+4ae4626ba51548c8c9ca56b806116e53ea85a552,1738811208,MAINT: optimize callback with fixed variables,1,1,1,0
+87241476bd8db6e88bd73584446532abd0e9f234,1738538119,BUG: signal.ShortTimeFFT: make attributes `win` and `dual_win` immutable (#22454),1,4,2,0
+fe49d2725cd50f42e61d5f9bf2bd9b42c818b485,1738346852,DOC: optimize.elementwise.find_minimum: fix documented termination condition (#22448),1,3,1,0
+2f50eaf367db458b48fd9c0840a8ed8df7856db8,1738277730,BUG: io.loadmat: throw error on file containing all zeros (#22447),1,4,1,0
+1979f46f460ca74d1bcd4eb3a052184806cb048f,1738209332,DOC: Update documentation and error message for maxit argument,1,1,1,0
+4470983c6303f1c3aa7a30ba3adc9f1d93c4efc9,1738193161,DOC: optimize.dual_annealing: Fix year of publication (#22440),1,1,1,0
+46b0382e681a80ced36ec4a9dd4b95818d21a0e4,1738145804,BUG: ndimage: `binary_erosion` vs. broadcasted input (#22421),1,0,0,1
+c1c3dfc83f27a2750c8e86bde50b62abb773efe4,1738015923,BUG: cluster: `cophenet` intercept invalid linkage matrix count (#22187),1,0,0,1
+ff627e55d6aebfcea66353b1c566436de0402640,1737948111,BUG: sparse: fix selecting wrong dtype for coo coords (#22353),1,1,1,0
+96ce925d30c4f3e6f7227129cba0f909215a7dbc,1737648537,DOC: sparse.linalg: add two recent functions to namespace and fix doctests (#22374),3,8,2,0
+c033c523a1e7790e45cae898f2f63b34cd263212,1737499253,DOC: sparse.linalg: fix doctest in scipy.sparse.linalg._norm.py (#22375),2,2,2,0
+63e6896908c1aa74fbf8cd0fa724d70c23673cdc,1737477703,DOC: integrate: fix quad documentation to correctly describe QAGS algorithm (#22366),1,7,3,0
+54d1876bd75ed6c395802a7be725fb48446d87b8,1737420480,BUG: sparse.linalg.norm: fix return type (#22372),1,4,1,0
+83e59a9067dbaaa7aa03c05d04742d9dd9974c9d,1737289585,"BUG: signal.bilinear handles complex input, and strips leading zeros (#22313)",1,57,14,0
+9eefcc5220bd1d2e0fbe3eda6a8a6e93613cb536,1737162300,DOC: sparse.linalg.eigsh: fix inconsistent definitions of OP and OPinv#18214 (#22351),1,4,2,0
+0a67523f986b05a3c3277fb1a2c7d9847bdc19f9,1737152615,BUG: Fix bug with dpss degenerate case (#22344),1,2,1,0
+25fb390c163673f688ec7477a310b5d027feeb2d,1737094881,BUG: special: Fix unchecked memory allocations in `specfun.h` (#22080),1,2,1,0
+5e95928c22737b7311e22e236881771dffbcb3f8,1736717983,"DOC: stats.DiscreteDistribution: fix doc issues, hopefully",1,0,0,1
+cb05388771eb73c566abaca9dfff9b4929804fbb,1736440285,BUG: Fix banded Jacobian for lsoda: `ode` and `solve_ivp` (#22283),1,2,1,0
+ef7437afc38b3b4f9d2263dc4394dcc2b4fb08c4,1736413718,BUG: Fix `Akima1DInterpolator` by returning linear interpolant for `y.shape[0] == 2` (#22278),1,23,5,0
+49083a1bdf312a3508ec8d7b6a94cee5e39aaa86,1736381543,MAINT: sparse: better error message for unsupported dtypes (#22284),1,1,1,0
+277c1352cd28de30f38e06b0b12aca22e82d2939,1736005726,MAINT: integrate.cubature: fix undefined `asarray` use (#22242),1,2,1,0
+e69614229ba935d5368f8a7cf73139c9311af447,1735844248,TST: fix test,2,5,2,0
+c81131ed1effd389ca2ed7c690125a1b44bbcceb,1735050056,MAINT: fix default workers argument,2,5,3,0
+978a047e6dafb17441b5a3c59f8c9e90d031ee04,1734988432,MAINT: stats: fix thread-safety issues under free-threaded CPython,4,13,7,0
+ea3f90f4622bd840c27cb85352a320ec9588a0a1,1734936694,BUG: fix incorrect values in factorial for 0 with uint dtype (#22168),1,2,1,0
+c471c8d337c4b8e9b7decd01c2e3296aa626057a,1734704718,"BUG: signal: only wrap functions, not classes",1,1,1,0
+f7adf295f76b1d4c715c86abeece0a4546e9a81e,1734460121,BUG: datasets: add headers to fetchers to avoid 403 errors (#22076),2,2,2,0
+eb83a9d1a5ae209bdfb481b31f5d1121c8b57685,1734444665,DOC: sparse: correct eye_array docs for first shape input to fix #22095 (#22106),1,1,1,0
+8932346fbd4e7f81c1861f93286d7b7e8b1197c8,1734289564,DEP: special: raise error for non-integer types with exact=True for comb and perm,1,11,4,0
+3ef43059e7120712dfe0049a5c0689be368aba4c,1734014033,MAINT: linters fix (#22063),1,3,1,0
+e2ae3f2925dd901c7f877aa7ffc2b5e5a0e096cf,1733990392,BUG: ndimage: convert array scalars on return,1,4,1,0
+a8030703a24f4d061cd776de30b3c30d0f0e0255,1733958575,MAINT: stats.ContinuousDistribution: improve doc generation; fix broken doctests by making `stats.Uniform` public again (#22027),2,1,1,0
+0b2496f019efdbf09c1d492b41059bb18d3afd1b,1733940888,MAINT: stats.wilcoxon: fix attempt to access np.AxisError (#22056),1,2,1,0
+bfd452a481f3afc0154bdb75e62780be755356d6,1733884404,"TST: integrate.tanhsinh: fix abscissae/weight ""compression"" bug (#22048)",3,20,2,0
+bb0cf02135d0c62eaf75b16fd3e1dd790e3d3734,1733822151,BUG: signal: restore (and test for) array-like list inputs,1,5,2,0
+85bbb867b29227a01eb171eeb258a04322c6cc26,1733243431,"BUG: `optimize.curve_fit`: fix sigma dimension issue with `nan_policy=""omit""` (#21918)",1,1,1,0
+4cc39dde795a3a5a8675ba1e40cfefb6f80f4d79,1733078563,DOC: optimize.root: fix docs for `inner_*` parameters (#21985),1,2,1,0
+60be494b5dc17f2e1370c27f810ee6249eae87c1,1733076004,BUG: signal: actually reject objects in correlate/convolve (#21984),1,3,1,0
+aa4e5771d25e36ff31bc270a3e4d44b6ba240f1e,1732854440,BUG: sparse: fix `idx_dtype` when building index arrays in many parts of sparse (#21824),5,36,18,0
+87968098dedbb5e013c4d5f977cd27df6c66ae93,1732568859,MAINT: stats: fix `axis_nan_policy` decorator non-broadcastable paired-sample statistics (#19764),1,2,2,0
+1820ae62bb5624955f916ff5d3928b38eccc6ca1,1732379496,"BUG: integrate: add locks to lsoda, vode, zvode",1,2,2,0
+dc73938784aa08ac6c3e00c850ed24a5cda24cb1,1732301432,FIX: Add lock to COBYQA,1,1,1,0
+4ffe88d6f83295b7b84bcb76eaab9217fc94898d,1732061067,BUG: integrate.trapezoid: fix broadcasting issue (#21912),1,4,1,0
+33b9ac448028fe940186bacf58001bc1f0d7a28a,1732035294,FIX: remove unnecessary copies on FITPACK routines,1,2,1,0
+afdf3755ad06a751b5f39081b4410635bae41a6f,1732035294,STY: Address style issues,1,1,1,0
+fc86003a26471b30db2389536c7d0bd66a3e4e76,1732035294,FIX: Additional fixes in BSppline,1,0,0,1
+8d537dbf0e6b0f3643daf24ba301676424472501,1732035294,FIX: prevent overlapping aaccess to BSpline knots when calling derivative concurrently,1,1,1,0
+77501c36197d72245cdfc060ffacb35da6ca0f42,1732035294,FIX: scipy.odr tests are now passing under concurrent loads,1,4,2,0
+5b36615052e7e871103fae9601ecef6c80b97033,1732035294,FIX: scipy.io tests now work under concurrent loads,1,3,1,0
+b27785dae03e5793ab8d158c660081737710b704,1732035294,FIX: scipy.interpolate and parts  of interpolate are passing under thread-stress,3,87,24,0
+b2d624cac3b4e4f77a9f0424a6a3ba57ae00489f,1732035294,FIX: scipy.fft tests are  now passing using multiple threads,1,35,3,0
+e8f2183ee08367425088c371b6d0e15721064d06,1732035294,FIX: Further remove global state from tests in cluster and differentiate,2,14,3,0
+00bff2ea60e9e525aa16a2d8f9367949a9b42c9f,1731454349,BUG: io.matlab: expose `varmats_from_mat` (#21868),2,3,2,0
+e39dfa66d1e56ae1749a40c39f2d57681b3869da,1731350720,"MAINT: remove helpmsg from factorialk errors; will reach parity with factorial{,2}",1,6,3,0
+c698dd184d7b19fbcd0ee4dc03eabdfbf80511b2,1731348000,MAINT: stats.wilcoxon: small improvements/fixes (#21567),2,37,8,0
+16ecb99e27fe94213c9ad3cde19b97bb22842224,1731201324,BLD: Rework for CI errors,1,1,1,0
+8523a03566b4a0a4bf38331cbac13aa262fef433,1731180169,BUG: linalg: svd avoid segmentation fault (#21850),1,4,3,0
+35ad5912fa6901f1d090596224db31f824284b7d,1730816773,"BUG: signal: correlation_lags, fail with meaningful error message if the mode is unknown (#21808)",1,0,0,1
+5f842e261277b3df9630db1f39378e85da2c018e,1730721769,BUG: interpolate: make _dierckx indexing int64_t throughout,1,8,2,0
+64b07d9a55b2e30037a11854bab1e488658757fe,1730721769,BUG: interpolate: fix a function name,1,2,1,0
+53f65096cf81fbafed22c497ad21fa92495e351b,1730692399,BUG: sparse: fix setdiag for matrices with missing diagonal entries (#21792),1,4,1,0
+0346a93cc3cd60afa21c283065a244a1bf6571de,1730692123,BUG: sparse: fix Asp @ vsp for 1D sparse vector and add tests (#21784),1,1,1,0
+7e5dd6f18b4922728c454bf6dc4da8839efd6a60,1730486719,BUG: signal: Fix `ShortTimeFFT.extent()` for `fft_mode == 'centered'` (#21780),1,2,1,0
+170f9e69a5abf65a7c46d35626c4a3a64132246b,1730389236,BUG: fft.fht: set `u.imag[-1] = 0` only when `n` is even (#21668),1,1,1,0
+ea916c6f7f487bd53e98de082649d542cc6106ed,1730172442,BUG: sparse: fix ellipsis and bool array indexing combination (#21768),1,21,3,0
+7c801cdd098a7f996fbdfc9207f854ea90099513,1730078935,MAINT: optimize: fix test failure (#21765),1,0,0,1
+6b9de92e6ffe8638906c53fef668c221c636c492,1730004459,fix,1,1,1,0
+da1a02442403327505c1375b1eac238448967c82,1729920174,resolve fc,1,3,2,0
+adf0036af44bdac295fc9c2c77b9efb6f0b33e95,1729887638,BUG: More informative termination message,1,1,1,0
+70df77b619a864c8fef48ece04d9c0ed2cdb34ec,1729827558,BUG: array API conformance in cubature,1,1,1,0
+678cd3ab7265e9b4ddbc90f4f1b74bdb73528b1f,1729621768,fix,1,2,2,0
+0d4ccd0208ab5e2ff29d2ff3b007332951177e50,1729517330,BUG: cluster: correct type of default value of dist in ClusterNode (#21734),1,1,1,0
+8c615239fc9f21349466c14b1e42a16ea6264941,1729109795,fix comments,1,2,1,0
+fec5d2012691729c0b49bb26277464891ac4f189,1729029829,BUG: int handling for `resample_poly` (#21686),1,2,1,0
+4c2a19b154dffab55354b140dad7a9f5c51e006d,1728857485,MAINT: signal.lombscargle: fix numerical backward-compat (#21697),1,24,2,0
+393fee9ead6689a27ef9596aa5ad1716ba268ee4,1728736223,"MAINT: harmonise factorial{,2,k} error message for unsupported types",1,15,4,0
+70bc0fa9d87fe2ed1d7796d40e0a359b16fd387f,1728711657,BUG: sparse: enable sparray for sparse.linalg.norm (#21691),1,6,2,0
+336c31c50472b69bd902142f366041fdc77c82ad,1728381277,BUG: ndimage: fix 0d arrays in `_normalize_sequence` (#21672),1,1,1,0
+59068139f7c9ae13fdc759036492db6364dbbafb,1728331281,BUG/ENH: optimize.differential_evolution: respect workers when polishing,1,1,1,0
+297f6cd82d196cca73e11c8153c9fad34c0fcf1b,1728316832,BUG: signal.ShortTimeFFT: fix multichannel roundtrip with mfft set,1,2,1,0
+7f123bad6ef54f7567b7bf4cc724d17460fc5432,1727785475,BUG: io.mmwrite: fix auto-appending of `.mtx` extension (#21642),1,0,0,1
+bd853d5e8c08d942077d9f6da6697b77081b92c0,1727392318,MAINT: `special.gegenbauer`: fix behavior for `n=0`; add input validation of `alpha` (#21604),1,1,1,0
+8ca4ace96cff522024b84e227b24b4324491faa1,1727347139,MAINT: `stats`: test `keepdims` more thoroughly; fix revealed bugs (#21307),3,7,4,0
+b384546727b13d32c790a91886a7930b555632c7,1727281050,BUG:signal: Fix passing lti as system to cont2discrete,1,2,1,0
+456f3a7c0c3bc138eb704f860748834e895ba894,1727228728,add tests and fix 2d-index bug,3,6,2,0
+5049a6688a4dc2a3f700a9099609cafffe227fdc,1727119738,BUG: Fix incorrect indexing after ellipsis,1,1,1,0
+ed0ef59a687eaac6dcb05f92a777332fbfb12190,1727084764,fix bug,1,2,2,0
+bb92a141345d93a0a3af758c9793ee2c4b7b37e0,1726782044,BUG: linalg.det: Fix edge case handling of stacked 1x1 arrays (#21588),1,13,2,0
+7a50bbfe241dc30bfc5c1814f8d0c70bfd1e5e01,1726684575,BUG: linalg: fix sqrtm precision preservation for complex input. (#18385),1,11,2,0
+6da26e862761d4a809cbe685d04af9bc0d5e3372,1726344584,fix,1,5,1,0
+ae55d81a78eed911e853f88bf93d2448dcef2b64,1726344584,fix,1,1,1,0
+f1ca7603950d3b36c072dce274e31393aece39ed,1726344584,fix,1,1,1,0
+3f7546a5c1d015b2ce181308447c74cdb2656188,1726344546,fix circular,1,9,1,0
+4514296a597c2c191da04f1fba86b978596cefd2,1725970753,BUG: fix `minimize` with fixed bounds and callback,1,1,1,0
+df2e4c6a63c857924a3c7db6851a272c42b1d764,1723946695,BUG/TST: optimize.minimize: fix trust-constr success=True when constraints are not satisfied   Reference issue Fixes #18882.   What does this implement/fix? Previously trust-constr returned success=Tr,1,2,2,0

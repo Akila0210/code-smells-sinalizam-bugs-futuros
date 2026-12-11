@@ -1,0 +1,16 @@
+{
+ "repo": "pylint-dev/pylint",
+ "sha_T": "643d525452a678533e5f0b09a1a829059ff932c9",
+ "sha_fim": "ba5c0c79bc9c5f752404de96e4cde7e3aa684c82",
+ "commits_na_janela": 899,
+ "assunto_com_termo": 256,
+ "excluidos_cosmeticos": 38,
+ "fix_commits": 185,
+ "ghost": 34,
+ "taxa_ghost": 0.1838,
+ "pares": 353,
+ "arquivos_T": 172,
+ "buggy": 50,
+ "pct_buggy": 0.2907,
+ "segundos": 18.7
+}

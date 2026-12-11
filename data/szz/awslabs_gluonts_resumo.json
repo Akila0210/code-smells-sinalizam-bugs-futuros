@@ -1,0 +1,16 @@
+{
+ "repo": "awslabs/gluonts",
+ "sha_T": "7668ce11fc296de18daf71d718f91b2f447e3615",
+ "sha_fim": "889a3df86a89a365880b4bc1488bcf4c039f265e",
+ "commits_na_janela": 33,
+ "assunto_com_termo": 11,
+ "excluidos_cosmeticos": 1,
+ "fix_commits": 8,
+ "ghost": 1,
+ "taxa_ghost": 0.125,
+ "pares": 16,
+ "arquivos_T": 771,
+ "buggy": 14,
+ "pct_buggy": 0.0182,
+ "segundos": 0.4
+}

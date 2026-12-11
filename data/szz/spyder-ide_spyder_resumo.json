@@ -1,0 +1,16 @@
+{
+ "repo": "spyder-ide/spyder",
+ "sha_T": "be3c6541c5e153db7cab01b950ee3d29011d0bc8",
+ "sha_fim": "2b61e1d3ed1cfc8cd74f89155d69f39f8f42b4ca",
+ "commits_na_janela": 2291,
+ "assunto_com_termo": 616,
+ "excluidos_cosmeticos": 53,
+ "fix_commits": 343,
+ "ghost": 41,
+ "taxa_ghost": 0.1195,
+ "pares": 867,
+ "arquivos_T": 487,
+ "buggy": 165,
+ "pct_buggy": 0.3388,
+ "segundos": 26.5
+}

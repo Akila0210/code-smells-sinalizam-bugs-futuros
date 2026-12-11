@@ -1,0 +1,80 @@
+fix,data,assunto,arquivos_producao,linhas_removidas_uteis,introdutores,ghost
+3285382b25bd9cd6596dfebc1c139beb52218121,1788970011,Fix slow imports and listing lookups for recently listed symbols,6,35,11,0
+d643bab191c03e9df0bb110da21f7bdc0e8266d0,1787144386,fix: reject incomplete research candle timelines,1,10,1,0
+cd57ccb748c493f63922b7cf6f07bc4231ca1687,1787128719,Fix concurrent candle buffer reads,1,53,8,0
+555870104d52db7ea1b210ee3ee7baf10347a070,1787068607,Fix silent live session stalls,3,25,12,0
+91bd79b9c540e85762bdb0c229e4e0b2c334d24f,1786380841,fix: harden candle imports against truncated pages,1,1,1,0
+43a6379c9fd1e7f7438f8ada415177e81502c7fb,1785405752,fix: serve complete live chart history,1,0,0,1
+60157d01450ef4f8d524487a3f8d3f8b933af6df,1785340837,Fix timeframe filter dropping the NULL-timeframe branch (#600),1,1,1,0
+0b313211de7a7a8448b461572ed9a42f5ed1e383,1783247557,Fix TypeError in get_order_by_id when client_id is an int (#594),1,0,0,1
+3ed65ff6837242090b4ca9391d5067e9344fc249,1780845303,Fix circular-import crash when a project .env is missing (#585),1,3,1,0
+1cc9c77055a057ad32032da78bdd9ebc61b8da13,1780609344,Fix fast/full simulator divergence on synthetic (pipeline) candles,1,0,0,1
+753098ea69ef5c48da638b0f9ce27592c090a756,1780573649,Fix silent MCP backtest/RST failures and harden config handling,4,18,8,0
+c80693b93f16e2553c8835499c5f7b5907f4df92,1780415807,Prevent notifier loop thread from dying on transient network errors,1,24,8,0
+00bd0911872a4f36b0738242db31ca17938c48b2,1780242915,Fix optimize log download path and clean up logs on session delete/purge,1,2,2,0
+027c54193b6935d0155b220fd28b08ba14afcde0,1780230031,fix: detect ARM Linux (aarch64) when installing jesse-live,1,4,1,0
+1a6be82061194b6e7677dfba42c50935ad86eb7a,1779552493,Fix Ticker import path,1,1,1,0
+97c89e151988dd5d9099d124fb8b9e44a67cd14e,1779199138,Fix invalid escape sequence warning in notifier.py,1,1,1,0
+446d5246d66adfd3d3034b43865098e6930e5fca,1778674821,fix: remove ray.get() calls in ray_evaluate_trial — Ray auto-dereferences ObjectRefs,1,17,2,0
+7212e0f3b3e73b24fb62e711ffe26be08ae74ba8,1778339450,Fix DNA loading for multi-strategy sessions — each route now decodes its own DNA independently instead of sharing the first strategy's hyperparameters,1,4,1,0
+4521e866f974dc4d9716247721deaa0296d66906,1778334972,fix bitfinex supported candles,2,3,2,0
+b89a539264a0e130c64bef6dba20585fe1f48542,1777831383,Fix TypeError when ending_time is None in metrics.trades(),1,3,1,0
+1227fee8cb1215adead9ba9543c26cb373d63cdf,1777643201,fix: monthly heatmap negative months appearing yellow instead of red,1,1,1,0
+28d8d70c8ce4642378c2156fc20c81682e97da98,1777640347,fix: properly fix benchmark chart missing by dropping the +24h offset,1,6,1,0
+778b16f838e40791339e5b17c91ca914fa386c28,1777557874,fix: benchmark chart silently missing for recent backtest periods (v2.0.1),2,5,3,0
+f45f19b7c62ef4b7d8d83ffd9e860b58f51fdfdf,1771674164,fix pytest warnings,4,11,7,0
+aa5c588266b87f31c943d20eaf41d5cc41d969d8,1770627911,Enhance error handling in backtest mode by including exchange information in missing candles notifications,1,4,1,0
+658a3b3db50a6ceadb5fc6e05ae4e0a5f29cd208,1770193990,fix issue of multiple order flag in candle chart,1,0,0,1
+19c8731ca83a7c10ef38de2709dbaf1ec90abe30,1768808139,fix error handling in import api keys,1,2,1,0
+155253b7edd6d4381c99b4a4d1e5debfd35e29ca,1768797993,fix import api key from csv file,2,3,2,0
+080bc091db310cb596a4196fb8377d790a033b92,1768222605,fix download api keys,2,1,1,0
+7be0972795fa58590bebdc4ba0f8342d08453bb0,1768110216,fix issue of no candles in backtest,1,11,1,0
+40153535f381808d4ba5f5453ac3520462e91c76,1763483845,Enhance error handling and response validation in get_general_info function,1,13,6,0
+f23c6722acc574b29d36bb082e08748f29f90fe8,1763468236,Enhance error handling and response validation in get_general_info function,1,13,6,0
+ec71a4c37ef67d2892950f46605e7cfba9e8290a,1756823209,"Enhance error messaging in Strategy class by including submitted order details, current price, and timestamp in the InvalidStrategy exception. This improvement aims to provide clearer context for debu",1,1,1,0
+a0e48183ea4d48d0a27f8ee9f7ee5bb621b9fac6,1756748346,"Refactor Monte Carlo simulation module to include stress testing functionality. Updated function names and documentation to reflect the new structure, enhancing clarity and usability. Removed obsolete",1,1,1,0
+523734af9b1b16da225df0952758391c2a72ffd5,1756486323,Refactor backtest and Monte Carlo simulation functions to remove unused parameters and enhance trade-shuffling capabilities. Added new functions for trade-based simulations and improved error handling,1,4,2,0
+ecfe6c4b543ea409cad2cc5b875f83c05ce61f25,1751308310,Add error handling for geographic restrictions in BinanceMain,1,0,0,1
+06e6c2ad4ab5e84fc7f4ce48f97974607971b784,1751062537,Small syntax fix.,1,3,2,0
+669c6b197017807fe05023e1e1960c148746b42f,1751060870,Fixed small issue with _sort_execution_orders from previous commit.,1,3,1,0
+a0cac8cdfe7e660a67b242c216a9e68a46db2266,1748341869,Enhance error handling in optimization mode,2,13,3,0
+883782e1cfa94c49f2ffee0ea721c4f41c32ff9c,1741745413,Fix equity curve calculation by extending ending time by one day,1,1,1,0
+3ded461b9d5c796eb75ea212ec160ae5b021852f,1741035057,fix skip simulator without pipeline,1,1,1,0
+a6c04b78b0add93d071984f780a200b1e1b928d3,1740425884,Refine insufficient margin error message for futures trading,1,1,1,0
+b5c91b5e5e6225d151b1035551ad07817760cb6b,1740425843,Improve insufficient margin error message for futures trading,1,1,1,0
+ca9c5630032fc569b15ac2dfff972503856ea055,1739289130,Fix division by zero errors in multiple indicators,5,5,3,0
+d460b1f84fc589ac1ff64a6d2ca0ea0f395da986,1739212244,Refactor optimization mode logging and error handling,7,374,42,0
+14e23b39bd187dac8ddb3b7b2f21b75bceb48245,1738783110,Add error handling for watch_list() method in report service,1,1,1,0
+4d1b1ba04123a5b322e7fcf76fa95cf18d880e67,1736868966,Fix comment clarity in close_trade method of ClosedTrades class in state_completed_trades.py,1,0,0,1
+76816a51e0e30fd944e0137746e2223a3408d173,1735312252,fix(Strategy): update stop-loss validation logic to check for non-empty list,1,1,1,0
+3b053eead20cc5f10b3fcff4ad6f8403ccc481df,1735312129,fix(state_candles): adjust candle generation logic for live mode,1,1,1,0
+06b119f239a32d93bfc5db4456a2ab0128288883,1735309167,fix(portfolio_value): correct portfolio value calculation and assertions,2,2,1,0
+c3ddf4241936f20efdfd8acfcdd581fddb1704a5,1735306654,fix(import_candles_mode): change alert type from 'success' to 'info' for better clarity,1,1,1,0
+615e35549c6c5f3fc9fcf55e198b1662ea980056,1734960138,Bring back some values for FTX and Bitget exchanges with corresponding timeframes To prevent some errors.,2,0,0,1
+64f6b134a27a82c5b7e9245903ddcd5d0351b017,1734694095,fix(dynamic-numpy-array): extend array only when it less the shape,1,1,1,0
+85d77cfb6707fef50201219d86922267050d7157,1734621577,fix(Strategy): simplify boolean checks for execution and short conditions,1,2,2,0
+93791c9fcdeeec62a6afa525c3dd6ab102228bab,1734611010,fix(config): handle missing futures leverage and mode in exchange configuration,1,2,1,0
+f2ec682f71db7d32608aa973d0a7fdfbcc4b1fb3,1734546158,feat(exceptions): add CandlesNotFound exception and enhance backtest mode error handling for missing candles,2,9,1,0
+52e7fd35702dfe91b1feba8b23bc792b63080c49,1734546152,feat(Binance): implement session-based HTTP requests with retry logic and error handling for improved stability,1,3,1,0
+1a8a18733fb8e7520e0821b6425fe08114652d38,1734369716,fix(BitfinexSpot): simplify error message for missing candles in Bitfinex,1,1,1,0
+d5b33a095419c8df5c44f119bda45bba108fd66a,1734274979,fix(info): disable backtesting mode across testnet exchanges,1,4,1,0
+eb42677648b513f54a1ce9e8665da4c56b3837c0,1734191448,Improve error message for when a duplicate strategy already exists.,1,1,1,0
+26894115f349d4ac7808f0880c713ee5e9da8152,1733855790,fix(multiprocessing): enhance process termination and cleanup with improved error handling,1,8,2,0
+d446ee9b3f422e5c20b2ad4b8bd7c42b93d206e0,1733855389,fix(multiprocessing): improve error handling for APP_PORT retrieval in ProcessManager,1,1,1,0
+09a9cb60b4356bfcf5af29acd46223c44decef55,1733667313,fix(cache): improve error handling for cache file operations and ensure database consistency,1,5,3,0
+a5783c2903c596acddba952c8e4e1c44e1f80852,1733511650,fix(helpers): ensure current time is returned as an integer and add debug utility for improved logging,1,1,1,0
+80908a233a3cc21982ab54ba8f9e9f7455a0721b,1733496551,fix(ApexProMain): enhance symbol filtering for legacy and new API response formats,1,10,3,0
+d212ef3752599be786c480da8b1f83c6a605f156,1733487619,fix(OrdersState): add validation to ensure client_id is not an empty string,1,0,0,1
+f5a93af8f98c9fc8dc114b1a0759cb01fd784796,1732652407,fix(strategy): enhance strategy class retrieval and auto-correct class names,1,1,1,0
+21b9b6f924db36a115d5802e20c6dddd0eacefa9,1732647869,fix(backtest): improve error message for invalid strategy structure,1,2,1,0
+42b98411913150efafda40171a35cd9d9d63f13f,1732217076,fix,2,11,2,0
+d752f31c3bf64dada9e6cd8e6ec8ff04e1af7581,1731005661,feat(helpers): fix is_near_price to fit the tests,1,3,1,0
+0ae5f7649030ddf337d5646718dd6511ee31e315,1731002549,feat(backtest): fix orders on gaps,1,0,0,1
+c05461276761814bff9685031b558b873c108c8f,1730753155,Fix the issue with paper trading for new lifetime accounts.,1,1,1,0
+4149ecf8fcf2f06b2ac0feeeb3bf81f9e419a254,1730663543,fix: correct warmup candles configuration path in optimization settings,2,2,1,0
+e116d8b6cc709dc920057a33455bc9934641cc5d,1729975589,fix missing files,1,1,1,0
+d3daec7d95dba04ac8015c95e93b46fbf1975c13,1729969087,fix version,2,3,3,0
+e3a011e9e317acf3fb3c94e6888ecdc2ca343bef,1729020120,fix binance 401,1,3,1,0
+df06f094d0aeb75285e866faea813fe02116bc8f,1728935043,Refactor websocket_endpoint function to handle WebSocketDisconnect and print error messages,1,8,3,0
+58d8525157cf56077316261fbf465086d299bcfa,1728146709,Fix exception handling in cache.py,1,1,1,0
+8ad4279fbe8bf79d89eec1faffde18129e924df7,1727685114,Refactor error handling for closing trades,1,1,1,0
